@@ -1,0 +1,4 @@
+# Cold boot to the title ("Touch Start"), touch it, then let the next screen settle.
+900 -
+6 t128,96
+600 -
