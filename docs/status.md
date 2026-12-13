@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** <1-9 from the skill's phase table>. Last build: <commit> (<date>).
-- **Done:** <...>
-- **Next:** <...>
-- **Open bugs:** <id - savestate or warp scene - note>
-- **Waiting on the user:** <question, see docs/decisions.md>
+- **Phase:** 1. Research and recon (phase 0 setup passed). Last build: identity build (2026-12-13).
+- **Done:** Phase 0: repo wired (hooks, rom.sha1, tools/skill.py, check.py), DeSmuME QA fork qa-3 and xdelta3 in tools/, selfcheck ok (touch input `t128,96`; the title is "Touch Start", Start does nothing), boot route reaches the title menu, doctor.py passes. `build.py` already rebuilds the ROM byte-identical through `tools/ndsrom.save` (tests/test_identity.py).
+- **Next:** Phase 1 recon: NitroFS layout, text containers and encoding, pointer formats, font (NFTR?), compression, graphics-text survey (title menu buttons are Japanese graphics), earlier patches, official English names.
+- **Open bugs:** none.
+- **Waiting on the user:** GUI keyboard input in tools/desmume not confirmed by a human (unattended run; headless input works).
