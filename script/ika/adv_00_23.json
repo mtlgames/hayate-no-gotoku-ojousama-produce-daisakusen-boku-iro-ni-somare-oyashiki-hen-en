@@ -16,7 +16,7 @@
    "off": 409,
    "bytes": 20,
    "jp": "……バレンタインか。",
-   "en": ""
+   "en": "......Valentine's, huh."
   },
   {
    "id": "adv_00_23#0003",
@@ -32,7 +32,7 @@
    "off": 531,
    "bytes": 16,
    "jp": "ん？　なんだよ？",
-   "en": ""
+   "en": "Hm? What?"
   },
   {
    "id": "adv_00_23#0005",
@@ -48,7 +48,7 @@
    "off": 605,
    "bytes": 42,
    "jp": "おまえも一人前に@n何か期待をしているのか？",
-   "en": ""
+   "en": "Don't tell me you're expecting something too, like you're all grown up?"
   },
   {
    "id": "adv_00_23#0007",
@@ -64,7 +64,7 @@
    "off": 699,
    "bytes": 64,
    "jp": "ま、まぁ普段から@n世話になってるし、@n…私が何か作ってやろうか？",
-   "en": ""
+   "en": "W-well, you do look after me all the time... Shall I make you something?"
   },
   {
    "id": "adv_00_23#0009",
@@ -80,7 +80,7 @@
    "off": 815,
    "bytes": 70,
    "jp": "せっかくだからな…。@n私らしさを大事にしつつも@n普通とは違うものを…。",
-   "en": ""
+   "en": "Since it's a special day... Something true to me, but different from the usual..."
   },
   {
    "id": "adv_00_23#0011",
@@ -96,7 +96,7 @@
    "off": 937,
    "bytes": 12,
    "jp": "うーん……。",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "adv_00_23#0013",
@@ -112,7 +112,7 @@
    "off": 1009,
    "bytes": 52,
    "jp": "じゃあ…クッキーを焼いてやる！ちょっと待ってろよっ！",
-   "en": ""
+   "en": "Then... I'll bake you cookies! Wait right there!"
   },
   {
    "id": "adv_00_23#0015",
@@ -128,7 +128,7 @@
    "off": 1221,
    "bytes": 56,
    "jp": "ちょっと形はアレだが、@n味は悪くないはずだ！@n…たぶん！",
-   "en": ""
+   "en": "The shape's a little... you know, but they should taste fine! ...Probably!"
   },
   {
    "id": "adv_00_23#0017",
@@ -144,7 +144,7 @@
    "off": 1329,
    "bytes": 70,
    "jp": "まぁ、せっかく私が@n作ってやったんだから@n冷めないうちに食べるがよい！",
-   "en": ""
+   "en": "Well, I went to the trouble of making them, so you may eat them before they cool!"
   },
   {
    "id": "adv_00_23#0019",
@@ -152,7 +152,7 @@
    "off": 1425,
    "bytes": 18,
    "jp": "ためらい無く食べる",
-   "en": ""
+   "en": "Eat without hesitation"
   },
   {
    "id": "adv_00_23#0020",
@@ -160,7 +160,7 @@
    "off": 1453,
    "bytes": 18,
    "jp": "ためらいつつ食べる",
-   "en": ""
+   "en": "Eat hesitantly"
   },
   {
    "id": "adv_00_23#0021",
@@ -168,7 +168,7 @@
    "off": 1481,
    "bytes": 10,
    "jp": "なめてみる",
-   "en": ""
+   "en": "Give it a lick"
   },
   {
    "id": "adv_00_23#0022",
@@ -184,7 +184,7 @@
    "off": 1637,
    "bytes": 62,
    "jp": "おぉ！@nそんなにガッつかなくても@nたくさんあるから大丈夫だぞ！",
-   "en": ""
+   "en": "Whoa! You don't have to wolf them down, there's plenty!"
   },
   {
    "id": "adv_00_23#0024",
@@ -200,7 +200,7 @@
    "off": 1751,
    "bytes": 18,
    "jp": "どうだ、うまいか？",
-   "en": ""
+   "en": "Well? Is it good?"
   },
   {
    "id": "adv_00_23#0026",
@@ -216,7 +216,7 @@
    "off": 1829,
    "bytes": 46,
    "jp": "な、なんだよ！@n泣くほど喜ばなくてもいいだろ！",
-   "en": ""
+   "en": "Wh-what?! You don't have to cry for joy!"
   },
   {
    "id": "adv_00_23#0028",
@@ -232,7 +232,7 @@
    "off": 1933,
    "bytes": 74,
    "jp": "そ、そりゃあ…な。@nそんなに喜んでくれれば@n作り手冥利に尽きるの一言だが。",
-   "en": ""
+   "en": "W-well... I suppose. If you're that happy, as the cook I couldn't ask for more."
   },
   {
    "id": "adv_00_23#0030",
@@ -248,7 +248,7 @@
    "off": 2059,
    "bytes": 38,
    "jp": "まぁ感動の仕方は@n人それぞれだからな！",
-   "en": ""
+   "en": "Well, everyone shows emotion in their own way!"
   },
   {
    "id": "adv_00_23#0032",
@@ -264,7 +264,7 @@
    "off": 2182,
    "bytes": 50,
    "jp": "もう目で楽しむのはいいから@n早く食べてみろってば！",
-   "en": ""
+   "en": "Enough feasting with your eyes, just hurry up and eat one!"
   },
   {
    "id": "adv_00_23#0034",
@@ -280,7 +280,7 @@
    "off": 2290,
    "bytes": 12,
    "jp": "ど、どうだ？",
-   "en": ""
+   "en": "W-well?"
   },
   {
    "id": "adv_00_23#0036",
@@ -296,7 +296,7 @@
    "off": 2346,
    "bytes": 36,
    "jp": "そ、そうか！@n期待通りの味だったか！",
-   "en": ""
+   "en": "R-really? It tasted just like you hoped?!"
   },
   {
    "id": "adv_00_23#0038",
@@ -312,7 +312,7 @@
    "off": 2422,
    "bytes": 58,
    "jp": "ほら！@nまだまだたくさん作ったから@n遠慮なく食べていいぞ！",
-   "en": ""
+   "en": "Here! I made loads more, so don't hold back!"
   },
   {
    "id": "adv_00_23#0040",
@@ -328,7 +328,7 @@
    "off": 2565,
    "bytes": 44,
    "jp": "いい加減眺めてないで@n早く食べてみろってば！",
-   "en": ""
+   "en": "Stop staring at it already and hurry up and eat!"
   },
   {
    "id": "adv_00_23#0042",
@@ -344,7 +344,7 @@
    "off": 2675,
    "bytes": 50,
    "jp": "なに？　せっかくなのに@nすぐ食べたら勿体無いって？",
-   "en": ""
+   "en": "What? It'd be a waste to eat it right away?"
   },
   {
    "id": "adv_00_23#0044",
@@ -360,7 +360,7 @@
    "off": 2783,
    "bytes": 14,
    "jp": "…そ、そうか。",
-   "en": ""
+   "en": "...I-I see."
   },
   {
    "id": "adv_00_23#0046",
@@ -376,7 +376,7 @@
    "off": 2849,
    "bytes": 28,
    "jp": "でも食べちゃっていいんだぞ。",
-   "en": ""
+   "en": "But you can go ahead and eat it, you know."
   },
   {
    "id": "adv_00_23#0048",
@@ -392,7 +392,7 @@
    "off": 2963,
    "bytes": 52,
    "jp": "ど、どうしてもって言うなら@nまた作ってやるからさ…。",
-   "en": ""
+   "en": "I-if you really insist, I'll make you more..."
   },
   {
    "id": "adv_00_23#0050",
@@ -408,7 +408,7 @@
    "off": 3101,
    "bytes": 40,
    "jp": "さあ、一気に@nかぶっといっちゃってくれ！",
-   "en": ""
+   "en": "Now, go on, chomp right in!"
   },
   {
    "id": "adv_00_23#0052",
@@ -424,7 +424,7 @@
    "off": 3213,
    "bytes": 60,
    "jp": "あぁ、@nそれは情熱を表現するために@nトウガラシをいれてみた。",
-   "en": ""
+   "en": "Ah, that? I put chili peppers in to express passion."
   },
   {
    "id": "adv_00_23#0054",
@@ -440,7 +440,7 @@
    "off": 3331,
    "bytes": 80,
    "jp": "ただし、ちゃんとかじれば、@nそこには砂糖とハチミツが@nおまえを待ち受けてるんだ！",
-   "en": ""
+   "en": "But bite all the way in, and sugar and honey lie in wait for you!"
   },
   {
    "id": "adv_00_23#0056",
@@ -456,7 +456,7 @@
    "off": 3463,
    "bytes": 72,
    "jp": "舌を襲う激辛の炎…！@nその直後にそれを包み込む@n砂糖とハチミツの競演…！",
-   "en": ""
+   "en": "Searing flames assault the tongue...! Then sugar and honey duet to wrap them up...!"
   },
   {
    "id": "adv_00_23#0058",
@@ -472,7 +472,7 @@
    "off": 3579,
    "bytes": 76,
    "jp": "その絶妙なハーモニーの感動に@nおまえの意識が@n耐えられないかも知れないがな！",
-   "en": ""
+   "en": "Though your mind may not withstand the rapture of such exquisite harmony!"
   },
   {
    "id": "adv_00_23#0060",
@@ -488,7 +488,7 @@
    "off": 3707,
    "bytes": 66,
    "jp": "あ、ちなみにそっちの@n青いのは青しそ味で@n隠し味に青のり入りだぞ！",
-   "en": ""
+   "en": "Oh, and by the way, the green one there is shiso flavor, with a hint of seaweed flakes!"
   },
   {
    "id": "adv_00_23#0062",
@@ -504,7 +504,7 @@
    "off": 3813,
    "bytes": 38,
    "jp": "で、さらにそっちの@n黄色いのはだな…。",
-   "en": ""
+   "en": "And then that yellow one over there is..."
   },
   {
    "id": "adv_00_23#0064",
@@ -520,7 +520,7 @@
    "off": 3912,
    "bytes": 16,
    "jp": "な、なんだよ…。",
-   "en": ""
+   "en": "Wh-what is it...?"
   },
   {
    "id": "adv_00_23#0066",
@@ -536,7 +536,7 @@
    "off": 3996,
    "bytes": 48,
    "jp": "へ！？@n私に渡したいものがある？@n……クッキー？",
-   "en": ""
+   "en": "Huh?! You have something to give me? ......Cookies?"
   },
   {
    "id": "adv_00_23#0068",
@@ -568,7 +568,7 @@
    "off": 4136,
    "bytes": 42,
    "jp": "はは、なんだか@n私たち気が合うみたいだな。",
-   "en": ""
+   "en": "Haha, looks like we think alike, doesn't it?"
   },
   {
    "id": "adv_00_23#0072",
@@ -584,7 +584,7 @@
    "off": 4246,
    "bytes": 30,
    "jp": "へ？　な、なにをいいだすのだ！",
-   "en": ""
+   "en": "Huh? Wh-what are you saying?!"
   },
   {
    "id": "adv_00_23#0074",
@@ -600,7 +600,7 @@
    "off": 4326,
    "bytes": 56,
    "jp": "そ、そんなあーんしてだなんて@nこの年で…そんなこと…！！",
-   "en": ""
+   "en": "Y-you want me to open up and say \"aah\"?! At my age... I couldn't...!!"
   },
   {
    "id": "adv_00_23#0076",
@@ -632,7 +632,7 @@
    "off": 4468,
    "bytes": 34,
    "jp": "いや…@n嫌とかじゃないんだけど…。",
-   "en": ""
+   "en": "No... it's not that I don't want to..."
   },
   {
    "id": "adv_00_23#0080",
@@ -648,7 +648,7 @@
    "off": 4554,
    "bytes": 16,
    "jp": "う、うーん……。",
-   "en": ""
+   "en": "W-well, ummm..."
   },
   {
    "id": "adv_00_23#0082",
@@ -664,7 +664,7 @@
    "off": 4610,
    "bytes": 24,
    "jp": "じゃあ…一枚だけだぞ…？",
-   "en": ""
+   "en": "Then... just one, okay...?"
   },
   {
    "id": "adv_00_23#0084",
@@ -680,7 +680,7 @@
    "off": 4734,
    "bytes": 14,
    "jp": "あ…、あーん。",
-   "en": ""
+   "en": "A... aah."
   },
   {
    "id": "adv_00_23#0086",
@@ -696,7 +696,7 @@
    "off": 4772,
    "bytes": 18,
    "jp": "モグモグモグ……。",
-   "en": ""
+   "en": "Munch munch munch..."
   },
   {
    "id": "adv_00_23#0088",
@@ -712,7 +712,7 @@
    "off": 4919,
    "bytes": 16,
    "jp": "…その、なんだ…",
-   "en": ""
+   "en": "...Well, you know..."
   },
   {
    "id": "adv_00_23#0090",
@@ -728,7 +728,7 @@
    "off": 5015,
    "bytes": 16,
    "jp": "おいしかったぞ！",
-   "en": ""
+   "en": "It was delicious!"
   },
   {
    "id": "adv_00_23#0092",
@@ -736,7 +736,7 @@
    "off": 5111,
    "bytes": 47,
    "jp": "@jお嬢様は@n{3行け！タマ！！}@nをマスターした！",
-   "en": ""
+   "en": "@jOjousama mastered {3Go, Tama!!}!"
   }
  ]
 }

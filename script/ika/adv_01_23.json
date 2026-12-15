@@ -16,7 +16,7 @@
    "off": 375,
    "bytes": 44,
    "jp": "探してたんですよ。@nどこに行ってたんですか？",
-   "en": ""
+   "en": "There you are, I was looking for you. Where did you go?"
   },
   {
    "id": "adv_01_23#0003",
@@ -32,7 +32,7 @@
    "off": 469,
    "bytes": 8,
    "jp": "んー…？",
-   "en": ""
+   "en": "Hmm...?"
   },
   {
    "id": "adv_01_23#0005",
@@ -48,7 +48,7 @@
    "off": 525,
    "bytes": 42,
    "jp": "どうしたんですか？@nそわそわしちゃって…。",
-   "en": ""
+   "en": "What's the matter? You seem awfully restless..."
   },
   {
    "id": "adv_01_23#0007",
@@ -64,7 +64,7 @@
    "off": 637,
    "bytes": 28,
    "jp": "え、今日は@n何月何日かって？",
-   "en": ""
+   "en": "Huh? What's today's date, you ask?"
   },
   {
    "id": "adv_01_23#0009",
@@ -80,7 +80,7 @@
    "off": 717,
    "bytes": 8,
    "jp": "ふふっ。",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "adv_01_23#0011",
@@ -96,7 +96,7 @@
    "off": 767,
    "bytes": 46,
    "jp": "そういうことですか。@nしょうがない人ですね～。",
-   "en": ""
+   "en": "So that's what this is about. You're hopeless, you know."
   },
   {
    "id": "adv_01_23#0013",
@@ -112,7 +112,7 @@
    "off": 855,
    "bytes": 44,
    "jp": "もしかしなくても@n期待しちゃってるんですか？",
-   "en": ""
+   "en": "Don't tell me... you're expecting something?"
   },
   {
    "id": "adv_01_23#0015",
@@ -128,7 +128,7 @@
    "off": 933,
    "bytes": 22,
    "jp": "ふ～ん…@nそうですか。",
-   "en": ""
+   "en": "Hmm... I see."
   },
   {
    "id": "adv_01_23#0017",
@@ -144,7 +144,7 @@
    "off": 997,
    "bytes": 36,
    "jp": "そうですね～。@nどうしましょうね～。",
-   "en": ""
+   "en": "Let's see now. What shall I do?"
   },
   {
    "id": "adv_01_23#0019",
@@ -160,7 +160,7 @@
    "off": 1067,
    "bytes": 72,
    "jp": "そう簡単に私のチョコを@nゲットしようだなんて、@n甘いんじゃないんですか？",
-   "en": ""
+   "en": "You thought I'd just hand over my chocolate? I'm not quite that sweet."
   },
   {
    "id": "adv_01_23#0021",
@@ -176,7 +176,7 @@
    "off": 1193,
    "bytes": 4,
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "adv_01_23#0023",
@@ -192,7 +192,7 @@
    "off": 1231,
    "bytes": 36,
    "jp": "違うんですか？@nそうじゃないって…。",
-   "en": ""
+   "en": "That's not it? You're saying that's not it...?"
   },
   {
    "id": "adv_01_23#0025",
@@ -208,7 +208,7 @@
    "off": 1301,
    "bytes": 10,
    "jp": "え、これ…",
-   "en": ""
+   "en": "Wait, this is..."
   },
   {
    "id": "adv_01_23#0027",
@@ -224,7 +224,7 @@
    "off": 1369,
    "bytes": 22,
    "jp": "も、もしかして…私に？",
-   "en": ""
+   "en": "C-could it be... for me?"
   },
   {
    "id": "adv_01_23#0029",
@@ -240,7 +240,7 @@
    "off": 1433,
    "bytes": 48,
    "jp": "日頃の感謝を込めてって…@nそんな、いいんですか？",
-   "en": ""
+   "en": "\"With thanks for everything you do\"... Oh my, are you sure?"
   },
   {
    "id": "adv_01_23#0031",
@@ -272,7 +272,7 @@
    "off": 1571,
    "bytes": 72,
    "jp": "あ、いえ、その…@nまさかチョコをいただけるなんて@n思っていなかったので、",
-   "en": ""
+   "en": "Oh, no, it's just... I never dreamed I'd be the one receiving chocolate, so..."
   },
   {
    "id": "adv_01_23#0035",
@@ -288,7 +288,7 @@
    "off": 1707,
    "bytes": 36,
    "jp": "ひょっとして、@n本命チョコだったり？",
-   "en": ""
+   "en": "Could it be... that this is true-love chocolate?"
   },
   {
    "id": "adv_01_23#0037",

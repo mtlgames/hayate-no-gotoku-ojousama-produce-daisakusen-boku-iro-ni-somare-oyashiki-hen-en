@@ -16,7 +16,7 @@
    "off": 464,
    "bytes": 42,
    "jp": "どうした？@n私の機嫌でもとろうというのか？",
-   "en": ""
+   "en": "What is it? Trying to get on my good side?"
   },
   {
    "id": "adv_00_29#0003",
@@ -32,7 +32,7 @@
    "off": 546,
    "bytes": 60,
    "jp": "ふぅん…。@nでも、心配は無用だぞ。@n今、私は絶好調だからな。",
-   "en": ""
+   "en": "Hmm... Well, no need to worry. I'm in top form right now."
   },
   {
    "id": "adv_00_29#0005",
@@ -48,7 +48,7 @@
    "off": 666,
    "bytes": 26,
    "jp": "おまえの方こそ、大丈夫か？",
-   "en": ""
+   "en": "What about you? Are you okay?"
   },
   {
    "id": "adv_00_29#0007",
@@ -64,7 +64,7 @@
    "off": 738,
    "bytes": 68,
    "jp": "ちょっと顔色が@nすぐれないような気がするが…。@n寝不足じゃないのか？",
-   "en": ""
+   "en": "You look a little pale to me... Aren't you short on sleep?"
   },
   {
    "id": "adv_00_29#0009",
@@ -80,7 +80,7 @@
    "off": 876,
    "bytes": 36,
    "jp": "…おまえはいつも@n元気そうでいいな。",
-   "en": ""
+   "en": "...Must be nice, always looking so cheerful."
   },
   {
    "id": "adv_00_29#0011",
@@ -96,7 +96,7 @@
    "off": 952,
    "bytes": 30,
    "jp": "きっと悩みなんてないんだろう？",
-   "en": ""
+   "en": "I bet you don't have a care in the world, do you?"
   },
   {
    "id": "adv_00_29#0013",
@@ -112,7 +112,7 @@
    "off": 1026,
    "bytes": 42,
    "jp": "私は今、いろいろと@n考えることがあってな。",
-   "en": ""
+   "en": "I've got a lot on my mind right now."
   },
   {
    "id": "adv_00_29#0015",
@@ -128,7 +128,7 @@
    "off": 1108,
    "bytes": 34,
    "jp": "少しそっとして@nおいてくれないか。",
-   "en": ""
+   "en": "Could you leave me be for a while?"
   },
   {
    "id": "adv_00_29#0017",
@@ -144,7 +144,7 @@
    "off": 1215,
    "bytes": 62,
    "jp": "私の超必殺技、@n「唸れ私のＧペン！！」@nについて聞きたいのか？",
-   "en": ""
+   "en": "You want to hear about my super special move, \"Roar, My G-Pen!!\"?"
   },
   {
    "id": "adv_00_29#0019",
@@ -160,7 +160,7 @@
    "off": 1309,
    "bytes": 30,
    "jp": "ん？　「超」はついてなかった？",
-   "en": ""
+   "en": "Hm? It never had \"super\" in it?"
   },
   {
    "id": "adv_00_29#0021",
@@ -176,7 +176,7 @@
    "off": 1409,
    "bytes": 34,
    "jp": "この必殺技は私のイチオシ@nなんだ。",
-   "en": ""
+   "en": "This special move is my top pick."
   },
   {
    "id": "adv_00_29#0023",
@@ -192,7 +192,7 @@
    "off": 1499,
    "bytes": 48,
    "jp": "今度のコンテストでもバンバン@n使ってやろうかな。",
-   "en": ""
+   "en": "Maybe I'll use it like crazy in the next contest."
   },
   {
    "id": "adv_00_29#0025",
@@ -208,7 +208,7 @@
    "off": 1611,
    "bytes": 62,
    "jp": "超巨大ロボットや、@n戦艦なんかが出せたら@nカッコイイんだけど。",
-   "en": ""
+   "en": "It'd be cool if I could summon a super giant robot or a battleship, though."
   },
   {
    "id": "adv_00_29#0027",
@@ -224,7 +224,7 @@
    "off": 1725,
    "bytes": 44,
    "jp": "さすがにお嬢様コンテスト@n向きではないか…。",
-   "en": ""
+   "en": "I guess that's a bit much for an Ojousama Contest..."
   },
   {
    "id": "adv_00_29#0029",
@@ -240,7 +240,7 @@
    "off": 1829,
    "bytes": 76,
    "jp": "そんなもん出したら、@nハムスターあたりは泣きながら@n逃げ出してしまうだろう。",
-   "en": ""
+   "en": "If I pulled out something like that, the Hamster would probably run off crying."
   },
   {
    "id": "adv_00_29#0031",
@@ -256,7 +256,7 @@
    "off": 1963,
    "bytes": 60,
    "jp": "ロボットや戦艦を扱うのは@nゲームの中だけで我慢して@nおくよ。",
-   "en": ""
+   "en": "I'll settle for commanding robots and battleships in games."
   },
   {
    "id": "adv_00_29#0033",
@@ -272,7 +272,7 @@
    "off": 2217,
    "bytes": 50,
    "jp": "私は日本に生まれてきて@n良かったとつくづく思うよ。",
-   "en": ""
+   "en": "I really am glad I was born in Japan."
   },
   {
    "id": "adv_00_29#0035",
@@ -288,7 +288,7 @@
    "off": 2307,
    "bytes": 78,
    "jp": "だって、こんなにマンガや@nアニメの制作本数が多い国、@nどこを探してもないだろ？",
-   "en": ""
+   "en": "I mean, no other country on Earth makes this much manga and anime, right?"
   },
   {
    "id": "adv_00_29#0037",
@@ -304,7 +304,7 @@
    "off": 2445,
    "bytes": 82,
    "jp": "え？　日本に生まれてなかったらこんなにマンガ好きには@nなってないんじゃないかって？",
-   "en": ""
+   "en": "Huh? If I hadn't been born in Japan, I wouldn't love manga this much in the first place?"
   },
   {
    "id": "adv_00_29#0039",
@@ -320,7 +320,7 @@
    "off": 2577,
    "bytes": 28,
    "jp": "それこそ実になげかわしいぞ。",
-   "en": ""
+   "en": "Now THAT would be truly deplorable."
   },
   {
    "id": "adv_00_29#0041",
@@ -336,7 +336,7 @@
    "off": 2645,
    "bytes": 66,
    "jp": "マンガの面白さを知らないで@n生きていくなんて、@n私には考えられぬ。",
-   "en": ""
+   "en": "Going through life without knowing the joy of manga? I cannot imagine it."
   },
   {
    "id": "adv_00_29#0043",
@@ -352,7 +352,7 @@
    "off": 2743,
    "bytes": 38,
    "jp": "人生の８割は損している@nようなものだ。",
-   "en": ""
+   "en": "It's like missing out on eighty percent of life."
   },
   {
    "id": "adv_00_29#0045",
@@ -368,7 +368,7 @@
    "off": 2868,
    "bytes": 52,
    "jp": "別に、出来ないからスポーツが@n嫌いとかじゃないって！",
-   "en": ""
+   "en": "It's not like I hate sports because I'm bad at them!"
   },
   {
    "id": "adv_00_29#0047",
@@ -384,7 +384,7 @@
    "off": 2958,
    "bytes": 36,
    "jp": "だーかーらー。@n運動神経はあるんだよ",
-   "en": ""
+   "en": "For the last time, I DO have athletic ability!"
   },
   {
    "id": "adv_00_29#0049",
@@ -400,7 +400,7 @@
    "off": 3026,
    "bytes": 44,
    "jp": "ただ、私は頭を使う事の方が@n向いているんだ。",
-   "en": ""
+   "en": "I'm just better suited to using my head."
   },
   {
    "id": "adv_00_29#0051",
@@ -416,7 +416,7 @@
    "off": 3138,
    "bytes": 36,
    "jp": "なっ！@nマリアがそう言ってたのか！？",
-   "en": ""
+   "en": "Wha-! Maria told you that?!"
   },
   {
    "id": "adv_00_29#0053",
@@ -432,7 +432,7 @@
    "off": 3224,
    "bytes": 68,
    "jp": "誰が虚弱体質だ、誰が！@n私だって階段くらい飛んでも@n死にはせんぞ！！",
-   "en": ""
+   "en": "Who're you calling frail?! I won't die from jumping a few stairs, you know!!"
   },
   {
    "id": "adv_00_29#0055",
@@ -448,7 +448,7 @@
    "off": 3352,
    "bytes": 38,
    "jp": "……え？@n…そこまでは言ってないって？",
-   "en": ""
+   "en": "......Huh? ...She didn't go THAT far?"
   },
   {
    "id": "adv_00_29#0057",
@@ -480,7 +480,7 @@
    "off": 3510,
    "bytes": 50,
    "jp": "まぁ、とにかく！@nそう言う事だから@n覚えておけよ！",
-   "en": ""
+   "en": "Well, anyway! That's how it is, so remember it!"
   },
   {
    "id": "adv_00_29#0061",
@@ -496,7 +496,7 @@
    "off": 3629,
    "bytes": 22,
    "jp": "子猫ってカワイイよな。",
-   "en": ""
+   "en": "Kittens are cute, aren't they?"
   },
   {
    "id": "adv_00_29#0063",
@@ -512,7 +512,7 @@
    "off": 3707,
    "bytes": 40,
    "jp": "私は子猫の世話をするのが@n得意なんだぞ。",
-   "en": ""
+   "en": "I'm great at taking care of kittens, you know."
   },
   {
    "id": "adv_00_29#0065",
@@ -528,7 +528,7 @@
    "off": 3795,
    "bytes": 44,
    "jp": "タマが小さい頃、@n散々面倒を見てきたからな。",
-   "en": ""
+   "en": "I looked after Tama endlessly when he was little."
   },
   {
    "id": "adv_00_29#0067",
@@ -544,7 +544,7 @@
    "off": 3909,
    "bytes": 34,
    "jp": "タマは猫じゃなくて、@nトラだって？",
-   "en": ""
+   "en": "Tama's not a cat, he's a tiger?"
   },
   {
    "id": "adv_00_29#0069",
@@ -560,7 +560,7 @@
    "off": 4001,
    "bytes": 62,
    "jp": "なにを言ってるのだ。@nお前には猫とトラの区別も@nつかないのか？",
-   "en": ""
+   "en": "What are you talking about? Can't you even tell a cat from a tiger?"
   },
   {
    "id": "adv_00_29#0071",
@@ -576,7 +576,7 @@
    "off": 4142,
    "bytes": 42,
    "jp": "私が必死に勉強してる姿を@n見たことがない？",
-   "en": ""
+   "en": "You've never seen me study all that hard?"
   },
   {
    "id": "adv_00_29#0073",
@@ -592,7 +592,7 @@
    "off": 4242,
    "bytes": 66,
    "jp": "まあ、勉強というのは@nそんなに必死にやるものでも@nないと思うがな。",
-   "en": ""
+   "en": "Well, I hardly see why anyone would need to study that hard."
   },
   {
    "id": "adv_00_29#0075",
@@ -608,7 +608,7 @@
    "off": 4348,
    "bytes": 52,
    "jp": "要点さえ抑えれば、それなりの@n点数は取れるはずだぞ？",
-   "en": ""
+   "en": "As long as you grasp the key points, you'll get a decent score, right?"
   },
   {
    "id": "adv_00_29#0077",
@@ -624,7 +624,7 @@
    "off": 4444,
    "bytes": 32,
    "jp": "悪い点数を@n取る方が難しいだろ？",
-   "en": ""
+   "en": "Getting a bad score is harder, isn't it?"
   },
   {
    "id": "adv_00_29#0079",
@@ -640,7 +640,7 @@
    "off": 4539,
    "bytes": 46,
    "jp": "可愛いと言われれば@n悪い気分はしないのだが…。",
-   "en": ""
+   "en": "Being called cute doesn't feel bad, but..."
   },
   {
    "id": "adv_00_29#0081",
@@ -656,7 +656,7 @@
    "off": 4625,
    "bytes": 64,
    "jp": "いつになったらキレイだと@n言ってもらえるように@nなるんだろうな。",
-   "en": ""
+   "en": "I wonder when people will start calling me beautiful."
   },
   {
    "id": "adv_00_29#0083",
@@ -672,7 +672,7 @@
    "off": 4721,
    "bytes": 56,
    "jp": "そろそろ私にも色気というものが出てくる年齢だと思うんだ。",
-   "en": ""
+   "en": "I think I'm about the age where I start to get some sex appeal."
   },
   {
    "id": "adv_00_29#0085",
@@ -688,7 +688,7 @@
    "off": 4837,
    "bytes": 38,
    "jp": "ちょっ！　おまえ！@n今、笑っただろ！？",
-   "en": ""
+   "en": "H-hey! You! You just laughed, didn't you?!"
   },
   {
    "id": "adv_00_29#0087",
@@ -704,7 +704,7 @@
    "off": 4937,
    "bytes": 60,
    "jp": "失礼なヤツだな！@n私から色気が出ることの@n何がおかしいんだ！",
-   "en": ""
+   "en": "How rude! What's so funny about me having sex appeal?!"
   },
   {
    "id": "adv_00_29#0089",
@@ -720,7 +720,7 @@
    "off": 5066,
    "bytes": 38,
    "jp": "おまえはオバケって@n見たことあるのか？",
-   "en": ""
+   "en": "Have you ever seen a ghost?"
   },
   {
    "id": "adv_00_29#0091",
@@ -736,7 +736,7 @@
    "off": 5144,
    "bytes": 40,
    "jp": "…い、いや。@nやっぱり答えなくていいや！",
-   "en": ""
+   "en": "...N-no. Actually, you don't have to answer!"
   },
   {
    "id": "adv_00_29#0093",
@@ -752,7 +752,7 @@
    "off": 5252,
    "bytes": 48,
    "jp": "わーっ！！　やめろ！@n聞いたのはほんの出来心だ。",
-   "en": ""
+   "en": "Waaah!! Stop! I only asked on a whim!"
   },
   {
    "id": "adv_00_29#0095",
@@ -768,7 +768,7 @@
    "off": 5360,
    "bytes": 68,
    "jp": "そもそもオバケなんて@n現実にいるわけないだろ！@nいるわけない…よな？",
-   "en": ""
+   "en": "Ghosts can't exist in real life in the first place! They can't... right?"
   }
  ]
 }

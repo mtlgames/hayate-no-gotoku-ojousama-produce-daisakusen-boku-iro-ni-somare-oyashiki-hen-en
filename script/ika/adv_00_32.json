@@ -16,7 +16,7 @@
    "off": 480,
    "bytes": 58,
    "jp": "ふふっ。@nおまえが声をかけてくれるのを@n待っていたんだぞ。",
-   "en": ""
+   "en": "Heh. I was waiting for you to talk to me, you know."
   },
   {
    "id": "adv_00_32#0003",
@@ -32,7 +32,7 @@
    "off": 584,
    "bytes": 42,
    "jp": "別に何か用事があるわけじゃ@nないんだがな。",
-   "en": ""
+   "en": "Not that I need anything in particular."
   },
   {
    "id": "adv_00_32#0005",
@@ -48,7 +48,7 @@
    "off": 658,
    "bytes": 54,
    "jp": "私はおまえと話をするのが@n結構面白いと思っているのだ。",
-   "en": ""
+   "en": "I find talking with you rather entertaining."
   },
   {
    "id": "adv_00_32#0007",
@@ -64,7 +64,7 @@
    "off": 752,
    "bytes": 70,
    "jp": "なんというか、おまえには@n人を楽しませる才能があるのかも@nしれないな。",
-   "en": ""
+   "en": "How to put it... maybe you have a talent for making people have fun."
   },
   {
    "id": "adv_00_32#0009",
@@ -80,7 +80,7 @@
    "off": 864,
    "bytes": 60,
    "jp": "おまえを執事にして、@n正解だったよ。@nこれからもよろしくな。",
-   "en": ""
+   "en": "Making you my butler was the right call. I'm counting on you from here on."
   },
   {
    "id": "adv_00_32#0011",
@@ -96,7 +96,7 @@
    "off": 994,
    "bytes": 18,
    "jp": "…何だ、おまえか。",
-   "en": ""
+   "en": "...Oh, it's you."
   },
   {
    "id": "adv_00_32#0013",
@@ -112,7 +112,7 @@
    "off": 1052,
    "bytes": 74,
    "jp": "今ちょっと、虫の居所が@n悪くてな。出来ればそっとして@nおいて欲しいのだが。",
-   "en": ""
+   "en": "I'm in a bit of a foul mood right now. I'd like to be left alone, if possible."
   },
   {
    "id": "adv_00_32#0015",
@@ -128,7 +128,7 @@
    "off": 1178,
    "bytes": 52,
    "jp": "…いや、でもおまえと話せば@n少しは気が紛れるかもな。",
-   "en": ""
+   "en": "...No, actually, talking with you might take my mind off things a little."
   },
   {
    "id": "adv_00_32#0017",
@@ -144,7 +144,7 @@
    "off": 1262,
    "bytes": 30,
    "jp": "ちょっと一息つくことにするか。",
-   "en": ""
+   "en": "I think I'll take a little breather."
   },
   {
    "id": "adv_00_32#0019",
@@ -160,7 +160,7 @@
    "off": 1344,
    "bytes": 28,
    "jp": "声をかけてくれてありがとな。",
-   "en": ""
+   "en": "Thanks for talking to me."
   },
   {
    "id": "adv_00_32#0021",
@@ -176,7 +176,7 @@
    "off": 1445,
    "bytes": 80,
    "jp": "「唸れ私のＧペン！！」@nといってもな、別にペンを@n武器にして戦うわけじゃないぞ。",
-   "en": ""
+   "en": "It may be called \"Roar, My G-Pen!!\", but I don't fight with the pen as a weapon."
   },
   {
    "id": "adv_00_32#0023",
@@ -192,7 +192,7 @@
    "off": 1579,
    "bytes": 78,
    "jp": "まあ、Ｇペンが変身ステッキに@n変形するっていうのは@n面白いかもしれないけどな。",
-   "en": ""
+   "en": "Then again, a G-pen that turns into a transformation wand might be fun."
   },
   {
    "id": "adv_00_32#0025",
@@ -208,7 +208,7 @@
    "off": 1719,
    "bytes": 80,
    "jp": "普段は超売れっ子漫画家。@nだけどピンチになると、@nＧペンがステッキに変形して…。",
-   "en": ""
+   "en": "By day, a superstar manga artist. But in a pinch, her G-pen turns into a wand and..."
   },
   {
    "id": "adv_00_32#0027",
@@ -224,7 +224,7 @@
    "off": 1867,
    "bytes": 26,
    "jp": "正義の戦士として活躍する！",
-   "en": ""
+   "en": "...she fights as a warrior of justice!"
   },
   {
    "id": "adv_00_32#0029",
@@ -240,7 +240,7 @@
    "off": 1953,
    "bytes": 66,
    "jp": "う～む。このアイディア@n新しいマンガのネタに@nなるかもしれないぞ。",
-   "en": ""
+   "en": "Hmmm. This idea might make good material for a new manga."
   },
   {
    "id": "adv_00_32#0031",
@@ -256,7 +256,7 @@
    "off": 2091,
    "bytes": 48,
    "jp": "私のことより、おまえは@n何か必殺技は出せるのか？",
-   "en": ""
+   "en": "Never mind me. Can YOU pull off any special moves?"
   },
   {
    "id": "adv_00_32#0033",
@@ -272,7 +272,7 @@
    "off": 2171,
    "bytes": 68,
    "jp": "三千院家の執事たるもの、@n必殺技のひとつやふたつは@n持つべきだろう？",
-   "en": ""
+   "en": "A butler of the Sanzenin house ought to have a special move or two, right?"
   },
   {
    "id": "adv_00_32#0035",
@@ -288,7 +288,7 @@
    "off": 2307,
    "bytes": 20,
    "jp": "そんなもんないって？",
-   "en": ""
+   "en": "You don't have any?"
   },
   {
    "id": "adv_00_32#0037",
@@ -304,7 +304,7 @@
    "off": 2377,
    "bytes": 24,
    "jp": "だったら私が考えてやる！",
-   "en": ""
+   "en": "Then I'll come up with one for you!"
   },
   {
    "id": "adv_00_32#0039",
@@ -320,7 +320,7 @@
    "off": 2453,
    "bytes": 50,
    "jp": "…そうだなあ。@n「執事真拳」って@nいうのはどうだ？",
-   "en": ""
+   "en": "...Let's see. How about \"Butler Fist\"?"
   },
   {
    "id": "adv_00_32#0041",
@@ -336,7 +336,7 @@
    "off": 2573,
    "bytes": 26,
    "jp": "なかなかカッコイイだろう？",
-   "en": ""
+   "en": "Pretty cool, huh?"
   },
   {
    "id": "adv_00_32#0043",
@@ -352,7 +352,7 @@
    "off": 2645,
    "bytes": 62,
    "jp": "私がピンチになったら、@n是非その必殺技で@n助けに来てくれよな。",
-   "en": ""
+   "en": "When I'm in a pinch, you'd better come save me with that special move."
   },
   {
    "id": "adv_00_32#0045",
@@ -368,7 +368,7 @@
    "off": 2909,
    "bytes": 66,
    "jp": "マンガを読み終わった後は@nどうも内容に影響される@nことが多くてな。",
-   "en": ""
+   "en": "After I finish a manga, I tend to get pretty influenced by it."
   },
   {
    "id": "adv_00_32#0047",
@@ -384,7 +384,7 @@
    "off": 3019,
    "bytes": 64,
    "jp": "グルメマンガを読めば@n登場した料理が食べたくなって@n仕方ないし。",
-   "en": ""
+   "en": "If I read a gourmet manga, I'm dying to eat the dishes in it."
   },
   {
    "id": "adv_00_32#0049",
@@ -400,7 +400,7 @@
    "off": 3123,
    "bytes": 56,
    "jp": "冒険マンガを読んだら@n大海原を航海してみたく@nなるのだ。",
-   "en": ""
+   "en": "If I read an adventure manga, I want to sail the open seas."
   },
   {
    "id": "adv_00_32#0051",
@@ -416,7 +416,7 @@
    "off": 3223,
    "bytes": 54,
    "jp": "ところで私は今、@n恋愛モノを読み終えた@nばかりでな…。",
-   "en": ""
+   "en": "By the way, I just finished reading a romance..."
   },
   {
    "id": "adv_00_32#0053",
@@ -432,7 +432,7 @@
    "off": 3345,
    "bytes": 66,
    "jp": "ちょ…ちょっと顔が赤くなって@nいるかもしれないが、@n気にするなよ！",
-   "en": ""
+   "en": "S-so my face might be a little red, but don't mind it!"
   },
   {
    "id": "adv_00_32#0055",
@@ -448,7 +448,7 @@
    "off": 3496,
    "bytes": 32,
    "jp": "は？@n健康的な人は魅力的だって？",
-   "en": ""
+   "en": "Huh? Healthy people are attractive?"
   },
   {
    "id": "adv_00_32#0057",
@@ -464,7 +464,7 @@
    "off": 3586,
    "bytes": 42,
    "jp": "…なんだ、唐突に@nケンカを吹っかけて来て。",
-   "en": ""
+   "en": "...What, picking a fight out of nowhere?"
   },
   {
    "id": "adv_00_32#0059",
@@ -480,7 +480,7 @@
    "off": 3696,
    "bytes": 48,
    "jp": "なんだ、またその話か。@nしつこいな、おまえも…。",
-   "en": ""
+   "en": "What, that topic again? You're persistent, aren't you..."
   },
   {
    "id": "adv_00_32#0061",
@@ -496,7 +496,7 @@
    "off": 3794,
    "bytes": 66,
    "jp": "私は一生、力仕事はしないから@n体力などいらないと@n言ってるだろう？",
-   "en": ""
+   "en": "I told you, I'll never do manual labor in my life, so I don't need stamina."
   },
   {
    "id": "adv_00_32#0063",
@@ -528,7 +528,7 @@
    "off": 3968,
    "bytes": 68,
    "jp": "…なんだ、お前は、@nヒナギクや先生のみたいなのが@n…ス、スキなのか？",
-   "en": ""
+   "en": "...What, do you... l-like girls like Hinagiku or Sensei?"
   },
   {
    "id": "adv_00_32#0067",
@@ -544,7 +544,7 @@
    "off": 4088,
    "bytes": 78,
    "jp": "…何を照れているんだ！@nお前は私の執事なんだからな！！@nそれを忘れるなよっ！！",
-   "en": ""
+   "en": "...What are you blushing for?! You're MY butler!! Don't you forget it!!"
   },
   {
    "id": "adv_00_32#0069",
@@ -576,7 +576,7 @@
    "off": 4256,
    "bytes": 10,
    "jp": "な、なぁ？",
-   "en": ""
+   "en": "H-hey?"
   },
   {
    "id": "adv_00_32#0073",
@@ -592,7 +592,7 @@
    "off": 4310,
    "bytes": 80,
    "jp": "いや、もしも私が@n身体を鍛える気になったとしたら@nお前も一緒にやってくれるのか？",
-   "en": ""
+   "en": "Um, if I ever felt like getting in shape... would you do it with me?"
   },
   {
    "id": "adv_00_32#0075",
@@ -608,7 +608,7 @@
    "off": 4458,
    "bytes": 60,
    "jp": "……そ、そうか。@nそうだよな…。@nおまえは私の執事だからな。",
-   "en": ""
+   "en": "......I-I see. Of course... You're my butler, after all."
   },
   {
    "id": "adv_00_32#0077",
@@ -624,7 +624,7 @@
    "off": 4568,
    "bytes": 36,
    "jp": "まぁ、ちょっとくらいは@n考えておく。",
-   "en": ""
+   "en": "Well, I'll think about it a little."
   },
   {
    "id": "adv_00_32#0079",
@@ -640,7 +640,7 @@
    "off": 4675,
    "bytes": 30,
    "jp": "おまえって何かイヌっぽいよな。",
-   "en": ""
+   "en": "You're kind of like a dog, you know."
   },
   {
    "id": "adv_00_32#0081",
@@ -656,7 +656,7 @@
    "off": 4737,
    "bytes": 54,
    "jp": "どういうところがって？@nうーん、主に忠実なところかな。",
-   "en": ""
+   "en": "In what way? Hmm, mostly how loyal you are to your master."
   },
   {
    "id": "adv_00_32#0083",
@@ -672,7 +672,7 @@
    "off": 4851,
    "bytes": 36,
    "jp": "ん？　そういう私は@nネコっぽいって？",
-   "en": ""
+   "en": "Hm? And I'm like a cat?"
   },
   {
    "id": "adv_00_32#0085",
@@ -688,7 +688,7 @@
    "off": 4937,
    "bytes": 68,
    "jp": "気まぐれでワガママで、@n手を焼かされるけど、@n何故か憎めないところ？",
-   "en": ""
+   "en": "Fickle and selfish, a handful, but somehow impossible to hate?"
   },
   {
    "id": "adv_00_32#0087",
@@ -704,7 +704,7 @@
    "off": 5073,
    "bytes": 56,
    "jp": "…それって、誉められてるのか？それともけなされてるのか？",
-   "en": ""
+   "en": "...Is that a compliment? Or are you insulting me?"
   },
   {
    "id": "adv_00_32#0089",
@@ -720,7 +720,7 @@
    "off": 5179,
    "bytes": 66,
    "jp": "誉め言葉…なのか。@nじゃあ、そういう意味として@n受け取ってやるよ。",
-   "en": ""
+   "en": "It's... a compliment? Then I'll take it that way."
   },
   {
    "id": "adv_00_32#0091",
@@ -736,7 +736,7 @@
    "off": 5308,
    "bytes": 42,
    "jp": "本来なら立場が@n逆であるとは思うのだが…。",
-   "en": ""
+   "en": "Normally I think our positions would be the other way around, but..."
   },
   {
    "id": "adv_00_32#0093",
@@ -752,7 +752,7 @@
    "off": 5402,
    "bytes": 62,
    "jp": "もし、おまえが望むなら@n私が勉強を教えてやっても@nいいんだぞ？",
-   "en": ""
+   "en": "If you want, I could tutor you, you know?"
   },
   {
    "id": "adv_00_32#0095",
@@ -768,7 +768,7 @@
    "off": 5532,
    "bytes": 20,
    "jp": "別に深い意味はない！",
-   "en": ""
+   "en": "It doesn't mean anything!"
   },
   {
    "id": "adv_00_32#0097",
@@ -784,7 +784,7 @@
    "off": 5598,
    "bytes": 66,
    "jp": "おまえが私に勉強を@n教えて欲しそうに見えたから@n言ってみただけだ。",
-   "en": ""
+   "en": "You just looked like you wanted me to tutor you, so I offered."
   },
   {
    "id": "adv_00_32#0099",
@@ -800,7 +800,7 @@
    "off": 5708,
    "bytes": 54,
    "jp": "…そうか。@nじゃ、今度ふたりでみっちり@n勉強しような。",
-   "en": ""
+   "en": "...I see. Then next time, the two of us will study hard together."
   },
   {
    "id": "adv_00_32#0101",
@@ -816,7 +816,7 @@
    "off": 5833,
    "bytes": 60,
    "jp": "言っておくがな、@n私は自分のこと、@n可愛いとは思ってないぞ。",
-   "en": ""
+   "en": "Just so you know, I don't think I'm cute."
   },
   {
    "id": "adv_00_32#0103",
@@ -832,7 +832,7 @@
    "off": 5937,
    "bytes": 20,
    "jp": "おまえはどうなのだ？",
-   "en": ""
+   "en": "What about you?"
   },
   {
    "id": "adv_00_32#0105",
@@ -848,7 +848,7 @@
    "off": 5989,
    "bytes": 56,
    "jp": "私のこと…その…可愛いとか@n思ったりすること、あるのか？",
-   "en": ""
+   "en": "Do you ever... um... think I'm cute?"
   },
   {
    "id": "adv_00_32#0107",
@@ -864,7 +864,7 @@
    "off": 6113,
    "bytes": 42,
    "jp": "ああ、やっぱり答えなくていい！忘れてくれ！",
-   "en": ""
+   "en": "Ah, actually, don't answer! Forget it!"
   },
   {
    "id": "adv_00_32#0109",
@@ -880,7 +880,7 @@
    "off": 6205,
    "bytes": 28,
    "jp": "変なことを聞いて悪かったな。",
-   "en": ""
+   "en": "Sorry for asking something weird."
   },
   {
    "id": "adv_00_32#0111",
@@ -896,7 +896,7 @@
    "off": 6304,
    "bytes": 42,
    "jp": "わかった。@n私が怖がりなのは認めてやろう。",
-   "en": ""
+   "en": "Fine. I'll admit I'm a scaredy-cat."
   },
   {
    "id": "adv_00_32#0113",
@@ -912,7 +912,7 @@
    "off": 6378,
    "bytes": 36,
    "jp": "夜だって、@nひとりで寝られないしな。",
-   "en": ""
+   "en": "I can't even sleep alone at night."
   },
   {
    "id": "adv_00_32#0115",
@@ -928,7 +928,7 @@
    "off": 6466,
    "bytes": 18,
    "jp": "その……だからだ。",
-   "en": ""
+   "en": "So... that's why."
   },
   {
    "id": "adv_00_32#0117",
@@ -944,7 +944,7 @@
    "off": 6516,
    "bytes": 50,
    "jp": "私が怖がってるときは@nおまえが傍についててくれよ。",
-   "en": ""
+   "en": "When I'm scared, stay by my side."
   }
  ]
 }

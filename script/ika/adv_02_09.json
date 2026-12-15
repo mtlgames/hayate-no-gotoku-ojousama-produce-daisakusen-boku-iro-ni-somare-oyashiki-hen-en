@@ -64,7 +64,7 @@
    "off": 589,
    "bytes": 36,
    "jp": "ねえねえ、ヒナちゃん！@n外行こうよ！",
-   "en": ""
+   "en": "Hey, hey, Hina-chan! Let's go outside!"
   },
   {
    "id": "adv_02_09#0009",
@@ -80,7 +80,7 @@
    "off": 813,
    "bytes": 34,
    "jp": "いっ……いいわよ。@n遠慮しとくわ。",
-   "en": ""
+   "en": "N-no, I'm fine. I'll pass."
   },
   {
    "id": "adv_02_09#0011",
@@ -96,7 +96,7 @@
    "off": 897,
    "bytes": 50,
    "jp": "だって、なかなか、@n見れない光景だよ？@n宇宙だよ？",
-   "en": ""
+   "en": "But it's a view you hardly ever get to see, you know? It's SPACE!"
   },
   {
    "id": "adv_02_09#0013",
@@ -112,7 +112,7 @@
    "off": 975,
    "bytes": 50,
    "jp": "私はいいの。@nここに座って、@n心の目で見てるから。",
-   "en": ""
+   "en": "I'm fine. I'll sit right here and see it with my mind's eye."
   },
   {
    "id": "adv_02_09#0015",
@@ -128,7 +128,7 @@
    "off": 1099,
    "bytes": 28,
    "jp": "そんなこと@n言わないでさあ～",
-   "en": ""
+   "en": "Don't say that~"
   },
   {
    "id": "adv_02_09#0017",
@@ -144,7 +144,7 @@
    "off": 1161,
    "bytes": 46,
    "jp": "だって、こんな高い場所！@n落ちたらどうするの！",
-   "en": ""
+   "en": "But we're so high up! What if we fall?!"
   },
   {
    "id": "adv_02_09#0019",
@@ -160,7 +160,7 @@
    "off": 1247,
    "bytes": 42,
    "jp": "宇宙にはねっ！@nそっ……、@n底がないのよ！",
-   "en": ""
+   "en": "Space has... n-no bottom, you know!"
   },
   {
    "id": "adv_02_09#0021",
@@ -176,7 +176,7 @@
    "off": 1317,
    "bytes": 40,
    "jp": "とにかく！@n私はここから、@n出ないから！",
-   "en": ""
+   "en": "Anyway! I am not leaving this spot!"
   },
   {
    "id": "adv_02_09#0023",
@@ -192,7 +192,7 @@
    "off": 1407,
    "bytes": 24,
    "jp": "ひ…@nヒナちゃん怖い…。",
-   "en": ""
+   "en": "H-Hina-chan, you're scary..."
   }
  ]
 }

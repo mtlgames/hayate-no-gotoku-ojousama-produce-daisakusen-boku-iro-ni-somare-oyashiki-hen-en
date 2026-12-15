@@ -16,7 +16,7 @@
    "off": 363,
    "bytes": 26,
    "jp": "さぁ…願い事を言うがよい。",
-   "en": ""
+   "en": "Now... speak thy wish."
   },
   {
    "id": "adv_00_25#0003",
@@ -32,7 +32,7 @@
    "off": 433,
    "bytes": 22,
    "jp": "これが例の伝説の樹か。",
-   "en": ""
+   "en": "So this is the famous Legendary Tree."
   },
   {
    "id": "adv_00_25#0005",
@@ -48,7 +48,7 @@
    "off": 507,
    "bytes": 38,
    "jp": "…なんか。@n思ったよりもフツーだな～。",
-   "en": ""
+   "en": "...Huh. It's more ordinary than I expected~"
   },
   {
    "id": "adv_00_25#0007",
@@ -64,7 +64,7 @@
    "off": 585,
    "bytes": 10,
    "jp": "（ピキッ）",
-   "en": ""
+   "en": "(twitch)"
   },
   {
    "id": "adv_00_25#0009",
@@ -80,7 +80,7 @@
    "off": 627,
    "bytes": 40,
    "jp": "もっとほら、@n伝説らしさって言うかさ～。",
-   "en": ""
+   "en": "You know, I wanted more of that, like, legendary feel~"
   },
   {
    "id": "adv_00_25#0011",
@@ -96,7 +96,7 @@
    "off": 707,
    "bytes": 62,
    "jp": "死人を生き返らせられる@n雫を生成する葉っぱが@nついてるとかさ。",
-   "en": ""
+   "en": "Like having leaves that make dewdrops that bring the dead back to life."
   },
   {
    "id": "adv_00_25#0013",
@@ -112,7 +112,7 @@
    "off": 821,
    "bytes": 44,
    "jp": "あれに比べたらまるで盆栽だな。@n伝説の盆栽。",
-   "en": ""
+   "en": "Compared to that, it's practically a bonsai. The Legendary Bonsai."
   },
   {
    "id": "adv_00_25#0015",
@@ -128,7 +128,7 @@
    "off": 893,
    "bytes": 14,
    "jp": "（ピキピキッ）",
-   "en": ""
+   "en": "(twitch twitch)"
   },
   {
    "id": "adv_00_25#0017",
@@ -144,7 +144,7 @@
    "off": 947,
    "bytes": 50,
    "jp": "まぁこっちでも願い事を@n叶えられるってだけマシか。",
-   "en": ""
+   "en": "Well, at least this one can grant wishes, so I guess it'll do."
   },
   {
    "id": "adv_00_25#0019",
@@ -160,7 +160,7 @@
    "off": 1025,
    "bytes": 36,
    "jp": "……とっとと願い事を言えよ、@nおい！",
-   "en": ""
+   "en": "......Just hurry up and tell me your wish, will ya?!"
   },
   {
    "id": "adv_00_25#0021",
@@ -176,7 +176,7 @@
    "off": 1129,
    "bytes": 26,
    "jp": "…なんか微妙にガラ悪いな。",
-   "en": ""
+   "en": "...It's kind of weirdly rude."
   },
   {
    "id": "adv_00_25#0023",
@@ -192,7 +192,7 @@
    "off": 1229,
    "bytes": 52,
    "jp": "ん？　そんなことはいいから、@n私の願い事は何かって？",
-   "en": ""
+   "en": "Hm? Never mind that, what's my wish?"
   },
   {
    "id": "adv_00_25#0025",
@@ -208,7 +208,7 @@
    "off": 1331,
    "bytes": 14,
    "jp": "う、うむ……。",
-   "en": ""
+   "en": "W-well..."
   },
   {
    "id": "adv_00_25#0027",
@@ -224,7 +224,7 @@
    "off": 1397,
    "bytes": 22,
    "jp": "えっと……、その……。",
-   "en": ""
+   "en": "Um... well..."
   },
   {
    "id": "adv_00_25#0029",
@@ -240,7 +240,7 @@
    "off": 1471,
    "bytes": 46,
    "jp": "ちょ、ちょっとおまえ、@nあっちの方に行ってろ！",
-   "en": ""
+   "en": "H-hey, you, go stand over there!"
   },
   {
    "id": "adv_00_25#0031",
@@ -256,7 +256,7 @@
    "off": 1585,
    "bytes": 42,
    "jp": "うるさいっ！@nなんでもいいから早くだっ！！",
-   "en": ""
+   "en": "Shut up! Just do it already!!"
   },
   {
    "id": "adv_00_25#0033",
@@ -272,7 +272,7 @@
    "off": 1693,
    "bytes": 62,
    "jp": "ん？@n人に聞かれたらマズイ願いは@nこのゲームに年齢制限が付く？",
-   "en": ""
+   "en": "Hm? A wish I can't let anyone hear would slap an age rating on this game?"
   },
   {
    "id": "adv_00_25#0035",
@@ -288,7 +288,7 @@
    "off": 1813,
    "bytes": 72,
    "jp": "このバカがっ！@n誰がゾンビを吹っ飛ばしたり@nハーレムを作ったりするかっ！",
-   "en": ""
+   "en": "You idiot! Who said anything about blasting zombies or building a harem?!"
   },
   {
    "id": "adv_00_25#0037",
@@ -304,7 +304,7 @@
    "off": 1917,
    "bytes": 34,
    "jp": "でも願い事の内容が@n気になるって？",
-   "en": ""
+   "en": "But you're curious about what I'll wish for?"
   },
   {
    "id": "adv_00_25#0039",
@@ -320,7 +320,7 @@
    "off": 2003,
    "bytes": 54,
    "jp": "まあ、たしかにここまで@nこれたのはおまえのお陰だが…。",
-   "en": ""
+   "en": "Well, it's true I owe getting this far to you..."
   },
   {
    "id": "adv_00_25#0041",
@@ -336,7 +336,7 @@
    "off": 2081,
    "bytes": 14,
    "jp": "んんん～……。",
-   "en": ""
+   "en": "Nnnngh~..."
   },
   {
    "id": "adv_00_25#0043",
@@ -352,7 +352,7 @@
    "off": 2147,
    "bytes": 38,
    "jp": "……わ、わかった。@nここにいていいぞ。",
-   "en": ""
+   "en": "......F-fine. You can stay here."
   },
   {
    "id": "adv_00_25#0045",
@@ -368,7 +368,7 @@
    "off": 2225,
    "bytes": 40,
    "jp": "よ、よし！@n…盆栽、私の願い事を言うぞ。",
-   "en": ""
+   "en": "A-all right! ...Bonsai, I'm going to say my wish."
   },
   {
    "id": "adv_00_25#0047",
@@ -384,7 +384,7 @@
    "off": 2293,
    "bytes": 12,
    "jp": "盆栽いうな。",
-   "en": ""
+   "en": "Stop calling me a bonsai."
   },
   {
    "id": "adv_00_25#0049",
@@ -400,7 +400,7 @@
    "off": 2355,
    "bytes": 14,
    "jp": "わ、私を……。",
-   "en": ""
+   "en": "M-make me..."
   },
   {
    "id": "adv_00_25#0051",
@@ -416,7 +416,7 @@
    "off": 2431,
    "bytes": 34,
    "jp": "……大人の雰囲気の@n女にしてくれ！",
-   "en": ""
+   "en": "......into a woman with a grown-up air!"
   },
   {
    "id": "adv_00_25#0053",
@@ -464,7 +464,7 @@
    "off": 2565,
    "bytes": 12,
    "jp": "………ムリ！",
-   "en": ""
+   "en": "...No can do!"
   },
   {
    "id": "adv_00_25#0059",
@@ -480,7 +480,7 @@
    "off": 2661,
    "bytes": 10,
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "adv_00_25#0061",
@@ -496,7 +496,7 @@
    "off": 2705,
    "bytes": 36,
    "jp": "そなたの望みは@n時至れば解決される。",
-   "en": ""
+   "en": "Thy wish shall resolve itself when the time is come."
   },
   {
    "id": "adv_00_25#0063",
@@ -512,7 +512,7 @@
    "off": 2769,
    "bytes": 22,
    "jp": "それではさらばだ……。",
-   "en": ""
+   "en": "And so, farewell..."
   },
   {
    "id": "adv_00_25#0065",
@@ -528,7 +528,7 @@
    "off": 2847,
    "bytes": 44,
    "jp": "ちょ、ちょっと待て！@n待てって、おいぃい！！",
-   "en": ""
+   "en": "W-wait a second! Wait, I said! Heyyy!!"
   },
   {
    "id": "adv_00_25#0067",
@@ -544,7 +544,7 @@
    "off": 2985,
    "bytes": 64,
    "jp": "お前は人に恥をかかすだけの@n伝説の樹なのか！？@nおい、盆栽っ！！",
-   "en": ""
+   "en": "Are you a Legendary Tree that exists just to humiliate people?! Hey, bonsai!!"
   },
   {
    "id": "adv_00_25#0069",
@@ -560,7 +560,7 @@
    "off": 3081,
    "bytes": 20,
    "jp": "くっ！　この盆栽め！",
-   "en": ""
+   "en": "Ngh! You stupid bonsai!"
   },
   {
    "id": "adv_00_25#0071",
@@ -576,7 +576,7 @@
    "off": 3141,
    "bytes": 48,
    "jp": "局地戦用ナパーム弾を喰らわせて消し炭にしてやる！",
-   "en": ""
+   "en": "I'll hit you with tactical napalm and burn you to a cinder!"
   },
   {
    "id": "adv_00_25#0073",
@@ -592,7 +592,7 @@
    "off": 3229,
    "bytes": 64,
    "jp": "時が来ればって…@n今大人っぽくなれなきゃ@n意味が無いじゃないか！",
-   "en": ""
+   "en": "\"When the time comes\"...? It's pointless if I can't look grown-up NOW!"
   },
   {
    "id": "adv_00_25#0075",
@@ -608,7 +608,7 @@
    "off": 3359,
    "bytes": 10,
    "jp": "……えっ？",
-   "en": ""
+   "en": "......Huh?"
   },
   {
    "id": "adv_00_25#0077",
@@ -624,7 +624,7 @@
    "off": 3415,
    "bytes": 52,
    "jp": "ど、どうして大人の雰囲気の@n女になりたいのかって！？",
-   "en": ""
+   "en": "Wh-why do I want to be a woman with a grown-up air?!"
   },
   {
    "id": "adv_00_25#0079",
@@ -640,7 +640,7 @@
    "off": 3511,
    "bytes": 28,
    "jp": "いや……それは……その……。",
-   "en": ""
+   "en": "Well... that's... um..."
   },
   {
    "id": "adv_00_25#0081",
@@ -656,7 +656,7 @@
    "off": 3613,
    "bytes": 24,
    "jp": "だって、おまえが……さ。",
-   "en": ""
+   "en": "Because you... you know."
   },
   {
    "id": "adv_00_25#0083",
@@ -688,7 +688,7 @@
    "off": 3721,
    "bytes": 34,
    "jp": "わ、私は、@nまだ子供っぽいから…。",
-   "en": ""
+   "en": "I-I'm still so childish..."
   },
   {
    "id": "adv_00_25#0087",
@@ -720,7 +720,7 @@
    "off": 3841,
    "bytes": 62,
    "jp": "この前、マンガの続きを@n見せた時にさ、@n言ってたじゃないか…。",
-   "en": ""
+   "en": "The other day, when I showed you the next part of my manga, you said..."
   },
   {
    "id": "adv_00_25#0091",
@@ -736,7 +736,7 @@
    "off": 3997,
    "bytes": 54,
    "jp": "大人っぽくなったら…、@nおまえが喜んでくれるかなって。",
-   "en": ""
+   "en": "I thought if I looked more grown-up... maybe you'd be happy."
   },
   {
    "id": "adv_00_25#0093",
@@ -752,7 +752,7 @@
    "off": 4075,
    "bytes": 54,
    "jp": "だっておまえ……@n大人な雰囲気の女が@n好きなんだろ…？",
-   "en": ""
+   "en": "Because you... like women with a grown-up air... don't you...?"
   }
  ]
 }

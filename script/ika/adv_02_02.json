@@ -16,7 +16,7 @@
    "off": 342,
    "bytes": 52,
    "jp": "あの、あなた、@nそんなところで、@nなにをしているの？",
-   "en": ""
+   "en": "Um, you there, what are you doing in a place like that?"
   },
   {
    "id": "adv_02_02#0003",
@@ -32,7 +32,7 @@
    "off": 450,
    "bytes": 34,
    "jp": "私、その自販機@n使いたいんだけど。",
-   "en": ""
+   "en": "I'd like to use that vending machine."
   },
   {
    "id": "adv_02_02#0005",
@@ -48,7 +48,7 @@
    "off": 550,
    "bytes": 12,
    "jp": "ありがとう。",
-   "en": ""
+   "en": "Thank you."
   },
   {
    "id": "adv_02_02#0007",
@@ -64,7 +64,7 @@
    "off": 688,
    "bytes": 58,
    "jp": "……え？@nホットココアなんて、@n意外と味覚が子供ですって？",
-   "en": ""
+   "en": "...What? Hot cocoa? My taste buds are surprisingly childish?"
   },
   {
    "id": "adv_02_02#0009",
@@ -80,7 +80,7 @@
    "off": 832,
    "bytes": 54,
    "jp": "なによ！@nカカオポリフェノールは、@n体にいいんだから！",
-   "en": ""
+   "en": "Excuse me! Cacao polyphenols are good for your health, you know!"
   },
   {
    "id": "adv_02_02#0011",
@@ -96,7 +96,7 @@
    "off": 934,
    "bytes": 56,
    "jp": "って、ちょっと聞いてるの？@n……は？@nお嬢様コンテスト？",
-   "en": ""
+   "en": "Hey, are you even listening? ...Huh? The Ojousama Contest?"
   },
   {
    "id": "adv_02_02#0013",
@@ -112,7 +112,7 @@
    "off": 1046,
    "bytes": 42,
    "jp": "あなたしかいないって……。@n……えっと…。",
-   "en": ""
+   "en": "I'm the only one you can ask...? ...Um..."
   },
   {
    "id": "adv_02_02#0015",
@@ -128,7 +128,7 @@
    "off": 1144,
    "bytes": 62,
    "jp": "それって初対面の女の子に@nいきなり頼むような@nことなのかしら？",
-   "en": ""
+   "en": "Is that really something you suddenly ask a girl you've only just met?"
   },
   {
    "id": "adv_02_02#0017",
@@ -144,7 +144,7 @@
    "off": 1270,
    "bytes": 42,
    "jp": "え？　あなたの@n執事生命がかかってるって？",
-   "en": ""
+   "en": "What? Your life as a butler is on the line?"
   },
   {
    "id": "adv_02_02#0019",
@@ -160,7 +160,7 @@
    "off": 1374,
    "bytes": 28,
    "jp": "そんなこと@n私に言われても…",
-   "en": ""
+   "en": "Telling me that doesn't change anything..."
   },
   {
    "id": "adv_02_02#0021",
@@ -176,7 +176,7 @@
    "off": 1476,
    "bytes": 38,
    "jp": "って！　なに@nいきなり倒れてるのよ！！",
-   "en": ""
+   "en": "Hey! Why are you suddenly collapsing?!"
   },
   {
    "id": "adv_02_02#0023",
@@ -192,7 +192,7 @@
    "off": 1772,
    "bytes": 64,
    "jp": "やっと起きたわね。@nていうか、お腹が空いて@n倒れちゃうだなんて…",
-   "en": ""
+   "en": "You're finally awake. I mean, really, fainting from hunger..."
   },
   {
    "id": "adv_02_02#0025",
@@ -208,7 +208,7 @@
    "off": 1900,
    "bytes": 42,
    "jp": "え？　執事の仕事がなくて@n帰る場所がない？",
-   "en": ""
+   "en": "What? You have no butler job and nowhere to go home to?"
   },
   {
    "id": "adv_02_02#0027",
@@ -224,7 +224,7 @@
    "off": 1996,
    "bytes": 48,
    "jp": "で、お嬢様コンテストに出て@n就職先を探すつもり？",
-   "en": ""
+   "en": "So you plan to enter the Ojousama Contest to find a job?"
   },
   {
    "id": "adv_02_02#0029",
@@ -240,7 +240,7 @@
    "off": 2118,
    "bytes": 34,
    "jp": "って、@nそれただの無職なんじゃ…。",
-   "en": ""
+   "en": "Wait, doesn't that just make you unemployed...?"
   },
   {
    "id": "adv_02_02#0031",
@@ -256,7 +256,7 @@
    "off": 2232,
    "bytes": 50,
    "jp": "そんな！@n土下座とかされても、@n困るわよ。私……。",
-   "en": ""
+   "en": "Oh, come on! Even if you bow down on the ground, that just puts me on the spot..."
   },
   {
    "id": "adv_02_02#0033",
@@ -320,7 +320,7 @@
    "off": 2520,
    "bytes": 22,
    "jp": "もお！@nわかったわよ。",
-   "en": ""
+   "en": "Honestly! Fine, I get it."
   },
   {
    "id": "adv_02_02#0041",
@@ -336,7 +336,7 @@
    "off": 2598,
    "bytes": 56,
    "jp": "そこまで言われちゃ、@n引き受けないわけに@nいかないわね。",
-   "en": ""
+   "en": "If you go that far, I can't exactly turn you down, can I?"
   },
   {
    "id": "adv_02_02#0043",
@@ -352,7 +352,7 @@
    "off": 2702,
    "bytes": 66,
    "jp": "でも@nやるからには本気で行くわよ？@n私は負けるのは大キライだから。",
-   "en": ""
+   "en": "But if I'm doing this, I'm going all out, got it? I can't stand losing."
   },
   {
    "id": "adv_02_02#0045",
@@ -368,7 +368,7 @@
    "off": 2824,
    "bytes": 40,
    "jp": "優勝目指して、@nがんばって行きましょう！",
-   "en": ""
+   "en": "Let's aim for the championship and give it our all!"
   }
  ]
 }

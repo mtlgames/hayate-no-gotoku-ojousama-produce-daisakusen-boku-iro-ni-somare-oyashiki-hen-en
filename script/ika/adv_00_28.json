@@ -16,7 +16,7 @@
    "off": 464,
    "bytes": 42,
    "jp": "なんだ、おまえ。@n私に相手して欲しいのか？",
-   "en": ""
+   "en": "What, you? You want me to keep you company?"
   },
   {
    "id": "adv_00_28#0003",
@@ -32,7 +32,7 @@
    "off": 558,
    "bytes": 48,
    "jp": "そうだなぁ、ヒマだし@n付き合ってやってもいいぞ。",
-   "en": ""
+   "en": "Well, I'm bored, so I suppose I could humor you."
   },
   {
    "id": "adv_00_28#0005",
@@ -48,7 +48,7 @@
    "off": 638,
    "bytes": 28,
    "jp": "一緒に対戦ゲームでもするか？",
-   "en": ""
+   "en": "Shall we play a versus game or something?"
   },
   {
    "id": "adv_00_28#0007",
@@ -64,7 +64,7 @@
    "off": 710,
    "bytes": 24,
    "jp": "…いや、やっぱりやめた。",
-   "en": ""
+   "en": "...No, never mind."
   },
   {
    "id": "adv_00_28#0009",
@@ -80,7 +80,7 @@
    "off": 786,
    "bytes": 52,
    "jp": "どうせ、私が勝ってしまうのは@n火を見るより明らかだ。",
-   "en": ""
+   "en": "It's clearer than day that I'd win anyway."
   },
   {
    "id": "adv_00_28#0011",
@@ -112,7 +112,7 @@
    "off": 972,
    "bytes": 24,
    "jp": "……今は気分がのらない。",
-   "en": ""
+   "en": "......I'm not in the mood right now."
   },
   {
    "id": "adv_00_28#0015",
@@ -128,7 +128,7 @@
    "off": 1028,
    "bytes": 50,
    "jp": "だから声をかけるのは、@nまた今度にしてくれないか。",
-   "en": ""
+   "en": "So could you talk to me some other time?"
   },
   {
    "id": "adv_00_28#0017",
@@ -144,7 +144,7 @@
    "off": 1159,
    "bytes": 44,
    "jp": "どうして必殺技にタマが@n登場するのかだって？",
-   "en": ""
+   "en": "Why does Tama show up in my special move, you ask?"
   },
   {
    "id": "adv_00_28#0019",
@@ -160,7 +160,7 @@
    "off": 1255,
    "bytes": 44,
    "jp": "あいつはああ見えて@n出たがりなヤツだからさ。",
-   "en": ""
+   "en": "He may not look it, but he loves the spotlight."
   },
   {
    "id": "adv_00_28#0021",
@@ -176,7 +176,7 @@
    "off": 1331,
    "bytes": 42,
    "jp": "それにトラなら、なにかと@n格好がつくだろ？",
-   "en": ""
+   "en": "Besides, a tiger looks cool in pretty much any situation, right?"
   },
   {
    "id": "adv_00_28#0023",
@@ -192,7 +192,7 @@
    "off": 1433,
    "bytes": 56,
    "jp": "もしかして、おまえも@n必殺技として@n登場したかったのか？",
-   "en": ""
+   "en": "Don't tell me you wanted to be my special move too?"
   },
   {
    "id": "adv_00_28#0025",
@@ -208,7 +208,7 @@
    "off": 1539,
    "bytes": 46,
    "jp": "…う～ん、@n強そうには@nまったく思えないな…。",
-   "en": ""
+   "en": "...Hmmm, you don't look the least bit strong..."
   },
   {
    "id": "adv_00_28#0027",
@@ -224,7 +224,7 @@
    "off": 1637,
    "bytes": 30,
    "jp": "新しい必殺技を考えてみたんだ。",
-   "en": ""
+   "en": "I came up with a new special move."
   },
   {
    "id": "adv_00_28#0029",
@@ -240,7 +240,7 @@
    "off": 1729,
    "bytes": 28,
    "jp": "その名も@n「料理の達人」だ！",
-   "en": ""
+   "en": "It's called \"Master Chef\"!"
   },
   {
    "id": "adv_00_28#0031",
@@ -256,7 +256,7 @@
    "off": 1815,
    "bytes": 44,
    "jp": "そうか、そうか。@nおまえも同意してくれるか。",
-   "en": ""
+   "en": "I see, I see. So you agree too."
   },
   {
    "id": "adv_00_28#0033",
@@ -272,7 +272,7 @@
    "off": 1909,
    "bytes": 54,
    "jp": "は？　私の料理を食べた相手は@n瞬時にあの世行きだって？",
-   "en": ""
+   "en": "Huh? Anyone who eats my cooking goes straight to the afterlife?"
   },
   {
    "id": "adv_00_28#0035",
@@ -288,7 +288,7 @@
    "off": 2031,
    "bytes": 42,
    "jp": "バカ！@nそういう用途の@n必殺技じゃないぞ！",
-   "en": ""
+   "en": "Idiot! That's not what the special move is for!"
   },
   {
    "id": "adv_00_28#0037",
@@ -304,7 +304,7 @@
    "off": 2119,
    "bytes": 28,
    "jp": "もういい！@nこの話はナシだ！",
-   "en": ""
+   "en": "Forget it! We're done with this topic!"
   },
   {
    "id": "adv_00_28#0039",
@@ -320,7 +320,7 @@
    "off": 2341,
    "bytes": 42,
    "jp": "マンガといえば@n往年の名作は外せないよな。",
-   "en": ""
+   "en": "Speaking of manga, you can't leave out the great classics."
   },
   {
    "id": "adv_00_28#0041",
@@ -336,7 +336,7 @@
    "off": 2423,
    "bytes": 66,
    "jp": "寂しがりやの女の子が@n涙にさよならして@n前向きに生きていく話とか。",
-   "en": ""
+   "en": "Like the one where a lonely girl says goodbye to tears and faces life with her chin up."
   },
   {
    "id": "adv_00_28#0043",
@@ -352,7 +352,7 @@
    "off": 2529,
    "bytes": 72,
    "jp": "いじめに耐えながら@nスパルタコーチの特訓で@n一流選手に成長する話とかな。",
-   "en": ""
+   "en": "Or the one where a girl braves bullies and a Spartan coach to become a top player."
   },
   {
    "id": "adv_00_28#0045",
@@ -368,7 +368,7 @@
    "off": 2661,
    "bytes": 54,
    "jp": "なに？@n何の作品のことだか、@nさっぱりわからないって？",
-   "en": ""
+   "en": "What? You have no idea which works I'm talking about?"
   },
   {
    "id": "adv_00_28#0047",
@@ -384,7 +384,7 @@
    "off": 2773,
    "bytes": 44,
    "jp": "はぁ…。@nおまえとは話が@n合わないようだな。",
-   "en": ""
+   "en": "Sigh... I guess you and I just aren't on the same wavelength."
   },
   {
    "id": "adv_00_28#0049",
@@ -400,7 +400,7 @@
    "off": 2868,
    "bytes": 28,
    "jp": "好きなスポーツはあるかって？",
-   "en": ""
+   "en": "Do I have a favorite sport, you ask?"
   },
   {
    "id": "adv_00_28#0051",
@@ -416,7 +416,7 @@
    "off": 2936,
    "bytes": 18,
    "jp": "そんなもんは無い。",
-   "en": ""
+   "en": "No such thing."
   },
   {
    "id": "adv_00_28#0053",
@@ -432,7 +432,7 @@
    "off": 2994,
    "bytes": 30,
    "jp": "私はスポーツに@n興味が無いし、",
-   "en": ""
+   "en": "I have no interest in sports,"
   },
   {
    "id": "adv_00_28#0055",
@@ -448,7 +448,7 @@
    "off": 3056,
    "bytes": 30,
    "jp": "別に身体を鍛えたいとも思わん。",
-   "en": ""
+   "en": "and I have no desire to train my body, either."
   },
   {
    "id": "adv_00_28#0057",
@@ -464,7 +464,7 @@
    "off": 3154,
    "bytes": 42,
    "jp": "…インドア派なのは昔からだ！@nほっとけっ！",
-   "en": ""
+   "en": "...I've always been the indoor type! Leave me alone!"
   },
   {
    "id": "adv_00_28#0059",
@@ -480,7 +480,7 @@
    "off": 3253,
    "bytes": 18,
    "jp": "動物は好きかって？",
-   "en": ""
+   "en": "Do I like animals, you ask?"
   },
   {
    "id": "adv_00_28#0061",
@@ -496,7 +496,7 @@
    "off": 3323,
    "bytes": 42,
    "jp": "そりゃあ、もちろん@n好きに決まってるだろ。",
-   "en": ""
+   "en": "Well, of course I do. Obviously."
   },
   {
    "id": "adv_00_28#0063",
@@ -512,7 +512,7 @@
    "off": 3425,
    "bytes": 34,
    "jp": "もしかして、おまえは@n嫌いなのか？",
-   "en": ""
+   "en": "Don't tell me you hate them?"
   },
   {
    "id": "adv_00_28#0065",
@@ -528,7 +528,7 @@
    "off": 3517,
    "bytes": 74,
    "jp": "三千院の執事である以上、@nおまえも動物は好きになって@nもらわないと困るぞ。",
-   "en": ""
+   "en": "As a Sanzenin butler, you'll have to learn to like animals too, or we have a problem."
   },
   {
    "id": "adv_00_28#0067",
@@ -544,7 +544,7 @@
    "off": 3623,
    "bytes": 52,
    "jp": "タマやシラヌイと一緒に@n暮らしていけないじゃないか。",
-   "en": ""
+   "en": "Otherwise how are you going to live with Tama and Shiranui?"
   },
   {
    "id": "adv_00_28#0069",
@@ -560,7 +560,7 @@
    "off": 3726,
    "bytes": 46,
    "jp": "なんだ？@nおまえもついに@n勉学に目覚めたのか？",
-   "en": ""
+   "en": "What's this? Have you finally awakened to the joy of learning?"
   },
   {
    "id": "adv_00_28#0071",
@@ -576,7 +576,7 @@
    "off": 3840,
    "bytes": 28,
    "jp": "そうか。@nそいつはよかった。",
-   "en": ""
+   "en": "I see. Good for you."
   },
   {
    "id": "adv_00_28#0073",
@@ -592,7 +592,7 @@
    "off": 3906,
    "bytes": 62,
    "jp": "私の執事である以上@nある程度の知識は@n備えてもらいたいからな。",
-   "en": ""
+   "en": "As my butler, I expect you to have at least a certain level of knowledge."
   },
   {
    "id": "adv_00_28#0075",
@@ -608,7 +608,7 @@
    "off": 4028,
    "bytes": 50,
    "jp": "…頭が良くなる秘訣？@n残念だがそんなものはないぞ。",
-   "en": ""
+   "en": "...The secret to getting smarter? Sorry, but there's no such thing."
   },
   {
    "id": "adv_00_28#0077",
@@ -624,7 +624,7 @@
    "off": 4136,
    "bytes": 66,
    "jp": "私にそんなことを尋ねてる@n暇があったら、@n自分で努力することだな。",
-   "en": ""
+   "en": "If you've got time to ask me that, spend it working hard on your own."
   },
   {
    "id": "adv_00_28#0079",
@@ -640,7 +640,7 @@
    "off": 4281,
    "bytes": 36,
    "jp": "おまえ、私をちびっ子@n扱いする気か？",
-   "en": ""
+   "en": "You! Are you treating me like a little kid?"
   },
   {
    "id": "adv_00_28#0081",
@@ -656,7 +656,7 @@
    "off": 4363,
    "bytes": 54,
    "jp": "そういうつもりじゃないなら、@nどういうつもりなんだよ？",
-   "en": ""
+   "en": "If that's not what you mean, then what DO you mean?"
   },
   {
    "id": "adv_00_28#0083",
@@ -672,7 +672,7 @@
    "off": 4473,
    "bytes": 42,
    "jp": "私はおまえが思ってるほど@n子供じゃないぞ。",
-   "en": ""
+   "en": "I'm not as much of a child as you think."
   },
   {
    "id": "adv_00_28#0085",
@@ -688,7 +688,7 @@
    "off": 4553,
    "bytes": 46,
    "jp": "飛び級したとはいえ、@n一応高校生なんだからな。",
-   "en": ""
+   "en": "I may have skipped grades, but I'm a high schooler, technically."
   },
   {
    "id": "adv_00_28#0087",
@@ -704,7 +704,7 @@
    "off": 4678,
    "bytes": 36,
    "jp": "どうしてオバケが@n苦手なのかだって？",
-   "en": ""
+   "en": "Why am I scared of ghosts, you ask?"
   },
   {
    "id": "adv_00_28#0089",
@@ -720,7 +720,7 @@
    "off": 4772,
    "bytes": 58,
    "jp": "そんなもの、@n得意だというヤツが@nどうかしてると思うが…。",
-   "en": ""
+   "en": "If you ask me, anyone who's fine with ghosts has a screw loose..."
   },
   {
    "id": "adv_00_28#0091",
@@ -736,7 +736,7 @@
    "off": 4862,
    "bytes": 56,
    "jp": "そもそも何故、その理由を@nおまえに話さなければならない。",
-   "en": ""
+   "en": "Besides, why should I have to explain my reasons to you?"
   },
   {
    "id": "adv_00_28#0093",
@@ -752,7 +752,7 @@
    "off": 4974,
    "bytes": 26,
    "jp": "私のことはほっといてくれ。",
-   "en": ""
+   "en": "Just leave me alone."
   }
  ]
 }

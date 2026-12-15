@@ -16,7 +16,7 @@
    "off": 358,
    "bytes": 70,
    "jp": "あの、すみません…@n女の子を探しているんですが@n見かけませんでしたか？",
-   "en": ""
+   "en": "Um, excuse me... I'm looking for a girl. Have you seen her?"
   },
   {
    "id": "adv_01_02#0003",
@@ -32,7 +32,7 @@
    "off": 468,
    "bytes": 20,
    "jp": "私は三千院家の者で…",
-   "en": ""
+   "en": "I'm with the Sanzenin household..."
   },
   {
    "id": "adv_01_02#0005",
@@ -48,7 +48,7 @@
    "off": 588,
    "bytes": 26,
    "jp": "あ、ちょっと失礼しますね。",
-   "en": ""
+   "en": "Oh, excuse me one moment."
   },
   {
    "id": "adv_01_02#0007",
@@ -64,7 +64,7 @@
    "off": 708,
    "bytes": 56,
    "jp": "はい…ええ、そうですか。@n分かりました。すぐに戻ります。",
-   "en": ""
+   "en": "Yes... Oh, is that so? Understood. I'll be right back."
   },
   {
    "id": "adv_01_02#0009",
@@ -80,7 +80,7 @@
    "off": 922,
    "bytes": 48,
    "jp": "お騒がせしました。@n無事に見つかったみたいです。",
-   "en": ""
+   "en": "Sorry for the trouble. It seems she's been found safe."
   },
   {
    "id": "adv_01_02#0011",
@@ -96,7 +96,7 @@
    "off": 1036,
    "bytes": 38,
    "jp": "…って、ちょっと@nどこ行くんですか！？",
-   "en": ""
+   "en": "...Wait, where are you going?!"
   },
   {
    "id": "adv_01_02#0013",
@@ -112,7 +112,7 @@
    "off": 1272,
    "bytes": 14,
    "jp": "それにしても…",
-   "en": ""
+   "en": "Still..."
   },
   {
    "id": "adv_01_02#0015",
@@ -128,7 +128,7 @@
    "off": 1332,
    "bytes": 50,
    "jp": "まさかあなたが新しい執事@nだったとは、驚きですね。",
-   "en": ""
+   "en": "Who'd have thought you were the new butler? What a surprise."
   },
   {
    "id": "adv_01_02#0017",
@@ -144,7 +144,7 @@
    "off": 1436,
    "bytes": 44,
    "jp": "あの時はどうして急に@n逃げちゃったんですか？",
-   "en": ""
+   "en": "Why did you suddenly run off that time?"
   },
   {
    "id": "adv_01_02#0019",
@@ -160,7 +160,7 @@
    "off": 1542,
    "bytes": 18,
    "jp": "え？　逃げてない？",
-   "en": ""
+   "en": "Huh? You didn't run?"
   },
   {
    "id": "adv_01_02#0021",
@@ -176,7 +176,7 @@
    "off": 1608,
    "bytes": 68,
    "jp": "お嬢様を見た瞬間、@nこれは今すぐにでも任務を@n実行せねばと思った…？",
-   "en": ""
+   "en": "The moment you saw the ojousama, you had to carry out your mission at once...?"
   },
   {
    "id": "adv_01_02#0023",
@@ -208,7 +208,7 @@
    "off": 1782,
    "bytes": 28,
    "jp": "あなた、何か隠してませんか？",
-   "en": ""
+   "en": "You're hiding something, aren't you?"
   },
   {
    "id": "adv_01_02#0027",
@@ -224,7 +224,7 @@
    "off": 1868,
    "bytes": 42,
    "jp": "怒りませんから正直に@nお話ししてください。",
-   "en": ""
+   "en": "I won't get angry, so please tell me honestly."
   },
   {
    "id": "adv_01_02#0029",
@@ -240,7 +240,7 @@
    "off": 1956,
    "bytes": 20,
    "jp": "…………@n………は？",
-   "en": ""
+   "en": "......... ......Excuse me?"
   },
   {
    "id": "adv_01_02#0031",
@@ -256,7 +256,7 @@
    "off": 2034,
    "bytes": 76,
    "jp": "私を三千院家のお嬢様と@n勘違いして、コンテストに@nエントリーした…ですって？",
-   "en": ""
+   "en": "You mistook me for the Sanzenin ojousama and entered me in the contest?"
   },
   {
    "id": "adv_01_02#0033",
@@ -288,7 +288,7 @@
    "off": 2206,
    "bytes": 36,
    "jp": "キャンセルはできない……@nですって？",
-   "en": ""
+   "en": "And it can't be canceled...?"
   },
   {
    "id": "adv_01_02#0037",
@@ -320,7 +320,7 @@
    "off": 2332,
    "bytes": 62,
    "jp": "無理です！@nというか、私お嬢様じゃなくて@nメイドなんですよ！？",
-   "en": ""
+   "en": "Absolutely not! Besides, I'm not an ojousama. I'm a maid!"
   },
   {
    "id": "adv_01_02#0041",
@@ -336,7 +336,7 @@
    "off": 2456,
    "bytes": 52,
    "jp": "…って、なんですか？@nそのものすごく真剣な眼差しは！",
-   "en": ""
+   "en": "...Wait, what's with that intensely serious look?!"
   },
   {
    "id": "adv_01_02#0043",
@@ -352,7 +352,7 @@
    "off": 2582,
    "bytes": 48,
    "jp": "私には、@nメイドとしての@nお仕事がありますから…",
-   "en": ""
+   "en": "I have my work as a maid to do, so..."
   },
   {
    "id": "adv_01_02#0045",
@@ -368,7 +368,7 @@
    "off": 2698,
    "bytes": 42,
    "jp": "え？　屋敷の仕事は全部@nあなたがやるって？",
-   "en": ""
+   "en": "Huh? You'll do all the housework yourself?"
   },
   {
    "id": "adv_01_02#0047",
@@ -400,7 +400,7 @@
    "off": 2838,
    "bytes": 52,
    "jp": "それにナギとクラウスさんの@n許可はもらってあるって？",
-   "en": ""
+   "en": "And you already have permission from Nagi and Klaus-san?"
   },
   {
    "id": "adv_01_02#0051",
@@ -416,7 +416,7 @@
    "off": 2942,
    "bytes": 34,
    "jp": "あの二人ったら、@nまた面白がって…",
-   "en": ""
+   "en": "Those two, having fun at my expense again..."
   },
   {
    "id": "adv_01_02#0053",
@@ -448,7 +448,7 @@
    "off": 3076,
    "bytes": 24,
    "jp": "はぁ…もうわかりました。",
-   "en": ""
+   "en": "Sigh... Fine, I give up."
   },
   {
    "id": "adv_01_02#0057",
@@ -464,7 +464,7 @@
    "off": 3156,
    "bytes": 44,
    "jp": "それじゃあ試しに@nやってみることにしますか。",
-   "en": ""
+   "en": "Well then, shall we give it a try?"
   }
  ]
 }
