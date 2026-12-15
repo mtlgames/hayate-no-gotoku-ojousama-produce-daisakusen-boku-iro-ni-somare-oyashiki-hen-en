@@ -17,9 +17,11 @@ OUT = ROOT / "build" / "hayate_en.nds"
 IDENTITY_OUT = OUT.with_name("identity.nds")
 
 
-def build(orig: bytes, *, identity: bool = False) -> bytes:
+def build(orig: bytes, *, identity: bool = False, marker: bool = False) -> bytes:
     rom = ndspy.rom.NintendoDSRom(orig)
-    # Apply translation edits here only when identity is false.
+    if marker and not identity:
+        import marker_build
+        marker_build.apply(rom)
     return ndsrom.save(rom, orig)
 
 
@@ -27,10 +29,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--identity", action="store_true",
                         help="rebuild without edits and compare build/identity.nds byte for byte with the dump")
+    parser.add_argument("--marker", action="store_true", help="build the width-test ROM in build/marker.nds")
     args = parser.parse_args()
+    if args.identity and args.marker:
+        parser.error("choose either --identity or --marker")
     check_rom.check()
     path = IDENTITY_OUT if args.identity else OUT
-    out = build(ROM.read_bytes(), identity=args.identity)
+    if args.marker:
+        path = OUT.with_name("marker.nds")
+    out = build(ROM.read_bytes(), identity=args.identity, marker=args.marker)
+    if len(out) != ROM.stat().st_size:
+        sys.exit("image exceeds cartridge capacity")
     path.parent.mkdir(exist_ok=True)
     path.write_bytes(out)
     print(f"wrote {path.relative_to(ROOT)} ({len(out)} bytes)")

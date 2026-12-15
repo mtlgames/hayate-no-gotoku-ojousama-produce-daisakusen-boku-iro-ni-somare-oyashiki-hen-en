@@ -1,5 +1,9 @@
 # Skill gotchas
 
+- `references/pipeline.md` — A shifted IKA address after an immediate 0025 can mimic a variable's repeated prefix. Validate the selector byte too. Locate exceptional table counts by label after relocation.
+- `scripts/boxes.py` — Prefix the TSV header with #. An unprefixed header is counted as an extra group named group.
+- `references/emulator-qa.md` — Autoload growth shifts dynamic DS addresses. Reuse the scheduler pointer for the warp and check glyph runs. A random announcer may select a different valid ID on each boot.
+
 - `SKILL.md` (Phases) — Windows harness checks can run under cmd.exe, which passes `$(python tools/skill.py)` literally. Use a Python entry point that imports `SCRIPTS` from `tools/skill.py` for checks in `docs/status.json`.
 - `references/platform-nds.md` — This ndspy texture renderer expects packed palette integers and initialized colour tables for TEXELED. Call ndspy.color.prepareLUTs() and pack ColorTuple entries before renderAsImage().
 - `references/graphics.md` — Include NSCR maps without matching tile stems. Here the two halves of the ending caption share end_bg2.NCGR and are legible only with end_bg2_l/r.NSCR.

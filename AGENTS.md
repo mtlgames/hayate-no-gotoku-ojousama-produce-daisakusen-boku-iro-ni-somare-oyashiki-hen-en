@@ -6,6 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 build.py` -> build/hayate_en.nds (checks the dump against `rom.sha1` first)
 - Identity: `python -X utf8 build.py --identity` -> build/identity.nds (no edits, compares every byte with the checked dump)
+- Markers:  `python -X utf8 tools/check_marker.py` builds build/marker.nds, tours the boxes and checks Latin glyphs. See `docs/re/font.md`.
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='adv_00_02'" --frames 900 --sheet` (use the scene name and frames in `tools/debug/scenes.tsv`; never ask the user to play to a scene)

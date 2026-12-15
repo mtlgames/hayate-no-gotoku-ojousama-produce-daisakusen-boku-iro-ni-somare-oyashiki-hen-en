@@ -152,6 +152,44 @@ The viewer now accepts stable extraction IDs (`adv_00_02#0001`, `arm9#101bc8`) a
 canonical keys and still accepts the phase-2 retail-offset keys (`adv_00_02:12e`,
 `arm9:101bc8`) for the proof tour.
 
+## Marker insertion
+
+The QA image keeps the retail filenames and script order. `tools/marker_build.py`
+replaces counted fields, including their length bytes, records cumulative byte
+deltas and relocates each parsed label operand and FILETOPADDR. The walker checks
+the resulting targets and reads back every field. For the contest table identify
+the short count by its complete STAY_DAMAGE label. The address changes after
+translation. Variable prefixes observed are 25 followed by L, G, /, P or D.
+A relocated pointer after the literal 0025 can otherwise look like a variable.
+
+The ARM9 module parameters at +B9C now point past the appended data to a new
+three-record autoload table. Preserve the two TCM copies and append the UI block
+for 0214F3E0. The main arena starts after it (literal +9D20, read at 02009CC0).
+Keep the static BSS end unchanged. The marker arena starts at 021614A0. The
+loaded adv_01_02 base was 0228B150. Retail addresses in debug/scenes.tsv are
+build-specific. The marker tour uses the scheduler pointer and rendered text.
+The FAT maximum is 03CC9050 on this image. The 113,632-byte sys_08_06 loads
+and displays its first speaker and line. This does not certify arbitrary growth.
+
+ARM9 window assignments use retail order and referencing tables. Item records
+begin with name and detail pointers at F1A44/F1A48 (stride 10 hex), appeals
+at F2434/F2438 (stride 1C hex). Treat the following ten extracted IDs as
+functional data in phase 6, preserving the retail bytes. Keep the original
+inventory for reproducible extraction.
+
+* 1010E4 is the keyboard's full-width space appended at 0207C450.
+* 10C034, 10C044, 10C054 and 10C068 are the four Sebastian input matches
+  at table 0210BFF8. The name check compares pairs of bytes at 02091B30.
+* 10C090, 11C12C, 11C134, 11D024 and 11D028 contain only printf substitutions.
+  Their callers supply the display values. Do not add marker text to a format
+  helper. Other strings containing conversions need their arguments restored
+  when inserting English.
+
+The six banner slots are rebuilt with a new banner CRC. The separate
+work/marker/text.tsv uses 000–73D for ARM9 inventory indices, FFF for the
+banner and 1000 onward for IKA. IDs are hexadecimal. See [font.md](font.md)
+for limits, proofs and scope.
+
 ## Reproduce from the repository root
 
 ```powershell

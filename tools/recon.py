@@ -36,13 +36,15 @@ def field(data, pos):
     return end, data[pos+2:end-2]
 
 
-def messages(data):
+def messages(data, pointers=None):
     """The count in STAY_DAMAGE is one short. Follow the actual end of each group."""
     start = pointer(data, 0x44)
     targets = []
     for pos in range(0x40, start, 8):
         assert data[pos:pos+4] == b"&\x0c$\x01"
         targets.append(pointer(data, pos+4))
+        if pointers is not None:
+            pointers.append(pos+4)
     assert len(targets) == 87
     for label, limit in zip(targets, targets[1:]+[len(data)]):
         pos = label + 2 + data[label+1]
@@ -55,10 +57,10 @@ def messages(data):
             yield "contest", offset, payload
             actual += 1
         assert pos <= limit and not any(data[pos:limit])
-        assert actual == declared + (label == 0x18e5)
+        assert actual == declared + (data[label+2:label+14] == b"STAY_DAMAGE\0")
 
 
-def records(name, data, refs):
+def records(name, data, refs, pointers=None):
     """Yield kind, length-tag offset, raw text. Validate known label operands as we go."""
     assert data[:32] == b"IKA SEQ SYSTEM  v3.1 HuneX 2007 "
     count = data[47]
@@ -67,11 +69,13 @@ def records(name, data, refs):
     for p in range(32, pos, 16):
         assert data[p+4:p+15] == b"FILETOPADDR" and data[p+15] == count
         pointer(data, p)
+        if pointers is not None:
+            pointers.append(p)
     if name == "cpu_param":
         assert data[50:63] == b"CPU_PARAM_TBL"
         return
     if name == "cont_mesage":
-        yield from messages(data)
+        yield from messages(data, pointers)
         return
 
     labels, targets = set(), set()
@@ -90,13 +94,15 @@ def records(name, data, refs):
             if ((op in (0x0a, 0x0c, 0x14) and j == 0) or
                     (op in (0x0d, 0x16, 0x98) and j == argc-1)):
                 targets.add(pointer(data, pos))
+                if pointers is not None:
+                    pointers.append(pos)
                 refs[op] += 1
                 pos += 4
             elif op in (0x3c, 0x3e, 0x9a) and j == argc-1:
                 offset = pos
                 pos, payload = field(data, pos)
                 yield {0x3c: "dialogue", 0x3e: "speaker", 0x9a: "choice"}[op], offset, payload
-            elif data[pos] == 37 and data[pos:pos+2] == data[pos+3:pos+5]:
+            elif data[pos] == 37 and data[pos+1] in b"LG/PD" and data[pos:pos+2] == data[pos+3:pos+5]:
                 pos += 5
             else:
                 pos += 2

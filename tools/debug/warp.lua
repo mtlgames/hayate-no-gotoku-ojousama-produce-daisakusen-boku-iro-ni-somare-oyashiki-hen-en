@@ -40,6 +40,15 @@ end
 
 local function prepare(p, n)
   local save, child = rd(0x0214045c), rd(p+32)
+  if SLOT and n < 150 then
+    memory.writeword(save+0x908,2)
+  end
+  if HELP and n == 450 then L.press("t157,138",6) end
+  if n == 0 and PROBE then
+    local addr = rd(PROBE)
+    assert(peek(addr) == 91)
+    for i=1,#SAMPLE+1 do memory.writebyte(addr+i-1,SAMPLE:byte(i) or 0) end
+  end
   if actor and n <= 2 then memory.writeword(save+0x76,actor) end
   if actor and mode == 29 and child ~= 0 and rd(child+32) <= 2 then
     -- The model is chosen during initialization, before the appeal script loads.
@@ -104,6 +113,23 @@ local function reached(p, child, n)
     return false
   end
   if viewer then return viewer(n, vm, base, pc) end
+  if CHOICE or STRESS then
+    pause = pause or n
+    if n-pause < 420 then return false end
+    if STRESS then
+      local dst = base+0x300
+      assert(dst+#STRESS < base+rd(vm+16))
+      for i=1,#STRESS do memory.writebyte(dst+i-1,STRESS:byte(i)) end
+      wr(vm+0x54,dst)
+      STRESS = nil
+    else
+      wr(vm+0x54,base+CHOICE)
+      L.log("choice at "..CHOICE)
+      CHOICE = nil
+    end
+    L.press("t100,90",5)
+    return false
+  end
   if not pause then
     L.log(string.format("IKA %d base %08X wait +%X frame %d", scriptId,base,pc-base,n))
     pause = n
