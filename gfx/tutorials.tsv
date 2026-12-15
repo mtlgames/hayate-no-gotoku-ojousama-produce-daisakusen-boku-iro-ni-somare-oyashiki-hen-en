@@ -56,7 +56,7 @@ qty_5_1	-1 ea	Bg/adv_tut5_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regu
 cap_5_2	Rival C	Bg/adv_tut5_s:m	24,230,118,13	15	24,230,118,13	LiberationSans-Regular.ttf@12	1.0	14								ライバルC	l		
 qty_5_2	-1 ea	Bg/adv_tut5_s:m	142,230,38,13	15	142,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 logo_6		Bg/adv_tut6_s:m	60,0,84,15	15												チュートリアル			
-head_6	Contest Preparation	Bg/adv_tut6_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	1.0	14								お嬢様コンテストの準備			
+head_6	Ojousama Contest Preparation	Bg/adv_tut6_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@14	0.85	14								お嬢様コンテストの準備			
 sub_6	About the Town	Bg/adv_tut6_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								街について			
 cap_6_0	To Town	Bg/adv_tut6_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								まちへ	l		
 qty_6_0	-1 ea	Bg/adv_tut6_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		

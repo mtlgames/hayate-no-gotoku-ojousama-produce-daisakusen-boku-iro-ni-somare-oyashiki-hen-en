@@ -36,11 +36,11 @@ plate_c01	Maria	Bg/myroom_obj_s:c01	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.tt
 plate_c02	Hinagiku Katsura	Bg/myroom_obj_s:c02	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						桂 ヒナギク			
 plate_c03	Isumi Saginomiya	Bg/myroom_obj_s:c03	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	0.95	0:1		0:7						鷺ノ宮 伊澄			
 plate_c04	Sakuya Aizawa	Bg/myroom_obj_s:c04	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.95	0:1		0:7						愛沢 咲夜			
-plate_c05	Wataru	Bg/myroom_obj_s:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						橘 ワタル			
+plate_c05	Wataru Tachibana	Bg/myroom_obj_s:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.8	0:1		0:7						橘 ワタル			
 plate_c06	Saki Kijima	Bg/myroom_obj_s:c06	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						貴嶋 サキ			
 plate_c07	Ayumu	Bg/myroom_obj_s:c07	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						西沢 歩			
-plate_c08	Yukiji	Bg/myroom_obj_s:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						桂 雪路			
-plate_c09	Izumi	Bg/myroom_obj_s:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						瀬川 泉			
+plate_c08	Yukiji Katsura	Bg/myroom_obj_s:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75	0:1		0:7						桂 雪路			
+plate_c09	Izumi Segawa	Bg/myroom_obj_s:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75	0:1		0:7						瀬川 泉			
 plate_c10	Hermione	Bg/myroom_obj_s:c10	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						ハーマイオニー			
 plate_c11	Great	Bg/myroom_obj_s:c11	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						じょうきげん			
 plate_c12	Good	Bg/myroom_obj_s:c12	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						まあまあ			

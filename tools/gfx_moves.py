@@ -34,7 +34,7 @@ INF = 1e9
 TITLES = {
     "002": ("So-So Campfire", ["BIMYOU NA FAIA KYANPU"]),
     "004": ("Heartbeat Till I Burn Out", ["MOETSUKIRU HODO NO", "HAATOBIITO!"]),
-    "005": ("Let Me Give Orders", ["MEIREI SASERU"]),
+    "005": ("Let Me Give Orders", ["MEIREI SASERO"]),
     "007": ("Tianjin Burst Fist", ["CHUUKA TENSHIN", "SAKURETSUKEN"]),
     "009": ("Exorcism Charm of Promised Fate", ["YAKUSOKU SARETA", "UNMEI NO HAMAFUDA"]),
     "010": ("Peppy Blast!", ["GENKI IPPATSU!"]),
@@ -75,7 +75,7 @@ TITLES = {
     "065": ("Comedian Soul!", ["GEININ SOURU!"]),
     "066": ("Big Sis's Kindness", ["ANESAN NO YASASHISA"]),
     "067": ("Hand Soap!", ["HANDO SOOPU!"]),
-    "068": ("Hachiyou Rokushiki: Gekiha Mekkyaku", ["HACHIYOU ROKUSHIKI", "GEKIHA METSUKYAKU"]),
+    "068": ("Hachiyou Rokushiki: Gekiha Mekkyaku", ["HACHIYOU ROKUSHIKI", "GEKIHA MEKKYAKU"]),
     "069": ("Flight of the Cat!", ["NEKO NO HISHOU!"]),
     "070": ("Klutz Skill 200%", ["DOJIKKO SUKIRU", "200 PAASENTO"]),
     "071": ("Secret Art! Patchwork Dance!!", ["HIGI!", "PATCHIWAAKU NO MAI"]),

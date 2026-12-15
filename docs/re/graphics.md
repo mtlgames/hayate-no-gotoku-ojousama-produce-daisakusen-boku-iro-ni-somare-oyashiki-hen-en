@@ -88,13 +88,14 @@ them; upright is the texture turned 90° counter-clockwise, like the tile art. R
 `tools/gfx_cg.py` and `tools/gfx_textures.py draw`.
 
 **Short name forms kept (D12).** Full names are used wherever they fit at 9 px or more and read
-cleanly at 4x zoom (status, character select, network screens). Given names stay where the full
-name does not fit legibly: Ayumu in every 48 px slot (status, character select, network data,
-network fight); Yukiji in the two-ring 48 px network slots; Wataru, Izumi, Yukiji and Ayumu on the
-contest-intro plates (Lilita with two outline rings; full names at 9-10 px blur); and the 18 px
-contestant callouts `sp_43`-`sp_59` (given names for all eleven, as the retail callout style;
-Nagi, Saki and Isumi do not fit at a readable size). Widening these OBJ cells is engine work for
-phase 7 if wanted.
+cleanly at 4x zoom (status, character select, save, my room, produce, network screens, contest
+results, audience and versus). Given names stay where the full name does not fit legibly: Ayumu in
+every 48 px slot (status, character select, save, my room, produce, network data, network fight,
+contest results small, audience and versus; the 64×24 results slot fits Ayumu Nishizawa); Yukiji in
+the two-ring 48 px network slots; Wataru, Izumi, Yukiji and Ayumu on the contest-intro plates
+(Lilita with two outline rings; full names at 9-10 px blur); and the 18 px contestant callouts
+`sp_43`-`sp_59` (given names for all eleven, as the retail callout style; Nagi, Saki and Isumi do
+not fit at a readable size). Widening these OBJ cells is engine work for phase 7 if wanted.
 
 ## Limits and import notes
 

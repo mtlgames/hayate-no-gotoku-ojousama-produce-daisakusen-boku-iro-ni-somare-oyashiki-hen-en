@@ -92,27 +92,27 @@ mode_c73	All-Out	Bg/contest_main_obj_m:c73	0,0,64,16	0	0,2,64,10	LilitaOne-Regul
 mode_c74	Defend	Bg/contest_main_obj_m:c74	0,0,48,16	0	0,2,48,10	LilitaOne-Regular.ttf@13	1				7:4		7:f						ぼうぎょ
 mode_c75	Balance	Bg/contest_main_obj_m:c75	0,0,48,16	0	0,2,48,10	LilitaOne-Regular.ttf@12	1				5:5		5:f						バランス
 mode_c76	Unique	Bg/contest_main_obj_m:c76	0,0,40,16	0	0,2,40,10	LilitaOne-Regular.ttf@12	1				9:4		9:f						こせい
-name_vs_c04	Nagi	Bg/contest_vs_obj:c04	0,0,80,16	0	0,3,80,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						三千院 ナギ
-name_vs_c05	Maria	Bg/contest_vs_obj:c05	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						マリア
-name_vs_c06	Hinagiku	Bg/contest_vs_obj:c06	0,0,80,16	0	0,3,80,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						桂 ヒナギク
-name_vs_c07	Sakuya	Bg/contest_vs_obj:c07	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						愛沢 咲夜
-name_vs_c08	Isumi	Bg/contest_vs_obj:c08	0,0,80,16	0	0,3,80,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						鷺ノ宮 伊澄
-name_vs_c09	Saki	Bg/contest_vs_obj:c09	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						貴嶋 サキ
-name_vs_c10	Wataru	Bg/contest_vs_obj:c10	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						橘 ワタル
-name_vs_c11	Ayumu	Bg/contest_vs_obj:c11	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						西沢 歩
-name_vs_c12	Izumi	Bg/contest_vs_obj:c12	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						瀬川 泉
-name_vs_c13	Yukiji	Bg/contest_vs_obj:c13	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						桂 雪路
-name_vs_c14	Hermione	Bg/contest_vs_obj:c14	0,0,96,16	0	0,3,96,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						ハーマイオニー
+name_vs_c04	Nagi Sanzenin	Bg/contest_vs_obj:c04	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						三千院 ナギ
+name_vs_c05	Maria	Bg/contest_vs_obj:c05	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						マリア
+name_vs_c06	Hinagiku Katsura	Bg/contest_vs_obj:c06	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	0.85				6:1		6:7						桂 ヒナギク
+name_vs_c07	Sakuya Aizawa	Bg/contest_vs_obj:c07	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@10	0.85				6:1		6:7						愛沢 咲夜
+name_vs_c08	Isumi Saginomiya	Bg/contest_vs_obj:c08	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@10	0.9				6:1		6:7						鷺ノ宮 伊澄
+name_vs_c09	Saki Kijima	Bg/contest_vs_obj:c09	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						貴嶋 サキ
+name_vs_c10	Wataru Tachibana	Bg/contest_vs_obj:c10	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.8				6:1		6:7						橘 ワタル
+name_vs_c11	Ayumu	Bg/contest_vs_obj:c11	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						西沢 歩
+name_vs_c12	Izumi Segawa	Bg/contest_vs_obj:c12	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75				6:1		6:7						瀬川 泉
+name_vs_c13	Yukiji Katsura	Bg/contest_vs_obj:c13	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75				6:1		6:7						桂 雪路
+name_vs_c14	Hermione	Bg/contest_vs_obj:c14	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						ハーマイオニー
 unit_vs		Bg/contest_vs_obj:c26	0,0,16,16	0															人
-name_ms_c00	Nagi	Bg/contest_main_obj_s:c00	0,0,80,16	0	0,3,80,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						三千院 ナギ
-name_ms_c01	Maria	Bg/contest_main_obj_s:c01	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						マリア
-name_ms_c02	Hinagiku	Bg/contest_main_obj_s:c02	0,0,80,16	0	0,3,80,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						桂 ヒナギク
-name_ms_c03	Sakuya	Bg/contest_main_obj_s:c03	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						愛沢 咲夜
-name_ms_c04	Isumi	Bg/contest_main_obj_s:c04	0,0,80,16	0	0,3,80,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						鷺ノ宮 伊澄
-name_ms_c05	Saki	Bg/contest_main_obj_s:c05	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						貴嶋 サキ
-name_ms_c06	Wataru	Bg/contest_main_obj_s:c06	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						橘 ワタル
-name_ms_c07	Ayumu	Bg/contest_main_obj_s:c07	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						西沢 歩
-name_ms_c08	Izumi	Bg/contest_main_obj_s:c08	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						瀬川 泉
-name_ms_c09	Yukiji	Bg/contest_main_obj_s:c09	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						桂 雪路
-name_ms_c10	Hermione	Bg/contest_main_obj_s:c10	0,0,96,16	0	0,3,96,8	LilitaOne-Regular.ttf@12	1				6:1		6:7,6:7						ハーマイオニー
+name_ms_c00	Nagi Sanzenin	Bg/contest_main_obj_s:c00	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						三千院 ナギ
+name_ms_c01	Maria	Bg/contest_main_obj_s:c01	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						マリア
+name_ms_c02	Hinagiku Katsura	Bg/contest_main_obj_s:c02	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	0.85				6:1		6:7						桂 ヒナギク
+name_ms_c03	Sakuya Aizawa	Bg/contest_main_obj_s:c03	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@10	0.85				6:1		6:7						愛沢 咲夜
+name_ms_c04	Isumi Saginomiya	Bg/contest_main_obj_s:c04	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@10	0.9				6:1		6:7						鷺ノ宮 伊澄
+name_ms_c05	Saki Kijima	Bg/contest_main_obj_s:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						貴嶋 サキ
+name_ms_c06	Wataru Tachibana	Bg/contest_main_obj_s:c06	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.8				6:1		6:7						橘 ワタル
+name_ms_c07	Ayumu	Bg/contest_main_obj_s:c07	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						西沢 歩
+name_ms_c08	Izumi Segawa	Bg/contest_main_obj_s:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75				6:1		6:7						瀬川 泉
+name_ms_c09	Yukiji Katsura	Bg/contest_main_obj_s:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75				6:1		6:7						桂 雪路
+name_ms_c10	Hermione	Bg/contest_main_obj_s:c10	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@11	1				6:1		6:7						ハーマイオニー
 unit_ms		Bg/contest_main_obj_s:c22	0,0,16,16	0															人

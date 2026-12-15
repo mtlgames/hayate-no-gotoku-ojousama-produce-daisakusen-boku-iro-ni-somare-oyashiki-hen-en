@@ -32,10 +32,10 @@ name_c02	Hinagiku Katsura	Bg/save_obj_m:c02	0,0,80,16	0	0,0,80,16	LiberationSans
 name_c03	Sakuya Aizawa	Bg/save_obj_m:c03	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.95	6:1		6:7						愛沢 咲夜			
 name_c04	Isumi Saginomiya	Bg/save_obj_m:c04	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	0.95	6:1		6:7						鷺ノ宮 伊澄			
 name_c05	Saki Kijima	Bg/save_obj_m:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						貴嶋 サキ			
-name_c06	Wataru	Bg/save_obj_m:c06	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						橘 ワタル			
+name_c06	Wataru Tachibana	Bg/save_obj_m:c06	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.8	6:1		6:7						橘 ワタル			
 name_c07	Ayumu	Bg/save_obj_m:c07	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						西沢 歩			
-name_c08	Izumi	Bg/save_obj_m:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						瀬川 泉			
-name_c09	Yukiji	Bg/save_obj_m:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						桂 雪路			
+name_c08	Izumi Segawa	Bg/save_obj_m:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75	6:1		6:7						瀬川 泉			
+name_c09	Yukiji Katsura	Bg/save_obj_m:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75	6:1		6:7						桂 雪路			
 name_c10	Hermione	Bg/save_obj_m:c10	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						ハーマイオニー			
 date_month	/	Bg/save_obj_m:c11	0,0,16,16	0	2,1,12,13	LiberationSans-Bold.ttf@11		6:1		6:7						月			
 date_day		Bg/save_obj_m:c12	0,0,16,16	0												日			

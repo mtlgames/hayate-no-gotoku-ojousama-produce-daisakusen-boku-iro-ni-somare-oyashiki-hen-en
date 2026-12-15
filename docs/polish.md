@@ -2602,3 +2602,12 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] `arm9#121808, #121848, #121888, #1218c8, #121928, #121968, #121ae8` - Million-volt smile carnival - Gallery rearranges the established title - `Million-Volt Smile Carnival`
 - [ ] `arm9#122138` - Wataru's hesitant thanks for the video - Slightly neutral for his rough, affectionate voice and the tape-collecting scene - `"...Thanks for the tape, man."`
 - [ ] `arm9#122484` - Wataru finally greets his new secretary - The missing hesitation weakens his embarrassed affection at the epilogue payoff - `"About time... Secretary Boy!"`
+- [ ] arm9#11de9c, arm9#11df6c, arm9#11e2cc, arm9#11e4ac - 命令お願い　１ asks for orders - "Order Request" sounds bureaucratic and ambiguous - Orders, Please 1
+- [ ] arm9#11dcfc, arm9#11de8c, arm9#11df7c, arm9#11df8c, arm9#11e06c, arm9#11e20c - 命令お願い　２ - Same awkward phrasing - Orders, Please 2
+- [ ] arm9#11debc, arm9#11df9c, arm9#11e44c, arm9#11e48c - 命令お願い　３ - Same awkward phrasing - Orders, Please 3
+- [ ] arm9#11e51c, arm9#11e5fc, arm9#11e72c - 「命令お願い　３」 Asking for orders - "Order Request" sounds bureaucratic and ambiguous - Orders, Please 3
+- [ ] arm9#11e5cc, arm9#11e6dc, arm9#11e74c - 「命令お願い　１」 Asking for orders - Same awkward wording - Orders, Please 1
+- [ ] arm9#11e970, arm9#11eb3c, arm9#11ebf0, arm9#11eca4, arm9#11ed30, arm9#11ef24 - 「がっかり呆れ　１」 Disappointment and exasperation - "Exasperated" loses the disappointment and differs from arm9#11efb0 - Disappointed, Fed Up 1
+- [ ] arm9#11e984, arm9#11ea38, arm9#11eb50, arm9#11ec04, arm9#11ecb8, arm9#11ef38 - 「がっかり呆れ　２」 Disappointment and exasperation - Same omission - Disappointed, Fed Up 2
+- [ ] arm9#11e998, arm9#11ea4c, arm9#11eb64, arm9#11ec18, arm9#11eccc, arm9#11ef4c - 「がっかり呆れ　３」 Disappointment and exasperation - Same omission - Disappointed, Fed Up 3
+- [ ] sys_07_03#0036, sys_07_03#0070, sys_07_03#0100, sys_07_03#0132, sys_07_03#0160 - 「スパイされてもかまへん口振りやないか？」Sakuya is surprised her opponent welcomes spying - Three dialect markers exceed the voice guide's two-marker limit - Wh-what? You sound like ya don't mind me spyin' on you!

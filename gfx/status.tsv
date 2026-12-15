@@ -18,7 +18,9 @@ mood_c15	Grumpy	Bg/status_obj_m:c15	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.tt
 back	Back	Bg/status_obj_s:c11	0,0,48,28	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
 back_dn	Back	Bg/status_obj_s:c12	0,0,48,26	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
 back_off	Back	Bg/status_obj_s:c13	0,0,48,28	under:4	5,3,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				戻る				
-bgm_ruby		Bg/status_bg_m:m	133,29,59,13	238												ステータス				
+bgm_ruby		Bg/status_bg_m:m	133,26,59,16;184,25,7,1	238												ステータス				
+bgm_ruby_edge		Bg/status_bg_m:m	143,26,1,1;144,27,6,1;150,26,1,1;158,26,2,1;160,27,9,1;169,26,1,1;174,27,7,1;181,26,3,1	30												ステータス (seal logo bottom)				
+bgm_ruby_sh		Bg/status_bg_m:m	144,28,6,1;160,28,9,1;174,28,7,1	121												ステータス (seal logo shadow)				
 bgm_name	Name	Bg/status_bg_m:m	2,40,42,26	mode	4,42,40,20	TitanOne-Regular.ttf@15	0.8	238		119,92	27	0,2				名前				near
 bgm_mood	Mood	Bg/status_bg_m:m	2,80,38,24	mode	4,82,34,20	TitanOne-Regular.ttf@13	0.85	238		119,92	27	0,2				機嫌				near
 bgm_fans	Current Fans	Bg/status_bg_m:m	2,146,88,24	mode	4,148,84,20	LilitaOne-Regular.ttf@17	0.85	238		119,92	27	0,2				現在ファン数				near

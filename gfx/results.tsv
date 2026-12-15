@@ -53,28 +53,28 @@ round_c04	Rd.	Bg/contest_res_obj_m:c04	0,0,24,24	0	0,5,24,14	LilitaOne-Regular.t
 round_c05		Bg/contest_res_obj_m:c05	0,0,24,24	0															回 (blank: the round number follows Rd.)
 head_c17	Ojousama Contest	Bg/contest_res_obj_m:c17	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	0.8		r		6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						お嬢様コンテスト
 head_c18	Free Contest	Bg/contest_res_obj_m:c18	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	0.8		r		6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						フリーコンテスト
-name_m_c21	Nagi	Bg/contest_res_obj_m:c21	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						三千院 ナギ
-name_m_c22	Maria	Bg/contest_res_obj_m:c22	0,0,56,24	0	0,7,56,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						マリア
-name_m_c23	Hinagiku	Bg/contest_res_obj_m:c23	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						桂 ヒナギク
-name_m_c24	Sakuya	Bg/contest_res_obj_m:c24	0,0,80,24	0	0,7,80,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						愛沢 咲夜
-name_m_c25	Isumi	Bg/contest_res_obj_m:c25	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						鷺ノ宮 伊澄
-name_m_c26	Saki	Bg/contest_res_obj_m:c26	0,0,80,24	0	0,7,80,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						貴嶋 サキ
-name_m_c27	Wataru	Bg/contest_res_obj_m:c27	0,0,80,24	0	0,7,80,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						橘 ワタル
-name_m_c28	Ayumu	Bg/contest_res_obj_m:c28	0,0,64,24	0	0,7,64,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						西沢 歩
-name_m_c29	Izumi	Bg/contest_res_obj_m:c29	0,0,64,24	0	0,7,64,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						瀬川 泉
-name_m_c30	Yukiji	Bg/contest_res_obj_m:c30	0,0,64,24	0	0,7,64,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						桂 雪路
-name_m_c31	Hermione	Bg/contest_res_obj_m:c31	0,0,120,24	0	0,7,120,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						ハーマイオニー
-name_s_c25	Nagi	Bg/contest_res_obj_s:c25	0,0,72,16	0	0,3,72,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						三千院 ナギ
-name_s_c26	Maria	Bg/contest_res_obj_s:c26	0,0,40,16	0	0,3,40,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						マリア
-name_s_c27	Hinagiku	Bg/contest_res_obj_s:c27	0,0,72,16	0	0,3,72,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						桂 ヒナギク
-name_s_c28	Sakuya	Bg/contest_res_obj_s:c28	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						愛沢 咲夜
-name_s_c29	Isumi	Bg/contest_res_obj_s:c29	0,0,72,16	0	0,3,72,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						鷺ノ宮 伊澄
-name_s_c30	Saki	Bg/contest_res_obj_s:c30	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						貴嶋 サキ
-name_s_c31	Wataru	Bg/contest_res_obj_s:c31	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						橘 ワタル
-name_s_c32	Ayumu	Bg/contest_res_obj_s:c32	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						西沢 歩
-name_s_c33	Izumi	Bg/contest_res_obj_s:c33	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						瀬川 泉
-name_s_c34	Yukiji	Bg/contest_res_obj_s:c34	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						桂 雪路
-name_s_c35	Hermione	Bg/contest_res_obj_s:c35	0,0,96,16	0	0,3,96,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						ハーマイオニー
+name_m_c21	Nagi Sanzenin	Bg/contest_res_obj_m:c21	0,0,96,24	0	0,4,96,16	LiberationSans-Bold.ttf@13	1				2:1		2:7						三千院 ナギ
+name_m_c22	Maria	Bg/contest_res_obj_m:c22	0,0,56,24	0	0,4,56,16	LiberationSans-Bold.ttf@13	1				2:1		2:7						マリア
+name_m_c23	Hinagiku Katsura	Bg/contest_res_obj_m:c23	0,0,96,24	0	0,4,96,16	LiberationSans-Bold.ttf@12	0.95				2:1		2:7						桂 ヒナギク
+name_m_c24	Sakuya Aizawa	Bg/contest_res_obj_m:c24	0,0,80,24	0	0,4,80,16	LiberationSans-Bold.ttf@12	0.9				2:1		2:7						愛沢 咲夜
+name_m_c25	Isumi Saginomiya	Bg/contest_res_obj_m:c25	0,0,96,24	0	0,4,96,16	LiberationSans-Bold.ttf@12	0.9				2:1		2:7						鷺ノ宮 伊澄
+name_m_c26	Saki Kijima	Bg/contest_res_obj_m:c26	0,0,80,24	0	0,4,80,16	LiberationSans-Bold.ttf@13	1				2:1		2:7						貴嶋 サキ
+name_m_c27	Wataru Tachibana	Bg/contest_res_obj_m:c27	0,0,80,24	0	0,4,80,16	LiberationSans-Bold.ttf@11	0.8				2:1		2:7						橘 ワタル
+name_m_c28	Ayumu Nishizawa	Bg/contest_res_obj_m:c28	0,0,64,24	0	0,4,64,16	LiberationSans-Bold.ttf@9	0.8				2:1		2:7						西沢 歩
+name_m_c29	Izumi Segawa	Bg/contest_res_obj_m:c29	0,0,64,24	0	0,4,64,16	LiberationSans-Bold.ttf@10	0.9				2:1		2:7						瀬川 泉
+name_m_c30	Yukiji Katsura	Bg/contest_res_obj_m:c30	0,0,64,24	0	0,4,64,16	LiberationSans-Bold.ttf@10	0.9				2:1		2:7						桂 雪路
+name_m_c31	Hermione	Bg/contest_res_obj_m:c31	0,0,120,24	0	0,4,120,16	LiberationSans-Bold.ttf@13	1				2:1		2:7						ハーマイオニー
+name_s_c25	Nagi Sanzenin	Bg/contest_res_obj_s:c25	0,0,72,16	0	0,0,72,16	LiberationSans-Bold.ttf@11	0.9				1:1		1:7						三千院 ナギ
+name_s_c26	Maria	Bg/contest_res_obj_s:c26	0,0,40,16	0	0,0,40,16	LiberationSans-Bold.ttf@11	1				1:1		1:7						マリア
+name_s_c27	Hinagiku Katsura	Bg/contest_res_obj_s:c27	0,0,72,16	0	0,0,72,16	LiberationSans-Bold.ttf@10	0.85				1:1		1:7						桂 ヒナギク
+name_s_c28	Sakuya Aizawa	Bg/contest_res_obj_s:c28	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@10	0.85				1:1		1:7						愛沢 咲夜
+name_s_c29	Isumi Saginomiya	Bg/contest_res_obj_s:c29	0,0,72,16	0	0,0,72,16	LiberationSans-Bold.ttf@10	0.8				1:1		1:7						鷺ノ宮 伊澄
+name_s_c30	Saki Kijima	Bg/contest_res_obj_s:c30	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@11	1				1:1		1:7						貴嶋 サキ
+name_s_c31	Wataru Tachibana	Bg/contest_res_obj_s:c31	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.8				1:1		1:7						橘 ワタル
+name_s_c32	Ayumu	Bg/contest_res_obj_s:c32	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1				1:1		1:7						西沢 歩
+name_s_c33	Izumi Segawa	Bg/contest_res_obj_s:c33	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75				1:1		1:7						瀬川 泉
+name_s_c34	Yukiji Katsura	Bg/contest_res_obj_s:c34	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75				1:1		1:7						桂 雪路
+name_s_c35	Hermione	Bg/contest_res_obj_s:c35	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@11	1				1:1		1:7						ハーマイオニー
 unit_c12		Bg/contest_res_obj_s:c12	0,0,16,16	0															人
 unit_c24		Bg/contest_res_obj_s:c24	0,0,16,16	0															人
 col_c36	Now	Bg/contest_res_obj_s:c36	0,0,32,16	0	0,3,32,9	LilitaOne-Regular.ttf@12	1				0:f		0:9,0:7	0:4	0,2				今回
