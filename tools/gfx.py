@@ -327,7 +327,16 @@ def primary(files, key):
 
 # Maps that have an NCGR of their own but draw with another bank's tiles; their own "m" view is garbage and unused.
 # shop_bg_s1.NSCR is the dress-shop buy screen, drawn with shop_bg_s0 tiles (its own view overflows 1024 tiles).
-FOREIGN_MAPS = {"Bg/shop_bg_s1": "Bg/shop_bg_s0"}
+FOREIGN_MAPS = {
+    "Bg/shop_bg_s1": "Bg/shop_bg_s0",
+    # credits roll pages (matched against the retail roll frames)
+    "Bg/end_bg3d_l": "Bg/end_bg3c_l", "Bg/end_bg3d_r": "Bg/end_bg3a_r", "Bg/end_bg3e_r": "Bg/end_bg3a_r",
+    "Bg/end_bg3f_l": "Bg/end_bg3d_l", "Bg/end_bg3g_l": "Bg/end_bg3f_l", "Bg/end_bg3g_r": "Bg/end_bg3c_r",
+    "Bg/end_bg3h_l": "Bg/end_bg3c_r", "Bg/end_bg3h_r": "Bg/end_bg3c_r", "Bg/end_bg3i_l": "Bg/end_bg3g_l",
+    "Bg/end_bg3i_r": "Bg/end_bg3j_r", "Bg/end_bg3j_l": "Bg/end_bg3g_l", "Bg/end_bg3j_r": "Bg/end_bg3d_r",
+    "Bg/end_bg3k_l": "Bg/end_bg3h_l", "Bg/end_bg3l_l": "Bg/end_bg3h_l", "Bg/end_bg3m_l": "Bg/end_bg3i_l",
+    "Bg/end_bg3n_l": "Bg/end_bg3i_l",
+}
 # Banks whose bare tile sheet also holds art no map shows at rest: adv_bg_m keeps the 22 location strips the
 # engine copies into the top-screen map at run time, so the sheet ("t") is a view beside its maps.
 SHEET_TOO = {"Bg/adv_bg_m"}
@@ -363,8 +372,15 @@ def borrowed_bank(map_key):
         "network_datamanagement_bg_s5": "network_datamanagement_bg_s2",
         "network_datamanagement_bg_s6": "network_datamanagement_bg_s4",
         "shop_bg_s2": "shop_bg_s1", "shop_bg_s3": "shop_bg_s1", "shop_win_s": "shop_win",
-        "konami_logo": "KONAMI_logo", "end_bg3a2_l": "end_bg3a_l", "end_bg3b_l": "end_bg3b2_l",
-        "end_bg3d2_r": "end_bg3d_r", "end_bg3e_l": "end_bg3e2_l",
+        "konami_logo": "KONAMI_logo",
+        # credits roll: each map matched to the bank it really draws with against the retail roll frames
+        # (work/qa/credits_roll; tools/gfx_credits.py has the measurement notes)
+        "end_bg3a2_l": "end_bg3a_l", "end_bg3b_l": "end_bg3a_l", "end_bg3d2_r": "end_bg3b2_r",
+        "end_bg3e_l": "end_bg3d_l", "end_bg3l_r": "end_bg3d_r", "end_bg3m_r": "end_bg3e_r", "end_bg3n_r": "end_bg3j_l",
+        "end_bg3p_l": "end_bg3j_l", "end_bg3p_r": "end_bg3f_r", "end_bg3q_l": "end_bg3k_l", "end_bg3q_r": "end_bg3f_r",
+        "end_bg3r_l": "end_bg3k_l", "end_bg3r_r": "end_bg3g_r", "end_bg3s_l": "end_bg3l_l", "end_bg3s_r": "end_bg3g_r",
+        "end_bg3t_l": "end_bg3l_l", "end_bg3t_r": "end_bg3h_r", "end_bg3u_l": "end_bg3m_l", "end_bg3u_r": "end_bg3h_r",
+        "end_bg3v_l": "end_bg3m_l", "end_bg3v_r": "end_bg3i_r", "end_bg3w_l": "end_bg3n_l", "end_bg3w_r": "end_bg3k_r",
     }
     name = map_key.split("/")[-1]
     bank = aliases.get(name, name[:-1])
