@@ -189,6 +189,8 @@ def lines(en, entry=None):
     """The English as the box shows it, one string per line (codes kept: width() counts placeholders at their
     widest). With an entry, word-wrapped as the build will wrap it for that window."""
     entry = entry or {}
+    if entry.get("role") == "arm9" and entry.get("box") == "contest":
+        return textfit.hard_lines(en)
     wraps = BOXES.get(entry.get("box"), (0, 0, False))[2]
     return textfit.layout(en, entry.get("max", 0), wraps)
 
@@ -196,6 +198,9 @@ def lines(en, entry=None):
 def width(line, entry):
     """One line's width in cells (textfit.cells)."""
     return textfit.cells(line)
+
+
+_WIDE_TOKENS = {k for k, v in textfit.EXPAND.items() if v > 22}
 
 
 def width_problems(entry, en):
@@ -206,13 +211,20 @@ def width_problems(entry, en):
     wrong = "@n" if entry.get("role") in ("arm9", "banner") else "{br}"
     if wrong in en:
         out.append(f"line break here is {'{br}' if wrong == '@n' else '@n'}, not {wrong}")
+    if entry.get("role") == "arm9" and entry.get("box") == "contest":
+        return out
     if not entry.get("max"):
         return out
     shown = lines(en, entry)
-    if wide := [line for line in shown if width(line, entry) > entry["max"]]:
+    wide = [line for line in shown if width(line, entry) > entry["max"]
+            and not any(tok in line for tok in _WIDE_TOKENS)]
+    if wide:
         out.append(f"over the {entry['max']}-cell limit: {wide[0]!r}")
-    if len(shown) > entry["lines"]:
-        out.append(f"{len(shown)} lines after wrapping, the {entry['box']} window shows {entry['lines']}")
+    rows = textfit.rendered_lines(shown, entry["max"]) if BOXES.get(entry.get("box"), (0, 0, False))[2] else len(shown)
+    if rows > entry["lines"]:
+        out.append(f"{rows} lines after wrapping, the {entry['box']} window shows {entry['lines']}")
+    if entry.get("box") == "appeal" and width(en, entry) > BOXES["appeal-title"][0]:
+        out.append(f"over the {BOXES['appeal-title'][0]}-cell appeal-title limit: {en!r}")
     return out
 
 

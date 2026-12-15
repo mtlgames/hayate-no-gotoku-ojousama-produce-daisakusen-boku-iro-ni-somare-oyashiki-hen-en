@@ -23,6 +23,11 @@ def build(orig: bytes, *, identity: bool = False, marker: bool = False) -> bytes
         import marker_build
         marker_build.apply(rom)
     if not marker and not identity:
+        import insert_text  # translated IKA, ARM9 and banner text
+        info = insert_text.apply(rom)
+        print(f"inserted text: {info['ika_fields']} IKA ({info['ika_files']} files), "
+              f"{info['arm9_patched']} ARM9 ({len(info['arm9_kept'])} kept, {len(info['arm9_unchanged'])} retail), "
+              f"{info['banner_slots']} banner slots")
         import gfx  # redrawn graphics text from gfx/out/*/ (English build only), after the other edits
         gfx.apply(rom)
         import gfx_textures  # redrawn 3D textures from gfx/out/textures/tex/

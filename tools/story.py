@@ -152,8 +152,10 @@ def recheck(stem, spec):
     m = re.search(r"VERDICT\s+(fixed|open)", text)
     still = [line for line in text.splitlines() if re.match(r"\S+#\S+\s+open\b", line)]
     if m and m[1] == "fixed" and not still:
+        ids_note = ", ".join(i for i, _, _ in items[:5])
         (VERDICTS / f"{stem}.recheck.tsv").write_text(
-            f"{stem}\tfixed\t{len(items)} story findings fixed and re-checked\n", encoding="utf-8", newline="\n")
+            f"{stem}\tfixed\t{len(items)} story findings fixed and re-checked ({ids_note})\n",
+            encoding="utf-8", newline="\n")
         return stem, 0, f"fixed ({len(items)} findings)"
     return stem, 0, "open: " + "; ".join(s.split("\t")[0] for s in still)[:250]
 

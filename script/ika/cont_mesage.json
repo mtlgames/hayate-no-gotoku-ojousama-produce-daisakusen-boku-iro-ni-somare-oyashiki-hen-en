@@ -296,7 +296,7 @@
    "off": 3013,
    "bytes": 32,
    "jp": "@2と@n%2@n執事は、左側に構えた！",
-   "en": "@2 and butler %2 stand ready on the left!"
+   "en": "@2 and butler %2 hold the left!"
   },
   {
    "id": "cont_mesage#0038",
@@ -640,7 +640,7 @@
    "off": 5375,
    "bytes": 46,
    "jp": "&aファンと、@n&bファン。@nメインはこの２勢力！",
-   "en": "&a fans and &b fans. These two factions lead the crowd!"
+   "en": "&a and &b fans. These two lead the crowd!"
   },
   {
    "id": "cont_mesage#0081",
@@ -688,7 +688,7 @@
    "off": 5674,
    "bytes": 38,
    "jp": "&a、&a@nどこかしこも&a@nファンばかり！",
-   "en": "&a, &a, nothing but &a fans everywhere you look!"
+   "en": "&a, &a! Nothing but &a fans everywhere!"
   },
   {
    "id": "cont_mesage#0087",
@@ -696,7 +696,7 @@
    "off": 5716,
    "bytes": 56,
    "jp": "おおっと！世の中には@nこんなにも&a@nファンがいたのか！？",
-   "en": "Whoa! Were there really this many &a fans in the world?!"
+   "en": "Whoa! Are there really so many &a fans?!"
   },
   {
    "id": "cont_mesage#0088",
@@ -704,7 +704,7 @@
    "off": 5776,
    "bytes": 48,
    "jp": "これはびっくり！@n&aファンの@n多さに驚きました！",
-   "en": "What a surprise! I'm amazed how many &a fans there are!"
+   "en": "What a surprise! So many &a fans here!"
   },
   {
    "id": "cont_mesage#0089",
@@ -744,7 +744,7 @@
    "off": 6054,
    "bytes": 50,
    "jp": "圧倒的、ひたすら@n圧倒的な&a@nファンが会場を蹂躙！",
-   "en": "Overwhelming, utterly overwhelming &a fans trample the venue!"
+   "en": "Overwhelming &a fans totally dominate the venue!"
   },
   {
    "id": "cont_mesage#0094",
@@ -1008,7 +1008,7 @@
    "off": 7845,
    "bytes": 50,
    "jp": "@1は@n心臓に向かう折れた針！@n自爆、誘爆、ご用心。",
-   "en": "@1, a needle to the heart! Boom! Chain reaction!"
+   "en": "@1! A broken needle to the heart! Blast on blast!"
   },
   {
    "id": "cont_mesage#0127",
@@ -1048,7 +1048,7 @@
    "off": 8113,
    "bytes": 40,
    "jp": "会場はココ、@n%a@nよりお送りしています。",
-   "en": "We're coming to you live from %a."
+   "en": "Live from:@n%a!"
   },
   {
    "id": "cont_mesage#0132",
@@ -1168,7 +1168,7 @@
    "off": 8862,
    "bytes": 34,
    "jp": "引き続き、@n%a@nよりお送りします。",
-   "en": "Still bringing you the action from %a."
+   "en": "Still live from:@n%a!"
   },
   {
    "id": "cont_mesage#0147",
@@ -1240,7 +1240,7 @@
    "off": 9340,
    "bytes": 34,
    "jp": "&hファンへ@n@1の@n華麗なアピール！",
-   "en": "@1 makes a dazzling appeal to the &h fans!"
+   "en": "@1@naims a dazzling appeal@nat &h fans!"
   },
   {
    "id": "cont_mesage#0156",
@@ -1264,7 +1264,7 @@
    "off": 9446,
    "bytes": 34,
    "jp": "@1の@n狙いは、なんと@n&hファンだ！",
-   "en": "@1's target is none other than the &h fans!"
+   "en": "@1's target is none other than &h fans!"
   },
   {
    "id": "cont_mesage#0159",
@@ -1272,7 +1272,7 @@
    "off": 9484,
    "bytes": 28,
    "jp": "@1、@n手堅く&hへ@nアピール！",
-   "en": "@1 plays it safe with an appeal to the &h fans!"
+   "en": "@1@naims a safe appeal@nat &h fans!"
   },
   {
    "id": "cont_mesage#0160",
@@ -1288,7 +1288,7 @@
    "off": 9556,
    "bytes": 38,
    "jp": "@1の@nアピールに場内の@n&hファン歓喜！",
-   "en": "@1's appeal thrills the &h fans in the hall!"
+   "en": "@1's appeal thrills the &h fans!"
   },
   {
    "id": "cont_mesage#0162",
@@ -1344,7 +1344,7 @@
    "off": 9836,
    "bytes": 38,
    "jp": "@2の@nアピールに場内の@n&iファン歓喜！",
-   "en": "@2's appeal thrills the &i fans in the hall!"
+   "en": "@2's appeal thrills the &i fans!"
   },
   {
    "id": "cont_mesage#0169",
@@ -1824,7 +1824,7 @@
    "off": 12885,
    "bytes": 20,
    "jp": "なんとここで@n&v！！",
-   "en": "And now, of all things, &v!!"
+   "en": "And now, right here:@n&v!!"
   },
   {
    "id": "cont_mesage#0229",
@@ -1856,7 +1856,7 @@
    "off": 13001,
    "bytes": 20,
    "jp": "なんとここで@n&w！！",
-   "en": "And now, of all things, &w!!"
+   "en": "And now, right here:@n&w!!"
   },
   {
    "id": "cont_mesage#0233",
@@ -1880,7 +1880,7 @@
    "off": 13083,
    "bytes": 20,
    "jp": "待ってました@n&w！！",
-   "en": "The one we've been waiting for, &w!!"
+   "en": "Here at last!@n&w!!"
   },
   {
    "id": "cont_mesage#0236",
@@ -1912,7 +1912,7 @@
    "off": 13269,
    "bytes": 38,
    "jp": "@1、@n&jファンに@n対して鉄壁ブロック！",
-   "en": "@1 puts up an ironclad block against the &j fans!"
+   "en": "@1 blocks &j fans with an iron wall!"
   },
   {
    "id": "cont_mesage#0240",
@@ -1936,7 +1936,7 @@
    "off": 13422,
    "bytes": 38,
    "jp": "@2、@n&kファンに@n対して鉄壁ブロック！",
-   "en": "@2 puts up an ironclad block against the &k fans!"
+   "en": "@2 blocks &k fans with an iron wall!"
   },
   {
    "id": "cont_mesage#0243",
@@ -2120,7 +2120,7 @@
    "off": 14637,
    "bytes": 18,
    "jp": "@1、@n得意の&v！！",
-   "en": "@1's trusty &v!!"
+   "en": "Pure @1@n&v!!"
   },
   {
    "id": "cont_mesage#0266",
@@ -2160,7 +2160,7 @@
    "off": 14797,
    "bytes": 18,
    "jp": "@2、@n得意の&w！！",
-   "en": "@2's trusty &w!!"
+   "en": "Pure @2@n&w!!"
   },
   {
    "id": "cont_mesage#0271",

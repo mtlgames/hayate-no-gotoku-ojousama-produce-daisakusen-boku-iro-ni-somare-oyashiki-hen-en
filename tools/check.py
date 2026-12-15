@@ -17,7 +17,7 @@ def main():
     if rc:
         return rc
     if (ROOT / "work" / "tl").is_dir() or (ROOT / "script").is_dir():
-        rc = run([sys.executable, "-X", "utf8", "tools/batches.py", "check"])
+        rc = run([sys.executable, "-X", "utf8", "tools/batches.py", "lint"])
     return rc
 
 

@@ -1296,7 +1296,7 @@
    "off": 1057300,
    "bytes": 15,
    "jp": "ＷＡＴＡＲＩＸ{br}",
-   "en": ""
+   "en": "WATARIX{br}"
   },
   {
    "id": "arm9#102224",
@@ -1400,7 +1400,7 @@
    "off": 1057556,
    "bytes": 16,
    "jp": "妖魔退散・桜花掌",
-   "en": "Demons Begone: Cherry Blossom Palm"
+   "en": "Demons Begone: Blossom Palm"
   },
   {
    "id": "arm9#102328",
@@ -1608,7 +1608,7 @@
    "off": 1058076,
    "bytes": 18,
    "jp": "大豪邸の小さな天使",
-   "en": "Little Angel of the Big Mansion"
+   "en": "Little Angel of the Mansion"
   },
   {
    "id": "arm9#102530",
@@ -1632,7 +1632,7 @@
    "off": 1058136,
    "bytes": 18,
    "jp": "八葉六式・撃破滅却",
-   "en": "Hachiyou Rokushiki: Gekiha Mekkyaku"
+   "en": "Hachiyou Rokushiki Gekiha"
   },
   {
    "id": "arm9#10256c",
@@ -1704,7 +1704,7 @@
    "off": 1058316,
    "bytes": 19,
    "jp": "世にも不思議な伝説{br}",
-   "en": "A Most Mysterious{br}Legend"
+   "en": "A Most Mysterious{br}Legend "
   },
   {
    "id": "arm9#102620",
@@ -1976,7 +1976,7 @@
    "off": 1059128,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Exorcism Charm of Promised Fate"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#102950",
@@ -2312,7 +2312,7 @@
    "off": 1060324,
    "bytes": 30,
    "jp": "酒とお金とギャンブル　一代！！",
-   "en": "A Life of Booze, Money and Gambling!!"
+   "en": "Booze, Money, and Gambling!!"
   },
   {
    "id": "arm9#102e04",

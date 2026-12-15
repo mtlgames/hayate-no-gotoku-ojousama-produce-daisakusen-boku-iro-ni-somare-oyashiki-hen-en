@@ -19,7 +19,7 @@ def test_cells_count_ascii_fullwidth_and_placeholders():
 
 def test_wrap_keeps_hard_breaks_and_words():
     text = "Then I'm stronger than Sakuya-san.@nCome watch me practice!"
-    assert textfit.wrap(text, 30) == ["Then I'm stronger than", "Sakuya-san.", "Come watch me practice!"]
+    assert textfit.wrap(text, 30) == ["Then I'm stronger", "than Sakuya-san.", "Come watch me practice!"]
     assert textfit.wrap("a{br}b", 30) == ["a", "b"]
     assert textfit.layout("one line", 10, wraps=False) == ["one line"]
 

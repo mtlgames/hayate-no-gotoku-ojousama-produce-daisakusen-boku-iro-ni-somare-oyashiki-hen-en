@@ -6,12 +6,19 @@ glyph (5 px); a full-width CP932 glyph takes two. Placeholders count at the wide
 """
 import re
 
-TOKEN = re.compile(r"@[A-Za-z0-9]|\{br\}|\{3|\}")  # IKA @ codes, ARM9 newline, contest {3...} style span
+TOKEN = re.compile(r"@[A-Za-z0-9]|&[A-Za-z0-9]|%[12amn](?![A-Za-z0-9])|\{br\}|\{3|\}")  # IKA @/&/% codes, ARM9 newline, {3...}
 BREAKS = ("@n", "@N", "{br}")
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")
 # Widest English the game can put in a placeholder: names come from the speaker/name tables (18-cell field, longest
-# full name 16), the greeting @t from the six arm9 greetings, digits from contest substitutions (names, fan counts).
-EXPAND = {"@p": 16, "@l": 16, "@t": 16, **{f"@{d}": 16 for d in "123456789"}}
+# full name 16), @1-@6 contestant names ("Hermione-ojousama" = 17), %1/%2 butler name (12), %a venue ("Hakuo Academy
+# Auditorium" = 24), %m/%n outfit (20), &0-&6/&a-&k appeal types ("Tsundere"/"Graceful" = 8), &v/&w appeal name (30).
+EXPAND = {
+    "@p": 16, "@l": 16, "@t": 16,
+    **{f"@{d}": 17 for d in "123456789"},
+    "%1": 12, "%2": 12, "%a": 24, "%m": 20, "%n": 20,
+    "&v": 30, "&w": 30,
+    **{f"&{k}": 8 for k in "0123456abcdfghijk"},
+}
 
 
 def placeholder(code):
@@ -46,20 +53,49 @@ def hard_lines(text):
     return re.split("|".join(re.escape(b) for b in BREAKS), text)
 
 
+def _greedy_wrap(words, width):
+    lines, line = [], ""
+    for word in words:
+        trial = f"{line} {word}" if line else word
+        if line and cells(trial) > width:
+            lines.append(line)
+            line = word
+        else:
+            line = trial
+    lines.append(line)
+    return lines
+
+
 def wrap(text, width):
-    """Greedy word wrap of each hard line at width cells. A word wider than the box stays whole (the check flags it)."""
+    """Balanced word wrap of each hard line at width cells (narrowest target width keeping the greedy row count).
+    A word wider than the box stays whole (the check flags it unless it is a multi-line runtime placeholder)."""
     out = []
     for para in hard_lines(text):
-        line = ""
-        for word in para.split(" "):
-            trial = f"{line} {word}" if line else word
-            if line and cells(trial) > width:
-                out.append(line)
-                line = word
+        words = para.split(" ")
+        base = _greedy_wrap(words, width)
+        if len(base) <= 1:
+            out.extend(base)
+            continue
+        lo = max(cells(w) for w in words)
+        hi = width
+        best = base
+        while lo <= hi:
+            mid = (lo + hi) // 2
+            cand = _greedy_wrap(words, mid)
+            if len(cand) <= len(base):
+                best = cand
+                hi = mid - 1
             else:
-                line = trial
-        out.append(line)
+                lo = mid + 1
+        out.extend(best)
     return out
+
+
+def rendered_lines(lines, width):
+    """Row count after the game self-wraps any line holding a placeholder wider than width (e.g. &v or %a in contest)."""
+    if not width:
+        return len(lines)
+    return sum(max(1, (cells(line) + width - 1) // width) for line in lines)
 
 
 def layout(text, width, wraps=True):

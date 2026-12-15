@@ -2611,3 +2611,28 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] arm9#11e984, arm9#11ea38, arm9#11eb50, arm9#11ec04, arm9#11ecb8, arm9#11ef38 - 「がっかり呆れ　２」 Disappointment and exasperation - Same omission - Disappointed, Fed Up 2
 - [ ] arm9#11e998, arm9#11ea4c, arm9#11eb64, arm9#11ec18, arm9#11eccc, arm9#11ef4c - 「がっかり呆れ　３」 Disappointment and exasperation - Same omission - Disappointed, Fed Up 3
 - [ ] sys_07_03#0036, sys_07_03#0070, sys_07_03#0100, sys_07_03#0132, sys_07_03#0160 - 「スパイされてもかまへん口振りやないか？」Sakuya is surprised her opponent welcomes spying - Three dialect markers exceed the voice guide's two-marker limit - Wh-what? You sound like ya don't mind me spyin' on you!
+- [ ] cont_mesage#0028 - Leaving the game idle unlocks nothing - The trailing hedge weakens the punchline after two increasingly impatient prompts - `Whoa! No hidden extras for leaving it idle!`
+- [ ] cont_mesage#0044 - The incoming crowd risks tripping - The safety warning sounds like a textbook interruption - `The crowd storms in! Watch your step, folks!`
+- [ ] cont_mesage#0052 - Another passionate wave of spectators arrives - “A soulful entrance” loses the crowd's charging momentum - `Here come more fans! Heart and soul in every stride!`
+- [ ] cont_mesage#0093 - Overwhelming, utterly overwhelming dominance - The repeated crescendo disappears into a generic description - `&a fans rule the hall! Total, utter domination!`
+- [ ] cont_mesage#0147 - What awaits in the closing stretch - “This late stage” makes the announcer sound detached as the finish approaches - `It's the home stretch! What's in store?`
+- [ ] cont_mesage#0201 - A fiercely contested dead heat - “How heated!” sounds unnatural amid the rapid-fire match calls - `It's on! Neither gives an inch!`
+- [ ] cont_mesage#0204 - Both contestants still conceal their tactics - “Hiding their hands” loses the familiar competitive idiom - `Neither's tipped their hand?! It's still neck and neck!`
+- [ ] cont_mesage#0225 - Celebrating a thrilling match - “A heated, great match” lands awkwardly at the culmination of the contest - `Was that a thriller or what?!`
+- [ ] cont_mesage#0292 - Every spectator moves at once - The subdued delivery undersells an exceptional crowd movement - `Incredible! The whole crowd's on the move!`
+- [ ] arm9#102698 - Incorrect spell - The seven gallery recordings use a different move name - `Your Spell Is Wrong`
+- [ ] arm9#1027a0 - Rare card drop - Match the recurring gallery title - `Rare Card Drop`
+- [ ] arm9#102c30 - A cool page in history - Match all seven gallery recordings - `A Cool Page in History?!`
+- [ ] arm9#11dd7c - Cleaning up life - The gallery adds “Your” to the established move name - `Cleaning Up Life!`
+- [ ] arm9#11efb0 - Exasperation 1 - This final set changes the recurring reaction category - `Exasperated 1`
+- [ ] arm9#11efd8 - Exasperation 2 - Same category inconsistency - `Exasperated 2`
+- [ ] arm9#11efec - Exasperation 3 - Same category inconsistency - `Exasperated 3`
+- [ ] arm9#120fac - Japanese anime is the best - Wataru's move has three English names across the menu, gallery and `adv_06_30#0044`. Use the punchier menu wording throughout - `Japanese Anime Rules!!`
+- [ ] arm9#122484 - Wataru greets his new secretary - The missing pause weakens his embarrassed attempt at sounding tough - `"Finally... Secretary Boy!"`
+- [ ] arm9#1224a8 - Now it's my turn to give you a present - The literal phrasing dulls the affectionate role reversal - `"My turn to give you a gift?"`
+- [ ] arm9#12bca8 - New CGs unlocked - Capitalization differs from the other Extras Mode notifications - `New CGs are now viewable in Extras Mode.`
+- [ ] cont_mesage#0044 - Spectators charge in dangerously - “Falling down is dangerous?!” sounds like a puzzled safety instructor - `The crowd storms in! Watch your step out there!`
+- [ ] cont_mesage#0052 - Passionate spectators make a spirited entrance - “Soulful entrance” sounds oddly subdued amid the charging crowds - `Here comes the next wave! Heart and soul in every stride!`
+- [ ] cont_mesage#0107 - Wonderfully even contest - The understated delivery briefly loses the sports commentator’s energy - `What a match! Neck and neck!`
+- [ ] cont_mesage#0204 - Both contestants are withholding their best moves - “Hiding their hands” makes the tactical metaphor sound literal - `Both still playing it close to the chest?! Neck and neck!`
+- [ ] cont_mesage#0225 - An exceptionally heated match - “A heated, great match” weakens the closing flourish - `What a match! What a scorcher!`
