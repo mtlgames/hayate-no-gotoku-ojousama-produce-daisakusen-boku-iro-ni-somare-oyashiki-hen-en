@@ -585,12 +585,117 @@ def one(tid):
             f"jp_lines {jp_n} outside {outside}{msg}")
 
 
+# ---- Bg/vtr_all: the Skip button (c00, c01) and the three move-kind labels (c03..c05, shared by 6 palettes)
+
+def text_mask(text, w, h, cx, cy, maxw, maxh):
+    """Crisp L mask (w x h) of `text` in Lilita One, the largest size inside maxw x maxh, centred on cx,cy."""
+    best = None
+    for size in range(40, 7, -1):
+        font = ImageFont.truetype(str(FONT), size * SS)
+        box = font.getbbox(text)
+        if (box[2] - box[0]) / SS <= maxw and (box[3] - box[1]) / SS <= maxh:
+            best = (size, font, box)
+            break
+    size, font, box = best
+    big = Image.new("L", (w * SS, h * SS), 0)
+    ImageDraw.Draw(big).text((int(cx * SS - (box[0] + box[2]) / 2), int(cy * SS - (box[1] + box[3]) / 2)), text,
+                             font=font, fill=255)
+    m = big.resize((w, h), Image.Resampling.BOX).point(lambda v: 255 if v > 127 else 0)
+    return m, size
+
+
+def clear_text(a, ring):
+    """Zero the retail text: whatever a flood from outside cannot reach without crossing a `ring` pixel."""
+    h, w = a.shape
+    reach = np.zeros((h + 2, w + 2), bool)
+    free = np.ones((h + 2, w + 2), bool)
+    free[1:-1, 1:-1] = a != ring
+    stack = [(0, 0)]
+    reach[0, 0] = True
+    while stack:
+        y, x = stack.pop()
+        for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            yy, xx = y + dy, x + dx
+            if 0 <= yy < h + 2 and 0 <= xx < w + 2 and free[yy, xx] and not reach[yy, xx]:
+                reach[yy, xx] = True
+                stack.append((yy, xx))
+    text = ~reach[1:-1, 1:-1] & (a != 0)
+    out = a.copy()
+    out[text] = 0
+    return out, text
+
+
+def drop_specks(a, n):
+    """Zero every 8-connected group of non-zero pixels smaller than n."""
+    h, w = a.shape
+    seen = np.zeros(a.shape, bool)
+    for y in range(h):
+        for x in range(w):
+            if a[y, x] and not seen[y, x]:
+                seen[y, x] = True
+                st, pts = [(y, x)], []
+                while st:
+                    yy, xx = st.pop()
+                    pts.append((yy, xx))
+                    for dy in (-1, 0, 1):
+                        for dx in (-1, 0, 1):
+                            ny, nx = yy + dy, xx + dx
+                            if 0 <= ny < h and 0 <= nx < w and a[ny, nx] and not seen[ny, nx]:
+                                seen[ny, nx] = True
+                                st.append((ny, nx))
+                if len(pts) < n:
+                    for yy, xx in pts:
+                        a[yy, xx] = 0
+    return a
+
+
+def vtr_all():
+    v = parse("vtr_all")
+    todo = [("c00", "Skip", None), ("c01", "Skip", None)]
+    for pal in range(6):                      # six palettes of the same three labels share their tiles
+        for n, text in enumerate(("Normal", "Super V", "Signature")):
+            todo.append((f"c{3 + 3 * pal + n:02d}", text, pal * 16 + 15))
+    for cell, text, ring in todo:
+        retail = SRC / "vtr_all" / f"Bg__vtr_all.{cell}.png"
+        im = Image.open(retail)
+        a = np.array(im)
+        H, W = a.shape
+        if ring is None:                      # the Skip button is all lettering: clear the whole cell
+            text_px = a != 0
+            a = np.zeros_like(a)
+        else:
+            a, text_px = clear_text(a, ring)
+        ys, xs = np.where(text_px)
+        cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
+        if ring is None:
+            m, size = text_mask(text, W, H, cx, cy - 1, 36, 15)
+            cols = dict(ink=248, rings=(241, 252))
+        else:
+            m, size = text_mask(text, W, H, cx, cy, 58, 21)
+            cols = dict(ink=ring - 12, rings=(ring, ring))
+        if ring is not None:                  # drop the swoosh pieces that sat behind the old text, then specks
+            mx0, my0, mx1, my1 = m.getbbox()
+            a[:, max(0, mx0 - 4):mx1 + 4] = 0
+            a = drop_specks(a, 40)
+        layers = gfx.lettering((W, H), m, (0, 0), cols["ink"], (), cols["rings"], None)
+        for colour, lm in layers:
+            a[np.array(lm) > 0] = colour
+        img = Image.fromarray(a, "P")
+        img.putpalette(im.getpalette())
+        img.save(OUT / f"Bg__vtr_all.{cell}.png")
+        print(f"vtr_all {cell}: {text!r} size {size}")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    if sys.argv[1:] == ["vtr_all"]:
+        vtr_all()
+        return
     ids = [t for t in TITLES if not sys.argv[1:] or t in sys.argv[1:]]
     with Pool(min(12, len(ids))) as pool:
         for line in pool.imap(one, ids):
             print(line, flush=True)
+    vtr_all()
 
 
 if __name__ == "__main__":
