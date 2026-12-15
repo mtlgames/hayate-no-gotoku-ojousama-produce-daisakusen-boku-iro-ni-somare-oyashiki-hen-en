@@ -1,0 +1,35 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track	mode
+back_c23	Back	Bg/coodinate_obj_s:c23	0,0,48,28	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
+back_c24	Back	Bg/coodinate_obj_s:c24	0,0,48,26	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
+back_c25	Back	Bg/coodinate_obj_s:c25	0,0,48,28	under:4	5,3,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				戻る				
+wear_c26	Wear	Bg/coodinate_obj_s:c26	0,0,48,27	under:4	4,3,40,16	button	0.75	0:8	0:4	0:1,0:c	0:d	0,2				着る				
+wear_c27	Wear	Bg/coodinate_obj_s:c27	0,0,48,26	under:4	4,3,40,16	button	0.75	0:8	0:4	0:1,0:c	0:d	0,2				着る				
+wear_c28	Wear	Bg/coodinate_obj_s:c28	0,0,48,27	under:4	4,3,40,16	button	0.75	1:8	1:4	1:1,1:c	1:d	0,2				着る				
+type_tsundere_0		Bg/coodinate_obj_s:c45	0,0,48,16	0												ツンデレ				
+type_tsundere_1		Bg/coodinate_obj_s:c45	1,3,46,13	2:f												ツンデレ				
+type_tsundere	Tsundere	Bg/coodinate_obj_s:c45	0,1,47,13	2:6	1,2,45,11	LiberationSans-Bold.ttf@9	1.0	2:1								ツンデレ				
+type_peppy_0		Bg/coodinate_obj_s:c46	0,0,24,16	0												元気				
+type_peppy_1		Bg/coodinate_obj_s:c46	1,3,22,13	2:f												元気				
+type_peppy	Peppy	Bg/coodinate_obj_s:c46	0,1,23,13	2:d	1,2,21,11	LiberationSans-Bold.ttf@8	0.9	2:1								元気				
+type_graceful_0		Bg/coodinate_obj_s:c47	0,0,32,16	0												可憐				
+type_graceful_1		Bg/coodinate_obj_s:c47	1,3,30,13	3:f												可憐				
+type_graceful	Graceful	Bg/coodinate_obj_s:c47	0,1,31,13	3:8	1,2,29,11	LiberationSans-Bold.ttf@8	0.9	3:1								可憐				
+type_cool_0		Bg/coodinate_obj_s:c48	0,0,40,16	0												クール				
+type_cool_1		Bg/coodinate_obj_s:c48	1,3,38,13	3:f												クール				
+type_cool	Cool	Bg/coodinate_obj_s:c48	0,1,39,13	3:e	1,2,37,11	LiberationSans-Bold.ttf@9	1.0	3:1								クール				
+type_moe_0		Bg/coodinate_obj_s:c49	0,0,24,16	0												萌え				
+type_moe_1		Bg/coodinate_obj_s:c49	1,3,22,13	4:f												萌え				
+type_moe	Moe	Bg/coodinate_obj_s:c49	0,1,23,13	4:7	1,2,21,11	LiberationSans-Bold.ttf@9	1.0	4:1								萌え				
+type_mystic_0		Bg/coodinate_obj_s:c50	0,0,40,16	0												不思議				
+type_mystic_1		Bg/coodinate_obj_s:c50	1,3,38,13	4:f												不思議				
+type_mystic	Mystic	Bg/coodinate_obj_s:c50	0,1,39,13	4:d	1,2,37,11	LiberationSans-Bold.ttf@9	1.0	4:1								不思議				
+bg_wearing	Wearing	Bg/coodinate_bg_s:m	3,18,66,21	mode	5,19,62,15	LilitaOne-Regular.ttf@13	0.95	238		110,110	2	0,2				着ている服				near
+bg_details	Details	Bg/coodinate_bg_s:m	9,176,52,18	mode	10,178,50,14	LilitaOne-Regular.ttf@12	1.0	238		110,110	2	0,2				詳細				near
+bg_ruby		Bg/coodinate_bg_s:m	104,21,88,17	238												コーディネイト				
+s1_item	Item	Bg/item_bg_s:m=Bg/item_bg_s1	6,72,44,13	mode	8,73,40,12	LilitaOne-Regular.ttf@12	1.0	110		112	154	0,2				アイテム				near
+s1_owned	Owned	Bg/item_bg_s:m=Bg/item_bg_s1	134,79,38,13	mode	135,80,36,11	TitanOne-Regular.ttf@11	0.85	109								所持数				near
+s1_use	Use this?	Bg/item_bg_s:m=Bg/item_bg_s1	47,114,102,18	mode	49,115,98,16	TitanOne-Regular.ttf@18	1.0	87		110						使用しますか？				near
+s2_item	Item	Bg/item_bg_s:m=Bg/item_bg_s2	6,49,44,14	mode	8,50,40,12	LilitaOne-Regular.ttf@12	1.0	110		112	154	0,2				アイテム				near
+s2_details	Details	Bg/item_bg_s:m=Bg/item_bg_s2	9,160,52,17	mode	10,162,50,13	LilitaOne-Regular.ttf@13	0.95	110		112	154	0,2				詳細				near
+s1_ruby		Bg/item_bg_s:m=Bg/item_bg_s1	136,24,56,16	110												アイテム				
+s2_ruby		Bg/item_bg_s:m=Bg/item_bg_s2	136,24,56,16	110												アイテム				
