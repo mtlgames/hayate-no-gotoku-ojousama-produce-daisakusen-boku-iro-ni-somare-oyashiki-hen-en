@@ -16,7 +16,7 @@
    "off": 389,
    "bytes": 46,
    "jp": "これが、願いを叶えてくれる@n伝説の樹…ですか。",
-   "en": ""
+   "en": "So this is the Legendary Tree... that grants wishes."
   },
   {
    "id": "adv_01_25#0003",
@@ -48,7 +48,7 @@
    "off": 529,
    "bytes": 26,
    "jp": "さぁ…願い事を言うがいい。",
-   "en": ""
+   "en": "Now... speak thy wish."
   },
   {
    "id": "adv_01_25#0007",
@@ -64,7 +64,7 @@
    "off": 597,
    "bytes": 40,
    "jp": "ずいぶん普通に@n話しかけられていますが…",
-   "en": ""
+   "en": "It's talking to us quite casually, but..."
   },
   {
    "id": "adv_01_25#0009",
@@ -80,7 +80,7 @@
    "off": 707,
    "bytes": 54,
    "jp": "ここはもちろん…@nスルーの方向で@n問題ないんですよね？",
-   "en": ""
+   "en": "We're of course fine just ignoring that... right?"
   },
   {
    "id": "adv_01_25#0011",
@@ -96,7 +96,7 @@
    "off": 795,
    "bytes": 36,
    "jp": "はい。スルーの方向で@nお願いします。",
-   "en": ""
+   "en": "Yes. Please go ahead and ignore it."
   },
   {
    "id": "adv_01_25#0013",
@@ -112,7 +112,7 @@
    "off": 859,
    "bytes": 26,
    "jp": "では…願い事を言うがいい。",
-   "en": ""
+   "en": "Then... speak thy wish."
   },
   {
    "id": "adv_01_25#0015",
@@ -128,7 +128,7 @@
    "off": 941,
    "bytes": 14,
    "jp": "私の、願い…。",
-   "en": ""
+   "en": "My wish..."
   },
   {
    "id": "adv_01_25#0017",
@@ -144,7 +144,7 @@
    "off": 995,
    "bytes": 8,
    "jp": "私は…。",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "adv_01_25#0019",
@@ -160,7 +160,7 @@
    "off": 1071,
    "bytes": 54,
    "jp": "私は今日、ここに来るまで、@nいろいろな事を考えました。",
-   "en": ""
+   "en": "On my way here today, I thought about a lot of things."
   },
   {
    "id": "adv_01_25#0021",
@@ -176,7 +176,7 @@
    "off": 1159,
    "bytes": 10,
    "jp": "あなたは？",
-   "en": ""
+   "en": "And you?"
   },
   {
    "id": "adv_01_25#0023",
@@ -192,7 +192,7 @@
    "off": 1227,
    "bytes": 30,
    "jp": "あなたは何を考えていましたか？",
-   "en": ""
+   "en": "What were you thinking about?"
   },
   {
    "id": "adv_01_25#0025",
@@ -208,7 +208,7 @@
    "off": 1305,
    "bytes": 28,
    "jp": "願い事とか、あるんですか…？",
-   "en": ""
+   "en": "Do you have a wish or something...?"
   },
   {
    "id": "adv_01_25#0027",
@@ -240,7 +240,7 @@
    "off": 1421,
    "bytes": 20,
    "jp": "私には、ないんです。",
-   "en": ""
+   "en": "I don't have one."
   },
   {
    "id": "adv_01_25#0031",
@@ -256,7 +256,7 @@
    "off": 1485,
    "bytes": 30,
    "jp": "何がって…だから願い事ですよ。",
-   "en": ""
+   "en": "Have what? A wish, of course."
   },
   {
    "id": "adv_01_25#0033",
@@ -272,7 +272,7 @@
    "off": 1569,
    "bytes": 34,
    "jp": "私には、@n願い事なんてないんです。",
-   "en": ""
+   "en": "I don't have any wish at all."
   },
   {
    "id": "adv_01_25#0035",
@@ -304,7 +304,7 @@
    "off": 1695,
    "bytes": 6,
    "jp": "あの、",
-   "en": ""
+   "en": "Um,"
   },
   {
    "id": "adv_01_25#0039",
@@ -320,7 +320,7 @@
    "off": 1759,
    "bytes": 44,
    "jp": "こういう場合、どうしたら@nいいんでしょうか？",
-   "en": ""
+   "en": "What should I do in a case like this?"
   },
   {
    "id": "adv_01_25#0041",
@@ -336,7 +336,7 @@
    "off": 1837,
    "bytes": 20,
    "jp": "ならば去るまでだが…",
-   "en": ""
+   "en": "Then I shall simply depart, but..."
   },
   {
    "id": "adv_01_25#0043",
@@ -352,7 +352,7 @@
    "off": 1885,
    "bytes": 18,
    "jp": "…後悔はしないか？",
-   "en": ""
+   "en": "...wilt thou not regret it?"
   },
   {
    "id": "adv_01_25#0045",
@@ -368,7 +368,7 @@
    "off": 1945,
    "bytes": 32,
    "jp": "ええ、私は…@nしないと思います。",
-   "en": ""
+   "en": "No, I... don't think I will."
   },
   {
    "id": "adv_01_25#0047",
@@ -384,7 +384,7 @@
    "off": 2005,
    "bytes": 14,
    "jp": "…良いだろう。",
-   "en": ""
+   "en": "...Very well."
   },
   {
    "id": "adv_01_25#0049",
@@ -400,7 +400,7 @@
    "off": 2047,
    "bytes": 12,
    "jp": "さらばだ…。",
-   "en": ""
+   "en": "Farewell..."
   },
   {
    "id": "adv_01_25#0051",
@@ -416,7 +416,7 @@
    "off": 2149,
    "bytes": 42,
    "jp": "あらあら、意外と@nあっさりしたものですね。",
-   "en": ""
+   "en": "My, my, that was surprisingly quick."
   },
   {
    "id": "adv_01_25#0053",
@@ -432,7 +432,7 @@
    "off": 2233,
    "bytes": 48,
    "jp": "…ふふっ、そんなに@n驚いた顔をしないでください。",
-   "en": ""
+   "en": "...Hehe, please don't look so shocked."
   },
   {
    "id": "adv_01_25#0055",
@@ -448,7 +448,7 @@
    "off": 2315,
    "bytes": 54,
    "jp": "大丈夫。@n私、きっと後悔なんて@nしないと思いますから。",
-   "en": ""
+   "en": "It's all right. I'm sure I won't regret it."
   },
   {
    "id": "adv_01_25#0057",
@@ -464,7 +464,7 @@
    "off": 2411,
    "bytes": 40,
    "jp": "だって、本当に@nいろいろ考えたんですよ？",
-   "en": ""
+   "en": "After all, I really did think about a lot of things, you know?"
   },
   {
    "id": "adv_01_25#0059",
@@ -480,7 +480,7 @@
    "off": 2485,
    "bytes": 34,
    "jp": "例えば、@nナギの今後とかですね…。",
-   "en": ""
+   "en": "Like Nagi's future, for example..."
   },
   {
    "id": "adv_01_25#0061",
@@ -496,7 +496,7 @@
    "off": 2561,
    "bytes": 70,
    "jp": "でも、やっぱり私の願い一つで@nどうこうされては、@nあの子のためにも…。",
-   "en": ""
+   "en": "But having it all decided by one wish of mine wouldn't be good for her either..."
   },
   {
    "id": "adv_01_25#0063",
@@ -512,7 +512,7 @@
    "off": 2685,
    "bytes": 54,
    "jp": "なんて、今はそういう話を@nしているんじゃないですよね。",
-   "en": ""
+   "en": "But that's not what we're talking about right now, is it?"
   },
   {
    "id": "adv_01_25#0065",
@@ -544,7 +544,7 @@
    "off": 2827,
    "bytes": 10,
    "jp": "本当は私…",
-   "en": ""
+   "en": "The truth is, I..."
   },
   {
    "id": "adv_01_25#0069",
@@ -560,7 +560,7 @@
    "off": 2883,
    "bytes": 16,
    "jp": "気づいたんです。",
-   "en": ""
+   "en": "...realized something."
   },
   {
    "id": "adv_01_25#0071",
@@ -576,7 +576,7 @@
    "off": 2933,
    "bytes": 50,
    "jp": "当たり前のような日常が…@nいつもと変わらぬ日々が…",
-   "en": ""
+   "en": "This ordinary, everyday life... these days that never change..."
   },
   {
    "id": "adv_01_25#0073",
@@ -592,7 +592,7 @@
    "off": 3025,
    "bytes": 16,
    "jp": "私の大切なもの。",
-   "en": ""
+   "en": "...are what I treasure."
   },
   {
    "id": "adv_01_25#0075",
@@ -608,7 +608,7 @@
    "off": 3075,
    "bytes": 50,
    "jp": "このまま続いて行く事が@n何よりの願いだったんです。",
-   "en": ""
+   "en": "For them to keep going on like this was what I wished for more than anything."
   },
   {
    "id": "adv_01_25#0077",
@@ -624,7 +624,7 @@
    "off": 3171,
    "bytes": 76,
    "jp": "そしたら、これ以上@nいったい何を望んだらいいのか@n分からなくなってしまって…",
-   "en": ""
+   "en": "And then I couldn't figure out what more I could possibly ask for..."
   },
   {
    "id": "adv_01_25#0079",
@@ -640,7 +640,7 @@
    "off": 3311,
    "bytes": 32,
    "jp": "今、こうして@n過ぎて行く時間が…",
-   "en": ""
+   "en": "This time, passing by like this right now..."
   },
   {
    "id": "adv_01_25#0081",
@@ -656,7 +656,7 @@
    "off": 3385,
    "bytes": 14,
    "jp": "私の幸せです。",
-   "en": ""
+   "en": "...is my happiness."
   },
   {
    "id": "adv_01_25#0083",
@@ -688,7 +688,7 @@
    "off": 3499,
    "bytes": 50,
    "jp": "だから、もったいないなんて@n言わないでくださいね。",
-   "en": ""
+   "en": "So please don't say it's a waste, all right?"
   },
   {
    "id": "adv_01_25#0087",
@@ -704,7 +704,7 @@
    "off": 3613,
    "bytes": 40,
    "jp": "今日、この場所で@nあなたに伝えたいのは…",
-   "en": ""
+   "en": "What I wanted to tell you, here, today..."
   },
   {
    "id": "adv_01_25#0089",
@@ -720,7 +720,7 @@
    "off": 3695,
    "bytes": 26,
    "jp": "願い事なんかじゃなかった。",
-   "en": ""
+   "en": "...wasn't a wish at all."
   },
   {
    "id": "adv_01_25#0091",
@@ -736,7 +736,7 @@
    "off": 3755,
    "bytes": 10,
    "jp": "ただ一言…",
-   "en": ""
+   "en": "Just one thing..."
   },
   {
    "id": "adv_01_25#0093",
@@ -768,7 +768,7 @@
    "off": 3921,
    "bytes": 46,
    "jp": "ありがとう……@nあなたに逢えてよかった、です。",
-   "en": ""
+   "en": "Thank you... I'm glad I met you."
   }
  ]
 }
