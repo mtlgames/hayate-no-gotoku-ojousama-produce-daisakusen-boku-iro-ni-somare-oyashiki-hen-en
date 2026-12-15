@@ -2636,3 +2636,22 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] cont_mesage#0107 - Wonderfully even contest - The understated delivery briefly loses the sports commentator’s energy - `What a match! Neck and neck!`
 - [ ] cont_mesage#0204 - Both contestants are withholding their best moves - “Hiding their hands” makes the tactical metaphor sound literal - `Both still playing it close to the chest?! Neck and neck!`
 - [ ] cont_mesage#0225 - An exceptionally heated match - “A heated, great match” weakens the closing flourish - `What a match! What a scorcher!`
+- [ ] cont_mesage#0044 - Spectators stampede in, risking a fall - “Falling down is dangerous?!” sounds bewildered instead of urgently cautionary - `The crowd storms in! Watch your step out there!`
+- [ ] cont_mesage#0052 - Another passionate wave of spectators arrives - “Soulful entrance” deflates the announcer's escalating excitement - `Here come more fans! What fire! What spirit!`
+- [ ] cont_mesage#0093 - Overwhelming fan dominance, emphatically repeated - The English loses the deliberate repetition - `&a fans rule! They RULE this hall!`
+- [ ] cont_mesage#0113 - How will the contestant command this crowd? - “In this hall, how will ... handle it?” sounds detached and vague - `How will @1 win over this crowd?`
+- [ ] cont_mesage#0133 - Repeated commentary on commanding the crowd - Same awkward delivery as #0113 - `How will @1 win over this crowd?`
+- [ ] cont_mesage#0204 - Neither contestant reveals their strategy - “Hiding their hands” sounds oddly literal and weakens the sporting metaphor - `Neither will show their hand?! It's neck and neck!`
+- [ ] cont_mesage#0221 - Time to bid the current spectators farewell - “The guests so far” interrupts the mock-polite dismissal routine - `Time to wave this crowd goodbye!`
+- [ ] cont_mesage#0222 - Spectators who cannot read the room are dismissed - The passive phrasing softens the final jab in the dismissal routine - `Can't read the room? There's the door, folks!`
+- [ ] cont_mesage#0225 - Enthusiastic retrospective on a heated match - “A heated, great match” makes the closing commentary sound mechanical - `What a battle! What a match!`
+- [ ] arm9#122484 - Wataru welcomes his new secretary with a reluctant insult - The missing pause weakens his embarrassed callback to the job offer - `"Finally... Secretary Boy!"`
+- [ ] arm9#122418 - Wataru demands the photo negatives back - “My negatives” obscures that the player took the embarrassing photos - `"Gimme those negatives! NOW!"`
+- [ ] arm9#11dd7c - Life-cleaning appeal - Gallery title differs from arm9#102124 - `Cleaning Up Life!`
+- [ ] arm9#102698 - Incorrect-spell appeal - Match the seven gallery entries beginning at arm9#11fadc - `Your Spell Is Wrong`
+- [ ] arm9#1027a0 - Rare-card appeal - Match the seven gallery entries beginning at arm9#11fa1c - `Rare Card Drop`
+- [ ] arm9#102c30 - Cool-history appeal - Match the gallery wording beginning at arm9#120eb0 - `A Cool Page in History?!`
+- [ ] arm9#120fac - Wataru's enthusiastic anime declaration - The gallery loses the punchier wording of arm9#102b34 - `Japanese Anime Rules!!`
+- [ ] arm9#11efb0 - Exasperated reaction 1 - Breaks the established reaction-label series - `Exasperated 1`
+- [ ] arm9#11efd8 - Exasperated reaction 2 - Same inconsistency - `Exasperated 2`
+- [ ] arm9#11efec - Exasperated reaction 3 - Same inconsistency - `Exasperated 3`

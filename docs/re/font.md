@@ -63,7 +63,8 @@ selected list entry, so proofs also use lower rows or the purchase confirmation.
   actual rows. The action and strategy label starts at (200,160), 16 cells.
 * The title hint at (197,210), setup at (195,212), training at (200,213)
   and white room caption at (236,237) use different limits. Training assembles
-  three separate strings. The map description starts at (12,176).
+  three separate single-line strings at fixed y positions (ARM9 0208A04C–0208A0A8),
+  so each fragment is capped at 22 × 1. The map description starts at (12,176).
 * Confirmation text at (224,72) fits 30. The five-line save notice, error
   and wireless messages start at (212,76). Set the first slot's RAM status at
   save+908 to 2 while opening Save to show the date. It starts at (282,55).
@@ -71,9 +72,13 @@ selected list entry, so proofs also use lower rows or the purchase confirmation.
 * Shop labels start at (202,84). The divider and the buy dialog limit names
   to 20. Detail rows start at (202,196). Test the same names after purchase
   in inventory, wardrobe and status. The wardrobe mask has its own width.
-* Appeal names break at 20 on the right, starting at (204,75). The same string
-  is one line of up to 30 at (11,184) on the left. A long name needs a word
-  boundary at cell 20. The stress marker deliberately splits a word there.
+* Appeal names break at 20 on the right, starting at (204,75), in ARM9 0208DD2C.
+  The same string is one line of up to 30 at (11,184) on the left. The retail
+  loop at 0208DD64–0208DE64 inserts `\n` blindly at byte 20 (which the marker
+  stress test exercises); the English build replaces that loop in place with
+  balanced two-line word wrapping (`tools/insert_text.py`, matching
+  `textfit.appeal_list_lines`) while keeping the stored string single-line for
+  the left title bar and contest `&v`/`&w`.
   In rental, reserve 8 of 22 cells on line two for the appended chapter. The
   chapter starts at (272,117) on row two of the list and (280,117) on confirm.
 * Voice, BGM and CG rows start at x=202 with room for 32. The separate current

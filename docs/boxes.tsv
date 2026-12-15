@@ -12,7 +12,7 @@ error	stored	28	work/qa/marker/save_error/final.png	4
 map	stored	32	work/qa/marker/map/final.png	3
 setup	stored	16	work/qa/marker/setup/final.png	3
 room	none	28	work/qa/marker/room_help/final.png	1
-training	stored	22	work/qa/marker/training/final.png	3
+training	none	22	work/qa/marker/training/final.png	1
 command	none	16	work/qa/marker/strategy/final.png	1
 item	none	20	work/qa/marker/item_shop/final.png	1
 item-detail	stored	34	work/qa/marker/item_shop/final.png	2

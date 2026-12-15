@@ -904,7 +904,7 @@
    "off": 7143,
    "bytes": 38,
    "jp": "この場内、@n@1は@nどうもっていくのか。",
-   "en": "In this hall, how will @1 play it?"
+   "en": "In this hall, how will @1 handle it?"
   },
   {
    "id": "cont_mesage#0114",
@@ -1008,7 +1008,7 @@
    "off": 7845,
    "bytes": 50,
    "jp": "@1は@n心臓に向かう折れた針！@n自爆、誘爆、ご用心。",
-   "en": "@1! A broken needle to the heart! Blast on blast!"
+   "en": "@1! A broken needle to the heart! Duck! Bam! BAM!"
   },
   {
    "id": "cont_mesage#0127",
@@ -1064,7 +1064,7 @@
    "off": 8218,
    "bytes": 38,
    "jp": "この場内、@n@1は@nどうもっていくのか。",
-   "en": "In this hall, how will @1 play it?"
+   "en": "In this hall, how will @1 handle it?"
   },
   {
    "id": "cont_mesage#0134",

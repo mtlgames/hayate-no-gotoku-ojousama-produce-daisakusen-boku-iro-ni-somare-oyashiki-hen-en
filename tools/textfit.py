@@ -98,6 +98,33 @@ def rendered_lines(lines, width):
     return sum(max(1, (cells(line) + width - 1) // width) for line in lines)
 
 
+def appeal_list_lines(text, width=20):
+    """Exact line layout of the patched ARM9 appeal-list renderer (0x0208DD64).
+
+    Strings <= width cells stay on one line; longer strings split at the space in 1..width
+    (both lines non-empty) minimizing max(L1, L2) (ties pick longer L1). Falls back to the
+    last space <= width, else returns [text] (unwrappable -> rejected by lint/insert/boxes)."""
+    if cells(text) <= width:
+        return [text]
+    best, best_score, fallback = -1, width + 1, -1
+    col = 0
+    for i, ch in enumerate(text):
+        if ch == " " and 1 <= col <= width and i < len(text) - 1:
+            fallback = i
+            l2 = cells(text[i + 1:])
+            score = max(col, l2)
+            if score <= best_score:
+                best_score = score
+                best = i
+        col += 1 if " " <= ch <= "~" else 2
+        if col > width:
+            break
+    split = best if best >= 0 else fallback
+    if split >= 0:
+        return [text[:split], text[split + 1:]]
+    return [text]
+
+
 def layout(text, width, wraps=True):
     """The lines the window shows: wrapped for self/stored windows, hard breaks only for one-line fields."""
     return wrap(text, width) if wraps and width else hard_lines(text)

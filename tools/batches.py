@@ -191,6 +191,8 @@ def lines(en, entry=None):
     entry = entry or {}
     if entry.get("role") == "arm9" and entry.get("box") == "contest":
         return textfit.hard_lines(en)
+    if entry.get("box") == "appeal":
+        return textfit.appeal_list_lines(en, entry.get("max", 20))
     wraps = BOXES.get(entry.get("box"), (0, 0, False))[2]
     return textfit.layout(en, entry.get("max", 0), wraps)
 
@@ -215,6 +217,20 @@ def width_problems(entry, en):
         return out
     if not entry.get("max"):
         return out
+    if entry.get("box") == "appeal":
+        if "{br}" in en or "\n" in en:
+            out.append("appeal name cannot contain a line break (single-line appeal-title)")
+        if width(en, entry) > BOXES["appeal-title"][0]:
+            out.append(f"over the {BOXES['appeal-title'][0]}-cell appeal-title limit: {en!r}")
+        shown = lines(en, entry)
+        if len(shown) > entry["lines"]:
+            out.append(f"{len(shown)} lines in appeal list, window shows {entry['lines']}")
+        wide = [line for line in shown if width(line, entry) > entry["max"]]
+        if wide:
+            out.append(f"appeal list line over {entry['max']} cells (word split): {wide[0]!r}")
+        elif width(en, entry) > entry["max"] and not (len(shown) == 2 and shown[0] + " " + shown[1] == en):
+            out.append(f"appeal list splits inside a word at {entry['max']} cells: {en!r}")
+        return out
     shown = lines(en, entry)
     wide = [line for line in shown if width(line, entry) > entry["max"]
             and not any(tok in line for tok in _WIDE_TOKENS)]
@@ -223,8 +239,6 @@ def width_problems(entry, en):
     rows = textfit.rendered_lines(shown, entry["max"]) if BOXES.get(entry.get("box"), (0, 0, False))[2] else len(shown)
     if rows > entry["lines"]:
         out.append(f"{rows} lines after wrapping, the {entry['box']} window shows {entry['lines']}")
-    if entry.get("box") == "appeal" and width(en, entry) > BOXES["appeal-title"][0]:
-        out.append(f"over the {BOXES['appeal-title'][0]}-cell appeal-title limit: {en!r}")
     return out
 
 
@@ -338,25 +352,31 @@ def problems(entry, en, terms):
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
-    return out + width_problems(entry, en) + stub(en, jp)
+    return out + width_problems(entry, en) + stub(en, jp, entry)
 
 
 def free(token):
     return token == NEWLINE or token in FREE or token in PADS or any(f.endswith(":") and token.startswith(f) for f in FREE)
 
 
-def stub(en, jp=""):
+def stub(en, jp="", entry=None):
     """An orphaned last word of a wrapped paragraph ("vũ / trụ."). Not one: a line holding a variable (it draws a
     name or number), punctuation only ("...."), a line after a finished sentence, one not starting lowercase (a cry
     "Huh?", a name, a line under a speaker label), or a fixed layout whose JP last line is as short ("Attack / up")."""
-    shown = [line.strip() for line in lines(re.sub(VARIABLE, "\0", en)) if line.strip()]
-    if len(shown) < 2 or len(shown[-1]) >= STUB:
+    shown = [line.strip() for line in lines(en, entry) if line.strip()]
+    if len(shown) < 2:
+        return []
+    last, prev = shown[-1], shown[-2]
+    has_var = bool(re.search(VARIABLE, last)) or any(
+        textfit.placeholder(m[0]) > 0 for m in textfit.PIECE.finditer(last) if len(m[0]) > 1 or m[0] == "}"
+    )
+    plain_last = textfit.TOKEN.sub("", last).strip()
+    if has_var or len(plain_last) >= STUB:
         return []
     jp_shown = [line.strip(BLANK) for line in lines(jp) if line.strip(BLANK)]
     if len(jp_shown) > 1 and len(jp_shown[-1]) <= STUB:
         return []
-    last, prev = shown[-1], shown[-2]
-    if "\0" in last or not re.search(r"\w", last) or prev[-1] in ".!?…‼:" or not last[0].islower():
+    if not re.search(r"\w", plain_last) or prev[-1] in ".!?…‼:" or not plain_last[0].islower():
         return []
     return [f"stub last line {last!r}"]
 
@@ -542,7 +562,7 @@ def fit(text, box=None, key=None):
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
     for line in lines(text, entry):
         print(f"{width(line, entry):5}  {line}")
-    bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
+    bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text, "", entry)
     print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
