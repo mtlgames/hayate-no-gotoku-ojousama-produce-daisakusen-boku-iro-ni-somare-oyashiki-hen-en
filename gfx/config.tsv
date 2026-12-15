@@ -1,0 +1,11 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+ok_c05	OK	Bg/config_obj_s:c05	@52,99,40,24	under:4	@52,102,40,16	button	1	2:8	2:4	2:1,2:c							決定
+ok_c06	OK	Bg/config_obj_s:c06	@52,99,40,24	under:4	@52,102,40,16	button	1	2:8	2:4	2:1,2:c							決定
+back_c07	Back	Bg/config_obj_s:c07	@5,99,40,24	under:4	@5,102,40,16	button	0.8	2:8	2:4	2:1,2:c							戻る
+back_c08	Back	Bg/config_obj_s:c08	@5,99,40,24	under:4	@5,102,40,16	button	0.8	2:8	2:4	2:1,2:c							戻る
+yes_c09	Yes	Bg/config_obj_s:c09	@19,2,40,24	under:4	@19,5,40,16	button	1	2:8	2:4	2:1,2:c							はい
+yes_c10	Yes	Bg/config_obj_s:c10	@19,2,40,24	under:4	@19,5,40,16	button	1	2:8	2:4	2:1,2:c							はい
+no_c11	No	Bg/config_obj_s:c11	@-62,3,48,24	under:4	@-62,6,48,16	button	1	2:8	2:4	2:1,2:c							いいえ
+no_c12	No	Bg/config_obj_s:c12	@-62,3,48,24	under:4	@-62,6,48,16	button	1	2:8	2:4	2:1,2:c							いいえ
+reset_c02	Reset to Default	Bg/config_obj_s:c02	3,1,106,3;0,4,112,10;3,14,106,2	1:f	3,2,107,14	plain	1	1:7									デフォルトに戻す
+reset_c03	Reset to Default	Bg/config_obj_s:c03	3,1,106,3;0,4,112,10;3,14,106,2	1:f	3,2,107,14	plain	1	1:7									デフォルトに戻す
