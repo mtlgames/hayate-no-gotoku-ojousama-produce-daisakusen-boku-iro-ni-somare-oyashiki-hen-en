@@ -50,6 +50,10 @@ local function prepare(p, n)
     for i=1,#SAMPLE+1 do memory.writebyte(addr+i-1,SAMPLE:byte(i) or 0) end
   end
   if actor and n <= 2 then memory.writeword(save+0x76,actor) end
+  if PLAYER_NAME and save >= 0x02000000 and save < 0x02400000 then
+    -- Stress: the entered name (+78, CP932, at most 10 characters / 20 bytes).
+    for i=1,#PLAYER_NAME+1 do memory.writebyte(save+0x78+i-1,PLAYER_NAME:byte(i) or 0) end
+  end
   if actor and mode == 29 and child ~= 0 and rd(child+32) <= 2 then
     -- The model is chosen during initialization, before the appeal script loads.
     wr(child+0x80,actor)
@@ -107,12 +111,13 @@ local function reached(p, child, n)
      rd(vm) ~= base or rd(base) ~= 0x20414b49 then return false end
   local pc = rd(vm+0x54)
   -- The emulator aligns dword reads. WAIT can start on any byte.
-  if pc < base+4 or pc > base+rd(vm+16) or peek(pc-4) ~= 38 or peek(pc-3) ~= 6
-     or peek(pc-2) ~= 36 or peek(pc-1) ~= 0 then
+  local atwait = not (pc < base+4 or pc > base+rd(vm+16) or peek(pc-4) ~= 38 or peek(pc-3) ~= 6
+     or peek(pc-2) ~= 36 or peek(pc-1) ~= 0)
+  if viewer and (atwait or viewer.started()) then return viewer.step(n, vm, base, pc, atwait) end
+  if not atwait then
     pause = nil
     return false
   end
-  if viewer then return viewer(n, vm, base, pc) end
   if CHOICE or STRESS then
     pause = pause or n
     if n-pause < 420 then return false end

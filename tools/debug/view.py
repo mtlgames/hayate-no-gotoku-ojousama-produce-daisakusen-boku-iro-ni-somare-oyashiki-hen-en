@@ -29,10 +29,17 @@ def fields(rom):
         yield f"arm9:{offset:x}", ("arm9", payload)
 
 
-def stable_fields(script=None):
-    """Stable extracted IDs from script/ JSON, carrying the CP932 payload the viewer draws."""
+def stable_fields(script=None, lang="en"):
+    """Stable extracted IDs from script/ JSON, carrying the CP932 payload the viewer draws.
+
+    lang="en" gives the bytes insert_text.py stores in the English build (same wrapping and
+    line codes); ARM9 line breaks become the dialogue box's @n. lang="jp" gives the original.
+    """
     script = script or ROOT / "script"
     table = Table.load(ROOT / "tbl/jp.tbl")
+    if lang == "en":
+        import insert_text
+        boxes, arm9_boxes = insert_text.load_boxes(), insert_text.load_arm9_boxes()
     paths = sorted((script / "ika").glob("*.json")) if (script / "ika").is_dir() else []
     if (script / "arm9.json").exists():
         paths.append(script / "arm9.json")
@@ -41,7 +48,22 @@ def stable_fields(script=None):
         for entry in doc.get("entries", []):
             if entry.get("role") == "banner":
                 continue
-            yield entry["id"], (entry["role"], table.encode(entry["jp"]))
+            eid = entry["id"]
+            if lang != "en":
+                yield eid, (entry["role"], table.encode(entry["jp"]))
+            elif eid.startswith("arm9#"):
+                box = arm9_boxes[eid]
+                if box == "keep":
+                    continue
+                if not entry.get("en"):
+                    yield eid, (box, table.encode(entry["jp"]))
+                    continue
+                stored, _ = insert_text.format_arm9(entry["en"], box, boxes)
+                yield eid, (box, stored.encode("cp932").replace(b"\n", b"@n"))
+            else:
+                box = "narration" if eid == "sys_map_02b#0001" else entry["role"]
+                stored, _ = insert_text.format_ika(entry["en"], box, boxes)
+                yield eid, (entry["role"], stored.encode("cp932"))
 
 
 def main():
@@ -50,10 +72,15 @@ def main():
     parser.add_argument("--rom", type=Path, default=ROOT/"build/hayate_en.nds")
     parser.add_argument("--out", type=Path, default=ROOT/"work/qa/view")
     parser.add_argument("--list", action="store_true", help="print IDs without booting")
-    parser.add_argument("--hold", type=int, default=300, help="frames to hold each page")
+    parser.add_argument("--hold", type=int, default=300, help="frames to hold each page (the minimum with --rate)")
+    parser.add_argument("--rate", type=int, default=0,
+                        help="frames per payload byte: hold = max(--hold, 40 + rate*bytes); 0 = fixed --hold")
+    parser.add_argument("--player-name", help="stress: the entered name @p expands to (at most 10 characters)")
+    parser.add_argument("--lang", choices=("en", "jp"), default="en",
+                        help="payloads for stable IDs: the English build's (default) or the original's")
     args = parser.parse_args()
     legacy = dict(fields(ndspy.rom.NintendoDSRom.fromFile(str(args.rom))))
-    stable = dict(stable_fields())
+    stable = dict(stable_fields(lang=args.lang))
     table = {**legacy, **stable}
     pages = []
     for key in args.ids:
@@ -95,17 +122,27 @@ def main():
         for key, code in codes.items():
             print(key, code, sep="\t", file=f)
     queue = out/"pages.tsv"
+    holds = []
     with queue.open("w", encoding="ascii") as f:
         for key in pages:
             raw = table[key][1]
             if len(raw) > 251:
                 parser.error(f"{key} exceeds the IKA field size")
-            print(key, codes[key], raw.hex(), sep="\t", file=f)
-    budget = 1100 + (args.hold+60)*len(pages)
-    subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS)/"emu.py"), str(args.rom),
+            # The box types about one byte every 6 frames; hold until the page is whole.
+            hold = args.hold if args.rate <= 0 else max(args.hold, 40 + args.rate*len(raw))
+            holds.append(hold)
+            print(key, codes[key], raw.hex(), hold, sep="\t", file=f)
+    budget = 1100 + sum(h+120 for h in holds)
+    extra = []
+    if args.player_name:
+        raw = args.player_name.encode("cp932")
+        if len(args.player_name) > 10 or len(raw) > 20:
+            parser.error("the name entry takes at most 10 characters")
+        extra = ["--var", "PLAYER_NAME=string.char(" + ",".join(map(str, raw)) + ")"]
+    subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS)/"emu.py"), str(args.rom), *extra,
                     "--out", str(out), "--script", "tools/debug/warp.lua", "--var", "SCENE='viewer'",
                     "--var", f"VIEW=[[{queue.as_posix()}]]", "--var", f"HOLD={args.hold}",
-                    "--frames", str(budget), "--timeout", str(90+budget//20), "--smoke"], check=True)
+                    "--frames", str(budget), "--timeout", str(max(600, 90+budget//20)), "--smoke"], check=True)
     shown = []
     for line in (out/"log.txt").read_text(encoding="utf8").splitlines():
         if line.startswith("VIEW "):
