@@ -656,7 +656,7 @@
    "off": 5475,
    "bytes": 46,
    "jp": "２大勢力が競り合う！@n&aファンと、@n&bファン！",
-   "en": "Two great factions neck and neck! &a fans and &b fans!"
+   "en": "Neck and neck! &a fans and &b fans!"
   },
   {
    "id": "cont_mesage#0083",
@@ -1008,7 +1008,7 @@
    "off": 7845,
    "bytes": 50,
    "jp": "@1は@n心臓に向かう折れた針！@n自爆、誘爆、ご用心。",
-   "en": "@1, a needle shard to the heart! Bam! Bam! Duck!"
+   "en": "@1, a needle to the heart! Boom! Chain reaction!"
   },
   {
    "id": "cont_mesage#0127",

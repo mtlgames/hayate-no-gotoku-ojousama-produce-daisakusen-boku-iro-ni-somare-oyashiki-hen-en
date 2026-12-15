@@ -848,7 +848,7 @@
    "off": 6800,
    "bytes": 36,
    "jp": "まぁ…。@nたいしたワザじゃねーよな。",
-   "en": "Well... your moves ain't nothin' special."
+   "en": "Well... your moves are nothing special."
   },
   {
    "id": "sys_07_06#0107",
@@ -1040,7 +1040,7 @@
    "off": 8080,
    "bytes": 58,
    "jp": "ち、ちげーよ！@n敵情視察じゃねぇ！@n宣戦布告にきたんでえ！",
-   "en": "Th-that ain't it! I ain't scoutin'! I came to declare war!"
+   "en": "N-no! I'm not scouting! I came to declare war!"
   },
   {
    "id": "sys_07_06#0131",
@@ -1664,7 +1664,7 @@
    "off": 12026,
    "bytes": 74,
    "jp": "ま、お前がへっぽこだろうと、@nなんだろうと、@n手加減するつもりねーからな。",
-   "en": "Well, stink or no stink, I ain't plannin' on goin' easy on you."
+   "en": "Well, whether you stink or not, I'm not going easy on you!"
   },
   {
    "id": "sys_07_06#0209",

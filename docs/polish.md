@@ -2464,3 +2464,88 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] adv_04_32#0050 - Nagi anticipates becoming a professional manga artist - “Becomes a manga artist” sounds inconsistent with their established artist-reader relationship - So when Nagi goes pro and they film a documentary about the real Nagi...
 - [ ] sys_07_04#0114 - Sakuya warns Isumi that they are equally matched - Four dialect markers crowd a single line - Ya sure you can afford to say that? We're pretty evenly matched, ain't we?
 - [ ] sys_07_04#0250 - Izumi proudly invokes her Class Rep status - “Class representative” sounds unusually official and loses her established nickname - You can't fool this Class Rep! I predict the next match will go to...
+- [ ] adv_05_09#0030 - Saki awkwardly describes space as black - “Dark” would echo her denial of having a dark side in the opening and preserve the recurring 黒い wording. - W-wow... it's space... s-so amazing... d-dark...
+- [ ] adv_05_09#0032 - Sakuya questions Saki's description of space - Match the preceding change to preserve the punchline. - ..."Dark"? ...This ain't gonna work.
+- [ ] adv_05_13#0036 - Wataru acknowledges Saki's transformation - “Ya've” sounds more like Sakuya's dialect than Wataru's boyish swagger. - Yo, Saki. You're a real ojousama now, huh?
+- [ ] adv_05_15#0048 - Saki feels comfortable competing against Wataru - The dangling comparison obscures the affectionate reassurance behind her apparent confidence. - No, it's just... I get nervous with other opponents. With you, I don't.
+- [ ] adv_05_15#0074 - Yukiji discovers Saki's dark side - Reusing the opening's exact phrase would sharpen the payoff to Saki's age jab. - Grrr! Since when did you have a dark side?! This'll be a good match!
+- [ ] adv_05_18#0060 - Isumi smiles after winning - The extended dots and asterisks disrupt her established deadpan delivery. - ...Smile.
+- [ ] adv_05_19#0056 - Isumi quietly announces her shock - Match the clipped delivery of her earlier “Mope.” and “Peace.” - ...I have lost. ...Shock.
+- [ ] adv_05_19#0068 - Saki points out Wataru's belated realization - The literal phrasing blunts the dry jab that earns his embarrassed outburst. - Besides... it took you until now to realize that...?
+- [ ] adv_05_19#0096 - Saki quotes the game's subtitle - Match the glossary's title capitalization so the reference lands immediately. - So it's "Be Dyed in My Colors!" then.
+- [ ] adv_05_19#0164 - Saki asks the player to remain close - The redundant time expressions weaken an otherwise tender request. - please stay close to me, always.
+- [ ] adv_05_23#0033 - Saki trips halfway through asking the player to wait - Splitting “moment” before its final consonants makes the interruption difficult to hear. - Please wait just a mo... Eep?!
+- [ ] adv_05_25b#0008 - Saki coyly mentions serving an unnamed master - “Some master” sounds indifferent and weakens the hint toward the player established in #0208 of the Final. - and tomorrow I'll go back to being a maid and do my best for a certain master.
+- [ ] adv_05_26#0006 - Saki struggles to begin her confession - Two twelve-dot pauses make her hesitation visually excessive. - ...U-um... I...
+- [ ] adv_05_26#0008 - Hiccups interrupt Saki's confession - Use plain sound effects throughout the gag, per the glossary. - Th-the days up to yesterday... Hic!! W-were... Hic!!
+- [ ] adv_05_26#0010 - Saki hiccups again - Restore the initial stammer and keep the sound effect plain. - ...H-hic!! Hic!!
+- [ ] adv_05_26#0012 - Saki explains her nervous hiccups - Keep the final hiccup consistent with the preceding exchange. - ...I-I-I'm so nervous I got the hiccups!! ...Hic!!
+- [ ] adv_05_26#0024 - Saki steadies herself for another attempt - The long string of dots distracts from her renewed determination. - ...W-well... calmly this time.
+- [ ] sys_08_06#0367 - Reluctantly asks for the massage - Nine dots obscure the sheepish surrender after his denials - `So, uh... please.`
+- [ ] sys_08_06#0404 - Grudgingly acknowledges the player's sincerity - “Give you credit for your sincerity” sounds unusually formal for Wataru - `...W-well... I can tell you mean it, at least.`
+- [ ] sys_08_06#0492 - Complains that talking about pay spoils the mood - “Talk all realistic” weakens his disappointed retort - `Look... Bringing up your paycheck kinda kills the mood, y'know?`
+- [ ] sys_08_06#0524 - Enjoys the butler growing bold enough to push back - “Gives me some competition” suggests rivalry instead of playful resistance - `Heh. Maybe it's more fun when you push back a little.`
+- [ ] sys_08_06#0643 - Sees through the player's halfhearted praise - The cumbersome sentence blunts his indignation after #0641 - `But your face says you couldn't care less about rare videos!`
+- [ ] sys_08_06#0802 - Vows to grow taller after getting his head patted - The sing-song tilde and vague “get big” soften the height gag - `D-dammit! I'm gonna grow tall!`
+- [ ] sys_08_06#1101 - Awkwardly admits the player is a good guy - The isolated “Like.” interrupts a sincere admission - `...Uh... You're a good guy.`
+- [ ] sys_08_06#1464 - Boasts that the crowd is nothing compared with life's hardships - “Waves of life” sounds translated and misses his exaggerated bravado - `This sea of people? I've weathered worse storms in life!`
+- [ ] sys_08_05#0293 - Saki is hurt by his refusal - “That's a little sad” distances her from her own feelings - ...I'm a little hurt.
+- [ ] sys_08_05#0355 - Embarrassed laughter trails into an apology - Stacked ellipses interrupt the comic timing - Ahahaha... Haha... I'm sorry.
+- [ ] sys_08_05#0424 - Saki quietly undercuts her appreciation - Nine dots unnecessarily prolong the punchline - ...Even if it's a lie.
+- [ ] sys_08_05#0448 - Saki starts crying - Romanised sound and asterisks conflict with the house style - ...Sob... Sniff.
+- [ ] sys_08_05#0450 - Saki realizes she's crying - “Tears are coming out” sounds mechanical during a vulnerable moment - ...Oh dear, I'm tearing up.
+- [ ] sys_08_05#0517 - The hypothetical Maid Contest - Restore the established capitalization and avoid repeated “talk” - All this talk of a Maid Contest is just a "what if"!
+- [ ] sys_08_05#0523 - Saki imagines an easy victory - Restore the established contest name and her wistful register - Oh, how easy it would be to win a Maid Contest!
+- [ ] sys_08_05#0543 - Saki hopes for a Maid Contest next year - Restore the established contest name - A Maid Contest... Could they hold one next year, I wonder...
+- [ ] `adv_06_13#0074` - Hermione nervously denies dressing up for pleasure - Filler “like” weakens Hayate's courteous register - `...Um, please don't think I dress like this for fun...`
+- [ ] `adv_06_14#0062` - Ayumu specifies that Wataru hasn't grown - “To be precise! In height!” makes the height joke unnecessarily stiff - `Still just as short!`
+- [ ] `adv_06_15#0036` - Wataru awkwardly apologizes to Sakuya - Stacked ellipses interrupt the hesitation and soften the comic reversal - `...Huh? No... I-I didn't mean it like that... Um... sorry.`
+- [ ] `adv_06_19#0136` - Wataru demands a moment to protest - Using “wait” directly sets up Izumi's literal interpretation at #0138 - `W-wait a sec!! That can't be...!`
+- [ ] `adv_06_22#0002` - Wataru cries over a familiar video - The sing-song tildes sound unlike his usual gruff embarrassment - `Ngh! I've seen this a hundred times and it still gets me...`
+- [ ] `adv_06_25#0030` - The Tree complains about being summoned - The archaic verb agreement slips before the deliberate switch to modern sass - `Thou hast summoned me all this way... and hast no wish...`
+- [ ] `adv_06_28#0072` - Wataru admires Hayate's disguise - Restore the established nickname's capitalization - `That Debt Butler... He actually looks pretty good in a dress...`
+- [ ] `adv_06_30#0114` - Wataru compares his face with Hayate's - Restore the same nickname for the callback - `I don't have a girly face like that Debt Butler...`
+- [ ] `sys_07_06#0320` - Hermione is delighted to merit scouting - The paired tildes give him Izumi's sing-song delivery - `Oh my, I'm worth scouting now, am I?`
+- [ ] `sys_07_06#0322` - Wataru resents the Debt Butler's confidence - The descriptive paraphrase loses his recurring nickname - `...Grr. He's just the Debt Butler...`
+- [ ] slg_test#0050 - Nagi's disappointed groan - The sing-song tilde makes her sound cutesy - Ugh... No way...
+- [ ] slg_test#0852 - Hinagiku exclaims over perfection - The internal tilde feels more like Izumi - Absolutely perfect!
+- [ ] slg_test#0930 - Sakuya demands a gag as an apology - "One-liner gag" is redundant and weakens her comic timing - Yer fault! Make it up to me with a one-liner!
+- [ ] slg_test#0992 - Sakuya declares the result acceptable - "Within acceptable range" sounds unusually bureaucratic - Wasn't half bad. Let's call it good enough, eh?
+- [ ] slg_test#1088 - Sakuya teases her delighted apprentice - Four dialect markers crowd the line - Look at that grin! That happy yer master won, huh?
+- [ ] slg_test#1118 - Sakuya defines perfection as herself - "ya'll" suggests a different regional accent - Look up "perfect" and there I am! Sakuya Aizawa!
+- [ ] slg_test#1144 - Sakuya requests a gag as her reward - Keep the wording consistent with her demand at #0930 - How 'bout a reward? Let's hear that one-liner!
+- [ ] slg_test#1152 - Sakuya rejects the proverb about winning by losing - Excessive dropped endings distract from the punchline - Whoever said you win by losing lied! Ya win by WINNING!
+- [ ] slg_test#1214 - Isumi flusters silently - Asterisks and extended dots break the established deadpan presentation - ...Fluster, fluster.
+- [ ] slg_test#1218 - Isumi quietly cries - Same presentation issue - ...Sniffle.
+- [ ] slg_test#1224 - Isumi switches moods with a snap - Asterisked sound effect breaks house style - I shall switch moods... Snap. Just like that.
+- [ ] slg_test#1230 - Isumi sees no reason to celebrate - Opening with "Nor" assumes the player also saw the separate reaction at #1228 - ...There is... no need to rejoice...
+- [ ] slg_test#1404 - Isumi smiles quietly - The stage direction obscures her deadpan delivery - ...Smile.
+- [ ] slg_test#1834 - Wataru apologizes for disappointing the player - "Yer" drifts toward Sakuya's Kansai voice - Sorry I let you down.
+- [ ] slg_test#2304 - Ayumu credits her inner Hamster - Reusing #2084's phrasing strengthens the callback - Guess my inner Hamster gave it her all.
+- [ ] slg_test#2770 - Yukiji pants through another effort - Asterisked sound effects break house style - Pant, pant... I'm on a roll. Gotta keep going a little longer...
+- [ ] slg_test#2816 - Yukiji breathlessly denies trying hard - Plain sound effects keep the contradiction immediate - Huff... huff...! Wh-who says I'm trying hard?!
+- [ ] slg_test#2848 - Yukiji is baffled that the player got her to work so hard - "Beyond my understanding" sounds unusually formal - You got ME to work that hard... I just don't get you.
+- [ ] slg_test#2936 - Hermione sniffles over repeated failure - Asterisked sound effect breaks house style - Sniff... Why won't anything go right...?
+- [ ] slg_test#3008 - Hermione doubts he has any strength left - "Put out" introduces an unintended double meaning - I wonder if I have any more in me...
+- [ ] slg_test#3050 - Hermione hopes his performance reflects well on the player - "Saved face" suggests prior humiliation and weakens his courteous enthusiasm - How's that? Did I do you proud?
+- [ ] sys_uranai#0045 - Green and black tea come from the same leaves - The sing-song tilde feels out of character for Hayate. - Green and black tea come from the same leaves. Isn't that amazing?
+- [ ] sys_uranai#0046 - Hayate sleeps in and discovers it's evening - The generic observation weakens his comic realization. - It's nice to sleep in once in a while, isn't it? ...Oh. It's evening.
+- [ ] sys_uranai#0149 - Raise Stamina to achieve Cool - Breaks the repeated advice pattern established in #0143–0154. - Keep getting the wrong type? For a Cool ojousama, raise Stamina too!
+- [ ] sys_uranai#0182 - Returning empty bottles for pocket money - The financial payoff is implicit enough to obscure Hayate's poverty gag. - Return empty bottles to the liquor store for cash. A fortune starts with one yen!
+- [ ] sys_uranai#0216 - A butler depends on his physical health - “His capital” sounds unusually clinical for Hayate's friendly advice. - A butler needs his strength. Be sure to eat right.
+- [ ] sys_uranai#0235 - Hayate assumes pork is the obvious choice for sukiyaki - “The basic choice” dulls the joke about his modest means. - You use pork for sukiyaki, of course... right?
+- [ ] cont_mesage#0044 - Spectators risk falling in the rush - “Falling down is dangerous?!” sounds like a puzzled safety announcement - The crowd storms in! Watch your step, folks!
+- [ ] cont_mesage#0080 - Two fan groups dominate - Long type names push the end of the call onto a fourth line - &a fans and &b fans lead the pack!
+- [ ] cont_mesage#0086 - The same fan type everywhere - The repeated chant loses its ending with Tsundere - &a! &a! &a fans everywhere!
+- [ ] cont_mesage#0087 - Amazement at the sheer number of fans - The exclamation's ending overflows with Tsundere - Whoa! Where did all these &a fans come from?!
+- [ ] cont_mesage#0088 - Astonishment at the crowd - The redundant expression of surprise overflows with Tsundere - Unbelievable! Just look at all those &a fans!
+- [ ] cont_mesage#0093 - An overwhelmingly dominant fan group overruns the venue - The literal repetition sounds cumbersome and loses its final word with Tsundere - A rout! A total rout! &a fans overrun the hall!
+- [ ] cont_mesage#0201 - Neither contestant gives an inch - “How heated!” sounds detached at the height of the action - It's hot! Neither gives an inch!
+- [ ] cont_mesage#0225 - An exciting, closely fought match - “A heated, great match” weakens the closing flourish - What a thriller! What a match!
+- [ ] `arm9#10d7ec` - Nishizawa-san's uniform - Drops the honorific retained on her coat and outfit description. - `Nishizawa-san's Garb`
+- [ ] `arm9#1143cc` - Gym wear without bike shorts - “Spats” breaks the terminology connecting the outfit to #11a624 and the appeal #1026f8. - `No Bike Shorts!`
+- [ ] `arm9#11dd4c, #11de4c, #11e14c, #11e1dc, #11e3cc, #11e47c` - 中華天津炸裂拳 - The gallery renames the move established at #102114 and repeated at #11e71c. - `Tianjin Burst Fist`
+- [ ] `arm9#11e9ac, #11e9e8, #11ebdc, #11ed1c, #11ed80, #11ee5c, #11ef9c` - 覇王・秒殺幽霊波 - Three English names for one move weaken recognition of the original appeal. - `Overlord: Instakill Ghost Wave`
+- [ ] `arm9#11f0f0, #11f190, #11f384, #11f53c, #11f578, #11f76c, #11f7f8` - Detective parody at Bonnou Temple - Changing the temple's name in the gallery obscures the callback to #1025bc. - `The Culprit's at Bonnou Temple`
+- [ ] `arm9#1220b8` - Hesitant opening of the mouth for a bite - The added stutter makes the feeding sound less recognizable. - `"...Aaah..."`
+- [ ] `arm9#122138` - Wataru quietly thanks the player for the video - The neutral wording loses some of his boyish informality. - `"...Thanks for the tape, man."`
