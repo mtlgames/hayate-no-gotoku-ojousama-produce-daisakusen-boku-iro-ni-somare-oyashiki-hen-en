@@ -19,9 +19,9 @@ item_c11	Enter Password	Bg/network_obj_m:c11	0,0,120,24	0	0,2,120,22	LilitaOne-R
 item_c12	Enter Password	Bg/network_obj_m:c12	13,2,122,26	under:10	14,3,120,24	LilitaOne-Regular.ttf@16	0.98				4:7	4:9	4:f,4:f,4:3						パスワード入力
 item_c15	Receive Data	Bg/network_obj_m:c15	0,0,88,24	0	0,2,88,22	LilitaOne-Regular.ttf@16	0.83				4:b	4:d	4:f,4:f,4:3	4:1	0,2				データ受信
 item_c16	Receive Data	Bg/network_obj_m:c16	42,2,90,26	under:8	43,3,88,24	LilitaOne-Regular.ttf@16	0.83				4:b	4:d	4:f,4:f,4:3						データ受信
-back_c17	Back	Bg/network_obj_m:c17	0,0,48,28	under:4	4,3,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				戻る
-back_c18	Back	Bg/network_obj_m:c18	0,0,48,26	under:4	4,2,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				戻る
-back_c19	Back	Bg/network_obj_m:c19	0,0,48,28	under:4	4,3,40,15	button	0.8				1:8	1:4	1:1,1:c	1:d	0,2				戻る
-ok_c20	OK	Bg/network_obj_m:c20	0,0,48,28	under:4	4,3,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
-ok_c21	OK	Bg/network_obj_m:c21	0,0,48,26	under:4	4,2,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
-ok_c22	OK	Bg/network_obj_m:c22	0,0,48,28	under:4	4,3,40,15	button	1				1:8	1:4	1:1,1:c	1:d	0,2				決定
+back_c17	Back	Bg/network_obj_m:c17	0,0,48,28	under:4	5,3,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				戻る
+back_c18	Back	Bg/network_obj_m:c18	0,0,48,26	under:4	5,2,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				戻る
+back_c19	Back	Bg/network_obj_m:c19	0,0,48,28	under:4	5,3,40,15	button	0.8				1:8	1:4	1:1,1:c	1:d	0,2				戻る
+ok_c20	OK	Bg/network_obj_m:c20	0,0,48,28	under:4	5,3,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
+ok_c21	OK	Bg/network_obj_m:c21	0,0,48,26	under:4	5,2,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
+ok_c22	OK	Bg/network_obj_m:c22	0,0,48,28	under:4	5,3,40,15	button	1				1:8	1:4	1:1,1:c	1:d	0,2				決定

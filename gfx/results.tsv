@@ -51,8 +51,8 @@ next_c02	Next	Bg/contest_res_obj_m:c02	0,0,48,30	under:4	4,3,40,15	button	0.8			
 next_c03	Next	Bg/contest_res_obj_m:c03	0,0,48,30	under:4	4,3,40,15	button	0.8				1:8	1:4	1:1,1:c	1:d	0,2				進む
 round_c04	Rd.	Bg/contest_res_obj_m:c04	0,0,24,24	0	0,5,24,14	LilitaOne-Regular.ttf@14	0.85				6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						第
 round_c05		Bg/contest_res_obj_m:c05	0,0,24,24	0															回 (blank: the round number follows Rd.)
-head_c17	Ojousama Contest	Bg/contest_res_obj_m:c17	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	0.8				6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						お嬢様コンテスト
-head_c18	Free Contest	Bg/contest_res_obj_m:c18	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	1				6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						フリーコンテスト
+head_c17	Ojousama Contest	Bg/contest_res_obj_m:c17	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	0.8		r		6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						お嬢様コンテスト
+head_c18	Free Contest	Bg/contest_res_obj_m:c18	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	0.8		r		6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						フリーコンテスト
 name_m_c21	Nagi	Bg/contest_res_obj_m:c21	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						三千院 ナギ
 name_m_c22	Maria	Bg/contest_res_obj_m:c22	0,0,56,24	0	0,7,56,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						マリア
 name_m_c23	Hinagiku	Bg/contest_res_obj_m:c23	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						桂 ヒナギク
