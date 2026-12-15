@@ -1680,7 +1680,7 @@
    "off": 1058256,
    "bytes": 18,
    "jp": "生徒会室からの眺め",
-   "en": "Student Council View"
+   "en": "Council Room View"
   },
   {
    "id": "arm9#1025e4",
@@ -1776,7 +1776,7 @@
    "off": 1058528,
    "bytes": 20,
    "jp": "週刊メイドさんは見た",
-   "en": "Weekly Maid Witness"
+   "en": "Weekly: Maid Saw It!"
   },
   {
    "id": "arm9#1026f8",
@@ -2520,7 +2520,7 @@
    "off": 1061316,
    "bytes": 42,
    "jp": "七色の虹のように変わる乙女心{br}攻撃：{br}防御：",
-   "en": "A maiden's heart of rainbow hues{br}Attack:{br}Defense:"
+   "en": "Rainbow-shifting maiden heart{br}Attack:{br}Defense:"
   },
   {
    "id": "arm9#1031f0",
@@ -3168,7 +3168,7 @@
    "off": 1065532,
    "bytes": 56,
    "jp": "愛と勇気と希望の魔法でお姫様に{br}攻撃：不思議・可憐{br}防御：",
-   "en": "Magic of love, courage and hope{br}Attack: Mystic, Graceful{br}Defense:"
+   "en": "Love & hope make a princess{br}Attack: Mystic, Graceful{br}Defense:"
   },
   {
    "id": "arm9#104278",
@@ -4296,7 +4296,7 @@
    "off": 1103852,
    "bytes": 14,
    "jp": "西沢さんの制服",
-   "en": "Nishizawa's Uniform"
+   "en": "Nishizawa-san's Garb"
   },
   {
    "id": "arm9#10d8dc",
@@ -4568,7 +4568,7 @@
    "off": 1114424,
    "bytes": 16,
    "jp": "紋章師の黒ドレス",
-   "en": "Black Rune Sage Gown"
+   "en": "Rune Master's Gown"
   },
   {
    "id": "arm9#11014c",
@@ -4776,7 +4776,7 @@
    "off": 1131468,
    "bytes": 20,
    "jp": "ノンスパッツ！体操着",
-   "en": "No Spats! Gym Wear"
+   "en": "Gym Kit, No Shorts!"
   },
   {
    "id": "arm9#1143e4",
