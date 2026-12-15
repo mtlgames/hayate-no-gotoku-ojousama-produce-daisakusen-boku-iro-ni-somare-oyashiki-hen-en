@@ -66,6 +66,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - Romanized Japanese the glossary keeps (Ojousama, Ojou-sama, Hayate-kun, OJOUSAMA in captions, attack names in
   capital romaji such as MEIREI SASERO) is intended.
 - The kana input keys of the name and password keyboards stay Japanese (they type Japanese names).
+- The game's own art and layout, as in the original: the RIVAL / OJYOSAMA label on the audience screen; the white
+  dithered romaji strip (TSUNDERE, PEPPY...) under the type badge; stat-change arrows that cover stat labels on the
+  produce/training screens; the rental hand cursor covering the first row's 1WEEK tag; choice text left-aligned in
+  its panel; the minigame title "Sanzenin ★※□●" (a gag name, symbols and all).
 - The large ハヤテのごとく! series logo (title screen, title menu, logo art) is kept by ruling D5; the English
   subtitle lines around it ("Ojousama Produce Operation", "Be My Color!", "Mansion") are the translation.
 

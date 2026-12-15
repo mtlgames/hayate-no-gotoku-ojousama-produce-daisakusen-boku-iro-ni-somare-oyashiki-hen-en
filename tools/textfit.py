@@ -13,7 +13,8 @@ PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")
 # full name 16), @1-@6 contestant names ("Hermione-ojousama" = 17), %1/%2 butler name (12), %a venue ("Hakuo Academy
 # Auditorium" = 24), %m/%n outfit (20), &0-&6/&a-&k appeal types ("Tsundere"/"Graceful" = 8), &v/&w appeal name (30).
 EXPAND = {
-    "@p": 16, "@l": 16, "@t": 16,
+    "@p": 20,  # the entered player name: 10 fullwidth characters, 2 cells each (phase 8 stress saves)
+    "@l": 16, "@t": 16,
     "@j": 8,  # the selected character's given name (Hinagiku, Hermione); seen in phase 8 viewer QA
     **{f"@{d}": 17 for d in "123456789"},
     "%1": 12, "%2": 12, "%a": 24, "%m": 20, "%n": 20,

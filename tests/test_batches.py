@@ -12,7 +12,7 @@ import textfit  # noqa: E402
 def test_cells_count_ascii_fullwidth_and_placeholders():
     assert textfit.cells("Nagi") == 4
     assert textfit.cells("♪") == 2
-    assert textfit.cells("@p-san") == 16 + 4
+    assert textfit.cells("@p-san") == 20 + 4  # the player name: 10 fullwidth characters
     assert textfit.cells("%2d days") == 2 + 5
     assert textfit.cells("@j{3}") == 8  # @j draws the selected character's given name (Hermione = 8)
 

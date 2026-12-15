@@ -3,65 +3,65 @@ logo_0		Bg/adv_tut0_s:m	60,0,84,15	15												チュートリアル
 head_0	Produce	Bg/adv_tut0_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	1.0	14								プロデュース			
 sub_0	Training Your Ojousama	Bg/adv_tut0_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								お嬢様の育成について			
 cap_0_0	Pink Face Command	Bg/adv_tut0_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								ピンクかおコマンド	l		
-qty_0_0	-1 ea	Bg/adv_tut0_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_0_0	-1 ea	Bg/adv_tut0_s:m	142,198,38,13	15	138,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_0_1	Green Face Command	Bg/adv_tut0_s:m	24,214,118,13	15	24,214,118,13	LiberationSans-Regular.ttf@12	0.92	14								みどりかおコマンド	l		
-qty_0_1	-1 ea	Bg/adv_tut0_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_0_1	-1 ea	Bg/adv_tut0_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_0_2	Blue Face Command	Bg/adv_tut0_s:m	24,230,118,13	15	24,230,118,13	LiberationSans-Regular.ttf@12	0.99	14								あおかおコマンド	l		
-qty_0_2	-1 ea	Bg/adv_tut0_s:m	142,230,38,13	15	142,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_0_2	-1 ea	Bg/adv_tut0_s:m	142,230,38,13	15	138,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 logo_1		Bg/adv_tut1_s:m	60,0,84,15	15												チュートリアル			
 head_1	Setup	Bg/adv_tut1_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	1.0	14								セットアップ			
 sub_1	About Appeals	Bg/adv_tut1_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								アピールについて			
 cap_1_0	Equipped Video	Bg/adv_tut1_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								そうびちゅうのビデオ	l		
-qty_1_0	-1 ea	Bg/adv_tut1_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_1_0	-1 ea	Bg/adv_tut1_s:m	142,198,38,13	15	138,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_1_1	Rented Video	Bg/adv_tut1_s:m	24,214,118,13	15	24,214,118,13	LiberationSans-Regular.ttf@12	1.0	14								かりているビデオ	l		
-qty_1_1	-1 ea	Bg/adv_tut1_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_1_1	-1 ea	Bg/adv_tut1_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 logo_2		Bg/adv_tut2_s:m	60,0,84,15	15												チュートリアル			
 head_2	Status	Bg/adv_tut2_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	1.0	14								ステータス			
 sub_2	Your Ojousama's Strength	Bg/adv_tut2_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								お嬢様の強さについて			
 cap_2_0	Left Screen	Bg/adv_tut2_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								ひだりがめん	l		
-qty_2_0	-1 ea	Bg/adv_tut2_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_2_0	-1 ea	Bg/adv_tut2_s:m	142,198,38,13	15	138,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_2_1	Right Screen	Bg/adv_tut2_s:m	24,214,118,13	15	24,214,118,13	LiberationSans-Regular.ttf@12	1.0	14								みぎがめん	l		
-qty_2_1	-1 ea	Bg/adv_tut2_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_2_1	-1 ea	Bg/adv_tut2_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 logo_3		Bg/adv_tut3_s:m	60,0,84,15	15												チュートリアル			
 head_3	Inside Hakuo Academy	Bg/adv_tut3_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	1.0	14								日皇学院内			
 sub_3	Scouting Rival Ojousama	Bg/adv_tut3_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								ライバルお嬢様の偵察について			
 cap_3_0	Classroom	Bg/adv_tut3_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								きょうしつ	l		
-qty_3_0	-1 ea	Bg/adv_tut3_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_3_0	-1 ea	Bg/adv_tut3_s:m	142,198,38,13	15	138,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_3_1	Courtyard	Bg/adv_tut3_s:m	24,214,118,13	15	24,214,118,13	LiberationSans-Regular.ttf@12	1.0	14								なかにわ	l		
-qty_3_1	-1 ea	Bg/adv_tut3_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_3_1	-1 ea	Bg/adv_tut3_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_3_2	Auditorium	Bg/adv_tut3_s:m	24,230,118,13	15	24,230,118,13	LiberationSans-Regular.ttf@12	1.0	14								こうどう	l		
-qty_3_2	-1 ea	Bg/adv_tut3_s:m	142,230,38,13	15	142,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_3_2	-1 ea	Bg/adv_tut3_s:m	142,230,38,13	15	138,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 logo_4		Bg/adv_tut4_s:m	60,0,84,15	15												チュートリアル			
 head_4	Rental Shop Tachibana	Bg/adv_tut4_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	0.99	14								レンタルショップタチバナ			
 sub_4	Renting Videos	Bg/adv_tut4_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								ビデオのレンタルについて			
 cap_4_0	Tsundere Video	Bg/adv_tut4_s:m	24,174,118,12	15	24,174,118,12	LiberationSans-Regular.ttf@11	1.0	14								ツンデレビデオ	l		
-qty_4_0	-1 ea	Bg/adv_tut4_s:m	142,174,38,12	15	142,174,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
+qty_4_0	-1 ea	Bg/adv_tut4_s:m	142,174,38,12	15	138,174,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
 cap_4_1	Peppy Video	Bg/adv_tut4_s:m	24,186,118,12	15	24,186,118,12	LiberationSans-Regular.ttf@11	1.0	14								げんきビデオ	l		
-qty_4_1	-1 ea	Bg/adv_tut4_s:m	142,186,38,12	15	142,186,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
+qty_4_1	-1 ea	Bg/adv_tut4_s:m	142,186,38,12	15	138,186,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
 cap_4_2	Graceful Video	Bg/adv_tut4_s:m	24,198,118,12	15	24,198,118,12	LiberationSans-Regular.ttf@11	1.0	14								かれんビデオ	l		
-qty_4_2	-1 ea	Bg/adv_tut4_s:m	142,198,38,12	15	142,198,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
+qty_4_2	-1 ea	Bg/adv_tut4_s:m	142,198,38,12	15	138,198,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
 cap_4_3	Cool Video	Bg/adv_tut4_s:m	24,210,118,12	15	24,210,118,12	LiberationSans-Regular.ttf@11	1.0	14								クールビデオ	l		
-qty_4_3	-1 ea	Bg/adv_tut4_s:m	142,210,38,12	15	142,210,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
+qty_4_3	-1 ea	Bg/adv_tut4_s:m	142,210,38,12	15	138,210,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
 cap_4_4	Moe Video	Bg/adv_tut4_s:m	24,222,118,12	15	24,222,118,12	LiberationSans-Regular.ttf@11	1.0	14								もえビデオ	l		
-qty_4_4	-1 ea	Bg/adv_tut4_s:m	142,222,38,12	15	142,222,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
+qty_4_4	-1 ea	Bg/adv_tut4_s:m	142,222,38,12	15	138,222,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
 cap_4_5	Mystic Video	Bg/adv_tut4_s:m	24,234,118,12	15	24,234,118,12	LiberationSans-Regular.ttf@11	1.0	14								ふしぎビデオ	l		
-qty_4_5	-1 ea	Bg/adv_tut4_s:m	142,234,38,12	15	142,234,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
+qty_4_5	-1 ea	Bg/adv_tut4_s:m	142,234,38,12	15	138,234,38,12	LiberationSans-Regular.ttf@11	1	14								-1ひき	r		
 logo_5		Bg/adv_tut5_s:m	60,0,84,15	15												チュートリアル			
 head_5	Ojousama Contest	Bg/adv_tut5_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@16	1.0	14								お嬢様コンテスト			
 sub_5	About the Contest	Bg/adv_tut5_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								コンテストについて			
 cap_5_0	Rival A	Bg/adv_tut5_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								ライバルA	l		
-qty_5_0	-1 ea	Bg/adv_tut5_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_5_0	-1 ea	Bg/adv_tut5_s:m	142,198,38,13	15	138,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_5_1	Rival B	Bg/adv_tut5_s:m	24,214,118,13	15	24,214,118,13	LiberationSans-Regular.ttf@12	1.0	14								ライバルB	l		
-qty_5_1	-1 ea	Bg/adv_tut5_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_5_1	-1 ea	Bg/adv_tut5_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_5_2	Rival C	Bg/adv_tut5_s:m	24,230,118,13	15	24,230,118,13	LiberationSans-Regular.ttf@12	1.0	14								ライバルC	l		
-qty_5_2	-1 ea	Bg/adv_tut5_s:m	142,230,38,13	15	142,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_5_2	-1 ea	Bg/adv_tut5_s:m	142,230,38,13	15	138,230,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 logo_6		Bg/adv_tut6_s:m	60,0,84,15	15												チュートリアル			
 head_6	Ojousama Contest Preparation	Bg/adv_tut6_s:m	9,58,175,20	15	10,58,172,20	LiberationSans-Regular.ttf@14	0.85	14								お嬢様コンテストの準備			
 sub_6	About the Town	Bg/adv_tut6_s:m	10,81,172,13	15	10,82,172,12	LiberationSans-Regular.ttf@11	1.0	14								街について			
 cap_6_0	To Town	Bg/adv_tut6_s:m	24,198,118,13	15	24,198,118,13	LiberationSans-Regular.ttf@12	1.0	14								まちへ	l		
-qty_6_0	-1 ea	Bg/adv_tut6_s:m	142,198,38,13	15	142,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_6_0	-1 ea	Bg/adv_tut6_s:m	142,198,38,13	15	138,198,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 cap_6_1	Town Map	Bg/adv_tut6_s:m	24,214,118,13	15	24,214,118,13	LiberationSans-Regular.ttf@12	1.0	14								まちマップ	l		
-qty_6_1	-1 ea	Bg/adv_tut6_s:m	142,214,38,13	15	142,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
+qty_6_1	-1 ea	Bg/adv_tut6_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regular.ttf@12	1	14								-1ひき	r		
 plate_class	Class	Bg/adv_tut3_s:m	35,139,22,12	94	35,139,22,12	LiberationSans-Bold.ttf@8	1.0	82								教室			
 plate_yard	Yard	Bg/adv_tut3_s:m	99,139,22,12	110	99,139,22,12	LiberationSans-Bold.ttf@8	1.0	98								中庭			
 plate_hall	Hall	Bg/adv_tut3_s:m	162,139,22,12	126	162,139,22,12	LiberationSans-Bold.ttf@8	1.0	114								講堂			

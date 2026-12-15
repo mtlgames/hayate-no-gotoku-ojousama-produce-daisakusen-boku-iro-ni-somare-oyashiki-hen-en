@@ -122,7 +122,7 @@ appear in the English. Words with several natural renderings are under "Preferre
   庶民 commoner; メイド服 maid uniform; あったか～い "Warm~"; おじょコン Ojou-Con; ホーション Hotion; 力のシード Power
   Seed; 賢さのシード Smarts Seed; プライドの種 Pride Seed; ハーヤン Hayan.
 - Signature moves (contest {3...} spans): 行け！タマ！！ Go, Tama!!; 唸れ私のＧペン！！ Roar, My G-Pen!!; 面・胴・小手・突き
-  Men! Do! Kote! Tsuki!; 有能シスター Capable Sister; 芸人ソウル！ Comedian Soul!; 姐さんのやさしさ Big Sis's Kindness;
+  Men! Do! Kote! Tsuki!!; 有能シスター Capable Sister; 芸人ソウル！ Comedian Soul!; 姐さんのやさしさ Big Sis's Kindness;
   ツッコミストリーム Comeback Stream; 猫の飛翔！ Flight of the Cat!; ドジっ娘スキル２００％ Klutz Skill 200%; 眼鏡Ｂｅａｍ！
   Glasses Beam!; 魂で感じろ！！ Feel It With Your Soul!!; ツンデレカッコ良いぜ！ Tsundere Is Cool!; ハムスタークラーッシュ
   Hamster Crash!!; マジカルハーマイオニーパワ～！ Magical Hermione Power~!
