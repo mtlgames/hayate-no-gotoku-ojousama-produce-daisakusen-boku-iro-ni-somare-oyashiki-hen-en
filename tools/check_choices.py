@@ -140,10 +140,19 @@ def main():
             print(name, status, flush=True)
             lines.append(f"{name}\t{status}\n")
             bad += bool(problems)
-    if not args.only:
-        # tools/check_qa.py accepts this record only for the build it names.
-        sha = hashlib.sha1(EN.read_bytes()).hexdigest()
-        (OUT / "results.tsv").write_text(f"#build\t{sha}\n" + "".join(lines), encoding="utf8")
+    # tools/check_qa.py accepts this record only for the build it names. --only re-runs (an emulator
+    # that hung, say) replace their rows in a record of the same build; any other build starts over.
+    sha = hashlib.sha1(EN.read_bytes()).hexdigest()
+    record = OUT / "results.tsv"
+    if args.only:
+        old = record.read_text(encoding="utf8").splitlines(keepends=True) if record.exists() else []
+        if not old or old[0] != f"#build\t{sha}\n":
+            lines = None
+        else:
+            redone = {line.split("\t")[0]: line for line in lines}
+            lines = [redone.pop(line.split("\t")[0], line) for line in old[1:]] + list(redone.values())
+    if lines is not None:
+        record.write_text(f"#build\t{sha}\n" + "".join(lines), encoding="utf8")
     if bad:
         sys.exit(f"{bad} of {len(sets)} choice sets failed")
     print(f"All {len(sets)} choice sets pass")
