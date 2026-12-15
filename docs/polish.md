@@ -2126,3 +2126,86 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] adv_op_00#0016 - Hayate names the game before revealing its protagonist - Title differs from the glossary's established wording - `In "Ojousama Produce Operation: Be Dyed in My Colors!"...`
 - [ ] adv_op_01#0006 - Hayate sheepishly admits his disappointment - The sing-song tilde weakens his embarrassed hesitation - `I'd hoped you'd spare me this one... Just kidding.`
 - [ ] adv_op_01#0028 - Hayate announces the game title again - Align both appearances with the glossary while preserving the explicit breaks - `Now, Hayate the Combat Butler!@n"Ojousama Produce Operation:@nBe Dyed in My Colors!"`
+- [ ] sys_08_01#0085 - I'll make you happy after this battle - "Properly happy" sounds unnatural in Maria's teasing promise. - Once we get through this battle, I'll give you something to smile about.
+- [ ] sys_08_01#0261 - Finding time between chores - The vague English leaves the player struggling to connect her suggestion with the break at #0265. - Haven't you thought of squeezing in a little fun between chores...?
+- [ ] sys_08_01#0870 - His thoughtfulness means the most - "Happy for the thought" weakens her sincere appreciation. - More than anything... it's the thought that makes me happy.
+- [ ] sys_08_01#1110 - Sigh - Asterisks break the established rendering at #0041, #0382 and #0612. - Sigh...
+- [ ] sys_08_01#1311 - Just teasing about playing newlyweds - The internal tilde and abrupt "Obviously" make Maria sound unusually childish and dismissive. - ...Just teasing. You knew I was joking, didn't you?
+- [ ] sys_08_01#1347 - Saying that in public is embarrassing - "You're embarrassing" sounds personally contemptuous after her flustered silence. - Saying that in public... How embarrassing.
+- [ ] sys_08_00#0154 - Nagi demands a demonstration of his faith - The doubled “me” spoils her mock-divine command - `Then go on, show me your devotion!`
+- [ ] sys_08_00#0569 - Nagi whines about his refusal - The sing-song tilde makes her sound like Izumi - `Ehhh? Why not?!`
+- [ ] sys_08_00#0735 - Nagi eagerly agrees - “Yeah, yeah!” can sound dismissive before her excited anticipation in #0737 - `Right! Right!`
+- [ ] sys_08_00#0876 - Nagi demands a better reward - The sing-song ending softens her entitled complaint - `If it's a reward, give me something better!`
+- [ ] sys_08_00#0906 - Nagi admits she had been looking forward to his song - The tilde makes her disappointment sound playful - `...I was looking forward to it a little, good or bad.`
+- [ ] sys_08_00#0940 - Nagi asks what the butler enjoys about participating - The stiff phrasing obscures the question answered by all three choices - `Anyway, what's fun about all this for you as a butler?`
+- [ ] sys_08_00#1080 - Nagi wonders whether he dislikes going with her - The awkward English buries the hurt that prompts her to call it a date in #1082 - `...Is going to the park with ME really that awful?`
+- [ ] sys_08_00#1094 - Nagi protests his last-minute objection - The sing-song ending weakens her indignation - `Ehhh, don't tell me that NOW!`
+- [ ] sys_08_00#1180 - Nagi defensively claims she attends school occasionally - “Properly” obscures the joke that occasional attendance is her idea of diligence - `I don't skip because it's boring. I make a point of going... now and then.`
+- [ ] sys_08_00#1279 - Nagi echoes the player's grand promise - Restore the wording of #1187 before she goes off on her underground-civilization tangent - `The depths of the earth, huh...`
+- [ ] `adv_00_13#0068` - Ayumu greets her upcoming opponent - “Next time” suggests a later encounter despite the imminent match. - `Oh, Nagi-chan! Let's have a good match!`
+- [ ] `adv_00_17#0048` - Sakuya promises a different result next time - Her Kansai voice briefly disappears into a generic rival line. - `Next time won't be so easy, ya hear?`
+- [ ] `adv_00_18#0114` - Izumi boasts about being the class rep - The formal “class representative” loses her playful nickname and differs from the glossary. - `Hee hee hee! Never underestimate the Class Rep♪`
+- [ ] `adv_00_25#0010` - Nagi complains about the tree's ordinary appearance - “Like” and the trailing tilde make her sound unusually cutesy during her increasingly insulting appraisal. - `You know, something a bit more... legendary.`
+- [ ] `adv_00_26#0008` - Nagi asks what happens now the contest is over - Make the epilogue timing explicit, consistent with `#0024`. - `So... um... now that the contest's over, what'll you do?`
+- [ ] `adv_00_31#0036` - Nagi explains her kitten strategy - “Silly” is unusually sweet for her trademark バカ retort. - `You fool. Shiranui's so cute they'll drop their guard in an instant.`
+- [ ] `sys_07_00#0020` - Maria looks forward to their match - “Ufufu” breaks the established English rendering of her soft laugh. - `Hehe. I'll look forward to our match, then.`
+- [ ] `sys_07_00#0026` - Maria sees through Nagi's scouting excuse - Same laugh inconsistency. - `Hehe. Here to spy on me, aren't you?`
+- [ ] `sys_07_00#0030` - Maria sweetly warns that she won't hold back - “Ufufufu” makes the teasing sound more sinister than her established voice. - `Either way, I won't hold back. Do your best, all right?`
+- [ ] `adv_01_13#0046` - Maria politely deflects Wataru's question - “Don't ask me” sounds unusually curt. - `Well, I could hardly say...`
+- [ ] `adv_01_15#0058` - Izumi's superhero entrance - Restore her established Class Rep nickname. - `Heh heh heh... Class Rep Red has arrived!`
+- [ ] `adv_01_18#0124` - Izumi boasts about winning - Keep the same nickname. - `Heh heh heh! The Class Rep's pretty tough, huh~?`
+- [ ] `adv_01_19#0116` - Izumi admits defeat - “Class President-san” changes her title and muddles the distinction from Hinagiku. - `Aww... Even the Class Rep isn't invincible~!`
+- [ ] `adv_01_19#0264` - Maria shyly suggests singing together - The double negative buries a sweet invitation. - `...wouldn't it be nice to sing together as we walk?`
+- [ ] `adv_01_23#0065` - Maria protests she once had childish tastes - Repeated “had” blunts the teasing age joke. - `Even I had a child's palate once, you know.`
+- [ ] `adv_01_24#0107` - Maria teasing the sleeping player - “Kiddiiing” sounds more like Izumi than Maria. - `Just teasing.`
+- [ ] `adv_01_32#0080` - Maria corrects herself about eye contact - The dangling “but.” disrupts the embarrassed reversal. - `...I know it's polite to look at the person speaking, but...`
+- [ ] `adv_01_32#0214` - Maria appeals to the person always beside her - The stiff relative clause weakens the deliberately tender setup. - `You're always by my side... You understand, don't you?`
+- [ ] `sys_07_01#0004` - Maria laughs while admitting she's scouting - Scouting abruptly switches her established “Hehe” to “Fufu”. - `Hehe, I'm scouting. Scouting.`
+- [ ] `sys_07_01#0022` - Maria promises to teach Nagi a lesson - Restore her usual laugh and mock-stern confidence. - `Hehe. I'll have to make it quite clear she still can't beat me.`
+- [ ] `sys_07_01#0024` - Nagi's triumphant laugh - Match her villainous chuckle in `adv_01_13#0002`. - `Heh heh heh... So even Maria's scouting the competition.`
+- [ ] `sys_07_01#0036` - Maria teases Hinagiku - Restore Maria's usual laugh. - `Hehe, who knows? What if I did?`
+- [ ] `sys_07_01#0048` - Mutual scouting - Restore Maria's usual laugh. - `Hehe, we're feeling each other out, aren't we?`
+- [ ] `sys_07_01#0128` - Scouting as strategy - Restore Maria's usual laugh. - `Hehe, it's all part of the strategy.`
+- [ ] `sys_07_01#0138` - Maria catches Saki scouting - Restore Maria's usual laugh. - `Hehe, what a coincidence!`
+- [ ] `sys_07_01#0160` - Maria contradicts Wataru - Restore Maria's usual laugh. - `Hehe, that's not true at all.`
+- [ ] `sys_07_01#0196` - Ayumu flees - Restore Maria's usual laugh and understated confidence. - `Hehehe. She got away. I doubt I'll lose, though.`
+- [ ] `sys_07_01#0216` - Ayumu's strength remains unclear - Restore Maria's usual laugh. - `Hehehe. Who knows which of us is stronger now?`
+- [ ] `sys_07_01#0234` - Izumi boasts about her secrets - Restore her established nickname and singsong ending. - `The Class Rep... has lots of secrets~♪`
+- [ ] `sys_07_01#0270` - Maria questions Yukiji's professionalism - The trailing “that woman” spoils the deadpan delivery. - `That woman... is a teacher, isn't she...?`
+- [ ] `sys_07_01#0306` - Maria cheerfully admits she's interfering - Restore her familiar laugh and teasing register. - `Hehe, am I in your way? Well, that was part of the plan.`
+- [ ] `sys_08_02#0013` - Enthusiasm alone gets nowhere - Awkward phrasing blunts her practical, competitive voice - `...Still, all that drive won't help if we're just spinning our wheels...`
+- [ ] `sys_08_02#0039` - Do it in style - “Go at it in a cooler way” weakens her rallying cry after calling surrender uncool - `Come on, if we're in this, let's win in style!`
+- [ ] `sys_08_02#0317` - Scolding him about his preparation - Stray “you” interrupts the reprimand continuing into #0319 - `Honestly, whether it's the Ojousama Contest or your work as a butler...`
+- [ ] `sys_08_02#0341` - Flustered hesitation - Double ellipsis conflicts with the house punctuation rule - `... Wh-what should I ask for? I'll think it over.`
+- [ ] `sys_08_02#0428` - Difficult to say, but surely wonderful - “It's hard” obscures the connection to the player's “Hard to say?” choice - `Hard to say, but it must be wonderful.`
+- [ ] `sys_08_02#0610` - A girl her age naturally thinks about boyfriends - The cumbersome double negative muffles her embarrassed concession - `W-well... of course a girl my age thinks about it, but...`
+- [ ] `sys_08_02#0813` - Ultimate shinai - The choice uses “bamboo sword” while the subsequent replies consistently use the glossary term - `The ultimate shinai`
+- [ ] `sys_08_02#0892` - Reluctance to swing around a special gift - The awkward negative construction undercuts the tenderness of #0890 - `...so I'd feel a little funny swinging it around.`
+- [ ] adv_02_14#0062 - Izumi introduces herself as Class Rep Red - The expanded title loses the snappy superhero name used in the Final - `Yaaay! Class Rep Red, reporting for duty!`
+- [ ] adv_02_17#0048 - Sakuya warns that one lapse in space can be fatal - Her Kansai patter disappears into textbook prose - `In space, one slip and yer a goner.`
+- [ ] adv_02_19#0046 - Sakuya enjoyed the match more than losing hurt - “More fun than that” obscures her warm concession and loses her dialect - `But I had too much fun to sulk. Ya gave me a great match!`
+- [ ] adv_02_23#0055 - Hinagiku nervously insists he accept her chocolate in return - “Accept it properly” sounds procedural and blunts the romantic reversal - `Y-you'd better take mine, okay...?`
+- [ ] adv_02_24#0054 - Hinagiku wishes to feel this happy next birthday too - “Greet next year's birthday” sounds stiff at the scene's tenderest moment - `I hope I'm this happy on my birthday next year, too.`
+- [ ] adv_02_25#0032 - Hinagiku finally snaps at the Tree - “Said whatever you liked” lacks the force that sends the Tree scrambling - `You've got some nerve saying all that to me!`
+- [ ] adv_02_28#0020 - The player calls her signature move bossy - The move name differs from the glossary's settled rendering - `"The President's Command!" sounds bossy, you say?`
+- [ ] adv_02_31#0034 - Hinagiku revisits the same move's unintended effects - Keep the established name consistent across both conversations - `I just noticed "The President's Command!" affects everyone around me, too.`
+- [ ] adv_02_32#0028 - Hinagiku apologizes after pushing him away - “Emotionally unstable” sounds clinical during a rare vulnerable admission - `Sorry... My feelings are all over the place.`
+- [ ] sys_07_02#0224 - Izumi boasts that a quick look cannot defeat her - Restore her recurring Class Rep persona - `Nice try, Hina-chan! It'll take more than a peek to beat the Class Rep~!`
+- [ ] sys_07_02#0226 - Hinagiku counters Izumi's boast with her own title - Match the preceding nickname for the retort - `Class Rep? I'm the student council president, you know...`
+- [ ] sys_08_03#0057 - Excessive praise - “Butter me up to death” mixes idioms and blunts the retort. - `Tryin' to drown me in praise?`
+- [ ] sys_08_03#0077 - Supply the straight-man response - “Retort” sounds academic for an excited comedy partner. - `I'll play straight man!`
+- [ ] sys_08_03#0318 - Tentative agreement - The English trails off before expressing any opinion, making the agreement replies less natural. - `I suppose so...`
+- [ ] sys_08_03#0435 - Ruthlessly strict training - “My trainin' is Spartan” sounds stiff during her flustered reversal. - `...J-just so ya know, I train 'em hard!`
+- [ ] sys_08_03#0491 - Praise his idea - “Nice idea, you!” sounds unnatural. - `Good thinkin'!`
+- [ ] sys_08_03#0529 - Already decided her wish - Awkward phrasing drains her confident opening. - `My wish for the Legendary Tree? You bet I've picked one!`
+- [ ] sys_08_03#0544 - He doesn't understand her feelings - The dangling introductory clause weakens her hurt outburst. - `...Ya don't even know how I feel! Grow up already.`
+- [ ] sys_08_03#0746 - A quick gag - Match the recurring gag choice at #0009. - `A quick gag`
+- [ ] sys_08_03#0865 - Deadpan dismissal - Excessive punctuation. - `...Lame.`
+- [ ] sys_08_03#0947 - Question whether he's human - Tighten the punchline and restore Sakuya's voice. - `...Wait, are ya even human?`
+- [ ] sys_08_03#0974 - Suspects she guessed correctly - Excessive punctuation. - `...What's that face? Don't tell me I guessed right...`
+- [ ] sys_08_03#0995 - Carousel turning - Normalize the ellipsis while retaining the repeated motion. - `...Round and round`
+- [ ] sys_08_03#0996 - Carousel turning - Match the preceding beat. - `...Round and round`
+- [ ] sys_08_03#1123 - Deadpan reversal after laughing - Match her earlier dismissal at #0049. - `...Not funny.`
+- [ ] sys_08_03#1147 - Hesitant response - Excessive punctuation. - `...Really?`
+- [ ] sys_08_03#1272 - Sarcastic reversal - Excessive punctuation delays the punchline. - `...That was sarcasm, obviously.`
+- [ ] sys_08_03#1276 - Embarrassed reaction - Excessive punctuation. - `...Wh-why's yer face turnin' red?!`

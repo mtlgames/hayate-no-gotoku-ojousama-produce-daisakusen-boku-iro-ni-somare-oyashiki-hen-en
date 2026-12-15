@@ -560,7 +560,7 @@
    "off": 5708,
    "bytes": 58,
    "jp": "ボケの一つでもかまして@nウチをリラックス@nさせてほしいわ。",
-   "en": "Go on, play the funny man for a bit. Help me loosen up, will ya?"
+   "en": "Play the funny man, will ya? Tell me a joke to help me relax."
   },
   {
    "id": "sys_07_01#0071",
@@ -1088,7 +1088,7 @@
    "off": 9354,
    "bytes": 44,
    "jp": "どうしてここに…@nま、まさかマリアさんも！？",
-   "en": "Why are you here...? D-don't tell me you're scouting too, Maria-san?!"
+   "en": "Why are you here...? D-don't tell me... You too, Maria-san?!"
   },
   {
    "id": "sys_07_01#0137",
@@ -1584,7 +1584,7 @@
    "off": 13048,
    "bytes": 10,
    "jp": "…………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "sys_07_01#0199",
@@ -2208,7 +2208,7 @@
    "off": 17372,
    "bytes": 10,
    "jp": "…………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "sys_07_01#0277",
@@ -2320,7 +2320,7 @@
    "off": 18246,
    "bytes": 72,
    "jp": "ふふっ、泣かせてしまいました@nね。でも当然、負けるつもりは@nないですよ。",
-   "en": "Fufu, I made him cry. But of course, I have no intention of losing."
+   "en": "Hehe, I made Hermione cry. I still have no intention of losing."
   },
   {
    "id": "sys_07_01#0291",
@@ -2400,7 +2400,7 @@
    "off": 18840,
    "bytes": 48,
    "jp": "憎めないというか…@nなんだかやりにくいですね～。",
-   "en": "I can't bring myself to dislike him... It makes this kind of awkward~"
+   "en": "It's hard to dislike Hermione... That makes this rather awkward."
   },
   {
    "id": "sys_07_01#0301",
@@ -2480,7 +2480,7 @@
    "off": 19404,
    "bytes": 84,
    "jp": "んー、手強い相手だという事は@n分かっているんですけど…@nなんだか力が入りませんねぇ。",
-   "en": "Hmm, I know he's a tough opponent... but somehow I can't get fired up."
+   "en": "Hmm... A tough opponent, I know. So why can't I get fired up."
   }
  ]
 }
