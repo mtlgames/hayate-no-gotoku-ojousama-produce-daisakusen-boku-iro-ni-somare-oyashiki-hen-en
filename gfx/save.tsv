@@ -1,0 +1,60 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track
+btn_ok	OK	Bg/save_obj_s:c01	0,0,48,29	under:4	5,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定			
+btn_ok_off	OK	Bg/save_obj_s:c03	0,0,48,29	under:4	5,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定			
+btn_ok_down	OK	Bg/save_obj_s:c05	0,0,48,27	under:4	5,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定			
+btn_back	BACK	Bg/save_obj_s:c02	0,0,48,29	under:4	5,3,40,15	button	0.74	0:8	0:4	0:1,0:c	0:d	0,2				戻る			
+btn_back_off	BACK	Bg/save_obj_s:c04	0,0,48,29	under:4	5,3,40,15	button	0.74	1:8	1:4	1:1,1:c	1:d	0,2				戻る			
+btn_back_down	BACK	Bg/save_obj_s:c06	0,0,48,27	under:4	5,3,40,15	button	0.74	0:8	0:4	0:1,0:c	0:d	0,2				戻る			
+btn_yes	YES	Bg/save_obj_s:c07	0,0,48,27	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい			
+btn_yes_off	YES	Bg/save_obj_s:c09	0,0,48,27	under:4	4,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				はい			
+btn_yes_down	YES	Bg/save_obj_s:c11	0,0,48,27	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい			
+btn_no	NO	Bg/save_obj_s:c08	0,0,48,27	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ			
+btn_no_off	NO	Bg/save_obj_s:c10	0,0,48,27	under:4	4,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				いいえ			
+btn_no_down	NO	Bg/save_obj_s:c12	0,0,48,27	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ			
+btn_end	END	Bg/save_obj_s:c36	0,0,48,29	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				終了			
+btn_end_off	END	Bg/save_obj_s:c38	0,0,48,29	under:4	4,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				終了			
+btn_end_down	END	Bg/save_obj_s:c37	0,0,48,29	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				終了			
+btn_next	NEXT	Bg/save_obj_s:c39	0,0,48,29	under:4	4,3,40,15	button	0.78	0:8	0:4	0:1,0:c	0:d	0,2				進む			
+btn_next_off	NEXT	Bg/save_obj_s:c41	0,0,48,29	under:4	4,3,40,15	button	0.78	1:8	1:4	1:1,1:c	1:d	0,2				進む			
+btn_next_down	NEXT	Bg/save_obj_s:c40	0,0,48,29	under:4	4,3,40,15	button	0.78	0:8	0:4	0:1,0:c	0:d	0,2				進む			
+head_c13		Bg/save_obj_s:c13														ロード			
+head_c14		Bg/save_obj_s:c14														セーブ			
+page_c19		Bg/save_obj_s:c19														前ページ			
+page_c20		Bg/save_obj_s:c20														次ページ			
+page_c21		Bg/save_obj_s:c21														前ページ			
+page_c22		Bg/save_obj_s:c22														次ページ			
+page_c23		Bg/save_obj_s:c23														前ページ			
+page_c24		Bg/save_obj_s:c24														次ページ			
+panel_m2		Bg/save_bg_m2:m														名前 日付 大会まで 現在ファン数 + types			
+name_c00	Nagi Sanzenin	Bg/save_obj_m:c00	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						三千院 ナギ			
+name_c01	Maria	Bg/save_obj_m:c01	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						マリア			
+name_c02	Hinagiku Katsura	Bg/save_obj_m:c02	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						桂 ヒナギク			
+name_c03	Sakuya Aizawa	Bg/save_obj_m:c03	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.95	6:1		6:7						愛沢 咲夜			
+name_c04	Isumi Saginomiya	Bg/save_obj_m:c04	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	0.95	6:1		6:7						鷺ノ宮 伊澄			
+name_c05	Saki Kijima	Bg/save_obj_m:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						貴嶋 サキ			
+name_c06	Wataru	Bg/save_obj_m:c06	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						橘 ワタル			
+name_c07	Ayumu	Bg/save_obj_m:c07	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						西沢 歩			
+name_c08	Izumi	Bg/save_obj_m:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						瀬川 泉			
+name_c09	Yukiji	Bg/save_obj_m:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						桂 雪路			
+name_c10	Hermione	Bg/save_obj_m:c10	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@9	1	6:1		6:7						ハーマイオニー			
+date_month	/	Bg/save_obj_m:c11	0,0,16,16	0	2,1,12,13	LiberationSans-Bold.ttf@11		6:1		6:7						月			
+date_day		Bg/save_obj_m:c12	0,0,16,16	0												日			
+count_people		Bg/save_obj_m:c24	0,0,16,16	0												人			
+type_a_c25		Bg/save_obj_m:c25	32,2,56,18	0												ツンデレ			
+type_b_c25		Bg/save_obj_m:c25	32,20,56,9;32,29,55,2;32,31,53,1	0:9												ツンデレ			
+type_c25	Tsundere	Bg/save_obj_m:c25			33,10,55,13	LiberationSans-Bold.ttf@12	0.95	0:5	0:4	0:f						ツンデレ			
+type_a_c26		Bg/save_obj_m:c26	32,2,56,18	0												元気			
+type_b_c26		Bg/save_obj_m:c26	32,20,56,9;32,29,55,2;32,31,53,1	1:9												元気			
+type_c26	Peppy	Bg/save_obj_m:c26			33,10,55,13	LiberationSans-Bold.ttf@12	1	1:3	1:5	1:f						元気			
+type_a_c27		Bg/save_obj_m:c27	32,2,56,18	0												可憐			
+type_b_c27		Bg/save_obj_m:c27	32,20,56,9;32,29,55,2;32,31,53,1	2:9												可憐			
+type_c27	Graceful	Bg/save_obj_m:c27			33,10,55,13	LiberationSans-Bold.ttf@12	1	2:3	2:7	2:f						可憐			
+type_a_c28		Bg/save_obj_m:c28	32,2,56,18	0												クール			
+type_b_c28		Bg/save_obj_m:c28	32,20,56,9;32,29,55,2;32,31,53,1	3:8												クール			
+type_c28	Cool	Bg/save_obj_m:c28			33,10,55,13	LiberationSans-Bold.ttf@12	1	3:3	3:5	3:f						クール			
+type_a_c29		Bg/save_obj_m:c29	32,2,56,18	0												萌え			
+type_b_c29		Bg/save_obj_m:c29	32,20,56,9;32,29,55,2;32,31,53,1	4:b												萌え			
+type_c29	Moe	Bg/save_obj_m:c29			33,10,55,13	LiberationSans-Bold.ttf@12	1	4:3	4:5	4:f						萌え			
+type_a_c30		Bg/save_obj_m:c30	32,2,56,18	0												不思議			
+type_b_c30		Bg/save_obj_m:c30	32,20,56,9;32,29,55,2;32,31,53,1	5:a												不思議			
+type_c30	Mystic	Bg/save_obj_m:c30			33,10,55,13	LiberationSans-Bold.ttf@12	1	5:2	5:5	5:f						不思議			

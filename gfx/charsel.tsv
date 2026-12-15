@@ -1,0 +1,63 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track
+btn_ok	OK	Bg/charasel_obj_s:c01	0,0,48,29	under:4	5,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定			
+btn_ok_off	OK	Bg/charasel_obj_s:c03	0,0,48,29	under:4	5,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定			
+btn_ok_down	OK	Bg/charasel_obj_s:c05	0,0,48,26	under:4	5,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定			
+btn_back	BACK	Bg/charasel_obj_s:c02	0,0,48,29	under:4	5,3,40,15	button	0.74	0:8	0:4	0:1,0:c	0:d	0,2				戻る			
+btn_back_off	BACK	Bg/charasel_obj_s:c04	0,0,48,29	under:4	5,3,40,15	button	0.74	1:8	1:4	1:1,1:c	1:d	0,2				戻る			
+btn_back_down	BACK	Bg/charasel_obj_s:c06	0,0,48,26	under:4	5,3,40,15	button	0.74	0:8	0:4	0:1,0:c	0:d	0,2				戻る			
+btn_yes	YES	Bg/charasel_obj_s:c34	0,0,48,29	under:4	3,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい			
+btn_yes_off	YES	Bg/charasel_obj_s:c36	0,0,48,29	under:4	3,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				はい			
+btn_yes_down	YES	Bg/charasel_obj_s:c35	0,0,48,29	under:4	3,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい			
+btn_no	NO	Bg/charasel_obj_s:c37	0,0,48,29	under:4	0,3,44,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ			
+btn_no_off	NO	Bg/charasel_obj_s:c39	0,0,48,29	under:4	0,3,44,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				いいえ			
+btn_no_down	NO	Bg/charasel_obj_s:c38	0,0,48,29	under:4	0,3,44,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ			
+name_c08	Nagi Sanzenin	Bg/charasel_obj_s:c08	13,0,80,16	0	13,0,80,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						三千院 ナギ			
+type_a_c08		Bg/charasel_obj_s:c08	32,26,61,18;88,44,5,6	0												ツンデレ			
+type_b_c08		Bg/charasel_obj_s:c08	32,44,56,9;32,53,55,2;32,55,53,1	9:9												ツンデレ			
+type_c08	Tsundere	Bg/charasel_obj_s:c08			33,34,55,13	LiberationSans-Bold.ttf@12	0.95	9:5	9:4	9:f						ツンデレ			
+name_c09	Maria	Bg/charasel_obj_s:c09	28,0,48,16	0	28,0,48,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						マリア			
+type_a_c09		Bg/charasel_obj_s:c09	32,26,56,18;88,44,0,6	0												可憐			
+type_b_c09		Bg/charasel_obj_s:c09	32,44,56,9;32,53,55,2;32,55,53,1	11:9												可憐			
+type_c09	Graceful	Bg/charasel_obj_s:c09			33,34,55,13	LiberationSans-Bold.ttf@12	1	11:3	11:7	11:f						可憐			
+name_c10	Hinagiku Katsura	Bg/charasel_obj_s:c10	13,0,80,16	0	13,0,80,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						桂 ヒナギク			
+type_a_c10		Bg/charasel_obj_s:c10	32,26,61,18;88,44,5,6	0												クール			
+type_b_c10		Bg/charasel_obj_s:c10	32,44,56,9;32,53,55,2;32,55,53,1	12:8												クール			
+type_c10	Cool	Bg/charasel_obj_s:c10			33,34,55,13	LiberationSans-Bold.ttf@12	1	12:3	12:5	12:f						クール			
+name_c11	Sakuya Aizawa	Bg/charasel_obj_s:c11	20,0,64,16	0	20,0,64,16	LiberationSans-Bold.ttf@9	0.95	15:1		15:7						愛沢 咲夜			
+type_a_c11		Bg/charasel_obj_s:c11	32,26,56,18;88,44,0,6	0												元気			
+type_b_c11		Bg/charasel_obj_s:c11	32,44,56,9;32,53,55,2;32,55,53,1	10:9												元気			
+type_c11	Peppy	Bg/charasel_obj_s:c11			33,34,55,13	LiberationSans-Bold.ttf@12	1	10:3	10:5	10:f						元気			
+name_c12	Isumi Saginomiya	Bg/charasel_obj_s:c12	12,0,80,16	0	12,0,80,16	LiberationSans-Bold.ttf@9	0.95	15:1		15:7						鷺ノ宮 伊澄			
+type_a_c12		Bg/charasel_obj_s:c12	32,26,60,18;88,44,4,6	0												不思議			
+type_b_c12		Bg/charasel_obj_s:c12	32,44,56,9;32,53,55,2;32,55,53,1	14:a												不思議			
+type_c12	Mystic	Bg/charasel_obj_s:c12			33,34,55,13	LiberationSans-Bold.ttf@12	1	14:2	14:5	14:f						不思議			
+name_c13	Saki Kijima	Bg/charasel_obj_s:c13	21,0,64,16	0	21,0,64,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						貴嶋 サキ			
+type_a_c13		Bg/charasel_obj_s:c13	32,26,56,18;88,44,0,6	0												萌え			
+type_b_c13		Bg/charasel_obj_s:c13	32,44,56,9;32,53,55,2;32,55,53,1	13:b												萌え			
+type_c13	Moe	Bg/charasel_obj_s:c13			33,34,55,13	LiberationSans-Bold.ttf@12	1	13:3	13:5	13:f						萌え			
+name_c14	Wataru	Bg/charasel_obj_s:c14	21,0,64,16	0	21,0,64,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						橘 ワタル			
+type_a_c14		Bg/charasel_obj_s:c14	32,26,56,18;88,44,0,6	0												ツンデレ			
+type_b_c14		Bg/charasel_obj_s:c14	32,44,56,9;32,53,55,2;32,55,53,1	9:9												ツンデレ			
+type_c14	Tsundere	Bg/charasel_obj_s:c14			33,34,55,13	LiberationSans-Bold.ttf@12	0.95	9:5	9:4	9:f						ツンデレ			
+name_c15	Ayumu	Bg/charasel_obj_s:c15	29,0,48,16	0	29,0,48,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						西沢 歩			
+type_a_c15		Bg/charasel_obj_s:c15	32,26,56,18;88,44,0,6	0												元気			
+type_b_c15		Bg/charasel_obj_s:c15	32,44,56,9;32,53,55,2;32,55,53,1	10:9												元気			
+type_c15	Peppy	Bg/charasel_obj_s:c15			33,34,55,13	LiberationSans-Bold.ttf@12	1	10:3	10:5	10:f						元気			
+name_c16	Izumi	Bg/charasel_obj_s:c16	30,0,48,16	0	30,0,48,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						瀬川 泉			
+type_a_c16		Bg/charasel_obj_s:c16	32,26,56,18;88,44,0,6	0												不思議			
+type_b_c16		Bg/charasel_obj_s:c16	32,44,56,9;32,53,55,2;32,55,53,1	14:a												不思議			
+type_c16	Mystic	Bg/charasel_obj_s:c16			33,34,55,13	LiberationSans-Bold.ttf@12	1	14:2	14:5	14:f						不思議			
+name_c17	Yukiji	Bg/charasel_obj_s:c17	28,0,48,16	0	28,0,48,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						桂 雪路			
+type_a_c17		Bg/charasel_obj_s:c17	32,26,56,18;88,44,0,6	0												元気			
+type_b_c17		Bg/charasel_obj_s:c17	32,44,56,9;32,53,55,2;32,55,53,1	10:9												元気			
+type_c17	Peppy	Bg/charasel_obj_s:c17			33,34,55,13	LiberationSans-Bold.ttf@12	1	10:3	10:5	10:f						元気			
+name_c18	Hermione	Bg/charasel_obj_s:c18	5,0,96,16	0	5,0,96,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						ハーマイオニー			
+type_a_c18		Bg/charasel_obj_s:c18	32,26,69,18;88,44,13,6	0												萌え			
+type_b_c18		Bg/charasel_obj_s:c18	32,44,56,9;32,53,55,2;32,55,53,1	13:b												萌え			
+type_c18	Moe	Bg/charasel_obj_s:c18			33,34,55,13	LiberationSans-Bold.ttf@12	1	13:3	13:5	13:f						萌え			
+type_a_c19		Bg/charasel_obj_s:c19	32,26,56,18;88,44,0,6	0												萌え			
+type_b_c19		Bg/charasel_obj_s:c19	32,44,56,9;32,53,55,2;32,55,53,1	13:b												萌え			
+type_c19	Moe	Bg/charasel_obj_s:c19			33,34,55,13	LiberationSans-Bold.ttf@12	1	13:3	13:5	13:f						萌え			
+profile_c11		Bg/charasel_obj_m:c11														プロフィール			
+logo_bg2s		Bg/charasel_bg2_s:m														キャラクターセレクト			
+logo_bg3s		Bg/charasel_bg3_s:m														キャラクターセレクト			

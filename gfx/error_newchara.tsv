@@ -1,0 +1,12 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track
+error_yes	YES	Bg/error_obj_m:c00	0,0,48,30	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい			
+error_yes_dn	YES	Bg/error_obj_m:c01	0,0,48,30	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい			
+error_yes_off	YES	Bg/error_obj_m:c02	0,0,48,30	under:4	4,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				はい			
+error_no	NO	Bg/error_obj_m:c03	0,0,48,29	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ			
+error_no_dn	NO	Bg/error_obj_m:c04	0,0,48,29	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ			
+error_no_off	NO	Bg/error_obj_m:c05	0,0,48,29	under:4	4,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				いいえ			
+error_next	NEXT	Bg/error_obj_m:c06	0,0,48,30	under:4	4,3,40,15	button	0.78	0:8	0:4	0:1,0:c	0:d	0,2				進む			
+error_next_dn	NEXT	Bg/error_obj_m:c07	0,0,48,30	under:4	4,3,40,15	button	0.78	0:8	0:4	0:1,0:c	0:d	0,2				進む			
+error_next_off	NEXT	Bg/error_obj_m:c08	0,0,48,30	under:4	4,3,40,15	button	0.78	1:8	1:4	1:1,1:c	1:d	0,2				進む			
+newchara_sub	UNLOCKED	Bg/newchara_bg_m:m	92,25,98,15	31	94,26,94,11	TitanOne-Regular.ttf@12	1	21	23	31,17	24	0,2				ニューキャラクター		0	2
+error_bubble		Bg/error_bg_s:m														エラーだ！			
