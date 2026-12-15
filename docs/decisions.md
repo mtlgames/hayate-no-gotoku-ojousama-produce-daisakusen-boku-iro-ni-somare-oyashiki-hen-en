@@ -13,4 +13,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-13 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if no official English version exists. |
 | D6 | 2026-12-13 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-12-13 | Existing saves / savestates | user supplies, none | None provided; build the debug tool as usual. |
-| D8 | 2026-12-13 | Review agent | claude, codex, opencode | `claude` (harness setting). |
+| D8 | 2026-12-13 | Review agent | claude, codex, opencode | `claude` (harness setting). Replaced by D9. |
+| D9 | 2026-12-15 | Review agent | claude, codex, opencode | `codex` via the skill's review_agent.py, as specified by the current harness. |

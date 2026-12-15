@@ -12,4 +12,11 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [research.md](research.md) | Prior translations, engine notes and name sources | Search scope and links |
+| [layout.md](layout.md) | Header, NitroFS, compression, ARM9 layout and free-space candidate | Verified offsets, untested growth |
+| [text.md](text.md) | IKA interpreter, CP932, fields, controls, pointers, ARM9 ranges, cold route | Verified record walk and intro, partial control semantics |
+| [font.md](font.md) | NFTR layout, rotation and glyph read trace | Verified for title help |
+| [graphics.md](graphics.md) | Screen and asset inventory, models, alternate maps and redraw scope | Static review and opening tour, later warps pending |
+
+Recheck with `python -X utf8 tools/check_recon.py`. The probe uses the original image so
+future translation builds do not invalidate the retail addresses.
