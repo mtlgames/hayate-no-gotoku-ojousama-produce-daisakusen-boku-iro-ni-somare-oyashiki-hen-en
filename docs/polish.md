@@ -2209,3 +2209,13 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] sys_08_03#1147 - Hesitant response - Excessive punctuation. - `...Really?`
 - [ ] sys_08_03#1272 - Sarcastic reversal - Excessive punctuation delays the punchline. - `...That was sarcasm, obviously.`
 - [ ] sys_08_03#1276 - Embarrassed reaction - Excessive punctuation. - `...Wh-why's yer face turnin' red?!`
+- [ ] adv_03_19#0228 - Silence after the hic-tory pun - Empty English field leaves the deliberate failed-joke beat unrepresented in the supplied text. - ...
+- [ ] adv_03_23#0071 - Silence after “coming up noses” - Same missing beat before Sakuya supplies her own comeback. - ...
+- [ ] adv_03_25#0016 - The Tree interrupts Sakuya's lecture on timing - Nine periods distract from its perfectly timed deadpan interruption. - ...This sounds like it'll take a while. Can I go home?
+- [ ] adv_03_25#0028 - Sakuya pauses before admitting she forgot her wish - Restore the pause that demonstrates her own lecture about comic timing. - ...
+- [ ] adv_03_26#0012 - Silence after thanking the player - Restore the apparent farewell beat that triggers the death-flag joke. - ...
+- [ ] adv_03_26#0026 - Sakuya sees the player's delighted expression - Excessive periods dilute the affectionate final “Idiot!” - ...Wait, look at that grin on yer face. ...Idiot!
+- [ ] adv_03_30#0082 - Gilbert is her older brother - Establish the glossary's “big bro” wording for the continuing visitor gag. - It's my big bro Gilbert?
+- [ ] adv_03_31#0082 - Her older brother still hasn't left - Carry the nickname through to adv_03_32#0092. - Huh? Big bro's still here? He never left?
+- [ ] adv_03_32#0044 - Sakuya's embarrassed protest after sharing their secret - “Unserious attitude” sounds stiff for her flustered voice. - ...Here I am sayin' somethin' sweet, and you can't keep a straight face?!
+- [ ] adv_03_32#0112 - Sakuya insists she means the professional bond - “Mistress” switches terminology after the established master-and-butler double act. - ...J-just so we're clear, I mean the bond between a master and her butler.

@@ -72,7 +72,7 @@
    "off": 882,
    "bytes": 16,
    "jp": "一発ギャグを披露",
-   "en": "Do a one-liner gag"
+   "en": "Do a quick gag"
   },
   {
    "id": "sys_08_03#0010",
@@ -864,7 +864,7 @@
    "off": 6226,
    "bytes": 30,
    "jp": "アホ！@n自分の命は大切にせえ。",
-   "en": "Idiot! Take care of your own life."
+   "en": "Idiot! Your life matters too!"
   },
   {
    "id": "sys_08_03#0109",
@@ -7560,7 +7560,7 @@
    "off": 48737,
    "bytes": 40,
    "jp": "どんな人間も@n一つや二つはあるもんやで。",
-   "en": "Everybody's got one or two of 'em."
+   "en": "Every human's got one or two."
   },
   {
    "id": "sys_08_03#0946",
