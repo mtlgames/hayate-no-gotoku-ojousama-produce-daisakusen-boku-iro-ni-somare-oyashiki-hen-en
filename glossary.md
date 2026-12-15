@@ -105,6 +105,11 @@ appear in the English. Words with several natural renderings are under "Preferre
 | マヤンビー | Mayanbee | | minigame | |
 | ロードファイターハヤテ | Road Fighter Hayate | | minigame | |
 | イー・アル・バトラー | Yie Ar Butler | | minigame | |
+| けっきょく難局庭冒険 | Antarctic Garden Quest | | minigame (Antarctic Adventure parody) | Antarctic Garden Adventure |
+| 漢の浪漫 | A Man's Dream | | voice-gallery series; a man's cherished dream, not "romance"; keeps ？ and the number | Manly Romance |
+| 覇王・秒殺幽霊波 | Overlord: Instakill Ghost Wave | | move; same as the redrawn caption (gfx/moves.tsv) | Supreme, One-Hit |
+| 中華天津炸裂拳 | Tianjin Burst Fist | | move; same as the redrawn caption | Chinese Tenshin |
+| めいれいさせろ | Let Me Give Orders | | move; same as the redrawn caption | Lemme |
 | きらめき高校 | Kirameki High | | | |
 | ひびきの高校 | Hibikino High | | | |
 | はばたき学園 | Habataki Academy | | | |
@@ -115,7 +120,7 @@ appear in the English. Words with several natural renderings are under "Preferre
   若 Young Master (Saki); 相方 partner (Sakuya); ツッコミ straight man / retort; ボケ funny man; ドジっ娘 klutz;
   お屋敷 the mansion; 必殺技 special move; ファイナル the Final; 願い事 wish; 悪霊 evil spirit; 除霊 exorcism;
   庶民 commoner; メイド服 maid uniform; あったか～い "Warm~"; おじょコン Ojou-Con; ホーション Hotion; 力のシード Power
-  Seed; 賢さのシード Smarts Seed; プライドの種 Pride Seed; ハーヤン Hayan; けっきょく難局庭冒険 Antarctic Garden Adventure.
+  Seed; 賢さのシード Smarts Seed; プライドの種 Pride Seed; ハーヤン Hayan.
 - Signature moves (contest {3...} spans): 行け！タマ！！ Go, Tama!!; 唸れ私のＧペン！！ Roar, My G-Pen!!; 面・胴・小手・突き
   Men! Do! Kote! Tsuki!; 有能シスター Capable Sister; 芸人ソウル！ Comedian Soul!; 姐さんのやさしさ Big Sis's Kindness;
   ツッコミストリーム Comeback Stream; 猫の飛翔！ Flight of the Cat!; ドジっ娘スキル２００％ Klutz Skill 200%; 眼鏡Ｂｅａｍ！
@@ -137,8 +142,7 @@ Merged from translator NEW TERM reports (wave 1, b001-b115); not enforced, follo
   ハリセン paper fan (おおきにハリセン Much-Obliged Paper Fan); 竹刀 shinai; 学ラン gakuran; 私服 Casuals; 劇場版 Movie.
 - Contest/system: 第%d回お嬢様コンテスト Ojousama Contest No. %d; 封印 seal(ing); 対戦用データ versus data; クリアデータ clear data;
   おまけ(モード/メニュー) Extras (Mode/Menu); カード (saves) Game Card; 【予備】 [Spare]; 第N章 Ch. N (8-cell field, flagged);
-  レアビデオ自慢コンテスト Rare Video Bragging Contest; 執事/メイドコンテスト Butler/Maid Contest; けっきょく難局庭冒険 Antarctic
-  Garden Quest; banner "Hayate the Combat Butler! 2 / Mansion Edition"; title お嬢様プロデュース大作戦 ボク色にそまれっ！
+  レアビデオ自慢コンテスト Rare Video Bragging Contest; 執事/メイドコンテスト Butler/Maid Contest; banner "Hayate the Combat Butler! 2 / Mansion Edition"; title お嬢様プロデュース大作戦 ボク色にそまれっ！
   Ojousama Produce Operation: Be Dyed in My Colors! (logo art: "Ojousama Produce Operation", slogan "Be My Color!").
 - Catchphrases: 信じるか信じないかは…あなた次第… "Whether you believe it or not... is up to you..."; もうかりまっか/ぼちぼちでんな
   "Makin' any money?"/"Gettin' by, gettin' by."; Sakuya's scouting line "D-don't get the wrong idea! It ain't like I came

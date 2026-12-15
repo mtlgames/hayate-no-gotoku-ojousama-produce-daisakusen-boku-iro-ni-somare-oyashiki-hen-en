@@ -1733,7 +1733,7 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] arm9#11d67c - 理沙　歓声 - Same issue - `Risa: Cheer`
 - [ ] arm9#11d9dc - 天の声　歓声 - Same issue - `Voice of Heaven: Cheer`
 - [ ] arm9#11e6bc - 「命令お願い　２」 Asking for orders - Same awkward wording - Orders, Please 2
-- [ ] arm9#11ef9c - 「覇王・秒殺幽霊波」ghost wave that defeats someone in seconds - "One-Hit" changes speed into hit count - Overlord: Quick-Kill Ghost Wave
+- [x] arm9#11ef9c - 「覇王・秒殺幽霊波」ghost wave that defeats someone in seconds - "One-Hit" changes speed into hit count - Overlord: Quick-Kill Ghost Wave - fixed: "Overlord: Instakill Ghost Wave" like every copy
 - [ ] arm9#11f17c - 「ミラクル運命共同体」miraculously linked by a common fate - "Miracle Shared Destiny" reads like stacked dictionary terms - Miraculously Bound by Fate
 - [ ] arm9#11f230 - 「ミラクル運命共同体」shared fate - Same awkward construction - Miraculously Bound by Fate
 - [ ] arm9#11f370 - 「ミラクル運命共同体」shared fate - Same awkward construction - Miraculously Bound by Fate
@@ -2324,18 +2324,18 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] sys_uranai#0182 - Return bottles for small change - The financial punchline behind Hayate's proverb is obscure in English - Cash in your empty bottles at the liquor store. Every journey starts with one step!
 - [ ] `arm9#10d7ec` - Nishizawa-san's school uniform - Missing D1 honorific, inconsistent with her coat and uniform description - `Nishizawa-san's Garb`
 - [ ] `arm9#1143cc` - Gym outfit without bike shorts - “Spats” obscures the running joke shared with `arm9#1026f8` and `arm9#11a624` - `Gym, No Bike Shorts!`
-- [ ] `arm9#11dbfc` - Manly Romance 6 - Unexpected title change within the recurring voice series - `Manly Romance 6`
-- [ ] `arm9#11dc2c` - Manly Romance 3 - Same title drift - `Manly Romance 3`
-- [ ] `arm9#11dc9c` - Manly Romance 1 - Same title drift - `Manly Romance 1`
-- [ ] `arm9#11dcbc` - Manly Romance 4 - Same title drift - `Manly Romance 4`
-- [ ] `arm9#11de5c` - Manly Romance? 7 - Preserve the questioning variant of the recurring joke - `Manly Romance? 7`
-- [ ] `arm9#11e0bc` - Manly Romance? 5 - Same recurring joke - `Manly Romance? 5`
-- [ ] `arm9#11e11c` - Manly Romance? 3 - Same recurring joke - `Manly Romance? 3`
-- [ ] `arm9#11e12c` - Manly Romance? 2 - Same recurring joke - `Manly Romance? 2`
-- [ ] `arm9#11e15c` - Manly Romance? 4 - Same recurring joke - `Manly Romance? 4`
-- [ ] `arm9#11e18c` - Manly Romance? 6 - Same recurring joke - `Manly Romance? 6`
-- [ ] `arm9#11e1ac` - Manly Romance? 8 - Same recurring joke - `Manly Romance? 8`
-- [ ] `arm9#11e2bc` - Manly Romance? 1 - Same recurring joke - `Manly Romance? 1`
+- [x] `arm9#11dbfc` - Manly Romance 6 - Unexpected title change within the recurring voice series - `Manly Romance 6` - waived: superseded, all 56 漢の浪漫 entries are now "A Man's Dream" (b006/b007 Important, phase 6 review)
+- [x] `arm9#11dc2c` - Manly Romance 3 - Same title drift - `Manly Romance 3` - waived: superseded, series is "A Man's Dream"
+- [x] `arm9#11dc9c` - Manly Romance 1 - Same title drift - `Manly Romance 1` - waived: superseded, series is "A Man's Dream"
+- [x] `arm9#11dcbc` - Manly Romance 4 - Same title drift - `Manly Romance 4` - waived: superseded, series is "A Man's Dream"
+- [x] `arm9#11de5c` - Manly Romance? 7 - Preserve the questioning variant of the recurring joke - `Manly Romance? 7` - fixed: "A Man's Dream? 7" keeps the question mark
+- [x] `arm9#11e0bc` - Manly Romance? 5 - Same recurring joke - `Manly Romance? 5` - fixed: "A Man's Dream? 5"
+- [x] `arm9#11e11c` - Manly Romance? 3 - Same recurring joke - `Manly Romance? 3` - fixed: "A Man's Dream? 3"
+- [x] `arm9#11e12c` - Manly Romance? 2 - Same recurring joke - `Manly Romance? 2` - fixed: "A Man's Dream? 2"
+- [x] `arm9#11e15c` - Manly Romance? 4 - Same recurring joke - `Manly Romance? 4` - fixed: "A Man's Dream? 4"
+- [x] `arm9#11e18c` - Manly Romance? 6 - Same recurring joke - `Manly Romance? 6` - fixed: "A Man's Dream? 6"
+- [x] `arm9#11e1ac` - Manly Romance? 8 - Same recurring joke - `Manly Romance? 8` - fixed: "A Man's Dream? 8"
+- [x] `arm9#11e2bc` - Manly Romance? 1 - Same recurring joke - `Manly Romance? 1` - fixed: "A Man's Dream? 1"
 - [ ] `arm9#1025bc` - Culprit at the punning temple - “Bonnou Temple” loses the localized joke used throughout the voice gallery - `The Perp's at Temptation Temple`
 - [ ] `arm9#102920` - Underwhelming campfire - Match the gallery's temperature pun - `A Lukewarm Campfire`
 - [ ] adv_op_00#0016 - Hayate names the game before revealing its new hero - The title differs from the glossary and weakens recognition of the title-screen callback - `In "Ojousama Produce Operation: Be Dyed in My Colors!"...`
@@ -2544,8 +2544,8 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] cont_mesage#0225 - An exciting, closely fought match - “A heated, great match” weakens the closing flourish - What a thriller! What a match!
 - [ ] `arm9#10d7ec` - Nishizawa-san's uniform - Drops the honorific retained on her coat and outfit description. - `Nishizawa-san's Garb`
 - [ ] `arm9#1143cc` - Gym wear without bike shorts - “Spats” breaks the terminology connecting the outfit to #11a624 and the appeal #1026f8. - `No Bike Shorts!`
-- [ ] `arm9#11dd4c, #11de4c, #11e14c, #11e1dc, #11e3cc, #11e47c` - 中華天津炸裂拳 - The gallery renames the move established at #102114 and repeated at #11e71c. - `Tianjin Burst Fist`
-- [ ] `arm9#11e9ac, #11e9e8, #11ebdc, #11ed1c, #11ed80, #11ee5c, #11ef9c` - 覇王・秒殺幽霊波 - Three English names for one move weaken recognition of the original appeal. - `Overlord: Instakill Ghost Wave`
+- [x] `arm9#11dd4c, #11de4c, #11e14c, #11e1dc, #11e3cc, #11e47c` - 中華天津炸裂拳 - The gallery renames the move established at #102114 and repeated at #11e71c. - `Tianjin Burst Fist` - fixed: every copy is "Tianjin Burst Fist" (gfx/moves.tsv vtr_007)
+- [x] `arm9#11e9ac, #11e9e8, #11ebdc, #11ed1c, #11ed80, #11ee5c, #11ef9c` - 覇王・秒殺幽霊波 - Three English names for one move weaken recognition of the original appeal. - `Overlord: Instakill Ghost Wave` - fixed: every copy is "Overlord: Instakill Ghost Wave" (gfx/moves.tsv vtr_018)
 - [ ] `arm9#11f0f0, #11f190, #11f384, #11f53c, #11f578, #11f76c, #11f7f8` - Detective parody at Bonnou Temple - Changing the temple's name in the gallery obscures the callback to #1025bc. - `The Culprit's at Bonnou Temple`
 - [ ] `arm9#1220b8` - Hesitant opening of the mouth for a bite - The added stutter makes the feeding sound less recognizable. - `"...Aaah..."`
 - [ ] `arm9#122138` - Wataru quietly thanks the player for the video - The neutral wording loses some of his boyish informality. - `"...Thanks for the tape, man."`
@@ -2559,10 +2559,10 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] `adv_00_26#0008` - Nagi nervously asks about the player's future after the contest - Make the completed contest explicit to match #0024 - `So... um... now the contest's over, what will you do...?`
 - [ ] `adv_00_30#0050` - Nagi dismisses her own dramatic sports-anime impersonation - The recurring “isn't my character” phrasing weakens the retort - `That's out of character, right? I'm no sports anime hero.`
 - [ ] `adv_00_31#0036` - Nagi calls the player a fool for overlooking Shiranui's tactical advantage - “Silly” sounds unusually cutesy for her - `You fool. One look at cute little Shiranui and they'll drop their guard.`
-- [ ] arm9#102114 - Chinese Tenshin Burst Fist - “Tianjin” conflicts with the six recurring voice-gallery labels - `Chinese Tenshin Burst Fist`
-- [ ] arm9#11e71c - Chinese Tenshin Burst Fist - Same move changes names within the gallery - `Chinese Tenshin Burst Fist`
-- [ ] arm9#102260 - Instakill Ghost Wave - The appeal has three different English names across gameplay and Extras - `Supreme Instakill Ghost Wave`
-- [ ] arm9#11ef9c - Instakill Ghost Wave - This gallery entry diverges from the other six recordings - `Supreme Instakill Ghost Wave`
+- [x] arm9#102114 - Chinese Tenshin Burst Fist - “Tianjin” conflicts with the six recurring voice-gallery labels - `Chinese Tenshin Burst Fist` - waived: the opposite direction won; the gallery copies now match "Tianjin Burst Fist" and the redrawn move caption (gfx/moves.tsv)
+- [x] arm9#11e71c - Chinese Tenshin Burst Fist - Same move changes names within the gallery - `Chinese Tenshin Burst Fist` - waived: all copies are "Tianjin Burst Fist"
+- [x] arm9#102260 - Instakill Ghost Wave - The appeal has three different English names across gameplay and Extras - `Supreme Instakill Ghost Wave` - waived: unified on "Overlord: Instakill Ghost Wave" (覇王 = overlord; matches the redrawn caption)
+- [x] arm9#11ef9c - Instakill Ghost Wave - This gallery entry diverges from the other six recordings - `Supreme Instakill Ghost Wave` - fixed: now "Overlord: Instakill Ghost Wave" like the other copies
 - [ ] arm9#1025bc - The culprit is at Bonnou Temple - The detective parody changes its location name across all seven gallery recordings - `The Perp's at Temptation Temple`
 - [ ] arm9#102920 - A decidedly underwhelming campfire - “So-So Campfire” loses the gallery's temperature joke - `A Lukewarm Campfire`
 - [ ] arm9#102bc0 - Mystery transformation - “Metamorphose” breaks continuity with the seven gallery labels - `Mystery Metamorphosis`

@@ -1,0 +1,43 @@
+# Critical/Important review findings whose script text is not the reviewer's suggestion. tools/review_audit.py checks
+# every finding in work/review/bNNN.md against script/ and this file. key<TAB>fixed|waived<TAB>reason
+# key: an id, or bNNN:L<line> for a finding line without a plain id list. fixed: corrected another way (must differ
+# from the text reviewed). waived: kept as is, with the reason.
+arm9#1025d0	fixed	"Council Room View" names the room the view is from (the reviewed "Student Council View" did not); the full suggestion is 34 cells against the hard 20-cell shop divider (docs/re/font.md)
+arm9#1026e0	waived	20-cell shop divider: "Weekly: Maid Saw It!" keeps the magazine and the Ichihara-style parody; only the article is dropped
+arm9#102710	fixed	"Special Moves: Power" restores the special-move reference (the reviewer's in-limit alternative)
+arm9#102770	fixed	"Weekly: Red Rose" restores red (赤いバラ); "proud" dropped because the 21-cell "Weekly Proud Red Rose" crosses the hard 20-cell shop divider. Phase 7 may widen the field and restore it
+arm9#102818	fixed	"Weekly: Get Pampered" fixes who gets the affection (甘え上手); the reviewer's in-limit alternative
+arm9#1031c4	waived	Appeal-detail window shows 3 lines; the suggestion wraps to 4. "Rainbow-shifting maiden heart" keeps 七色の虹のように変わる乙女心
+arm9#10423c	fixed	"Love, courage, hope: a princess!" restores 勇気 within the 3-line appeal-detail window
+arm9#10d7ec	waived	"Nishizawa-san's Uniform" is 23 cells over the hard 20-cell shop divider; "Garb" keeps the honorific and the outfit
+arm9#110138	waived	"Rune Master's Black Dress" is 25 cells over the hard 20-cell shop divider; black is shown by the outfit art and detail row
+arm9#1143cc	waived	"Gym Kit: No Bike Shorts!" is 24 cells over the hard 20-cell shop divider; "No Shorts!" keeps the joke
+b006:L7	fixed	All 56 漢の浪漫 entries (both series, numbers and ？ kept) now read "A Man's Dream"; glossary row added
+arm9#122538	fixed	"Our fortune's comin' up roses!" now carries the rose-coloured fortune that the reviewed "Rosy, ain't it?" lost
+arm9#1225c8	waived	32-cell gallery label; "Don't read! Feel it with your soul!" is 37. "Read? Feel it with your soul!" keeps the retort
+adv_00_13#0018	fixed	Story pass rewrote it: "a contest they know nothing about" carries 未知 instead of the reviewed "bizarre"
+adv_01_14#0018	waived	器用 = handy/skilful; "quite handy" is accurate and shorter than the suggestion
+adv_01_15#0058	waived	Glossary binds いいんちょ(さん) to "Class Rep", Izumi's own nickname (polish adv_00_18#0114 agrees); D4 covers abbreviations made to fit, not a character's nickname
+adv_01_18#0124	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+adv_01_19#0116	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+slg_test#2466	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+slg_test#2526	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+slg_test#2536	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+slg_test#2566	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+sys_07_01#0234	waived	Glossary binds いいんちょ(さん) to "Class Rep" (Izumi's nickname for herself)
+adv_01_32#0218	waived	ピチピチ = youthful and fresh; "in the bloom of youth" is accurate, the story pass accepted the chapter
+adv_02_26#0028	waived	The trailing-off confession is kept unsaid as in the Japanese (私、あなたが…); story pass accepted the chapter
+adv_03_02#0074	waived	Glossary renders 師匠 as "master" (Sakuya's manzai mentor role); "comedy master" keeps it
+adv_05_25#0034	waived	余計な事を = said something uncalled-for; "Me and my big mouth!!" is the idiomatic equivalent
+adv_06_13#0034	waived	Mirrors Wataru catching his オレ and switching to 僕 mid-sentence; story pass accepted the chapter
+adv_06_31#0170	waived	そんなもんはなぁ…！ is a stalled retort; the line before sets up the guess, story pass accepted the chapter
+cont_mesage#0126	waived	22x3 commentary box; "Boom! Chain reaction!" keeps 自爆、誘爆; the suggested "Duck!" is a guess
+slg_test#2736	waived	不完全燃焼 = burnt out halfway / unfulfilled; "All fired up with nowhere to burn it off" keeps both the meaning and the carbon monoxide pun
+sys_07_00#0284	fixed	Nagi answers Hermione directly (next speaker Hermione), so "There you go again" is right; the reviewed third-person line was rewritten
+sys_07_01#0070	fixed	Rewritten to keep the manzai term "funny man" (ボケ) from the glossary
+sys_08_01#1154	waived	The proverb 馬鹿と煙は高い所が好き is unknown in English; "head's in the clouds" keeps the jab
+sys_08_05#0351	waived	人間は考える足 is a pun on Pascal's thinking reed; "I think, therefore eye am" is an English pun of the same kind
+sys_08_05#0353	waived	…言ってはない？ = "...I didn't say it out loud?"; "Not out loud?" matches
+b112:L15	waived	Source note, no fix: the feminine lines under Wataru's speaker fields are in the Japanese itself (copied scripts); translated as written, flagged for phase 8 reachability
+sys_tut_00#0016	waived	"those parameters" refers to the ojousama's parameters named in the line before; no gender slip in the English
+sys_tut_02#0006	waived	"parameter levels" is the status screen's own label; the possessive is implied

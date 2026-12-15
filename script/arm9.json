@@ -1792,7 +1792,7 @@
    "off": 1058576,
    "bytes": 20,
    "jp": "できる！必殺技　力編",
-   "en": "Can Do! Moves: Power"
+   "en": "Special Moves: Power"
   },
   {
    "id": "arm9#102728",
@@ -1824,7 +1824,7 @@
    "off": 1058672,
    "bytes": 20,
    "jp": "週刊誇り高き赤いバラ",
-   "en": "Weekly Proud Rose"
+   "en": "Weekly: Red Rose"
   },
   {
    "id": "arm9#102788",
@@ -1880,7 +1880,7 @@
    "off": 1058840,
    "bytes": 20,
    "jp": "週刊甘え上手になろう",
-   "en": "Weekly Be a Sweetie"
+   "en": "Weekly: Get Pampered"
   },
   {
    "id": "arm9#102830",
@@ -3168,7 +3168,7 @@
    "off": 1065532,
    "bytes": 56,
    "jp": "愛と勇気と希望の魔法でお姫様に{br}攻撃：不思議・可憐{br}防御：",
-   "en": "Love & hope make a princess{br}Attack: Mystic, Graceful{br}Defense:"
+   "en": "Love, courage, hope: a princess!{br}Attack: Mystic, Graceful{br}Defense:"
   },
   {
    "id": "arm9#104278",
@@ -6808,7 +6808,7 @@
    "off": 1169308,
    "bytes": 12,
    "jp": "漢の浪漫　６",
-   "en": "Manly Romance 6"
+   "en": "A Man's Dream 6"
   },
   {
    "id": "arm9#11d7ac",
@@ -6816,7 +6816,7 @@
    "off": 1169324,
    "bytes": 12,
    "jp": "漢の浪漫　５",
-   "en": "Manly Romance 5"
+   "en": "A Man's Dream 5"
   },
   {
    "id": "arm9#11d7bc",
@@ -6832,7 +6832,7 @@
    "off": 1169356,
    "bytes": 12,
    "jp": "漢の浪漫　１",
-   "en": "Manly Romance 1"
+   "en": "A Man's Dream 1"
   },
   {
    "id": "arm9#11d7dc",
@@ -6840,7 +6840,7 @@
    "off": 1169372,
    "bytes": 12,
    "jp": "漢の浪漫　２",
-   "en": "Manly Romance 2"
+   "en": "A Man's Dream 2"
   },
   {
    "id": "arm9#11d7ec",
@@ -6848,7 +6848,7 @@
    "off": 1169388,
    "bytes": 12,
    "jp": "漢の浪漫　３",
-   "en": "Manly Romance 3"
+   "en": "A Man's Dream 3"
   },
   {
    "id": "arm9#11d7fc",
@@ -6864,7 +6864,7 @@
    "off": 1169420,
    "bytes": 12,
    "jp": "漢の浪漫　２",
-   "en": "Manly Romance 2"
+   "en": "A Man's Dream 2"
   },
   {
    "id": "arm9#11d81c",
@@ -6872,7 +6872,7 @@
    "off": 1169436,
    "bytes": 12,
    "jp": "漢の浪漫　３",
-   "en": "Manly Romance 3"
+   "en": "A Man's Dream 3"
   },
   {
    "id": "arm9#11d82c",
@@ -6896,7 +6896,7 @@
    "off": 1169484,
    "bytes": 12,
    "jp": "漢の浪漫　４",
-   "en": "Manly Romance 4"
+   "en": "A Man's Dream 4"
   },
   {
    "id": "arm9#11d85c",
@@ -6904,7 +6904,7 @@
    "off": 1169500,
    "bytes": 12,
    "jp": "漢の浪漫　１",
-   "en": "Manly Romance 1"
+   "en": "A Man's Dream 1"
   },
   {
    "id": "arm9#11d86c",
@@ -6912,7 +6912,7 @@
    "off": 1169516,
    "bytes": 12,
    "jp": "漢の浪漫　３",
-   "en": "Manly Romance 3"
+   "en": "A Man's Dream 3"
   },
   {
    "id": "arm9#11d87c",
@@ -6952,7 +6952,7 @@
    "off": 1169596,
    "bytes": 12,
    "jp": "漢の浪漫　８",
-   "en": "Manly Romance 8"
+   "en": "A Man's Dream 8"
   },
   {
    "id": "arm9#11d8cc",
@@ -6960,7 +6960,7 @@
    "off": 1169612,
    "bytes": 12,
    "jp": "漢の浪漫　２",
-   "en": "Manly Romance 2"
+   "en": "A Man's Dream 2"
   },
   {
    "id": "arm9#11d8dc",
@@ -6968,7 +6968,7 @@
    "off": 1169628,
    "bytes": 12,
    "jp": "漢の浪漫　４",
-   "en": "Manly Romance 4"
+   "en": "A Man's Dream 4"
   },
   {
    "id": "arm9#11d8ec",
@@ -6976,7 +6976,7 @@
    "off": 1169644,
    "bytes": 12,
    "jp": "漢の浪漫　６",
-   "en": "Manly Romance 6"
+   "en": "A Man's Dream 6"
   },
   {
    "id": "arm9#11d8fc",
@@ -6984,7 +6984,7 @@
    "off": 1169660,
    "bytes": 12,
    "jp": "漢の浪漫　８",
-   "en": "Manly Romance 8"
+   "en": "A Man's Dream 8"
   },
   {
    "id": "arm9#11d90c",
@@ -6992,7 +6992,7 @@
    "off": 1169676,
    "bytes": 12,
    "jp": "漢の浪漫　４",
-   "en": "Manly Romance 4"
+   "en": "A Man's Dream 4"
   },
   {
    "id": "arm9#11d91c",
@@ -7024,7 +7024,7 @@
    "off": 1169740,
    "bytes": 12,
    "jp": "漢の浪漫　５",
-   "en": "Manly Romance 5"
+   "en": "A Man's Dream 5"
   },
   {
    "id": "arm9#11d95c",
@@ -7032,7 +7032,7 @@
    "off": 1169756,
    "bytes": 12,
    "jp": "漢の浪漫　２",
-   "en": "Manly Romance 2"
+   "en": "A Man's Dream 2"
   },
   {
    "id": "arm9#11d96c",
@@ -7048,7 +7048,7 @@
    "off": 1169788,
    "bytes": 12,
    "jp": "漢の浪漫　１",
-   "en": "Manly Romance 1"
+   "en": "A Man's Dream 1"
   },
   {
    "id": "arm9#11d98c",
@@ -7056,7 +7056,7 @@
    "off": 1169804,
    "bytes": 12,
    "jp": "漢の浪漫　４",
-   "en": "Manly Romance 4"
+   "en": "A Man's Dream 4"
   },
   {
    "id": "arm9#11d99c",
@@ -7080,7 +7080,7 @@
    "off": 1169852,
    "bytes": 12,
    "jp": "漢の浪漫　１",
-   "en": "Manly Romance 1"
+   "en": "A Man's Dream 1"
   },
   {
    "id": "arm9#11d9cc",
@@ -7104,7 +7104,7 @@
    "off": 1169900,
    "bytes": 12,
    "jp": "漢の浪漫　１",
-   "en": "Manly Romance 1"
+   "en": "A Man's Dream 1"
   },
   {
    "id": "arm9#11d9fc",
@@ -7112,7 +7112,7 @@
    "off": 1169916,
    "bytes": 12,
    "jp": "漢の浪漫　７",
-   "en": "Manly Romance 7"
+   "en": "A Man's Dream 7"
   },
   {
    "id": "arm9#11da0c",
@@ -7136,7 +7136,7 @@
    "off": 1169964,
    "bytes": 12,
    "jp": "漢の浪漫　２",
-   "en": "Manly Romance 2"
+   "en": "A Man's Dream 2"
   },
   {
    "id": "arm9#11da3c",
@@ -7160,7 +7160,7 @@
    "off": 1170012,
    "bytes": 12,
    "jp": "漢の浪漫　４",
-   "en": "Manly Romance 4"
+   "en": "A Man's Dream 4"
   },
   {
    "id": "arm9#11da6c",
@@ -7168,7 +7168,7 @@
    "off": 1170028,
    "bytes": 12,
    "jp": "漢の浪漫　６",
-   "en": "Manly Romance 6"
+   "en": "A Man's Dream 6"
   },
   {
    "id": "arm9#11da7c",
@@ -7176,7 +7176,7 @@
    "off": 1170044,
    "bytes": 12,
    "jp": "漢の浪漫　８",
-   "en": "Manly Romance 8"
+   "en": "A Man's Dream 8"
   },
   {
    "id": "arm9#11da8c",
@@ -7208,7 +7208,7 @@
    "off": 1170108,
    "bytes": 12,
    "jp": "漢の浪漫　２",
-   "en": "Manly Romance 2"
+   "en": "A Man's Dream 2"
   },
   {
    "id": "arm9#11dacc",
@@ -7216,7 +7216,7 @@
    "off": 1170124,
    "bytes": 12,
    "jp": "漢の浪漫　３",
-   "en": "Manly Romance 3"
+   "en": "A Man's Dream 3"
   },
   {
    "id": "arm9#11dadc",
@@ -7224,7 +7224,7 @@
    "off": 1170140,
    "bytes": 12,
    "jp": "漢の浪漫　５",
-   "en": "Manly Romance 5"
+   "en": "A Man's Dream 5"
   },
   {
    "id": "arm9#11daec",
@@ -7248,7 +7248,7 @@
    "off": 1170188,
    "bytes": 12,
    "jp": "漢の浪漫　６",
-   "en": "Manly Romance 6"
+   "en": "A Man's Dream 6"
   },
   {
    "id": "arm9#11db1c",
@@ -7256,7 +7256,7 @@
    "off": 1170204,
    "bytes": 12,
    "jp": "漢の浪漫　７",
-   "en": "Manly Romance 7"
+   "en": "A Man's Dream 7"
   },
   {
    "id": "arm9#11db2c",
@@ -7280,7 +7280,7 @@
    "off": 1170252,
    "bytes": 12,
    "jp": "漢の浪漫　７",
-   "en": "Manly Romance 7"
+   "en": "A Man's Dream 7"
   },
   {
    "id": "arm9#11db5c",
@@ -7288,7 +7288,7 @@
    "off": 1170268,
    "bytes": 12,
    "jp": "漢の浪漫　８",
-   "en": "Manly Romance 8"
+   "en": "A Man's Dream 8"
   },
   {
    "id": "arm9#11db6c",
@@ -7296,7 +7296,7 @@
    "off": 1170284,
    "bytes": 12,
    "jp": "漢の浪漫　６",
-   "en": "Manly Romance 6"
+   "en": "A Man's Dream 6"
   },
   {
    "id": "arm9#11db7c",
@@ -7304,7 +7304,7 @@
    "off": 1170300,
    "bytes": 12,
    "jp": "漢の浪漫　３",
-   "en": "Manly Romance 3"
+   "en": "A Man's Dream 3"
   },
   {
    "id": "arm9#11db8c",
@@ -7312,7 +7312,7 @@
    "off": 1170316,
    "bytes": 12,
    "jp": "漢の浪漫　５",
-   "en": "Manly Romance 5"
+   "en": "A Man's Dream 5"
   },
   {
    "id": "arm9#11db9c",
@@ -7328,7 +7328,7 @@
    "off": 1170348,
    "bytes": 12,
    "jp": "漢の浪漫　５",
-   "en": "Manly Romance 5"
+   "en": "A Man's Dream 5"
   },
   {
    "id": "arm9#11dbbc",
@@ -7368,7 +7368,7 @@
    "off": 1170428,
    "bytes": 12,
    "jp": "漢の浪漫　６",
-   "en": "Manly Romance 6"
+   "en": "A Man's Dream 6"
   },
   {
    "id": "arm9#11dc0c",
@@ -7384,7 +7384,7 @@
    "off": 1170460,
    "bytes": 12,
    "jp": "漢の浪漫　７",
-   "en": "Manly Romance 7"
+   "en": "A Man's Dream 7"
   },
   {
    "id": "arm9#11dc2c",
@@ -7392,7 +7392,7 @@
    "off": 1170476,
    "bytes": 12,
    "jp": "漢の浪漫　３",
-   "en": "Manly Romance 3"
+   "en": "A Man's Dream 3"
   },
   {
    "id": "arm9#11dc3c",
@@ -7400,7 +7400,7 @@
    "off": 1170492,
    "bytes": 12,
    "jp": "漢の浪漫　８",
-   "en": "Manly Romance 8"
+   "en": "A Man's Dream 8"
   },
   {
    "id": "arm9#11dc4c",
@@ -7408,7 +7408,7 @@
    "off": 1170508,
    "bytes": 12,
    "jp": "漢の浪漫　８",
-   "en": "Manly Romance 8"
+   "en": "A Man's Dream 8"
   },
   {
    "id": "arm9#11dc5c",
@@ -7424,7 +7424,7 @@
    "off": 1170540,
    "bytes": 12,
    "jp": "漢の浪漫　５",
-   "en": "Manly Romance 5"
+   "en": "A Man's Dream 5"
   },
   {
    "id": "arm9#11dc7c",
@@ -7432,7 +7432,7 @@
    "off": 1170556,
    "bytes": 12,
    "jp": "漢の浪漫　７",
-   "en": "Manly Romance 7"
+   "en": "A Man's Dream 7"
   },
   {
    "id": "arm9#11dc8c",
@@ -7448,7 +7448,7 @@
    "off": 1170588,
    "bytes": 12,
    "jp": "漢の浪漫　１",
-   "en": "Manly Romance 1"
+   "en": "A Man's Dream 1"
   },
   {
    "id": "arm9#11dcac",
@@ -7464,7 +7464,7 @@
    "off": 1170620,
    "bytes": 12,
    "jp": "漢の浪漫　４",
-   "en": "Manly Romance 4"
+   "en": "A Man's Dream 4"
   },
   {
    "id": "arm9#11dccc",
@@ -7488,7 +7488,7 @@
    "off": 1170668,
    "bytes": 12,
    "jp": "漢の浪漫　７",
-   "en": "Manly Romance 7"
+   "en": "A Man's Dream 7"
   },
   {
    "id": "arm9#11dcfc",
@@ -7536,7 +7536,7 @@
    "off": 1170764,
    "bytes": 14,
    "jp": "中華天津炸裂拳",
-   "en": "Chinese Tenshin Burst Fist"
+   "en": "Tianjin Burst Fist"
   },
   {
    "id": "arm9#11dd5c",
@@ -7664,7 +7664,7 @@
    "off": 1171020,
    "bytes": 14,
    "jp": "中華天津炸裂拳",
-   "en": "Chinese Tenshin Burst Fist"
+   "en": "Tianjin Burst Fist"
   },
   {
    "id": "arm9#11de5c",
@@ -7672,7 +7672,7 @@
    "off": 1171036,
    "bytes": 14,
    "jp": "漢の浪漫？　７",
-   "en": "Manly Romance? 7"
+   "en": "A Man's Dream? 7"
   },
   {
    "id": "arm9#11de6c",
@@ -7752,7 +7752,7 @@
    "off": 1171196,
    "bytes": 14,
    "jp": "めいれいさせろ",
-   "en": "Lemme Give Orders"
+   "en": "Let Me Give Orders"
   },
   {
    "id": "arm9#11df0c",
@@ -7976,7 +7976,7 @@
    "off": 1171644,
    "bytes": 14,
    "jp": "漢の浪漫？　５",
-   "en": "Manly Romance? 5"
+   "en": "A Man's Dream? 5"
   },
   {
    "id": "arm9#11e0cc",
@@ -8000,7 +8000,7 @@
    "off": 1171692,
    "bytes": 14,
    "jp": "めいれいさせろ",
-   "en": "Lemme Give Orders"
+   "en": "Let Me Give Orders"
   },
   {
    "id": "arm9#11e0fc",
@@ -8008,7 +8008,7 @@
    "off": 1171708,
    "bytes": 14,
    "jp": "めいれいさせろ",
-   "en": "Lemme Give Orders"
+   "en": "Let Me Give Orders"
   },
   {
    "id": "arm9#11e10c",
@@ -8024,7 +8024,7 @@
    "off": 1171740,
    "bytes": 14,
    "jp": "漢の浪漫？　３",
-   "en": "Manly Romance? 3"
+   "en": "A Man's Dream? 3"
   },
   {
    "id": "arm9#11e12c",
@@ -8032,7 +8032,7 @@
    "off": 1171756,
    "bytes": 14,
    "jp": "漢の浪漫？　２",
-   "en": "Manly Romance? 2"
+   "en": "A Man's Dream? 2"
   },
   {
    "id": "arm9#11e13c",
@@ -8048,7 +8048,7 @@
    "off": 1171788,
    "bytes": 14,
    "jp": "中華天津炸裂拳",
-   "en": "Chinese Tenshin Burst Fist"
+   "en": "Tianjin Burst Fist"
   },
   {
    "id": "arm9#11e15c",
@@ -8056,7 +8056,7 @@
    "off": 1171804,
    "bytes": 14,
    "jp": "漢の浪漫？　４",
-   "en": "Manly Romance? 4"
+   "en": "A Man's Dream? 4"
   },
   {
    "id": "arm9#11e16c",
@@ -8080,7 +8080,7 @@
    "off": 1171852,
    "bytes": 14,
    "jp": "漢の浪漫？　６",
-   "en": "Manly Romance? 6"
+   "en": "A Man's Dream? 6"
   },
   {
    "id": "arm9#11e19c",
@@ -8096,7 +8096,7 @@
    "off": 1171884,
    "bytes": 14,
    "jp": "漢の浪漫？　８",
-   "en": "Manly Romance? 8"
+   "en": "A Man's Dream? 8"
   },
   {
    "id": "arm9#11e1bc",
@@ -8120,7 +8120,7 @@
    "off": 1171932,
    "bytes": 14,
    "jp": "中華天津炸裂拳",
-   "en": "Chinese Tenshin Burst Fist"
+   "en": "Tianjin Burst Fist"
   },
   {
    "id": "arm9#11e1ec",
@@ -8216,7 +8216,7 @@
    "off": 1172124,
    "bytes": 14,
    "jp": "めいれいさせろ",
-   "en": "Lemme Give Orders"
+   "en": "Let Me Give Orders"
   },
   {
    "id": "arm9#11e2ac",
@@ -8232,7 +8232,7 @@
    "off": 1172156,
    "bytes": 14,
    "jp": "漢の浪漫？　１",
-   "en": "Manly Romance? 1"
+   "en": "A Man's Dream? 1"
   },
   {
    "id": "arm9#11e2cc",
@@ -8368,7 +8368,7 @@
    "off": 1172428,
    "bytes": 14,
    "jp": "中華天津炸裂拳",
-   "en": "Chinese Tenshin Burst Fist"
+   "en": "Tianjin Burst Fist"
   },
   {
    "id": "arm9#11e3dc",
@@ -8392,7 +8392,7 @@
    "off": 1172476,
    "bytes": 14,
    "jp": "めいれいさせろ",
-   "en": "Lemme Give Orders"
+   "en": "Let Me Give Orders"
   },
   {
    "id": "arm9#11e40c",
@@ -8424,7 +8424,7 @@
    "off": 1172540,
    "bytes": 14,
    "jp": "めいれいさせろ",
-   "en": "Lemme Give Orders"
+   "en": "Let Me Give Orders"
   },
   {
    "id": "arm9#11e44c",
@@ -8456,7 +8456,7 @@
    "off": 1172604,
    "bytes": 14,
    "jp": "中華天津炸裂拳",
-   "en": "Chinese Tenshin Burst Fist"
+   "en": "Tianjin Burst Fist"
   },
   {
    "id": "arm9#11e48c",
@@ -9112,7 +9112,7 @@
    "off": 1173932,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Supreme Instakill Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11e9c0",
@@ -9136,7 +9136,7 @@
    "off": 1173992,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Supreme Instakill Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11e9fc",
@@ -9336,7 +9336,7 @@
    "off": 1174492,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Supreme Instakill Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11ebf0",
@@ -9464,7 +9464,7 @@
    "off": 1174812,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Supreme Instakill Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11ed30",
@@ -9504,7 +9504,7 @@
    "off": 1174912,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Supreme Instakill Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11ed94",
@@ -9592,7 +9592,7 @@
    "off": 1175132,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Supreme Instakill Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11ee70",
@@ -9720,7 +9720,7 @@
    "off": 1175452,
    "bytes": 16,
    "jp": "覇王・秒殺幽霊波",
-   "en": "Overlord: One-Hit Ghost Wave"
+   "en": "Overlord: Instakill Ghost Wave"
   },
   {
    "id": "arm9#11efb0",
