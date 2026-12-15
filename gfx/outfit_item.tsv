@@ -23,13 +23,13 @@ type_moe	Moe	Bg/coodinate_obj_s:c49	0,1,23,13	4:7	1,2,21,11	LiberationSans-Bold.
 type_mystic_0		Bg/coodinate_obj_s:c50	0,0,40,16	0												不思議				
 type_mystic_1		Bg/coodinate_obj_s:c50	1,3,38,13	4:f												不思議				
 type_mystic	Mystic	Bg/coodinate_obj_s:c50	0,1,39,13	4:d	1,2,37,11	LiberationSans-Bold.ttf@9	1.0	4:1								不思議				
-bg_wearing	Wearing	Bg/coodinate_bg_s:m	3,18,66,21	mode	5,19,62,15	LilitaOne-Regular.ttf@13	0.95	238		110,110	2	0,2				着ている服				near
-bg_details	Details	Bg/coodinate_bg_s:m	9,176,52,18	mode	10,178,50,14	LilitaOne-Regular.ttf@12	1.0	238		110,110	2	0,2				詳細				near
+bg_wearing	Wearing	Bg/coodinate_bg_s:m	3,18,66,19	mode	5,18,62,14	LilitaOne-Regular.ttf@12	1.0	238		110,110	2	0,2				着ている服				near
+bg_details	Details	Bg/coodinate_bg_s:m	9,176,30,18	mode	10,178,28,13	LilitaOne-Regular.ttf@9	0.9	238		110,110	2	0,2				詳細				near
 bg_ruby		Bg/coodinate_bg_s:m	104,21,88,17	238												コーディネイト				
 s1_item	Item	Bg/item_bg_s:m=Bg/item_bg_s1	6,72,44,13	mode	8,73,40,12	LilitaOne-Regular.ttf@12	1.0	110		112	154	0,2				アイテム				near
 s1_owned	Owned	Bg/item_bg_s:m=Bg/item_bg_s1	134,79,38,13	mode	135,80,36,11	TitanOne-Regular.ttf@11	0.85	109								所持数				near
 s1_use	Use this?	Bg/item_bg_s:m=Bg/item_bg_s1	47,114,102,18	mode	49,115,98,16	TitanOne-Regular.ttf@18	1.0	87		110						使用しますか？				near
 s2_item	Item	Bg/item_bg_s:m=Bg/item_bg_s2	6,49,44,14	mode	8,50,40,12	LilitaOne-Regular.ttf@12	1.0	110		112	154	0,2				アイテム				near
-s2_details	Details	Bg/item_bg_s:m=Bg/item_bg_s2	9,160,52,17	mode	10,162,50,13	LilitaOne-Regular.ttf@13	0.95	110		112	154	0,2				詳細				near
+s2_details	Details	Bg/item_bg_s:m=Bg/item_bg_s2	9,160,30,17	mode	10,162,28,13	LilitaOne-Regular.ttf@11	0.8	110		112	154	0,2				詳細				near
 s1_ruby		Bg/item_bg_s:m=Bg/item_bg_s1	136,24,56,16	110												アイテム				
 s2_ruby		Bg/item_bg_s:m=Bg/item_bg_s2	136,24,56,16	110												アイテム				

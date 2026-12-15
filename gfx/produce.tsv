@@ -2,9 +2,9 @@ id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow
 back_m	Back	Bg/SLG_sel_obj_m:c01	@-24,-17,48,29	under:4	@-19,-14,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
 back_m_dn	Back	Bg/SLG_sel_obj_m:c02	@-24,-15,48,27	under:4	@-19,-12,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
 back_m_off	Back	Bg/SLG_sel_obj_m:c03	@-24,-17,48,29	under:4	@-19,-14,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				戻る				
-exec_m	Execute	Bg/SLG_sel_obj_m:c04	@-24,-16,48,28	under:4	@-19,-13,40,16	button-s	0.66	0:8	0:4	0:1,0:c	0:d	0,2				実行				
-exec_m_dn	Execute	Bg/SLG_sel_obj_m:c05	@-24,-15,48,27	under:4	@-19,-12,40,16	button-s	0.66	0:8	0:4	0:1,0:c	0:d	0,2				実行				
-exec_m_off	Execute	Bg/SLG_sel_obj_m:c06	@-24,-16,48,28	under:4	@-19,-13,40,16	button-s	0.66	1:8	1:4	1:1,1:c	1:d	0,2				実行				
+exec_m	Go	Bg/SLG_sel_obj_m:c04	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				実行				
+exec_m_dn	Go	Bg/SLG_sel_obj_m:c05	@-24,-15,48,27	under:4	@-19,-12,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				実行				
+exec_m_off	Go	Bg/SLG_sel_obj_m:c06	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				実行				
 erase_m	Erase	Bg/SLG_sel_obj_m:c07	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				消す				
 erase_m_dn	Erase	Bg/SLG_sel_obj_m:c08	@-24,-15,48,27	under:4	@-19,-12,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				消す				
 erase_m_off	Erase	Bg/SLG_sel_obj_m:c09	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				消す				
@@ -21,29 +21,29 @@ stat_m09	Sweetness	Bg/SLG_sel_obj_m:c39	22,4,61,17	mode	22,4,61,17	LiberationSan
 stat_m10	Imagination	Bg/SLG_sel_obj_m:c40	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	0.9	13:1								想像力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
 stat_m11	Cuteness	Bg/SLG_sel_obj_m:c41	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	13:1								かわいさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
 stat_s00_cap		Bg/SLG_sel_obj_s:c41	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s00	Strength	Bg/SLG_sel_obj_s:c41	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	0:1								ちから				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s00	Strength	Bg/SLG_sel_obj_s:c41	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@12	0.85	0:1								ちから				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s01_cap		Bg/SLG_sel_obj_s:c42	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s01	Pride	Bg/SLG_sel_obj_s:c42	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	0:1								プライド				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s01	Pride	Bg/SLG_sel_obj_s:c42	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@12	1.0	0:1								プライド				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s02_cap		Bg/SLG_sel_obj_s:c43	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s02	Stamina	Bg/SLG_sel_obj_s:c43	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	1:1								体力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s02	Stamina	Bg/SLG_sel_obj_s:c43	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@12	0.9	1:1								体力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s03_cap		Bg/SLG_sel_obj_s:c44	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s03	Freshness	Bg/SLG_sel_obj_s:c44	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	1:1								爽やかさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s03	Freshness	Bg/SLG_sel_obj_s:c44	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@10	0.85	1:1								爽やかさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s04_cap		Bg/SLG_sel_obj_s:c45	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s04	Etiquette	Bg/SLG_sel_obj_s:c45	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	2:1								礼儀作法				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s04	Etiquette	Bg/SLG_sel_obj_s:c45	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@12	0.8	2:1								礼儀作法				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s05_cap		Bg/SLG_sel_obj_s:c46	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s05	Kindness	Bg/SLG_sel_obj_s:c46	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	2:1								やさしさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s05	Kindness	Bg/SLG_sel_obj_s:c46	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@11	0.85	2:1								やさしさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s06_cap		Bg/SLG_sel_obj_s:c47	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s06	Smarts	Bg/SLG_sel_obj_s:c47	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	3:1								かしこさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s06	Smarts	Bg/SLG_sel_obj_s:c47	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@12	1.0	3:1								かしこさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s07_cap		Bg/SLG_sel_obj_s:c48	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s07	Diligence	Bg/SLG_sel_obj_s:c48	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	3:1								まじめさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s07	Diligence	Bg/SLG_sel_obj_s:c48	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@12	0.8	3:1								まじめさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s08_cap		Bg/SLG_sel_obj_s:c49	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s08	Expression	Bg/SLG_sel_obj_s:c49	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	0.95	4:1								表現力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s08	Expression	Bg/SLG_sel_obj_s:c49	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@10	0.8	4:1								表現力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s09_cap		Bg/SLG_sel_obj_s:c50	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s09	Sweetness	Bg/SLG_sel_obj_s:c50	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	4:1								あまえ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s09	Sweetness	Bg/SLG_sel_obj_s:c50	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@10	0.8	4:1								あまえ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s10_cap		Bg/SLG_sel_obj_s:c51	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s10	Imagination	Bg/SLG_sel_obj_s:c51	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	0.9	5:1								想像力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s10	Imagination	Bg/SLG_sel_obj_s:c51	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@9	0.8	5:1								想像力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 stat_s11_cap		Bg/SLG_sel_obj_s:c52	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s11	Cuteness	Bg/SLG_sel_obj_s:c52	20,9,68,12	mode	22,7,62,14	LiberationSans-Bold.ttf@12	1.0	5:1								かわいさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_s11	Cuteness	Bg/SLG_sel_obj_s:c52	20,9,68,12	mode	22,7,41,14	LiberationSans-Bold.ttf@11	0.85	5:1								かわいさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
 name_c01	Nagi Sanzenin	Bg/SLG_sel_obj_s:c01	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	1.0	6:1		6:7						三千院ナギ				
 name_c02	Maria	Bg/SLG_sel_obj_s:c02	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1.0	6:1		6:7						マリア				
 name_c03	Hinagiku Katsura	Bg/SLG_sel_obj_s:c03	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	0.85	6:1		6:7						桂ヒナギク				
@@ -61,27 +61,27 @@ next_off	Next	Bg/SLG_dir_obj_m:c03	@-24,-18,48,30	under:4	@-20,-15,40,16	button	
 dir_big00	Strength	Bg/SLG_dir_obj_m:c17	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.8	0:1		0:8,0:a	0:e	0,2				ちから				
 dir_big01	Pride	Bg/SLG_dir_obj_m:c18	0,0,72,24	0	0,0,72,24	LilitaOne-Regular.ttf@22	1.0	0:1		0:8,0:a	0:e	0,2				プライド				
 dir_big02	Stamina	Bg/SLG_dir_obj_m:c19	0,0,40,24	0	0,0,40,24	LilitaOne-Regular.ttf@13	0.8	0:1		0:8,0:a	0:e	0,2				体力				
-dir_big03	Freshness	Bg/SLG_dir_obj_m:c20	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.8	0:1		0:8,0:a	0:e	0,2				爽やかさ				
+dir_big03	Freshness	Bg/SLG_dir_obj_m:c20	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@19	0.75	0:1		0:8,0:a	0:e	0,2				爽やかさ				
 dir_big04	Etiquette	Bg/SLG_dir_obj_m:c21	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				礼儀作法				
-dir_big05	Kindness	Bg/SLG_dir_obj_m:c22	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				やさしさ				
-dir_big06	Smarts	Bg/SLG_dir_obj_m:c23	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	1.0	0:1		0:8,0:a	0:e	0,2				かしこさ				
+dir_big05	Kindness	Bg/SLG_dir_obj_m:c22	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				やさしさ				
+dir_big06	Smarts	Bg/SLG_dir_obj_m:c23	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@22	0.9	0:1		0:8,0:a	0:e	0,2				かしこさ				
 dir_big07	Diligence	Bg/SLG_dir_obj_m:c24	0,0,72,24	0	0,0,72,24	LilitaOne-Regular.ttf@22	0.8	0:1		0:8,0:a	0:e	0,2				まじめさ				
 dir_big08	Expression	Bg/SLG_dir_obj_m:c25	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@14	0.8	0:1		0:8,0:a	0:e	0,2				表現力				
 dir_big09	Sweetness	Bg/SLG_dir_obj_m:c26	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@15	0.75	0:1		0:8,0:a	0:e	0,2				あまえ				
 dir_big10	Imagination	Bg/SLG_dir_obj_m:c27	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@13	0.75	0:1		0:8,0:a	0:e	0,2				想像力				
-dir_big11	Cuteness	Bg/SLG_dir_obj_m:c28	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				かわいさ				
+dir_big11	Cuteness	Bg/SLG_dir_obj_m:c28	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				かわいさ				
 dir_sml00	Strength	Bg/SLG_dir_obj_m:c33	0,0,48,24	0	0,0,48,24	LilitaOne-Regular.ttf@16	0.75	9:f		9:9,9:5	9:1	0,2				ちから				
 dir_sml01	Pride	Bg/SLG_dir_obj_m:c34	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@22	1.0	9:f		9:9,9:5	9:1	0,2				プライド				
 dir_sml02	Stamina	Bg/SLG_dir_obj_m:c35	0,0,32,24	0	0,0,32,24	LilitaOne-Regular.ttf@10	0.8	9:f		9:9,9:5	9:1	0,2				体力				
-dir_sml03	Freshness	Bg/SLG_dir_obj_m:c36	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@16	0.75	9:f		9:9,9:5	9:1	0,2				爽やかさ				
+dir_sml03	Freshness	Bg/SLG_dir_obj_m:c36	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@14	0.75	9:f		9:9,9:5	9:1	0,2				爽やかさ				
 dir_sml04	Etiquette	Bg/SLG_dir_obj_m:c37	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.75	9:f		9:9,9:5	9:1	0,2				礼儀作法				
-dir_sml05	Kindness	Bg/SLG_dir_obj_m:c38	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.75	9:f		9:9,9:5	9:1	0,2				やさしさ				
-dir_sml06	Smarts	Bg/SLG_dir_obj_m:c39	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@22	0.8	9:f		9:9,9:5	9:1	0,2				かしこさ				
-dir_sml07	Diligence	Bg/SLG_dir_obj_m:c40	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.75	9:f		9:9,9:5	9:1	0,2				まじめさ				
+dir_sml05	Kindness	Bg/SLG_dir_obj_m:c38	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@15	0.75	9:f		9:9,9:5	9:1	0,2				やさしさ				
+dir_sml06	Smarts	Bg/SLG_dir_obj_m:c39	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@19	0.75	9:f		9:9,9:5	9:1	0,2				かしこさ				
+dir_sml07	Diligence	Bg/SLG_dir_obj_m:c40	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@15	0.75	9:f		9:9,9:5	9:1	0,2				まじめさ				
 dir_sml08	Expression	Bg/SLG_dir_obj_m:c41	0,0,48,24	0	0,0,48,24	LilitaOne-Regular.ttf@13	0.75	9:f		9:9,9:5	9:1	0,2				表現力				
 dir_sml09	Sweetness	Bg/SLG_dir_obj_m:c42	0,0,48,24	0	0,0,48,24	LilitaOne-Regular.ttf@13	0.75	9:f		9:9,9:5	9:1	0,2				あまえ				
 dir_sml10	Imagination	Bg/SLG_dir_obj_m:c43	0,0,48,24	0	0,0,48,24	LilitaOne-Regular.ttf@11	0.75	9:f		9:9,9:5	9:1	0,2				想像力				
-dir_sml11	Cuteness	Bg/SLG_dir_obj_m:c44	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.75	9:f		9:9,9:5	9:1	0,2				かわいさ				
+dir_sml11	Cuteness	Bg/SLG_dir_obj_m:c44	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@14	0.8	9:f		9:9,9:5	9:1	0,2				かわいさ				
 yes	Yes	Bg/SLG_conf_obj_m:c01	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.9	0:8	0:4	0:1,0:c	0:d	0,2				はい				
 yes_dn	Yes	Bg/SLG_conf_obj_m:c02	@-24,-14,48,26	under:4	@-19,-11,40,16	button	0.9	0:8	0:4	0:1,0:c	0:d	0,2				はい				
 yes_off	Yes	Bg/SLG_conf_obj_m:c03	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.9	1:8	1:4	1:1,1:c	1:d	0,2				はい				
@@ -91,15 +91,15 @@ no_off	No	Bg/SLG_conf_obj_m:c06	@-24,-17,48,29	under:4	@-20,-14,40,16	button	0.9
 res_big00	Strength	Bg/SLG_res_obj_m:c14	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.8	0:1		0:8,0:a	0:e	0,2				ちから				
 res_big01	Pride	Bg/SLG_res_obj_m:c15	0,0,72,24	0	0,0,72,24	LilitaOne-Regular.ttf@22	1.0	0:1		0:8,0:a	0:e	0,2				プライド				
 res_big02	Stamina	Bg/SLG_res_obj_m:c16	0,0,40,24	0	0,0,40,24	LilitaOne-Regular.ttf@13	0.8	0:1		0:8,0:a	0:e	0,2				体力				
-res_big03	Freshness	Bg/SLG_res_obj_m:c17	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.8	0:1		0:8,0:a	0:e	0,2				爽やかさ				
+res_big03	Freshness	Bg/SLG_res_obj_m:c17	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@19	0.75	0:1		0:8,0:a	0:e	0,2				爽やかさ				
 res_big04	Etiquette	Bg/SLG_res_obj_m:c18	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				礼儀作法				
-res_big05	Kindness	Bg/SLG_res_obj_m:c19	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				やさしさ				
-res_big06	Smarts	Bg/SLG_res_obj_m:c20	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	1.0	0:1		0:8,0:a	0:e	0,2				かしこさ				
+res_big05	Kindness	Bg/SLG_res_obj_m:c19	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				やさしさ				
+res_big06	Smarts	Bg/SLG_res_obj_m:c20	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@22	0.9	0:1		0:8,0:a	0:e	0,2				かしこさ				
 res_big07	Diligence	Bg/SLG_res_obj_m:c21	0,0,72,24	0	0,0,72,24	LilitaOne-Regular.ttf@22	0.8	0:1		0:8,0:a	0:e	0,2				まじめさ				
 res_big08	Expression	Bg/SLG_res_obj_m:c22	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@14	0.8	0:1		0:8,0:a	0:e	0,2				表現力				
 res_big09	Sweetness	Bg/SLG_res_obj_m:c23	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@15	0.75	0:1		0:8,0:a	0:e	0,2				あまえ				
 res_big10	Imagination	Bg/SLG_res_obj_m:c24	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@13	0.75	0:1		0:8,0:a	0:e	0,2				想像力				
-res_big11	Cuteness	Bg/SLG_res_obj_m:c25	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				かわいさ				
+res_big11	Cuteness	Bg/SLG_res_obj_m:c25	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				かわいさ				
 res_banner	Command LV Up!	Bg/SLG_res_obj_m:c26	0,0,176,16	0	0,0,176,16	LilitaOne-Regular.ttf@14	1.0	10:f		10:5	10:1	0,1				コマンドLVが上がりました！				
 type_c53	Tsundere	Bg/SLG_sel_obj_s:c53	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@14	0.75	8:5	8:4	8:f						ツンデレ				near
 type_c54	Peppy	Bg/SLG_sel_obj_s:c54	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	0.9	9:5	9:2	9:f						元気				near
@@ -110,33 +110,33 @@ type_c56	Cool	Bg/SLG_sel_obj_s:c56	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular
 type_c57	Moe	Bg/SLG_sel_obj_s:c57	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	1.0	12:7	12:2	12:f						萌え				near
 type_c58	Mystic	Bg/SLG_sel_obj_s:c58	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	0.85	13:5	13:2	13:f						不思議				near
 type_c58_cap	MYSTIC	Bg/SLG_sel_obj_s:c58	44,26,44,6	13:b	44,26,43,6	pixel-b	0.8	13:f								FUSHIGI	r			
-bg_name	Name	Bg/SLG_sel_bg_s:m	6,25,38,24	mode	8,26,62,20	TitanOne-Regular.ttf@18	1.0	47		38,39	33	0,2				名前				near
+bg_name	Name	Bg/SLG_sel_bg_s:m	6,25,38,24	mode	8,26,31,20	TitanOne-Regular.ttf@12	0.75	47		38,39	33	0,2				名前				near
 bg_status	Status	Bg/SLG_sel_bg_s:m	0,74,92,24	mode	2,75,88,22	TitanOne-Regular.ttf@22	1.0	47		38,39	33	0,2				ステータス				near
 bg_ruby		Bg/SLG_sel_bg_s:m	117,26,71,13	31												プロデュース				
 bgstat00_cap		Bg/SLG_sel_bg_s:m	21,104,60,8;81,105,8,7	mode												(caption)				up
-bgstat00	Strength	Bg/SLG_sel_bg_s:m	21,112,68,12	mode	23,110,62,14	LiberationSans-Bold.ttf@12	1.0	49								ちから				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat00	Strength	Bg/SLG_sel_bg_s:m	21,112,68,12	mode	23,110,32,14	LiberationSans-Bold.ttf@10	0.8	49								ちから				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat01_cap		Bg/SLG_sel_bg_s:m	116,104,60,8;176,105,8,7	mode												(caption)				up
-bgstat01	Pride	Bg/SLG_sel_bg_s:m	116,112,68,12	mode	118,110,62,14	LiberationSans-Bold.ttf@12	1.0	49								プライド				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat01	Pride	Bg/SLG_sel_bg_s:m	116,112,68,12	mode	118,110,25,14	LiberationSans-Bold.ttf@12	0.85	49								プライド				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat02_cap		Bg/SLG_sel_bg_s:m	21,129,60,8;81,130,8,7	mode												(caption)				up
-bgstat02	Stamina	Bg/SLG_sel_bg_s:m	21,137,68,12	mode	23,135,62,14	LiberationSans-Bold.ttf@12	1.0	65								体力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat02	Stamina	Bg/SLG_sel_bg_s:m	21,137,68,12	mode	23,135,64,14	LiberationSans-Bold.ttf@12	1.0	65								体力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat03_cap		Bg/SLG_sel_bg_s:m	116,129,60,8;176,130,8,7	mode												(caption)				up
-bgstat03	Freshness	Bg/SLG_sel_bg_s:m	116,137,68,12	mode	118,135,62,14	LiberationSans-Bold.ttf@12	1.0	65								爽やかさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat03	Freshness	Bg/SLG_sel_bg_s:m	116,137,68,12	mode	118,135,49,14	LiberationSans-Bold.ttf@12	0.8	65								爽やかさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat04_cap		Bg/SLG_sel_bg_s:m	21,154,60,8;81,155,8,7	mode												(caption)				up
-bgstat04	Etiquette	Bg/SLG_sel_bg_s:m	21,162,68,12	mode	23,160,62,14	LiberationSans-Bold.ttf@12	1.0	81								礼儀作法				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat04	Etiquette	Bg/SLG_sel_bg_s:m	21,162,68,12	mode	23,160,40,14	LiberationSans-Bold.ttf@12	0.8	81								礼儀作法				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat05_cap		Bg/SLG_sel_bg_s:m	116,154,60,8;176,155,8,7	mode												(caption)				up
-bgstat05	Kindness	Bg/SLG_sel_bg_s:m	116,162,68,12	mode	118,160,62,14	LiberationSans-Bold.ttf@12	1.0	81								やさしさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat05	Kindness	Bg/SLG_sel_bg_s:m	116,162,68,12	mode	118,160,57,14	LiberationSans-Bold.ttf@12	1.0	81								やさしさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat06_cap		Bg/SLG_sel_bg_s:m	21,179,60,8;81,180,8,7	mode												(caption)				up
-bgstat06	Smarts	Bg/SLG_sel_bg_s:m	21,187,68,12	mode	23,185,62,14	LiberationSans-Bold.ttf@12	1.0	98								かしこさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat06	Smarts	Bg/SLG_sel_bg_s:m	21,187,68,12	mode	23,185,40,14	LiberationSans-Bold.ttf@12	0.95	98								かしこさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat07_cap		Bg/SLG_sel_bg_s:m	116,179,60,8;176,180,8,7	mode												(caption)				up
-bgstat07	Diligence	Bg/SLG_sel_bg_s:m	116,187,68,12	mode	118,185,62,14	LiberationSans-Bold.ttf@12	1.0	97								まじめさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat07	Diligence	Bg/SLG_sel_bg_s:m	116,187,68,12	mode	118,185,73,14	LiberationSans-Bold.ttf@12	1.0	97								まじめさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat08_cap		Bg/SLG_sel_bg_s:m	21,204,60,8;81,205,8,7	mode												(caption)				up
-bgstat08	Expression	Bg/SLG_sel_bg_s:m	21,212,68,12	mode	23,210,62,14	LiberationSans-Bold.ttf@12	0.95	113								表現力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat08	Expression	Bg/SLG_sel_bg_s:m	21,212,68,12	mode	23,210,64,14	LiberationSans-Bold.ttf@12	1.0	113								表現力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat09_cap		Bg/SLG_sel_bg_s:m	116,204,60,8;176,205,8,7	mode												(caption)				up
-bgstat09	Sweetness	Bg/SLG_sel_bg_s:m	116,212,68,12	mode	118,210,62,14	LiberationSans-Bold.ttf@12	1.0	113								あまえ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat09	Sweetness	Bg/SLG_sel_bg_s:m	116,212,68,12	mode	118,210,57,14	LiberationSans-Bold.ttf@12	0.9	113								あまえ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat10_cap		Bg/SLG_sel_bg_s:m	21,229,60,8;81,230,8,7	mode												(caption)				up
-bgstat10	Imagination	Bg/SLG_sel_bg_s:m	21,237,68,12	mode	23,235,62,14	LiberationSans-Bold.ttf@12	0.9	129								想像力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat10	Imagination	Bg/SLG_sel_bg_s:m	21,237,68,12	mode	23,235,40,14	LiberationSans-Bold.ttf@9	0.8	129								想像力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 bgstat11_cap		Bg/SLG_sel_bg_s:m	116,229,60,8;176,230,8,7	mode												(caption)				up
-bgstat11	Cuteness	Bg/SLG_sel_bg_s:m	116,237,68,12	mode	118,235,62,14	LiberationSans-Bold.ttf@12	1.0	129								かわいさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat11	Cuteness	Bg/SLG_sel_bg_s:m	116,237,68,12	mode	118,235,57,14	LiberationSans-Bold.ttf@12	1.0	129								かわいさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
 conf_head	Schedule	Bg/SLG_conf_bg_m:m	6,42,82,22	mode	9,43,76,16	LilitaOne-Regular.ttf@14	1.0	31		22,21	18	0,2				スケジュール				near
 conf_msg1	Is this schedule	Bg/SLG_conf_bg_m:m	34,64,126,41	mode	36,66,122,20	LilitaOne-Regular.ttf@20	0.9	33		47,45		0,0				このスケジュールで				up
 conf_msg2	okay?	Bg/SLG_conf_bg_m:m		mode	36,87,122,19	LilitaOne-Regular.ttf@20	1.0	33		47,45		0,0				よろしいですか？				
