@@ -520,7 +520,7 @@
    "off": 11813,
    "bytes": 60,
    "jp": "お嬢様とは時に@nワガママなものです。@nそこがいいんですけど。",
-   "en": "An ojousama can be selfish at times. That's what's great about her, though."
+   "en": "An ojousama can be selfish. That's part of the charm, though."
   },
   {
    "id": "sys_uranai#0066",
@@ -1144,7 +1144,7 @@
    "off": 19405,
    "bytes": 82,
    "jp": "お嬢様をツンデレにしたいのに、他の性格になる時は、@nかしこさも上げるといいですよ。",
-   "en": "If you want a Tsundere ojousama but she turns another type, raise Smarts too."
+   "en": "Keep getting the wrong type? For a Tsundere ojousama, raise Smarts too!"
   },
   {
    "id": "sys_uranai#0144",
@@ -1152,7 +1152,7 @@
    "off": 19514,
    "bytes": 80,
    "jp": "お嬢様をツンデレにしたいのに、他の性格になる時は、@nあまえも上げるといいですよ。",
-   "en": "If you want a Tsundere ojousama but she turns another type, raise Sweetness too."
+   "en": "Keep getting the wrong type? For a Tsundere ojousama, raise Sweetness too!"
   },
   {
    "id": "sys_uranai#0145",
@@ -1160,7 +1160,7 @@
    "off": 19621,
    "bytes": 78,
    "jp": "お嬢様を元気にしたいのに、@n他の性格になる時は、@nちからも上げるといいですよ。",
-   "en": "If you want a Peppy ojousama but she turns another type, raise Strength too."
+   "en": "Keep getting the wrong type? For a Peppy ojousama, raise Strength too!"
   },
   {
    "id": "sys_uranai#0146",
@@ -1168,7 +1168,7 @@
    "off": 19726,
    "bytes": 80,
    "jp": "お嬢様を元気にしたいのに、@n他の性格になる時は、@nやさしさも上げるといいですよ。",
-   "en": "If you want a Peppy ojousama but she turns another type, raise Kindness too."
+   "en": "Keep getting the wrong type? For a Peppy ojousama, raise Kindness too!"
   },
   {
    "id": "sys_uranai#0147",
@@ -1176,7 +1176,7 @@
    "off": 19833,
    "bytes": 80,
    "jp": "お嬢様を可憐にしたいのに、@n他の性格になる時は、@nプライドも上げるといいですよ。",
-   "en": "If you want a Graceful ojousama but she turns another type, raise Pride too."
+   "en": "Keep getting the wrong type? For a Graceful ojousama, raise Pride too!"
   },
   {
    "id": "sys_uranai#0148",
@@ -1184,7 +1184,7 @@
    "off": 19940,
    "bytes": 78,
    "jp": "お嬢様を可憐にしたいのに、@n他の性格になる時は、@n表現力も上げるといいですよ。",
-   "en": "If you want a Graceful ojousama but she turns another type, raise Expression too."
+   "en": "Keep getting the wrong type? For a Graceful ojousama, raise Expression too!"
   },
   {
    "id": "sys_uranai#0149",
@@ -1200,7 +1200,7 @@
    "off": 20150,
    "bytes": 80,
    "jp": "お嬢様をクールにしたいのに、@n他の性格になる時は、@n表現力も上げるといいですよ。",
-   "en": "If you want a Cool ojousama but she turns another type, raise Expression too."
+   "en": "Keep getting the wrong type? For a Cool ojousama, raise Expression too!"
   },
   {
    "id": "sys_uranai#0151",
@@ -1208,7 +1208,7 @@
    "off": 20257,
    "bytes": 78,
    "jp": "お嬢様を萌えにしたいのに、@n他の性格になる時は、@n想像力も上げるといいですよ。",
-   "en": "If you want a Moe ojousama but she turns another type, raise Imagination too."
+   "en": "Keep getting the wrong type? For a Moe ojousama, raise Imagination too!"
   },
   {
    "id": "sys_uranai#0152",
@@ -1216,7 +1216,7 @@
    "off": 20362,
    "bytes": 80,
    "jp": "お嬢様を萌えにしたいのに、@n他の性格になる時は、@nかわいさも上げるといいですよ。",
-   "en": "If you want a Moe ojousama but she turns another type, raise Cuteness too."
+   "en": "Keep getting the wrong type? For a Moe ojousama, raise Cuteness too!"
   },
   {
    "id": "sys_uranai#0153",
@@ -1224,7 +1224,7 @@
    "off": 20469,
    "bytes": 82,
    "jp": "お嬢様を不思議にしたいのに、@n他の性格になる時は、@n礼儀作法も上げるといいですよ。",
-   "en": "If you want a Mystic ojousama but she turns another type, raise Etiquette too."
+   "en": "Keep getting the wrong type? For a Mystic ojousama, raise Etiquette too!"
   },
   {
    "id": "sys_uranai#0154",
@@ -1232,7 +1232,7 @@
    "off": 20578,
    "bytes": 82,
    "jp": "お嬢様を不思議にしたいのに、@n他の性格になる時は、@nまじめさも上げるといいですよ。",
-   "en": "If you want a Mystic ojousama but she turns another type, raise Diligence too."
+   "en": "Keep getting the wrong type? For a Mystic ojousama, raise Diligence too!"
   },
   {
    "id": "sys_uranai#0155",
@@ -1360,7 +1360,7 @@
    "off": 22276,
    "bytes": 68,
    "jp": "お嬢様にタッチしてあげると、@n機嫌が変わることが@nあるみたいですよ。",
-   "en": "It seems touching your ojousama can sometimes change her mood."
+   "en": "It seems a touch can change your ojousama's mood."
   },
   {
    "id": "sys_uranai#0171",
@@ -1392,7 +1392,7 @@
    "off": 22660,
    "bytes": 80,
    "jp": "お嬢様から信頼されていると@n多少のタッチやスライドは@n許してくれるみたいですね。",
-   "en": "It seems if your ojousama trusts you, she'll forgive a few touches and slides."
+   "en": "If your ojousama trusts you, a few touches and slides may be forgiven."
   },
   {
    "id": "sys_uranai#0175",
@@ -1432,7 +1432,7 @@
    "off": 23189,
    "bytes": 66,
    "jp": "執事としては、お嬢様と@n会話をして信頼してもらわないとダメですよ。",
-   "en": "As a butler, you have to talk with your ojousama and earn her trust."
+   "en": "Talk to your ojousama! That's how a butler earns trust."
   },
   {
    "id": "sys_uranai#0180",
@@ -1576,7 +1576,7 @@
    "off": 24877,
    "bytes": 72,
    "jp": "お嬢様のワガママをきくのも@n仕事のうちです。@n女装の頼みも笑顔でですよ。",
-   "en": "Your ojousama's whims come with the job. Smile even if she asks you to cross-dress."
+   "en": "Humor your ojousama's whims with a smile. Even if it means cross-dressing."
   },
   {
    "id": "sys_uranai#0198",
@@ -1648,7 +1648,7 @@
    "off": 25700,
    "bytes": 76,
    "jp": "そうですね…高い所からの@n夜景とか見せてあげると@nいいんじゃないでしょうか？",
-   "en": "Let's see... How about showing her a night view from somewhere high?"
+   "en": "Let's see... How about a view of the city lights from up high?"
   },
   {
    "id": "sys_uranai#0207",
@@ -1664,7 +1664,7 @@
    "off": 25878,
    "bytes": 74,
    "jp": "ご機嫌をとるには、やっぱり@n甘いものが基本です。@nバナナも悪くありません。",
-   "en": "To get on her good side, sweets are the basics. Bananas aren't bad either."
+   "en": "Want to win your ojousama over? Try sweets. Bananas aren't bad either."
   },
   {
    "id": "sys_uranai#0209",

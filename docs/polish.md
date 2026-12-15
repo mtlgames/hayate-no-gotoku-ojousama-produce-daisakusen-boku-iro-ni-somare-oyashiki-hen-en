@@ -2266,3 +2266,75 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] sys_08_05#0793 - She panics after accidentally confessing her feelings - The stiff retrospective phrasing weakens her embarrassment - `I-I usually keep those feelings to myself!`
 - [ ] sys_08_05#1045 - She delightedly matches his zero score - “Ojousama-ness” sounds awkward in her otherwise polite register - `Then I get zero as an ojousama too! ...Hehe. We match!`
 - [ ] The three apparently blank travel transitions (#1059, #1182, #1303) already contain `...@n...@n...` in the current script. No correction needed there.
+- [ ] sys_08_06#0404 - Grudging acknowledgment of sincerity - "Give you credit for your sincerity" sounds unusually formal for Wataru - ...W-well... I can tell you mean it, at least.
+- [ ] sys_08_06#0488 - Quiet, embarrassed gratitude - The six-dot pause distracts from the understated payoff - ...Thanks.
+- [ ] sys_08_06#0782 - Temptation of an impossibly rare recording - "Phantom video" suggests something supernatural instead of a collector's dream - I could get that one legendary tape... the one nobody can find anymore...
+- [ ] sys_08_06#0802 - Furious determination to grow taller - The sing-song tilde softens his outburst - D-dammit! I'll show you! I'll grow!
+- [ ] sys_08_06#0806 - Wataru starts reaffirming his real ambition - The unfinished possessive construction makes his interruption awkward - I've gotta revive the Tachibana Group...
+- [ ] sys_08_06#0808 - The rare video tempts him again - Nine dots bury the comic reversal - ...Wait... Could I actually get that video...?
+- [ ] sys_08_06#0810 - Frantic return to his original ambition - Tighten the pause and make his denial more explosive - ...No, no, no! All I care about is reviving the Group!
+- [ ] sys_08_06#1030 - Wataru admits that verbal appreciation would suffice - "Just words" feels impersonal for this unexpectedly tender admission - Just a "Good job" from you'd be enough, y'know?
+- [ ] sys_08_06#1101 - Hesitant admission that the butler is a good guy - The isolated "Like." sounds unnatural - ...Uh, you're a good guy.
+- [ ] sys_08_06#1464 - Wataru grandly compares the crowd with life's hardships - "Waves of life" loses the comic connection to the crowd - A sea of people? I've weathered worse storms in life!
+- [ ] sys_08_06#1486 - Wataru reminds the butler of his bag-carrying duties - The tangled phrasing and concentrated dialect obscure the punchline - Save your strength. You're hauling my bags, remember?
+- [ ] cont_mesage#0028 - No hidden extras for leaving the game idle - The trailing “it seems” weakens the fourth-wall punchline - Whoa! No hidden extras for leaving it idle!
+- [ ] cont_mesage#0052 - Fans pour their hearts into their entrance - “A soulful entrance” sounds oddly subdued amid the stampede - More fans! They put heart and soul into that entrance!
+- [ ] cont_mesage#0093 - Overwhelming numbers of fans overrun the venue - “Overwhelming &a fans trample the venue” muddles the escalating repetition - Overrun! Utterly overrun! &a fans rule the hall!
+- [ ] cont_mesage#0126 - Broken needle, self-destruction and chain explosions - “Bam! Bam!” loses the chain-reaction imagery in the parody - @1, a needle to the heart! Chain blasts! Duck!
+- [ ] cont_mesage#0201 - Neither contestant gives an inch - “How heated!” sounds stiff for an excited commentator - What a battle! Neither budges!
+- [ ] cont_mesage#0204 - Neither contestant has revealed their strategy - “Hiding their hands” makes the metaphor sound physical - Neither one's shown their hand yet?! It's neck and neck!
+- [ ] cont_mesage#0225 - An exhilarating, closely fought match - “A heated, great match” stumbles over the closing flourish - What a scorcher of a match, huh?
+- [ ] adv_06_13#0074 - Hermione politely protests that the outfit isn't a hobby - Casual filler makes him sound unlike the courteous butler elsewhere - ...Um, please don't think I dress like this for fun...
+- [ ] adv_06_14#0062 - Ayumu delivers the height jab - The stiff phrasing dulls her playful comeback - Your height, I mean!
+- [ ] adv_06_19#0234 - Wataru realizes what he's capable of - The abstract phrasing weakens the setup for his decision at the Tree - But this tournament... I think I finally know what I can do on my own.
+- [ ] adv_06_25#0040 - The Tree complains about being summoned needlessly - The dropped g makes its modern retort sound like Wataru himself - Don't drag me out here again for nothing, shorty.
+- [ ] adv_06_26#0020 - Wataru reflects on their victory - The literal phrasing sounds unusually labored for his opening to the invitation - I've been thinking... How'd we pull off that win at the Ojousama Contest?
+- [ ] adv_06_28#0072 - Wataru admires the Debt Butler's disguise - Inconsistent capitalization of his established nickname - That Debt Butler... He actually looks pretty good in a dress...
+- [ ] adv_06_30#0114 - Wataru compares himself with the Debt Butler - Same nickname inconsistency - I don't have a girly face like that Debt Butler...
+- [ ] adv_06_31#0100 - Wataru reluctantly admits he wouldn't mind playing catch - The dangling “but.” and ambiguous “do it” distract from the growing friendship - N-no... It's not like I mind playing catch with you...
+- [ ] sys_07_06#0076 - Hinagiku challenges Wataru to take her seriously - “Some weird consideration” sounds bureaucratic for her competitive teasing - You're not thinking of going easy on me just to be nice, are you?
+- [ ] sys_07_06#0130 - Wataru denies scouting and declares war - Stacked dialect markers make him sound too much like Sakuya - N-no! I didn't come to scout! I came to declare war!
+- [ ] sys_07_06#0322 - Wataru resents Hermione's newfound confidence - The descriptive phrase drops his recurring Debt Butler nickname - ...Grr. Big talk for the Debt Butler...
+- [ ] slg_test#0050 - Nagi's dismayed disbelief - The trailing tilde makes her sound unnecessarily cutesy - Ugh... No way!
+- [ ] slg_test#0066 - Nagi borrowing Char's familiar expression of reluctant acknowledgment - The recognizable Gundam phrasing is weakened - I hate to admit it...
+- [ ] slg_test#0148 - Nagi dismissing the attempt as a test of her skills - The grammatical construction obscures her confident excuse - I was just testing my skills.
+- [ ] slg_test#0780 - Hinagiku promising a cooler performance next time - "Even more coolly" loses her competitive swagger - Just wait! Next time, I'll do it in style!
+- [ ] slg_test#0852 - Hinagiku celebrating perfection - The internal tilde sounds like Izumi - Now THAT'S perfection!
+- [ ] slg_test#0900 - Sakuya wondering what went wrong - The wording duplicates Nagi's #0034 verbatim and loses Sakuya's conversational register - Where'd I go wrong...?
+- [ ] slg_test#0992 - Sakuya declaring the result acceptable - "Within acceptable range" sounds unusually bureaucratic - Wasn't half bad. Let's call it good enough, eh?
+- [ ] slg_test#1088 - Sakuya teasing her delighted apprentice - Four dialect markers exceed her established limit - Grinning ear to ear, huh? That happy yer master won?
+- [ ] slg_test#1106 - Sakuya sincerely thanking the player - Repeated "thanks" sounds perfunctory alongside her warmer surrounding reactions - Couldn't have done it without ya. Thanks, really.
+- [ ] slg_test#1118 - Sakuya equating her name with perfection - "Ya'll" distracts from the dictionary punchline - Look up "perfect" and you'll find Sakuya Aizawa!
+- [ ] slg_test#1152 - Sakuya rejecting the proverb about winning through losing - Excessive dialect spelling weighs down the punchline - "You win by losing"? What a load of bunk! Winnin' is winnin'!
+- [ ] slg_test#1214 - Isumi quietly panicking - Asterisks and extended punctuation obscure her deadpan spoken sound effect - ...Fret, fret.
+- [ ] slg_test#1218 - Isumi quietly sobbing - Same sound-effect and ellipsis inconsistency - ...Sniff, sniff.
+- [ ] slg_test#1224 - Isumi audibly switching her mood - Asterisked stage direction interrupts the deadpan joke - I shall switch moods... Snap!
+- [ ] slg_test#1230 - Isumi seeing no reason to celebrate - "Nor" assumes the player has just heard the separate reaction at #1228 - ...There is... no need to rejoice...
+- [ ] slg_test#1404 - Isumi expressing a smile aloud - Asterisks make the deadpan reaction read as a stage direction - ...Smile.
+- [ ] slg_test#1834 - Wataru apologizing for disappointing the player - "Yer" and the formal wording blur his voice with Sakuya's - Sorry I let you down.
+- [ ] slg_test#1858 - Wataru casually boasting - "Easy-peasy" overlaps with Izumi's childish refrain at #2500 and #2588 - Heh. No sweat!
+- [ ] slg_test#2304 - Ayumu crediting her inner Hamster - Reusing #2084's wording would strengthen the payoff to her earlier self-encouragement - Guess my inner Hamster gave it her all.
+- [ ] slg_test#2770 - Yukiji panting while insisting she can continue - Asterisked sound effect conflicts with the glossary - Pant, pant... I'm on a roll. Gotta keep going a little longer...
+- [ ] slg_test#2816 - Yukiji breathlessly denying she's trying - Plain sounds preserve the comic contradiction without stage directions - Huff... Huff...! Wh-who says I'm trying hard?!
+- [ ] slg_test#2848 - Yukiji incredulous that the player got her to work so hard - "Beyond my understanding" loses her blunt, shameless delivery - You got ME to work that hard... I can't figure you out.
+- [ ] slg_test#2936 - Hermione sniffling in despair - Asterisked sound effect conflicts with the glossary - Sniff... Why won't anything go right...?
+- [ ] slg_test#3008 - Hermione doubting whether he has any strength left - "Put out" introduces an unintended double meaning - I wonder if I have any more to give...
+- [ ] sys_uranai#0046 - Hayate sleeps until evening - Generic present tense weakens the sudden realization - It's nice to sleep in once in a while. ...Oh. It's evening already.
+- [ ] sys_uranai#0100 - One of Segawa-san's butlers is sneaking around - Drops Hayate's customary honorific, inconsistent with #0095 and #0135 - ...One of Segawa-san's butlers is lurking... Throw him out if you see him.
+- [ ] sys_uranai#0182 - Return bottles for small change - The financial punchline behind Hayate's proverb is obscure in English - Cash in your empty bottles at the liquor store. Every journey starts with one step!
+- [ ] `arm9#10d7ec` - Nishizawa-san's school uniform - Missing D1 honorific, inconsistent with her coat and uniform description - `Nishizawa-san's Garb`
+- [ ] `arm9#1143cc` - Gym outfit without bike shorts - “Spats” obscures the running joke shared with `arm9#1026f8` and `arm9#11a624` - `Gym, No Bike Shorts!`
+- [ ] `arm9#11dbfc` - Manly Romance 6 - Unexpected title change within the recurring voice series - `Manly Romance 6`
+- [ ] `arm9#11dc2c` - Manly Romance 3 - Same title drift - `Manly Romance 3`
+- [ ] `arm9#11dc9c` - Manly Romance 1 - Same title drift - `Manly Romance 1`
+- [ ] `arm9#11dcbc` - Manly Romance 4 - Same title drift - `Manly Romance 4`
+- [ ] `arm9#11de5c` - Manly Romance? 7 - Preserve the questioning variant of the recurring joke - `Manly Romance? 7`
+- [ ] `arm9#11e0bc` - Manly Romance? 5 - Same recurring joke - `Manly Romance? 5`
+- [ ] `arm9#11e11c` - Manly Romance? 3 - Same recurring joke - `Manly Romance? 3`
+- [ ] `arm9#11e12c` - Manly Romance? 2 - Same recurring joke - `Manly Romance? 2`
+- [ ] `arm9#11e15c` - Manly Romance? 4 - Same recurring joke - `Manly Romance? 4`
+- [ ] `arm9#11e18c` - Manly Romance? 6 - Same recurring joke - `Manly Romance? 6`
+- [ ] `arm9#11e1ac` - Manly Romance? 8 - Same recurring joke - `Manly Romance? 8`
+- [ ] `arm9#11e2bc` - Manly Romance? 1 - Same recurring joke - `Manly Romance? 1`
+- [ ] `arm9#1025bc` - Culprit at the punning temple - “Bonnou Temple” loses the localized joke used throughout the voice gallery - `The Perp's at Temptation Temple`
+- [ ] `arm9#102920` - Underwhelming campfire - Match the gallery's temperature pun - `A Lukewarm Campfire`

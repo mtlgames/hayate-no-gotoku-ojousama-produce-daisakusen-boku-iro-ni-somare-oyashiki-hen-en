@@ -3888,7 +3888,7 @@
    "off": 25215,
    "bytes": 62,
    "jp": "お、オマエ……。@n顔に似合わず、結構大胆なこと@nいうんだな…。",
-   "en": "Y-you...... You say some pretty bold stuff for someone with that face..."
+   "en": "Y-you... You don't look it, but you're pretty bold..."
   },
   {
    "id": "sys_08_06#0487",
@@ -10616,7 +10616,7 @@
    "off": 68608,
    "bytes": 34,
    "jp": "行ってらっしゃいと　　　手を振る。",
-   "en": "Wave and say \"See you later.\""
+   "en": "Wave and say \"Have a good day!\""
   },
   {
    "id": "sys_08_06#1328",
@@ -10888,7 +10888,7 @@
    "off": 70787,
    "bytes": 34,
    "jp": "行ってらっしゃい…@nじゃねーよ！！",
-   "en": "\"See you later\"... Yeah, right!!"
+   "en": "\"Have a good day\"?! Hold it!!"
   },
   {
    "id": "sys_08_06#1362",
@@ -11208,7 +11208,7 @@
    "off": 72911,
    "bytes": 16,
    "jp": "オマエは新妻か！",
-   "en": "What are you, a newlywed wife?!"
+   "en": "What are you, my new bride?!"
   },
   {
    "id": "sys_08_06#1402",
