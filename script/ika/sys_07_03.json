@@ -16,7 +16,7 @@
    "off": 1586,
    "bytes": 22,
    "jp": "そこにいるのはサクか？",
-   "en": ""
+   "en": "Is that you over there, Saku?"
   },
   {
    "id": "sys_07_03#0003",
@@ -32,7 +32,7 @@
    "off": 1632,
    "bytes": 38,
    "jp": "バレたらしゃーないな。@nそや、ウチや。",
-   "en": ""
+   "en": "Guess there's no helpin' it if I got caught. Yep, it's me."
   },
   {
    "id": "sys_07_03#0005",
@@ -48,7 +48,7 @@
    "off": 1722,
    "bytes": 64,
    "jp": "サクにスパイされるとは、@n私の実力も警戒されてる@nということか…",
-   "en": ""
+   "en": "Saku's spying on me? I guess that means she's wary of my skills..."
   },
   {
    "id": "sys_07_03#0007",
@@ -64,7 +64,7 @@
    "off": 1846,
    "bytes": 50,
    "jp": "でも、私の方が弱いんだから@nそんな必要ないだろ…。",
-   "en": ""
+   "en": "But I'm the weaker one, so there's no need for that..."
   },
   {
    "id": "sys_07_03#0009",
@@ -80,7 +80,7 @@
    "off": 1970,
    "bytes": 48,
    "jp": "ナギには勝てそうやな。@nけど、手は抜かへんで～！",
-   "en": ""
+   "en": "Looks like I can beat Nagi. But I ain't holdin' back~!"
   },
   {
    "id": "sys_07_03#0011",
@@ -96,7 +96,7 @@
    "off": 2126,
    "bytes": 26,
    "jp": "ん？　どうしたんだ、サク？",
-   "en": ""
+   "en": "Hm? What's up, Saku?"
   },
   {
    "id": "sys_07_03#0013",
@@ -112,7 +112,7 @@
    "off": 2176,
    "bytes": 62,
    "jp": "勘違いすんなっ！@n自分の技をわざわざ@n見に来たとかとちゃうで！",
-   "en": ""
+   "en": "Don't get the wrong idea! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0015",
@@ -128,7 +128,7 @@
    "off": 2278,
    "bytes": 24,
    "jp": "じゃ、何しに来たんだよ。",
-   "en": ""
+   "en": "Then what did you come for?"
   },
   {
    "id": "sys_07_03#0017",
@@ -160,7 +160,7 @@
    "off": 2430,
    "bytes": 74,
    "jp": "まあ、いいけど。@nサクとは実力同じようなもんだし@nいい勝負になるんじゃね？",
-   "en": ""
+   "en": "Whatever. We're about even, Saku, so it'll probably be a good match, right?"
   },
   {
    "id": "sys_07_03#0021",
@@ -176,7 +176,7 @@
    "off": 2560,
    "bytes": 44,
    "jp": "微妙にやる気がなさげやが…@n油断は禁物やな。",
-   "en": ""
+   "en": "She seems kinda unmotivated... but I can't let my guard down."
   },
   {
    "id": "sys_07_03#0023",
@@ -192,7 +192,7 @@
    "off": 2714,
    "bytes": 60,
    "jp": "スパイに来るとは、@nすこしはプライドとか@nないのか？　サク。",
-   "en": ""
+   "en": "Coming to spy on me? Don't you have any pride, Saku?"
   },
   {
    "id": "sys_07_03#0025",
@@ -208,7 +208,7 @@
    "off": 2798,
    "bytes": 54,
    "jp": "な、ナギ！@nウチが見てたこと、@n気付いてたんやな……？",
-   "en": ""
+   "en": "N-Nagi! Ya noticed I was watchin'...?"
   },
   {
    "id": "sys_07_03#0027",
@@ -224,7 +224,7 @@
    "off": 2912,
    "bytes": 70,
    "jp": "まあ、サクに@nスパイされたところで、@n私の勝利はびくともしないけどな。",
-   "en": ""
+   "en": "Spy all you like, Saku. My victory is assured."
   },
   {
    "id": "sys_07_03#0029",
@@ -240,7 +240,7 @@
    "off": 3056,
    "bytes": 42,
    "jp": "くっ…悔しいけど、@n否定できへんかったわ。",
-   "en": ""
+   "en": "Ngh... I hate it, but I couldn't argue."
   },
   {
    "id": "sys_07_03#0031",
@@ -256,7 +256,7 @@
    "off": 3158,
    "bytes": 46,
    "jp": "ナギを負かすために、@nもっともっと頑張るで！！",
-   "en": ""
+   "en": "I'm gonna work way, way harder to beat Nagi!!"
   },
   {
    "id": "sys_07_03#0033",
@@ -272,7 +272,7 @@
    "off": 3366,
    "bytes": 44,
    "jp": "咲夜さんに@nスパイされるなんて@n光栄ですわ。",
-   "en": ""
+   "en": "What an honor to be spied on by Sakuya-san."
   },
   {
    "id": "sys_07_03#0035",
@@ -288,7 +288,7 @@
    "off": 3434,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what's this? Ya talk like ya don't mind bein' spied on?"
   },
   {
    "id": "sys_07_03#0037",
@@ -304,7 +304,7 @@
    "off": 3542,
    "bytes": 76,
    "jp": "悔しいのですが、@n今の私は咲夜さんより弱いです@nから。全力を尽くすだけです。",
-   "en": ""
+   "en": "It's vexing, but I'm weaker than you for now, Sakuya-san. I'll just give it my all."
   },
   {
    "id": "sys_07_03#0039",
@@ -320,7 +320,7 @@
    "off": 3686,
    "bytes": 58,
    "jp": "マリアさんには勝てそうやな。@n…いやいや、油断は禁物や！！",
-   "en": ""
+   "en": "Looks like I can beat Maria-san. ...No, no, can't let my guard down!!"
   },
   {
    "id": "sys_07_03#0041",
@@ -336,7 +336,7 @@
    "off": 3854,
    "bytes": 34,
    "jp": "あら、いらっしゃいませ、咲夜さん。",
-   "en": ""
+   "en": "Oh, welcome, Sakuya-san."
   },
   {
    "id": "sys_07_03#0043",
@@ -352,7 +352,7 @@
    "off": 3912,
    "bytes": 66,
    "jp": "ご、誤解すんなよ！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0045",
@@ -368,7 +368,7 @@
    "off": 4040,
    "bytes": 54,
    "jp": "そうですか。@nじゃあ、お見せしなくても@n構いませんね。",
-   "en": ""
+   "en": "I see. Then I don't need to show you anything."
   },
   {
    "id": "sys_07_03#0047",
@@ -384,7 +384,7 @@
    "off": 4124,
    "bytes": 54,
    "jp": "早とちりすなっ！@n見せてくれるモンは@n見せてもらうわ。",
-   "en": ""
+   "en": "Don't jump to conclusions! If yer showin', I'm watchin'."
   },
   {
    "id": "sys_07_03#0049",
@@ -400,7 +400,7 @@
    "off": 4250,
    "bytes": 10,
    "jp": "あらあら。",
-   "en": ""
+   "en": "Oh my, oh my."
   },
   {
    "id": "sys_07_03#0051",
@@ -416,7 +416,7 @@
    "off": 4334,
    "bytes": 52,
    "jp": "まあでも、マリアさんとは@n同じぐらいの実力とみたで！",
-   "en": ""
+   "en": "Well, anyway, I'd say me and Maria-san are about even!"
   },
   {
    "id": "sys_07_03#0053",
@@ -432,7 +432,7 @@
    "off": 4456,
    "bytes": 30,
    "jp": "…何でそう思ったかは聞くな！！",
-   "en": ""
+   "en": "...Don't ask me how I figured that!!"
   },
   {
    "id": "sys_07_03#0055",
@@ -448,7 +448,7 @@
    "off": 4604,
    "bytes": 70,
    "jp": "敵情視察ですか、咲夜さん？@nスパイに来るなんて、@n咲夜さんも…ふふっ。",
-   "en": ""
+   "en": "Scouting the competition, Sakuya-san? Coming to spy on me... you really are... fufu."
   },
   {
    "id": "sys_07_03#0057",
@@ -464,7 +464,7 @@
    "off": 4698,
    "bytes": 62,
    "jp": "ま、マリアさん！@nウチが見てたこと、@nいつから気付いてたんや？",
-   "en": ""
+   "en": "M-Maria-san! Since when did ya know I was watchin'?"
   },
   {
    "id": "sys_07_03#0059",
@@ -480,7 +480,7 @@
    "off": 4802,
    "bytes": 80,
    "jp": "最初から気付いていました。@nですが、それを指摘しては@n咲夜さんがかわいそうかと。",
-   "en": ""
+   "en": "I knew from the start. But I thought pointing it out would be a bit cruel to Sakuya-san."
   },
   {
    "id": "sys_07_03#0061",
@@ -496,7 +496,7 @@
    "off": 4906,
    "bytes": 24,
    "jp": "哀れみなんぞいらんわー！",
-   "en": ""
+   "en": "I don't need yer pity!"
   },
   {
    "id": "sys_07_03#0063",
@@ -512,7 +512,7 @@
    "off": 4990,
    "bytes": 52,
    "jp": "では、どうぞ気の済むまで@nスパイしていってください。",
-   "en": ""
+   "en": "Then please, spy as much as you like."
   },
   {
    "id": "sys_07_03#0065",
@@ -528,7 +528,7 @@
    "off": 5116,
    "bytes": 56,
    "jp": "マリアのヤツ、@n余裕綽々や……。@nウチは絶対負けへんで！",
-   "en": ""
+   "en": "Maria's cool as a cucumber... I ain't losin', no way!"
   },
   {
    "id": "sys_07_03#0067",
@@ -544,7 +544,7 @@
    "off": 5330,
    "bytes": 56,
    "jp": "スパイされるってことは、@n私を認めてくれてるって証拠ね。",
-   "en": ""
+   "en": "Being spied on proves you think I'm worth watching."
   },
   {
    "id": "sys_07_03#0069",
@@ -560,7 +560,7 @@
    "off": 5410,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what's this? Ya talk like ya don't mind bein' spied on?"
   },
   {
    "id": "sys_07_03#0071",
@@ -576,7 +576,7 @@
    "off": 5528,
    "bytes": 70,
    "jp": "認めたくないけど、@n今の私はあなたより弱いから。@n全力を尽くすだけよ。",
-   "en": ""
+   "en": "I hate to admit it, but I'm weaker than you right now. I'll just give it my all."
   },
   {
    "id": "sys_07_03#0073",
@@ -592,7 +592,7 @@
    "off": 5672,
    "bytes": 30,
    "jp": "謙遜ってわけでもなさそーやな。",
-   "en": ""
+   "en": "Don't look like she's just bein' modest, either."
   },
   {
    "id": "sys_07_03#0075",
@@ -608,7 +608,7 @@
    "off": 5814,
    "bytes": 30,
    "jp": "あら、何か私に用？@n愛沢さん。",
-   "en": ""
+   "en": "Oh, did you need something from me, Aizawa-san?"
   },
   {
    "id": "sys_07_03#0077",
@@ -624,7 +624,7 @@
    "off": 5868,
    "bytes": 62,
    "jp": "ご、誤解すな！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0079",
@@ -640,7 +640,7 @@
    "off": 5974,
    "bytes": 22,
    "jp": "なんで自爆ってるの…？",
-   "en": ""
+   "en": "Why are you giving yourself away...?"
   },
   {
    "id": "sys_07_03#0081",
@@ -656,7 +656,7 @@
    "off": 6048,
    "bytes": 76,
    "jp": "まあ、私と愛沢さんは@nほぼ互角。勝負の決めては……@nふふっ、教えてあげない。",
-   "en": ""
+   "en": "You and I are about even, Aizawa-san. What decides it is... fufu, I won't tell you."
   },
   {
    "id": "sys_07_03#0083",
@@ -672,7 +672,7 @@
    "off": 6198,
    "bytes": 38,
    "jp": "最後まで言わんかい！@n気になるやろが。",
-   "en": ""
+   "en": "Finish what yer sayin'! Now I gotta know!"
   },
   {
    "id": "sys_07_03#0085",
@@ -688,7 +688,7 @@
    "off": 6288,
    "bytes": 60,
    "jp": "まあでも、@n勝利のためには、@nウチももっと努力せなあかんな。",
-   "en": ""
+   "en": "Well, to win, I gotta work even harder too."
   },
   {
    "id": "sys_07_03#0087",
@@ -704,7 +704,7 @@
    "off": 6462,
    "bytes": 28,
    "jp": "あら、敵情視察？@n愛沢さん。",
-   "en": ""
+   "en": "Oh, scouting the competition, Aizawa-san?"
   },
   {
    "id": "sys_07_03#0089",
@@ -720,7 +720,7 @@
    "off": 6514,
    "bytes": 28,
    "jp": "う、余裕しゃくしゃくやな…。",
-   "en": ""
+   "en": "Ugh, she's cool as can be..."
   },
   {
    "id": "sys_07_03#0091",
@@ -736,7 +736,7 @@
    "off": 6578,
    "bytes": 74,
    "jp": "まあ、隠すようなこともないし、@n見られてもかまわないって@n自信もあるかな。",
-   "en": ""
+   "en": "Well, I have nothing to hide, and I'm confident enough not to mind being watched."
   },
   {
    "id": "sys_07_03#0093",
@@ -752,7 +752,7 @@
    "off": 6720,
    "bytes": 44,
    "jp": "くっ…悔しいが、@n実力はウチが下みたいやな。",
-   "en": ""
+   "en": "Ngh... I hate it, but looks like I'm the weaker one."
   },
   {
    "id": "sys_07_03#0095",
@@ -768,7 +768,7 @@
    "off": 6804,
    "bytes": 30,
    "jp": "せやけど、@n勝負はこれからや！",
-   "en": ""
+   "en": "But the match ain't over yet!"
   },
   {
    "id": "sys_07_03#0097",
@@ -784,7 +784,7 @@
    "off": 7078,
    "bytes": 32,
    "jp": "咲夜が私をスパイ…？@n光栄です。",
-   "en": ""
+   "en": "Sakuya is spying on me...? What an honor."
   },
   {
    "id": "sys_07_03#0099",
@@ -800,7 +800,7 @@
    "off": 7134,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what's this? Ya talk like ya don't mind bein' spied on?"
   },
   {
    "id": "sys_07_03#0101",
@@ -816,7 +816,7 @@
    "off": 7228,
    "bytes": 68,
    "jp": "今の私は咲夜より弱いです。@n私にできることは、@n全力で戦うことだけ。",
-   "en": ""
+   "en": "I am weaker than you now, Sakuya. All I can do... is fight with everything I have."
   },
   {
    "id": "sys_07_03#0103",
@@ -832,7 +832,7 @@
    "off": 7364,
    "bytes": 48,
    "jp": "チャンスや！@n伊澄さんに@n勝てるかもしれへんで！",
-   "en": ""
+   "en": "This is my chance! I might be able to beat Isumi-san!"
   },
   {
    "id": "sys_07_03#0105",
@@ -848,7 +848,7 @@
    "off": 7520,
    "bytes": 14,
    "jp": "…咲夜、なに？",
-   "en": ""
+   "en": "...Sakuya, what is it?"
   },
   {
    "id": "sys_07_03#0107",
@@ -864,7 +864,7 @@
    "off": 7558,
    "bytes": 74,
    "jp": "ご、誤解すなや、伊澄さん！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea, Isumi-san! I didn't come all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0109",
@@ -880,7 +880,7 @@
    "off": 7672,
    "bytes": 26,
    "jp": "…はい、よくわかりました。",
-   "en": ""
+   "en": "...Yes, I understand completely."
   },
   {
    "id": "sys_07_03#0111",
@@ -896,7 +896,7 @@
    "off": 7774,
    "bytes": 54,
    "jp": "ぐっ…@nしかし伊澄さんとウチの@n実力はほぼ互角と見た。",
-   "en": ""
+   "en": "Ngh... Still, I'd say Isumi-san and me are about even."
   },
   {
    "id": "sys_07_03#0113",
@@ -912,7 +912,7 @@
    "off": 7874,
    "bytes": 32,
    "jp": "試合では負けへんで！@n伊澄さん。",
-   "en": ""
+   "en": "I ain't losin' in the match, Isumi-san!"
   },
   {
    "id": "sys_07_03#0115",
@@ -928,7 +928,7 @@
    "off": 7930,
    "bytes": 26,
    "jp": "…はい、よくわかりました。",
-   "en": ""
+   "en": "...Yes, I understand completely."
   },
   {
    "id": "sys_07_03#0117",
@@ -944,7 +944,7 @@
    "off": 8066,
    "bytes": 34,
    "jp": "隠れてないで@n出てきたら？　咲夜。",
-   "en": ""
+   "en": "Why not stop hiding and come out? Sakuya."
   },
   {
    "id": "sys_07_03#0119",
@@ -960,7 +960,7 @@
    "off": 8124,
    "bytes": 82,
    "jp": "気付いてたっちゅうことは、@nウチに技を見せつけてたんか？@n自信満々やな…伊澄さん。",
-   "en": ""
+   "en": "Ya knew I was here, so ya showed off on purpose? So confident, Isumi-san..."
   },
   {
    "id": "sys_07_03#0121",
@@ -976,7 +976,7 @@
    "off": 8246,
    "bytes": 38,
    "jp": "それは…@n私は咲夜より@n強いですから。",
-   "en": ""
+   "en": "Well... I am stronger than you, Sakuya."
   },
   {
    "id": "sys_07_03#0123",
@@ -992,7 +992,7 @@
    "off": 8344,
    "bytes": 22,
    "jp": "あかん…なめられとる。",
-   "en": ""
+   "en": "Dang... She's lookin' down on me."
   },
   {
    "id": "sys_07_03#0125",
@@ -1008,7 +1008,7 @@
    "off": 8418,
    "bytes": 28,
    "jp": "せやけど@n勝負はこれからや！",
-   "en": ""
+   "en": "But the match ain't over yet!"
   },
   {
    "id": "sys_07_03#0127",
@@ -1024,7 +1024,7 @@
    "off": 8494,
    "bytes": 62,
    "jp": "伊澄さんに勝って、@nウチは女を上げるんや！@n絶対勝ったるで！！",
-   "en": ""
+   "en": "I'm gonna beat Isumi-san and show what kinda woman I am! I'm winnin' for sure!!"
   },
   {
    "id": "sys_07_03#0129",
@@ -1040,7 +1040,7 @@
    "off": 8716,
    "bytes": 64,
    "jp": "まあ、咲夜さん。@nわざわざスパイにこられるなんて@nご苦労様です。",
-   "en": ""
+   "en": "Oh my, Sakuya-san. Thank you for coming all this way to spy on me."
   },
   {
    "id": "sys_07_03#0131",
@@ -1056,7 +1056,7 @@
    "off": 8804,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what's this? Ya talk like ya don't mind bein' spied on?"
   },
   {
    "id": "sys_07_03#0133",
@@ -1072,7 +1072,7 @@
    "off": 8910,
    "bytes": 72,
    "jp": "やはり、私の実力は@n咲夜さんには及びません。@n私は全力で戦うのみですわ。",
-   "en": ""
+   "en": "As expected, I am no match for you, Sakuya-san. I shall just fight with all my might."
   },
   {
    "id": "sys_07_03#0135",
@@ -1088,7 +1088,7 @@
    "off": 9050,
    "bytes": 64,
    "jp": "サキさんだけには@n負けたないからな。@nウチも全力で勝ちにいくで！",
-   "en": ""
+   "en": "Saki-san's the one person I don't wanna lose to. I'm goin' all out to win too!"
   },
   {
    "id": "sys_07_03#0137",
@@ -1104,7 +1104,7 @@
    "off": 9222,
    "bytes": 38,
    "jp": "なにしにいらしたのですか？@n咲夜さん？",
-   "en": ""
+   "en": "What brings you here, Sakuya-san?"
   },
   {
    "id": "sys_07_03#0139",
@@ -1120,7 +1120,7 @@
    "off": 9284,
    "bytes": 74,
    "jp": "ご、誤解をすな、サキさん！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea, Saki-san! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0141",
@@ -1136,7 +1136,7 @@
    "off": 9410,
    "bytes": 70,
    "jp": "私と咲夜さんはほぼ互角。@n勝負を決めるのは@n…それだけは言えませんっ。",
-   "en": ""
+   "en": "You and I are about even, Sakuya-san. What will decide it is... I can't tell you!"
   },
   {
    "id": "sys_07_03#0143",
@@ -1152,7 +1152,7 @@
    "off": 9548,
    "bytes": 42,
    "jp": "それだけは言っとけや！@n気になるやないか！",
-   "en": ""
+   "en": "That's the one part ya gotta tell me! Now I gotta know!"
   },
   {
    "id": "sys_07_03#0145",
@@ -1168,7 +1168,7 @@
    "off": 9658,
    "bytes": 68,
    "jp": "勝利を掴み取るんは、@n負けん気がでかい方や。@n負けん気なら負けへん！",
-   "en": ""
+   "en": "Whoever hates losin' the most wins. And nobody hates losin' more than me!"
   },
   {
    "id": "sys_07_03#0147",
@@ -1184,7 +1184,7 @@
    "off": 9842,
    "bytes": 44,
    "jp": "スパイにいらっしゃるとは、@n大胆不敵ですね。",
-   "en": ""
+   "en": "Coming here to spy on me... How very bold of you."
   },
   {
    "id": "sys_07_03#0149",
@@ -1200,7 +1200,7 @@
    "off": 9910,
    "bytes": 46,
    "jp": "お見通しやったんか…。@n自分、自信満々やな…。",
-   "en": ""
+   "en": "Ya saw right through me... You're pretty confident, huh..."
   },
   {
    "id": "sys_07_03#0151",
@@ -1216,7 +1216,7 @@
    "off": 10008,
    "bytes": 66,
    "jp": "正直に申し上げて、@n私の実力は咲夜さんを@n上回っているようですし。",
-   "en": ""
+   "en": "To be honest, it seems my skills surpass yours, Sakuya-san."
   },
   {
    "id": "sys_07_03#0153",
@@ -1232,7 +1232,7 @@
    "off": 10142,
    "bytes": 62,
    "jp": "うっ…はっきり言われた。@nサキさんこそ、@n大胆不敵やないか…。",
-   "en": ""
+   "en": "Ugh... She said it flat out. Saki-san, yer the bold one here..."
   },
   {
    "id": "sys_07_03#0155",
@@ -1248,7 +1248,7 @@
    "off": 10264,
    "bytes": 34,
    "jp": "せやけど、@nウチは絶対負けへんで！",
-   "en": ""
+   "en": "But I ain't losin', no way!"
   },
   {
    "id": "sys_07_03#0157",
@@ -1264,7 +1264,7 @@
    "off": 10460,
    "bytes": 58,
    "jp": "スパイにきたのかよ、咲夜。@nだったら好きに見てっていーぜ。",
-   "en": ""
+   "en": "Came to spy, Sakuya? Then watch all you want."
   },
   {
    "id": "sys_07_03#0159",
@@ -1280,7 +1280,7 @@
    "off": 10542,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what's this? Ya talk like ya don't mind bein' spied on?"
   },
   {
    "id": "sys_07_03#0161",
@@ -1296,7 +1296,7 @@
    "off": 10650,
    "bytes": 54,
    "jp": "悔しいけどさ、@n今のオレは咲夜より@nさ、練習しねーとな",
-   "en": ""
+   "en": "It sucks, but right now I gotta practice even harder than you do, Sakuya."
   },
   {
    "id": "sys_07_03#0163",
@@ -1312,7 +1312,7 @@
    "off": 10772,
    "bytes": 50,
    "jp": "だいぶ弱っとるな…。@nけど試合では容赦せえへんで。",
-   "en": ""
+   "en": "He's pretty beat down... But I ain't showin' mercy in the match."
   },
   {
    "id": "sys_07_03#0165",
@@ -1328,7 +1328,7 @@
    "off": 10932,
    "bytes": 26,
    "jp": "なにしに来たんだよ、咲夜？",
-   "en": ""
+   "en": "What'd you come here for, Sakuya?"
   },
   {
    "id": "sys_07_03#0167",
@@ -1344,7 +1344,7 @@
    "off": 10982,
    "bytes": 72,
    "jp": "ご、誤解をすな、ワタル！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea, Wataru! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0169",
@@ -1360,7 +1360,7 @@
    "off": 11108,
    "bytes": 66,
    "jp": "オレと咲夜はほぼ互角。@nだけどな、オレには@n勝利を掴む秘策がある。",
-   "en": ""
+   "en": "You and me are about even, Sakuya. But I've got a secret plan to grab the win."
   },
   {
    "id": "sys_07_03#0171",
@@ -1376,7 +1376,7 @@
    "off": 11242,
    "bytes": 34,
    "jp": "秘策ってなんや？@n教えろやーー！！",
-   "en": ""
+   "en": "What secret plan?! Spill it~!!"
   },
   {
    "id": "sys_07_03#0173",
@@ -1392,7 +1392,7 @@
    "off": 11316,
    "bytes": 62,
    "jp": "まあ、勝利をつかむ秘策は、@n気合いや！@n気合いなら負けへんで！",
-   "en": ""
+   "en": "Well, my secret plan for grabbin' the win is guts! Nobody beats me on guts!"
   },
   {
    "id": "sys_07_03#0175",
@@ -1408,7 +1408,7 @@
    "off": 11490,
    "bytes": 66,
    "jp": "なんかよーか？　咲夜。@nスパイに来たんなら@nはっきり言っとくけど…",
-   "en": ""
+   "en": "You want somethin', Sakuya? If you came to spy, lemme be straight with you..."
   },
   {
    "id": "sys_07_03#0177",
@@ -1424,7 +1424,7 @@
    "off": 11610,
    "bytes": 46,
    "jp": "オレは咲夜より強いぜ。@nま、お前もがんばんな。",
-   "en": ""
+   "en": "I'm stronger than you, Sakuya. Well, do your best anyway."
   },
   {
    "id": "sys_07_03#0179",
@@ -1440,7 +1440,7 @@
    "off": 11724,
    "bytes": 50,
    "jp": "ワタルのくせに、@n上から目線…。@n自信満々やな…。",
-   "en": ""
+   "en": "Lookin' down on me, and he's just Wataru... He's real confident..."
   },
   {
    "id": "sys_07_03#0181",
@@ -1456,7 +1456,7 @@
    "off": 11814,
    "bytes": 48,
    "jp": "せやけど、@nウチは負けるわけには@nいかへんのや！",
-   "en": ""
+   "en": "Even so, there ain't no way I'm losin'!"
   },
   {
    "id": "sys_07_03#0183",
@@ -1472,7 +1472,7 @@
    "off": 12014,
    "bytes": 78,
    "jp": "愛沢さんにスパイされてる@nなんて、ウソみたい…。@nちょっと感動的じゃないかな。",
-   "en": ""
+   "en": "Aizawa-san is spying on me? I can't believe it... Isn't that kind of moving?"
   },
   {
    "id": "sys_07_03#0185",
@@ -1488,7 +1488,7 @@
    "off": 12142,
    "bytes": 16,
    "jp": "あ、ありがとう！",
-   "en": ""
+   "en": "Th-thank you!"
   },
   {
    "id": "sys_07_03#0187",
@@ -1504,7 +1504,7 @@
    "off": 12182,
    "bytes": 46,
    "jp": "…なんで偵察にきて@n感謝されとんのや？　ウチ。",
-   "en": ""
+   "en": "...Why'm I gettin' thanked for scoutin' her?"
   },
   {
    "id": "sys_07_03#0189",
@@ -1520,7 +1520,7 @@
    "off": 12278,
    "bytes": 54,
    "jp": "愛沢さんに及ばないけど、@n私も一生懸命頑張るだけだよ。",
-   "en": ""
+   "en": "I'm not on your level, Aizawa-san, but I'll just try my very best too."
   },
   {
    "id": "sys_07_03#0191",
@@ -1536,7 +1536,7 @@
    "off": 12416,
    "bytes": 34,
    "jp": "うーん、@nなんか調子狂うやないか…",
-   "en": ""
+   "en": "Hmm, she's kinda throwin' me off my game..."
   },
   {
    "id": "sys_07_03#0193",
@@ -1552,7 +1552,7 @@
    "off": 12562,
    "bytes": 24,
    "jp": "何しに来たの、愛沢さん？",
-   "en": ""
+   "en": "What are you doing here, Aizawa-san?"
   },
   {
    "id": "sys_07_03#0195",
@@ -1568,7 +1568,7 @@
    "off": 12610,
    "bytes": 66,
    "jp": "ご、誤解をすんな！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0197",
@@ -1584,7 +1584,7 @@
    "off": 12714,
    "bytes": 68,
    "jp": "私と愛沢さんはほぼ互角。@n勝負を決めるのは@n……う～ん、なにかなぁ？",
-   "en": ""
+   "en": "You and I are about even, Aizawa-san. What'll decide it... hmm, what could it be?"
   },
   {
    "id": "sys_07_03#0199",
@@ -1600,7 +1600,7 @@
    "off": 12850,
    "bytes": 28,
    "jp": "まあ、ほんまになんやろなあ。",
-   "en": ""
+   "en": "Yeah, what could it be, seriously?"
   },
   {
    "id": "sys_07_03#0201",
@@ -1616,7 +1616,7 @@
    "off": 12948,
    "bytes": 42,
    "jp": "ウチもちょっと考えてみんと@nあかんかな～。",
-   "en": ""
+   "en": "Guess I oughta give it some thought too~."
   },
   {
    "id": "sys_07_03#0203",
@@ -1632,7 +1632,7 @@
    "off": 13104,
    "bytes": 24,
    "jp": "愛沢さん、敵情視察かな？",
-   "en": ""
+   "en": "Aizawa-san, are you scouting the enemy?"
   },
   {
    "id": "sys_07_03#0205",
@@ -1648,7 +1648,7 @@
    "off": 13152,
    "bytes": 40,
    "jp": "お、お前ごときを@n誰がスパイすんねんっ！",
-   "en": ""
+   "en": "Wh-who'd bother spyin' on the likes of you?!"
   },
   {
    "id": "sys_07_03#0207",
@@ -1664,7 +1664,7 @@
    "off": 13242,
    "bytes": 80,
    "jp": "いや、だって…実際来てるし。@nまあ正直、今回のコンテストは@n自信あるかなーって。",
-   "en": ""
+   "en": "I mean... you're here, aren't you? Honestly, I'm kinda confident about this contest."
   },
   {
    "id": "sys_07_03#0209",
@@ -1680,7 +1680,7 @@
    "off": 13390,
    "bytes": 58,
    "jp": "く…その天狗の鼻、@n根元からバシッと@nへし折ったるわい！！",
-   "en": ""
+   "en": "Grr... I'm gonna cut that ego of yers down to size!!"
   },
   {
    "id": "sys_07_03#0211",
@@ -1696,7 +1696,7 @@
    "off": 13600,
    "bytes": 48,
    "jp": "堂々と@nスパイしちゃうなんて、@nさっすがだね～！",
-   "en": ""
+   "en": "Spying right out in the open! That's so you~!"
   },
   {
    "id": "sys_07_03#0213",
@@ -1712,7 +1712,7 @@
    "off": 13672,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what? Ya sound like ya don't mind bein' spied on."
   },
   {
    "id": "sys_07_03#0215",
@@ -1728,7 +1728,7 @@
    "off": 13774,
    "bytes": 52,
    "jp": "今の私じゃ、どーせ@n愛沢さんには勝てっこ@nないもん。",
-   "en": ""
+   "en": "The way I am now, I can't beat you anyway, Aizawa-san."
   },
   {
    "id": "sys_07_03#0217",
@@ -1744,7 +1744,7 @@
    "off": 13894,
    "bytes": 58,
    "jp": "えらい持ち上げようやな…。@nまあ、気い緩めずにいかんとな。",
-   "en": ""
+   "en": "That's some serious flattery... Well, I can't let my guard down."
   },
   {
    "id": "sys_07_03#0219",
@@ -1760,7 +1760,7 @@
    "off": 14058,
    "bytes": 20,
    "jp": "何しに来たのかな～？",
-   "en": ""
+   "en": "What brings you here~?"
   },
   {
    "id": "sys_07_03#0221",
@@ -1776,7 +1776,7 @@
    "off": 14102,
    "bytes": 64,
    "jp": "ご、誤解すなよ！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0223",
@@ -1792,7 +1792,7 @@
    "off": 14214,
    "bytes": 60,
    "jp": "そっか、そっか～。@nでも必殺技はちょっと@n教えられないな～。",
-   "en": ""
+   "en": "I see, I see~. But I can't really show you my special move~."
   },
   {
    "id": "sys_07_03#0225",
@@ -1808,7 +1808,7 @@
    "off": 14320,
    "bytes": 34,
    "jp": "私と愛沢さんはほぼ互角@nだしね～。",
-   "en": ""
+   "en": "You and I are pretty evenly matched, Aizawa-san~."
   },
   {
    "id": "sys_07_03#0227",
@@ -1824,7 +1824,7 @@
    "off": 14428,
    "bytes": 58,
    "jp": "必殺技が勝敗の決め手か…。@nこりゃがんばらんとあかんな～。",
-   "en": ""
+   "en": "So special moves decide it... Guess I gotta work hard~."
   },
   {
    "id": "sys_07_03#0229",
@@ -1840,7 +1840,7 @@
    "off": 14594,
    "bytes": 72,
    "jp": "もしかして敵情視察？@n私スパイなんてされるの@n初めてだから緊張するな～。",
-   "en": ""
+   "en": "Are you scouting the enemy? Nobody's ever spied on me before, so I'm all nervous~."
   },
   {
    "id": "sys_07_03#0231",
@@ -1856,7 +1856,7 @@
    "off": 14690,
    "bytes": 46,
    "jp": "なに、喜んでんねん！@nてゆーか自分、余裕やな。",
-   "en": ""
+   "en": "Why're ya so happy about it?! Ya sure are relaxed, huh?"
   },
   {
    "id": "sys_07_03#0233",
@@ -1872,7 +1872,7 @@
    "off": 14800,
    "bytes": 72,
    "jp": "だって、今の私は@n愛沢さんより強いもん。@nスパイされてもへっちゃらだよ！",
-   "en": ""
+   "en": "'Cause right now I'm stronger than you, Aizawa-san. Spy all you want, I don't mind!"
   },
   {
    "id": "sys_07_03#0235",
@@ -1888,7 +1888,7 @@
    "off": 14946,
    "bytes": 32,
    "jp": "あの自信…@n意外に強敵そうやな…",
-   "en": ""
+   "en": "That confidence... She might be tougher than she looks..."
   },
   {
    "id": "sys_07_03#0237",
@@ -1904,7 +1904,7 @@
    "off": 15132,
    "bytes": 70,
    "jp": "スパイされるってことは、@nそれだけ私が強敵ってこと。@nさすがの眼力ね！",
-   "en": ""
+   "en": "If you're spying on me, that means I'm a tough rival. You've got a good eye!"
   },
   {
    "id": "sys_07_03#0239",
@@ -1920,7 +1920,7 @@
    "off": 15226,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": ""
+   "en": "Wh-what? Ya sound like ya don't mind bein' spied on."
   },
   {
    "id": "sys_07_03#0241",
@@ -1936,7 +1936,7 @@
    "off": 15332,
    "bytes": 86,
    "jp": "ま、今の私はあんたより弱いからね。もう開き直るっきゃないわ。買収しようにも金もないし！",
-   "en": ""
+   "en": "Right now I'm weaker than you, so I'll just own it. Can't even bribe you, I'm broke!"
   },
   {
    "id": "sys_07_03#0243",
@@ -1952,7 +1952,7 @@
    "off": 15486,
    "bytes": 26,
    "jp": "アッパレな開き直りやな…。",
-   "en": ""
+   "en": "Now that's a magnificent way to own it..."
   },
   {
    "id": "sys_07_03#0245",
@@ -1968,7 +1968,7 @@
    "off": 15620,
    "bytes": 26,
    "jp": "ん？　愛沢さん、なんか用？",
-   "en": ""
+   "en": "Hm? Aizawa-san, you need something?"
   },
   {
    "id": "sys_07_03#0247",
@@ -1984,7 +1984,7 @@
    "off": 15670,
    "bytes": 62,
    "jp": "ご、誤解すな！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0249",
@@ -2000,7 +2000,7 @@
    "off": 15784,
    "bytes": 20,
    "jp": "そっか～、偵察か～。",
-   "en": ""
+   "en": "I see~, scouting, huh~."
   },
   {
    "id": "sys_07_03#0251",
@@ -2016,7 +2016,7 @@
    "off": 15874,
    "bytes": 70,
    "jp": "ま、私とあんたはほぼ互角。@nどっちが勝利を掴むかは@n……ギャンブルね！",
-   "en": ""
+   "en": "Well, you and I are about even. Who grabs the win... is a gamble!"
   },
   {
    "id": "sys_07_03#0253",
@@ -2032,7 +2032,7 @@
    "off": 16010,
    "bytes": 18,
    "jp": "勝つのはウチや！！",
-   "en": ""
+   "en": "The winner's gonna be me!!"
   },
   {
    "id": "sys_07_03#0255",
@@ -2048,7 +2048,7 @@
    "off": 16138,
    "bytes": 80,
    "jp": "ん？　どったの？　敵情視察？@nわざわざスパイしに来るなんて、@nあんたも暇よね～。",
-   "en": ""
+   "en": "Hm? Scouting the enemy? Coming all this way to spy on me, you sure have time to kill~."
   },
   {
    "id": "sys_07_03#0257",
@@ -2064,7 +2064,7 @@
    "off": 16242,
    "bytes": 42,
    "jp": "う、ウチが見てたこと、@n気付いてたんか！？",
-   "en": ""
+   "en": "Y-ya noticed me watchin'?!"
   },
   {
    "id": "sys_07_03#0259",
@@ -2080,7 +2080,7 @@
    "off": 16362,
    "bytes": 62,
    "jp": "それが実力の差よ！　実力の！@nまあせいぜい@nがんばんなさいよ！",
-   "en": ""
+   "en": "That's the gap in skill! The gap in SKILL! Well, do your best, for what it's worth!"
   },
   {
    "id": "sys_07_03#0261",
@@ -2096,7 +2096,7 @@
    "off": 16514,
    "bytes": 66,
    "jp": "めっちゃむかついたわ！@n試合では絶対ぎゃふんと@n言わしたるーー！！",
-   "en": ""
+   "en": "That really ticked me off! I'm gonna make her eat those words at the contest!!"
   },
   {
    "id": "sys_07_03#0263",
@@ -2112,7 +2112,7 @@
    "off": 16750,
    "bytes": 44,
    "jp": "僕をスパイ、ですか？@nそ、それは、光栄です。",
-   "en": ""
+   "en": "You're spying on me? Th-that's an honor."
   },
   {
    "id": "sys_07_03#0265",
@@ -2128,7 +2128,7 @@
    "off": 16864,
    "bytes": 28,
    "jp": "あ、お茶でもいれましょうか？",
-   "en": ""
+   "en": "Oh, shall I make you some tea?"
   },
   {
    "id": "sys_07_03#0267",
@@ -2144,7 +2144,7 @@
    "off": 16922,
    "bytes": 62,
    "jp": "いや、お茶はええけど…@nどうしたん？　スパイしてても@nええの？",
-   "en": ""
+   "en": "Nah, I'm fine for tea, but... what's up? You're okay with me spyin'?"
   },
   {
    "id": "sys_07_03#0269",
@@ -2160,7 +2160,7 @@
    "off": 17062,
    "bytes": 68,
    "jp": "はい！　どうせ咲夜さんには@n勝てっこないですし！@nでは、失礼します。",
-   "en": ""
+   "en": "Yes! I could never beat you anyway, Sakuya-san! Well then, excuse me."
   },
   {
    "id": "sys_07_03#0271",
@@ -2176,7 +2176,7 @@
    "off": 17204,
    "bytes": 34,
    "jp": "うーん、あきらめきっとる感じやな…",
-   "en": ""
+   "en": "Hmm, he's totally given up..."
   },
   {
    "id": "sys_07_03#0273",
@@ -2192,7 +2192,7 @@
    "off": 17356,
    "bytes": 30,
    "jp": "何しに来たんですか、咲夜さん？",
-   "en": ""
+   "en": "What are you doing here, Sakuya-san?"
   },
   {
    "id": "sys_07_03#0275",
@@ -2208,7 +2208,7 @@
    "off": 17410,
    "bytes": 74,
    "jp": "ご、誤解をするな、ハヤテ！@n別に自分の技をわざわざ@n見に来たとかちゃうで！",
-   "en": ""
+   "en": "D-don't get the wrong idea, Hayate! It ain't like I came all this way to see yer moves!"
   },
   {
    "id": "sys_07_03#0277",
@@ -2224,7 +2224,7 @@
    "off": 17546,
    "bytes": 30,
    "jp": "そうですか～、安心しました～。",
-   "en": ""
+   "en": "Is that so~? What a relief~."
   },
   {
    "id": "sys_07_03#0279",
@@ -2240,7 +2240,7 @@
    "off": 17646,
    "bytes": 66,
    "jp": "僕と咲夜さんはほぼ互角、@n技をしられちゃうと@nまずいですもんね～。",
-   "en": ""
+   "en": "We're about even, Sakuya-san. I'd be in trouble if you saw my moves!"
   },
   {
    "id": "sys_07_03#0281",
@@ -2256,7 +2256,7 @@
    "off": 17786,
    "bytes": 58,
    "jp": "相手がボケでよかったわ…。@nしかし勝負は油断@nできひんな。",
-   "en": ""
+   "en": "Lucky for me he's a natural funny man... Still, I can't let my guard down."
   },
   {
    "id": "sys_07_03#0283",
@@ -2272,7 +2272,7 @@
    "off": 17964,
    "bytes": 30,
    "jp": "わー、咲夜さんじゃないですか。",
-   "en": ""
+   "en": "Oh, it's Sakuya-san!"
   },
   {
    "id": "sys_07_03#0285",
@@ -2288,7 +2288,7 @@
    "off": 18056,
    "bytes": 44,
    "jp": "わざわざ遊びに来て@nくれるなんて嬉しいです。",
-   "en": ""
+   "en": "I'm so happy you came all this way to visit."
   },
   {
    "id": "sys_07_03#0287",
@@ -2304,7 +2304,7 @@
    "off": 18124,
    "bytes": 38,
    "jp": "いや、遊びにきたわけや@nないんやけど…",
-   "en": ""
+   "en": "Nah, I ain't here to visit or nothin'..."
   },
   {
    "id": "sys_07_03#0289",
@@ -2320,7 +2320,7 @@
    "off": 18224,
    "bytes": 92,
    "jp": "じゃあ、僕は咲夜さんより強いですし、練習見てってくださいよ。きっと参考になると思いますよ～。",
-   "en": ""
+   "en": "Well, I'm stronger than you, Sakuya-san, so watch me practice! It'll help you~."
   },
   {
    "id": "sys_07_03#0291",
@@ -2336,7 +2336,7 @@
    "off": 18400,
    "bytes": 58,
    "jp": "う！　そのなにげな失礼、@n３倍にして@n試合で返したるっ！！",
-   "en": ""
+   "en": "Ugh! I'll pay back that casual insult three times over in the match!!"
   }
  ]
 }

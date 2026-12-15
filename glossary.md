@@ -39,7 +39,7 @@ appear in the English. Words with several natural renderings are under "Preferre
 | シラヌイ | Shiranui | | Nagi's kitten | |
 | ハムスター | Hamster | | Ayumu's nickname, capitalised | |
 | 伝説の樹 | Legendary Tree | | talking wish tree | |
-| 天の声 | Voice of Heaven | | the narrator / contest announcer | |
+| 天の声 | Voice of Heaven / Narrator | | the narrator / contest announcer; "Narrator" only where a 32-cell gallery label can't hold "Voice of Heaven" | |
 | セバスチャン | Sebastian | | | |
 
 ## Places
@@ -53,7 +53,7 @@ appear in the English. Words with several natural renderings are under "Preferre
 | 負け犬公園 | Loser Dog Park | | | |
 | レンタルショップタチバナ | Rental Shop Tachibana | | | |
 | アレクサンマルコ教会 | Alexan Marco Church | | | |
-| 大講堂 | Grand Hall | | venue label "Hakuo Grand Hall" (22) | |
+| 大講堂 | Grand Hall | | venue label "Hakuo Academy Grand Hall" (wraps to 2 lines in 22x3) | |
 | 動画研究部 | Animation Research Club | | Nagi's club | |
 | 生徒会長 | student council president / President | | Hinagiku's title | |
 | 生徒会 | student council | | | |
@@ -101,7 +101,7 @@ appear in the English. Words with several natural renderings are under "Preferre
 | マネーフラッシュ | Money Flash | | Nagi's move | |
 | エンジェル・スマイル | Angel Smile | | Maria's move | |
 | マッフィー | Muffy | | | |
-| 八葉六式・撃破滅却 | Hachiyou Rokushiki: Gekiha Mekkyaku | | Isumi's technique, romanised | |
+| 八葉六式・撃破滅却 | Hachiyou Rokushiki: Gekiha Mekkyaku / Hachiyou Rokushiki Gekiha | | Isumi's technique, romanised; the short form only where 32 cells can't hold the full one | |
 | マヤンビー | Mayanbee | | minigame | |
 | ロードファイターハヤテ | Road Fighter Hayate | | minigame | |
 | イー・アル・バトラー | Yie Ar Butler | | minigame | |

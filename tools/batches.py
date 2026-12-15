@@ -62,6 +62,26 @@ ARM9_BOX = dict(line.split("\t") for line in (ROOT / "tbl/arm9_boxes.tsv").read_
                 if line and not line.startswith("#"))
 
 
+_names = None
+
+
+def character_names():
+    """JP forms that take honorifics: the glossary's Characters table, plus the short names its notes give as
+    `ハヤテ = Hayate` (the speaker forms the script mostly uses)."""
+    global _names
+    if _names is None:
+        _names, inside = [], False
+        for line in GLOSSARY.read_text(encoding="utf-8").splitlines() if GLOSSARY.exists() else []:
+            if line.startswith("## "):
+                inside = line.strip() == "## Characters"
+            elif inside and line.startswith("|"):
+                cells = [c.strip() for c in line.strip().strip("|").split("|")]
+                if cells[0] not in ("JP", "") and not set(cells[0]) <= set("-: "):
+                    _names += [x.strip() for x in cells[0].split("/")]
+                    _names += re.findall(r"([^\s;=]+) = ", cells[3] if len(cells) > 3 else "")
+    return _names
+
+
 def annotate(entries):
     """Window group, limits and speaker for each entry (DERIVED keys). IKA: role is the group; a dialogue's speaker
     is the 3E field right before it. ARM9: tbl/arm9_boxes.tsv (tools/arm9_boxes.py). Banner: its own budget."""
@@ -299,7 +319,7 @@ def problems(entry, en, terms):
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
-    names = [j for jps, _, _ in terms for j in jps]
+    names = character_names()  # adapter: only people take honorifics (執事さん, 萌えお嬢様 are no name + honorific)
     for jp_form, en_form in HONORIFICS.items():
         if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")

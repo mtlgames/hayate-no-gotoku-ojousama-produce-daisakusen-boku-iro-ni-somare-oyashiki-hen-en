@@ -16,7 +16,7 @@
    "off": 1586,
    "bytes": 26,
    "jp": "何しに来たのだ？@n偵察か？",
-   "en": ""
+   "en": "What are you doing here? Scouting?"
   },
   {
    "id": "sys_07_05#0003",
@@ -32,7 +32,7 @@
    "off": 1636,
    "bytes": 38,
    "jp": "は、はい！@nまあ、そうなんですけど…。",
-   "en": ""
+   "en": "Y-yes! Well, that's right, but..."
   },
   {
    "id": "sys_07_05#0005",
@@ -48,7 +48,7 @@
    "off": 1714,
    "bytes": 60,
    "jp": "その必要はないだろ！@n私の方が弱いんだから！！@n…じゃあな！",
-   "en": ""
+   "en": "There's no need for that! I'm weaker than you anyway!! ...See ya!"
   },
   {
    "id": "sys_07_05#0007",
@@ -64,7 +64,7 @@
    "off": 1842,
    "bytes": 44,
    "jp": "なんだか、ナギお嬢様@nやさぐれてましたね…。",
-   "en": ""
+   "en": "Nagi-ojousama seemed kind of sulky..."
   },
   {
    "id": "sys_07_05#0009",
@@ -80,7 +80,7 @@
    "off": 1994,
    "bytes": 22,
    "jp": "あ、サキさん。@nなに？",
-   "en": ""
+   "en": "Oh, Saki-san. What is it?"
   },
   {
    "id": "sys_07_05#0011",
@@ -96,7 +96,7 @@
    "off": 2040,
    "bytes": 32,
    "jp": "ナギお嬢様を@n偵察に参りました。",
-   "en": ""
+   "en": "I've come to scout you, Nagi-ojousama."
   },
   {
    "id": "sys_07_05#0013",
@@ -112,7 +112,7 @@
    "off": 2124,
    "bytes": 40,
    "jp": "…いやいや、そんな@n正直に言われても…。",
-   "en": ""
+   "en": "...Whoa, whoa, you don't have to be so honest about it..."
   },
   {
    "id": "sys_07_05#0015",
@@ -128,7 +128,7 @@
    "off": 2208,
    "bytes": 72,
    "jp": "まあでも、偵察にくる気持ちは@nわかるかな。@n同じぐらいの実力なんだし…。",
-   "en": ""
+   "en": "Well, I get why you'd come to scout. We're about the same level, after all..."
   },
   {
    "id": "sys_07_05#0017",
@@ -144,7 +144,7 @@
    "off": 2304,
    "bytes": 38,
    "jp": "は、はい。@nいい試合になりそうですね。",
-   "en": ""
+   "en": "Y-yes. It looks like it'll be a good match."
   },
   {
    "id": "sys_07_05#0019",
@@ -160,7 +160,7 @@
    "off": 2466,
    "bytes": 32,
    "jp": "サキさん、@nこんなところで何を？",
-   "en": ""
+   "en": "Saki-san, what are you doing here?"
   },
   {
    "id": "sys_07_05#0021",
@@ -176,7 +176,7 @@
    "off": 2522,
    "bytes": 42,
    "jp": "はっ！　ナギお嬢様！@nいや、その、あの……",
-   "en": ""
+   "en": "Eep! Nagi-ojousama! No, um, well, that is..."
   },
   {
    "id": "sys_07_05#0023",
@@ -192,7 +192,7 @@
    "off": 2608,
    "bytes": 12,
    "jp": "はっは～ん。",
-   "en": ""
+   "en": "Ah-hah~."
   },
   {
    "id": "sys_07_05#0025",
@@ -208,7 +208,7 @@
    "off": 2672,
    "bytes": 76,
    "jp": "残念だが、ちょっと偵察@nされたぐらいでサキさんに@n負けそうな気はしないな～。",
-   "en": ""
+   "en": "Too bad, but I doubt a little scouting will make me lose to you, Saki-san~."
   },
   {
    "id": "sys_07_05#0027",
@@ -224,7 +224,7 @@
    "off": 2772,
    "bytes": 24,
    "jp": "……やっぱりそうですか。",
-   "en": ""
+   "en": "...I thought as much."
   },
   {
    "id": "sys_07_05#0029",
@@ -240,7 +240,7 @@
    "off": 2864,
    "bytes": 50,
    "jp": "……いくら相手が強くても@n私は全力で頑張りますわ。",
-   "en": ""
+   "en": "...No matter how strong my opponent is, I'll give it my all."
   },
   {
    "id": "sys_07_05#0031",
@@ -256,7 +256,7 @@
    "off": 3070,
    "bytes": 34,
    "jp": "あら、サキさん。@n敵情視察ですか？",
-   "en": ""
+   "en": "Oh, Saki-san. Scouting the enemy?"
   },
   {
    "id": "sys_07_05#0033",
@@ -272,7 +272,7 @@
    "off": 3128,
    "bytes": 30,
    "jp": "マリアさん、@nお久しぶりです。",
-   "en": ""
+   "en": "Maria-san, it's been a while."
   },
   {
    "id": "sys_07_05#0035",
@@ -288,7 +288,7 @@
    "off": 3200,
    "bytes": 40,
    "jp": "久しぶりというほどでも@nないですけど…。",
-   "en": ""
+   "en": "It hasn't really been that long..."
   },
   {
    "id": "sys_07_05#0037",
@@ -304,7 +304,7 @@
    "off": 3294,
    "bytes": 66,
    "jp": "さすがにお強いサキさんは@n余裕があるんですね。@n私なんかもう……。",
-   "en": ""
+   "en": "As expected, someone as strong as you can afford to relax, Saki-san. As for me..."
   },
   {
    "id": "sys_07_05#0039",
@@ -320,7 +320,7 @@
    "off": 3428,
    "bytes": 52,
    "jp": "マリアさん、何か悩みが…？@nでもチャンスかもですね。",
-   "en": ""
+   "en": "Maria-san, is something troubling you...? But this might be my chance."
   },
   {
    "id": "sys_07_05#0041",
@@ -336,7 +336,7 @@
    "off": 3602,
    "bytes": 54,
    "jp": "あら、サキさん。@nこんなところまで@nどうしたんですか？",
-   "en": ""
+   "en": "Oh, Saki-san. What brings you all the way here?"
   },
   {
    "id": "sys_07_05#0043",
@@ -352,7 +352,7 @@
    "off": 3680,
    "bytes": 46,
    "jp": "いえ、マリアさんの調子が@n気になってですね…。",
-   "en": ""
+   "en": "Oh, um, I was curious how you were doing, Maria-san..."
   },
   {
    "id": "sys_07_05#0045",
@@ -368,7 +368,7 @@
    "off": 3780,
    "bytes": 56,
    "jp": "まあライバル視して@nいただけるんですか？@n嬉しいですね。",
-   "en": ""
+   "en": "My, you see me as a rival? How nice."
   },
   {
    "id": "sys_07_05#0047",
@@ -384,7 +384,7 @@
    "off": 3890,
    "bytes": 62,
    "jp": "試合でも、@n同じメイド出身者同士、@nいい勝負になりそうですね。",
-   "en": ""
+   "en": "With two maids facing off, it should be quite a match, shouldn't it?"
   },
   {
    "id": "sys_07_05#0049",
@@ -400,7 +400,7 @@
    "off": 3976,
    "bytes": 40,
    "jp": "はい！@n私も負けないように@n頑張ります！",
-   "en": ""
+   "en": "Yes! I'll work hard so I don't lose either!"
   },
   {
    "id": "sys_07_05#0051",
@@ -416,7 +416,7 @@
    "off": 4128,
    "bytes": 42,
    "jp": "サキさん、@n偵察ですか？@n精が出ますね～。",
-   "en": ""
+   "en": "Saki-san, scouting? You're working so hard~."
   },
   {
    "id": "sys_07_05#0053",
@@ -432,7 +432,7 @@
    "off": 4194,
    "bytes": 18,
    "jp": "え、いや、あの……",
-   "en": ""
+   "en": "Oh, no, um..."
   },
   {
    "id": "sys_07_05#0055",
@@ -448,7 +448,7 @@
    "off": 4276,
    "bytes": 48,
    "jp": "隠さなくても@n顔に「偵察」と@n書いてありますよ。",
-   "en": ""
+   "en": "No need to hide it. \"Scouting\" is written all over your face."
   },
   {
    "id": "sys_07_05#0057",
@@ -464,7 +464,7 @@
    "off": 4358,
    "bytes": 40,
    "jp": "さすがマリアさん…@n恐るべき眼力ですね…",
-   "en": ""
+   "en": "As expected of Maria-san... What a frightening eye..."
   },
   {
    "id": "sys_07_05#0059",
@@ -480,7 +480,7 @@
    "off": 4466,
    "bytes": 58,
    "jp": "でも、@nいくらマリアさんが強くても@n私も全力で頑張ります！",
-   "en": ""
+   "en": "But no matter how strong you are, Maria-san, I'll give it my all too!"
   },
   {
    "id": "sys_07_05#0061",
@@ -496,7 +496,7 @@
    "off": 4682,
    "bytes": 58,
    "jp": "コンテスト前に偵察なんて@nサキさんも@n気合い入ってますね。",
-   "en": ""
+   "en": "Scouting before the contest? You're really fired up, Saki-san."
   },
   {
    "id": "sys_07_05#0063",
@@ -512,7 +512,7 @@
    "off": 4784,
    "bytes": 62,
    "jp": "悔しいけど、@nサキさんのその気合いには@n負けちゃいそうですね。",
-   "en": ""
+   "en": "I hate to say it, but I might lose to that fighting spirit of yours, Saki-san."
   },
   {
    "id": "sys_07_05#0065",
@@ -528,7 +528,7 @@
    "off": 4870,
    "bytes": 38,
    "jp": "本当ですか！？@nありがとうございます！",
-   "en": ""
+   "en": "Really?! Thank you so much!"
   },
   {
    "id": "sys_07_05#0067",
@@ -544,7 +544,7 @@
    "off": 4964,
    "bytes": 56,
    "jp": "でも、コンテストでは@n私も目いっぱい@nがんばりますから、",
-   "en": ""
+   "en": "But I'll be giving it everything I've got in the contest too,"
   },
   {
    "id": "sys_07_05#0069",
@@ -560,7 +560,7 @@
    "off": 5056,
    "bytes": 24,
    "jp": "いい試合にしましょうね。",
-   "en": ""
+   "en": "so let's make it a good match."
   },
   {
    "id": "sys_07_05#0071",
@@ -576,7 +576,7 @@
    "off": 5148,
    "bytes": 32,
    "jp": "私も気を引き締めて@n頑張ります！",
-   "en": ""
+   "en": "I'll stay on my toes and do my best too!"
   },
   {
    "id": "sys_07_05#0073",
@@ -592,7 +592,7 @@
    "off": 5292,
    "bytes": 40,
    "jp": "何か用かしら？@n今ちょっと忙しくって…。",
-   "en": ""
+   "en": "Do you need something? I'm a bit busy right now..."
   },
   {
    "id": "sys_07_05#0075",
@@ -608,7 +608,7 @@
    "off": 5388,
    "bytes": 64,
    "jp": "サキさんと私の力は@n同じぐらいみたいだし、@nもっと練習しないと。",
-   "en": ""
+   "en": "Seems you and I are about equal, Saki-san, so I need to practice more."
   },
   {
    "id": "sys_07_05#0077",
@@ -624,7 +624,7 @@
    "off": 5476,
    "bytes": 12,
    "jp": "同じですか？",
-   "en": ""
+   "en": "Equal, you say?"
   },
   {
    "id": "sys_07_05#0079",
@@ -640,7 +640,7 @@
    "off": 5544,
    "bytes": 74,
    "jp": "そうね。でももっと練習して、@nコンテスト当日では@nサキさんに勝つつもりよ。",
-   "en": ""
+   "en": "Right. But I'll practice more, and I plan to beat you on contest day, Saki-san."
   },
   {
    "id": "sys_07_05#0081",
@@ -656,7 +656,7 @@
    "off": 5686,
    "bytes": 48,
    "jp": "わ、私も生徒会長さんに@n勝てるように頑張ります！",
-   "en": ""
+   "en": "I-I'll work hard so I can beat you too, President-san!"
   },
   {
    "id": "sys_07_05#0083",
@@ -672,7 +672,7 @@
    "off": 5848,
    "bytes": 34,
    "jp": "あら、@n私を偵察しに来たんですか？",
-   "en": ""
+   "en": "Oh, did you come to scout me?"
   },
   {
    "id": "sys_07_05#0085",
@@ -688,7 +688,7 @@
    "off": 5906,
    "bytes": 56,
    "jp": "生徒会長さんは@nマークしておかないと、@nと思いまして…。",
-   "en": ""
+   "en": "I thought I'd better keep an eye on you, President-san..."
   },
   {
    "id": "sys_07_05#0087",
@@ -704,7 +704,7 @@
    "off": 6018,
    "bytes": 58,
    "jp": "光栄だわ。@n私も今度のコンテストは@nちょっと自信があるの。",
-   "en": ""
+   "en": "I'm honored. I'm feeling a little confident about this contest myself."
   },
   {
    "id": "sys_07_05#0089",
@@ -720,7 +720,7 @@
    "off": 6120,
    "bytes": 36,
    "jp": "それでは、@n試合でお会いしましょう。",
-   "en": ""
+   "en": "Well then, I'll see you at the match."
   },
   {
    "id": "sys_07_05#0091",
@@ -736,7 +736,7 @@
    "off": 6224,
    "bytes": 54,
    "jp": "お、大番狂わせもあるのが、@n勝負ですから…。たぶん…。",
-   "en": ""
+   "en": "B-big upsets do happen in a contest... Probably..."
   },
   {
    "id": "sys_07_05#0093",
@@ -752,7 +752,7 @@
    "off": 6432,
    "bytes": 24,
    "jp": "サキさんか。@n何の用や？",
-   "en": ""
+   "en": "Oh, Saki-san. Whaddaya want?"
   },
   {
    "id": "sys_07_05#0095",
@@ -768,7 +768,7 @@
    "off": 6508,
    "bytes": 64,
    "jp": "ウチの方がサキさんより@n弱いんやから、@n偵察なんぞ必要ないやろ？",
-   "en": ""
+   "en": "I'm weaker than you, Saki-san, so ya don't need to scout me, right?"
   },
   {
    "id": "sys_07_05#0097",
@@ -784,7 +784,7 @@
    "off": 6596,
    "bytes": 16,
    "jp": "…いや、そんな。",
-   "en": ""
+   "en": "...Oh, no, not at all."
   },
   {
    "id": "sys_07_05#0099",
@@ -800,7 +800,7 @@
    "off": 6664,
    "bytes": 60,
    "jp": "コンテストで当たったら、@n手加減してや。@n…ほな、さいなら。",
-   "en": ""
+   "en": "If we face off in the contest, go easy on me. ...Well, see ya."
   },
   {
    "id": "sys_07_05#0101",
@@ -816,7 +816,7 @@
    "off": 6792,
    "bytes": 54,
    "jp": "咲夜お嬢様には勝てそうです。@nでも、油断は禁物ですね。",
-   "en": ""
+   "en": "I think I can beat Sakuya-ojousama. But I mustn't get careless."
   },
   {
    "id": "sys_07_05#0103",
@@ -832,7 +832,7 @@
    "off": 6966,
    "bytes": 46,
    "jp": "あれやろ、敵情を視察しに来た@n…ってやつやろ？",
-   "en": ""
+   "en": "It's that thing, right? Ya came to scout the enemy?"
   },
   {
    "id": "sys_07_05#0105",
@@ -848,7 +848,7 @@
    "off": 7036,
    "bytes": 58,
    "jp": "はい。そうです。@n…って、いつも一発で@nばれるのですが…。",
-   "en": ""
+   "en": "Yes, that's right. ...Though people always see through me right away..."
   },
   {
    "id": "sys_07_05#0107",
@@ -864,7 +864,7 @@
    "off": 7146,
    "bytes": 70,
    "jp": "まあ、ウチとサキさんは、@nどっこいどっこいやな。@n同じぐらいの実力や。",
-   "en": ""
+   "en": "Well, Saki-san, you and me are neck and neck. Pretty evenly matched, I'd say."
   },
   {
    "id": "sys_07_05#0109",
@@ -880,7 +880,7 @@
    "off": 7268,
    "bytes": 58,
    "jp": "せやから、@n勝負は時の運やな。@n言っとくけど、負けへんで！",
-   "en": ""
+   "en": "So it all comes down to luck. Just so ya know, I ain't losin'!"
   },
   {
    "id": "sys_07_05#0111",
@@ -896,7 +896,7 @@
    "off": 7350,
    "bytes": 58,
    "jp": "私も負けません！@nけど…運にはあまり自信が@nないですね…。",
-   "en": ""
+   "en": "I won't lose either! But... I'm not very confident in my luck..."
   },
   {
    "id": "sys_07_05#0113",
@@ -912,7 +912,7 @@
    "off": 7518,
    "bytes": 28,
    "jp": "サキさん、@nウチの偵察かー？",
-   "en": ""
+   "en": "Saki-san, here to scout me?"
   },
   {
    "id": "sys_07_05#0115",
@@ -928,7 +928,7 @@
    "off": 7570,
    "bytes": 58,
    "jp": "は、はい。@n咲夜お嬢様はお強いので…@n偵察をしなければと…",
-   "en": ""
+   "en": "Y-yes. You're very strong, Sakuya-ojousama... so I thought I had to scout you..."
   },
   {
    "id": "sys_07_05#0117",
@@ -944,7 +944,7 @@
    "off": 7680,
    "bytes": 58,
    "jp": "わかってるやないか。@nウチはサキさんより、@nエラく強いで。",
-   "en": ""
+   "en": "Ya get it, then. I'm WAY stronger than you, Saki-san."
   },
   {
    "id": "sys_07_05#0119",
@@ -960,7 +960,7 @@
    "off": 7790,
    "bytes": 68,
    "jp": "厳しい言い方やけど、@nそれが勝負の世界や。@nま、せいぜい頑張ってや。",
-   "en": ""
+   "en": "Harsh, I know, but that's the world of competition. Well, do yer best."
   },
   {
    "id": "sys_07_05#0121",
@@ -976,7 +976,7 @@
    "off": 7926,
    "bytes": 58,
    "jp": "……相手が強い方が、@nプレッシャーがなくて@n逆にチャンス！",
-   "en": ""
+   "en": "...When the opponent's stronger, there's no pressure, so it's actually a chance!"
   },
   {
    "id": "sys_07_05#0123",
@@ -992,7 +992,7 @@
    "off": 8036,
    "bytes": 28,
    "jp": "……とかだといいんですけど。",
-   "en": ""
+   "en": "...Or so I'd like to think."
   },
   {
    "id": "sys_07_05#0125",
@@ -1008,7 +1008,7 @@
    "off": 8218,
    "bytes": 22,
    "jp": "…何かご用でしょうか？",
-   "en": ""
+   "en": "...Is there something you need?"
   },
   {
    "id": "sys_07_05#0127",
@@ -1024,7 +1024,7 @@
    "off": 8264,
    "bytes": 22,
    "jp": "あの、ちょっと偵察に。",
-   "en": ""
+   "en": "Um, I came to do a little scouting."
   },
   {
    "id": "sys_07_05#0129",
@@ -1040,7 +1040,7 @@
    "off": 8338,
    "bytes": 54,
    "jp": "なら大丈夫ですよ。@nサキさんの方が、@nお強いですから。",
-   "en": ""
+   "en": "Then there is nothing to worry about. You are... the stronger one, Saki-san."
   },
   {
    "id": "sys_07_05#0131",
@@ -1056,7 +1056,7 @@
    "off": 8416,
    "bytes": 72,
    "jp": "ありがとうございます。@nでも、そんなこと言っちゃって@n大丈夫なんですか？",
-   "en": ""
+   "en": "Thank you very much. But is it really okay to say something like that?"
   },
   {
    "id": "sys_07_05#0133",
@@ -1072,7 +1072,7 @@
    "off": 8528,
    "bytes": 16,
    "jp": "事実ですから…。",
-   "en": ""
+   "en": "It is the truth..."
   },
   {
    "id": "sys_07_05#0135",
@@ -1088,7 +1088,7 @@
    "off": 8612,
    "bytes": 66,
    "jp": "し、信じていいのか@nわかりませんが、@nちょっと安心しちゃいました。",
-   "en": ""
+   "en": "I-I don't know if I should believe you, but I'm a little relieved."
   },
   {
    "id": "sys_07_05#0137",
@@ -1104,7 +1104,7 @@
    "off": 8786,
    "bytes": 14,
    "jp": "………ぽーっ。",
-   "en": ""
+   "en": ".........(daze)"
   },
   {
    "id": "sys_07_05#0139",
@@ -1120,7 +1120,7 @@
    "off": 8824,
    "bytes": 16,
    "jp": "あの…伊澄さん？",
-   "en": ""
+   "en": "Um... Isumi-san?"
   },
   {
    "id": "sys_07_05#0141",
@@ -1136,7 +1136,7 @@
    "off": 8880,
    "bytes": 58,
    "jp": "…お告げによると、@n「同じぐらいの強さだ」@nだそうです…。",
-   "en": ""
+   "en": "...According to the oracle... \"you are about equally strong\"... it says..."
   },
   {
    "id": "sys_07_05#0143",
@@ -1152,7 +1152,7 @@
    "off": 8962,
    "bytes": 54,
    "jp": "…そ、そうですか。@nじゃあいい勝負に@nなりそうですね。",
-   "en": ""
+   "en": "...I-I see. Then it looks like it'll be a good match."
   },
   {
    "id": "sys_07_05#0145",
@@ -1168,7 +1168,7 @@
    "off": 9126,
    "bytes": 32,
    "jp": "私を偵察しに@nいらしたのですか？",
-   "en": ""
+   "en": "Have you come... to scout me?"
   },
   {
    "id": "sys_07_05#0147",
@@ -1184,7 +1184,7 @@
    "off": 9182,
    "bytes": 32,
    "jp": "い、伊澄さんは@n強いですからね。",
-   "en": ""
+   "en": "W-well, you're very strong, Isumi-san."
   },
   {
    "id": "sys_07_05#0149",
@@ -1200,7 +1200,7 @@
    "off": 9266,
    "bytes": 14,
    "jp": "…そうですね。",
-   "en": ""
+   "en": "...That is so."
   },
   {
    "id": "sys_07_05#0151",
@@ -1216,7 +1216,7 @@
    "off": 9304,
    "bytes": 28,
    "jp": "や、やっぱりそうですか……。",
-   "en": ""
+   "en": "I-I knew it..."
   },
   {
    "id": "sys_07_05#0153",
@@ -1232,7 +1232,7 @@
    "off": 9372,
    "bytes": 44,
    "jp": "まぁ…@nコンテストでは@n悔いのないように…。",
-   "en": ""
+   "en": "Well... at the contest... let us have no regrets..."
   },
   {
    "id": "sys_07_05#0155",
@@ -1248,7 +1248,7 @@
    "off": 9440,
    "bytes": 10,
    "jp": "は…はい。",
-   "en": ""
+   "en": "Y-yes."
   },
   {
    "id": "sys_07_05#0157",
@@ -1264,7 +1264,7 @@
    "off": 9666,
    "bytes": 28,
    "jp": "若、最近の調子はどうですか？",
-   "en": ""
+   "en": "Young Master, how have you been doing lately?"
   },
   {
    "id": "sys_07_05#0159",
@@ -1280,7 +1280,7 @@
    "off": 9748,
    "bytes": 66,
    "jp": "なんだよ嫌みかよ。@nオレよりサキの方が、@nだんぜん強いじゃねーか。",
-   "en": ""
+   "en": "What, you rubbin' it in? You're way stronger than me, Saki."
   },
   {
    "id": "sys_07_05#0161",
@@ -1296,7 +1296,7 @@
    "off": 9838,
    "bytes": 24,
    "jp": "…開き直ってますね、若。",
-   "en": ""
+   "en": "...You're awfully shameless about it, Young Master."
   },
   {
    "id": "sys_07_05#0163",
@@ -1312,7 +1312,7 @@
    "off": 9916,
    "bytes": 56,
    "jp": "この開き直りが、@nコンテストでの@n逆転勝利を生むんだぜ。",
-   "en": ""
+   "en": "That shameless streak's how I'm gonna come from behind and win the contest!"
   },
   {
    "id": "sys_07_05#0165",
@@ -1328,7 +1328,7 @@
    "off": 10008,
    "bytes": 44,
    "jp": "それで逆転されちゃうのは@n嫌すぎますね……。",
-   "en": ""
+   "en": "I'd hate to have you turn the tables on me like THAT..."
   },
   {
    "id": "sys_07_05#0167",
@@ -1344,7 +1344,7 @@
    "off": 10162,
    "bytes": 20,
    "jp": "どうしたんだ、サキ。",
-   "en": ""
+   "en": "What's up, Saki?"
   },
   {
    "id": "sys_07_05#0169",
@@ -1360,7 +1360,7 @@
    "off": 10206,
    "bytes": 26,
    "jp": "若の様子を見に来たんです。",
-   "en": ""
+   "en": "I came to see how you're doing, Young Master."
   },
   {
    "id": "sys_07_05#0171",
@@ -1376,7 +1376,7 @@
    "off": 10286,
    "bytes": 76,
    "jp": "いいのかよ、そんな余裕でさ。@n見たとこ、オレより強そうには@n見えねえけどな。",
-   "en": ""
+   "en": "You sure you can be so relaxed? From what I see, you don't look stronger than me."
   },
   {
    "id": "sys_07_05#0173",
@@ -1392,7 +1392,7 @@
    "off": 10386,
    "bytes": 54,
    "jp": "若の方こそ、@nさほど調子がよさそうでは@nありませんが。",
-   "en": ""
+   "en": "You don't seem to be in very good form yourself, Young Master."
   },
   {
    "id": "sys_07_05#0175",
@@ -1408,7 +1408,7 @@
    "off": 10494,
    "bytes": 42,
    "jp": "…まあ、いい勝負って@nことなんじゃねーの？",
-   "en": ""
+   "en": "...Guess that means it'll be a good match, huh?"
   },
   {
    "id": "sys_07_05#0177",
@@ -1424,7 +1424,7 @@
    "off": 10580,
    "bytes": 12,
    "jp": "……ですね。",
-   "en": ""
+   "en": "...I suppose so."
   },
   {
    "id": "sys_07_05#0179",
@@ -1440,7 +1440,7 @@
    "off": 10704,
    "bytes": 50,
    "jp": "そんなにコソコソ現れて、@nなんのつもりだ？　サキ。",
-   "en": ""
+   "en": "Sneakin' up on me like that, what're you up to, Saki?"
   },
   {
    "id": "sys_07_05#0181",
@@ -1456,7 +1456,7 @@
    "off": 10778,
    "bytes": 40,
    "jp": "わ、若！？@n…見つかってしまいましたか。",
-   "en": ""
+   "en": "Y-Young Master?! ...I've been found out."
   },
   {
    "id": "sys_07_05#0183",
@@ -1472,7 +1472,7 @@
    "off": 10872,
    "bytes": 70,
    "jp": "偵察してもしょーがねえぜ？@nオレの方がサキよりも@n格段につえーからな。",
-   "en": ""
+   "en": "Scoutin' won't help, y'know? I'm WAY stronger than you, Saki."
   },
   {
    "id": "sys_07_05#0185",
@@ -1488,7 +1488,7 @@
    "off": 10996,
    "bytes": 52,
    "jp": "コンテストで当たったら@n勝ちは貰ったぜ。@nじゃあな。",
-   "en": ""
+   "en": "If we face off in the contest, the win's mine. Later."
   },
   {
    "id": "sys_07_05#0187",
@@ -1504,7 +1504,7 @@
    "off": 11116,
    "bytes": 38,
    "jp": "…うう、若に勝つのは@n難しそうですね。",
-   "en": ""
+   "en": "...Ugh, beating the Young Master looks hard."
   },
   {
    "id": "sys_07_05#0189",
@@ -1520,7 +1520,7 @@
    "off": 11306,
    "bytes": 28,
    "jp": "へ？@nサキさんが私を偵察！？",
-   "en": ""
+   "en": "Huh? Saki-san is scouting ME?!"
   },
   {
    "id": "sys_07_05#0191",
@@ -1536,7 +1536,7 @@
    "off": 11370,
    "bytes": 20,
    "jp": "はい。そうですが…。",
-   "en": ""
+   "en": "Yes. That's right, but..."
   },
   {
    "id": "sys_07_05#0193",
@@ -1552,7 +1552,7 @@
    "off": 11440,
    "bytes": 58,
    "jp": "偵察って言っても、@n私はサキさんより@nぜーんぜん弱いのに！",
-   "en": ""
+   "en": "Scouting? But I'm waaay weaker than you, Saki-san!"
   },
   {
    "id": "sys_07_05#0195",
@@ -1568,7 +1568,7 @@
    "off": 11522,
    "bytes": 36,
    "jp": "そうですか。@nメモっておきますね…。",
-   "en": ""
+   "en": "I see. I'll make a note of that..."
   },
   {
    "id": "sys_07_05#0197",
@@ -1584,7 +1584,7 @@
    "off": 11608,
    "bytes": 46,
    "jp": "ちょ！　そ、それ@nいったいどんなメモなのかな？",
-   "en": ""
+   "en": "Hey! Wh-what kind of note is that, exactly?"
   },
   {
    "id": "sys_07_05#0199",
@@ -1600,7 +1600,7 @@
    "off": 11704,
    "bytes": 66,
    "jp": "ひょっとして、@n「西沢は弱い」とか@n書かれちゃっているのかなっ！？",
-   "en": ""
+   "en": "Could it be you wrote something like \"Nishizawa is weak\"?!"
   },
   {
    "id": "sys_07_05#0201",
@@ -1616,7 +1616,7 @@
    "off": 11806,
    "bytes": 66,
    "jp": "ま、まあいいじゃないですかっ！コンテスト、@nがんばりましょうね！！",
-   "en": ""
+   "en": "W-well, never mind that! Let's do our best in the contest!!"
   },
   {
    "id": "sys_07_05#0203",
@@ -1632,7 +1632,7 @@
    "off": 11966,
    "bytes": 32,
    "jp": "西沢さん、調子は@nいかがですか？",
-   "en": ""
+   "en": "Nishizawa-san, how are you feeling?"
   },
   {
    "id": "sys_07_05#0205",
@@ -1648,7 +1648,7 @@
    "off": 12048,
    "bytes": 54,
    "jp": "うーん。まあまあかな。@nサキさんはどんな感じなのかな？",
-   "en": ""
+   "en": "Hmm. So-so, I guess? How about you, Saki-san?"
   },
   {
    "id": "sys_07_05#0207",
@@ -1664,7 +1664,7 @@
    "off": 12126,
    "bytes": 48,
    "jp": "うーん…私もまあまあといった@nところでしょうか。",
-   "en": ""
+   "en": "Hmm... I suppose I'm about so-so as well."
   },
   {
    "id": "sys_07_05#0209",
@@ -1680,7 +1680,7 @@
    "off": 12212,
    "bytes": 44,
    "jp": "じゃ、いい勝負に@nなりそうなんじゃないかな。",
-   "en": ""
+   "en": "Then it'll probably be a good match, don't you think?"
   },
   {
    "id": "sys_07_05#0211",
@@ -1696,7 +1696,7 @@
    "off": 12300,
    "bytes": 16,
    "jp": "そ、そうですね。",
-   "en": ""
+   "en": "Y-yes, I suppose so."
   },
   {
    "id": "sys_07_05#0213",
@@ -1712,7 +1712,7 @@
    "off": 12424,
    "bytes": 24,
    "jp": "私を偵察しに来たのかな？",
-   "en": ""
+   "en": "Did you come to scout me?"
   },
   {
    "id": "sys_07_05#0215",
@@ -1728,7 +1728,7 @@
    "off": 12472,
    "bytes": 50,
    "jp": "西沢さんは元小市民なのに、@nすっかりお嬢様ですね。",
-   "en": ""
+   "en": "You used to be an ordinary commoner, Nishizawa-san, but now you're a total ojousama."
   },
   {
    "id": "sys_07_05#0217",
@@ -1744,7 +1744,7 @@
    "off": 12572,
    "bytes": 32,
    "jp": "実際どうなのか@nわかんないけど、",
-   "en": ""
+   "en": "I don't really know if that's true,"
   },
   {
    "id": "sys_07_05#0219",
@@ -1760,7 +1760,7 @@
    "off": 12654,
    "bytes": 62,
    "jp": "むむむっ！@n元小市民でも、私はいっぱい@n努力したんだからっ！！",
-   "en": ""
+   "en": "but hmph! I may be an ex-commoner, but I worked really hard!!"
   },
   {
    "id": "sys_07_05#0221",
@@ -1776,7 +1776,7 @@
    "off": 12766,
    "bytes": 44,
    "jp": "今の私はサキさんより@n強いんじゃないかな！？",
-   "en": ""
+   "en": "Right now I bet I'm stronger than you, Saki-san!"
   },
   {
    "id": "sys_07_05#0223",
@@ -1792,7 +1792,7 @@
    "off": 12878,
    "bytes": 30,
    "jp": "う…。私も努力しないとですね。",
-   "en": ""
+   "en": "Urk... I need to work hard too."
   },
   {
    "id": "sys_07_05#0225",
@@ -1808,7 +1808,7 @@
    "off": 13060,
    "bytes": 36,
    "jp": "ほへ？　サキさん？@n私に何か用事～？",
-   "en": ""
+   "en": "Huh? Saki-san? You need something from me~?"
   },
   {
    "id": "sys_07_05#0227",
@@ -1824,7 +1824,7 @@
    "off": 13132,
    "bytes": 44,
    "jp": "瀬川さんの@n調子はどうかなって@n思いまして。",
-   "en": ""
+   "en": "I was wondering how you were doing, Segawa-san."
   },
   {
    "id": "sys_07_05#0229",
@@ -1840,7 +1840,7 @@
    "off": 13226,
    "bytes": 40,
    "jp": "へ？@nサキさんに@nそんなこと言われても…",
-   "en": ""
+   "en": "Huh? You asking me that, Saki-san..."
   },
   {
    "id": "sys_07_05#0231",
@@ -1856,7 +1856,7 @@
    "off": 13316,
    "bytes": 40,
    "jp": "だって私、@nサキさんより全然弱いのにー！",
-   "en": ""
+   "en": "I mean, I'm waaay weaker than you, Saki-san!"
   },
   {
    "id": "sys_07_05#0233",
@@ -1872,7 +1872,7 @@
    "off": 13422,
    "bytes": 38,
    "jp": "でも、@nコンテストは頑張っちゃうよー！",
-   "en": ""
+   "en": "But I'm gonna try super hard at the contest!"
   },
   {
    "id": "sys_07_05#0235",
@@ -1888,7 +1888,7 @@
    "off": 13490,
    "bytes": 44,
    "jp": "そうですね、私も油断せずに@nがんばらないと。",
-   "en": ""
+   "en": "Yes, I mustn't get careless either."
   },
   {
    "id": "sys_07_05#0237",
@@ -1904,7 +1904,7 @@
    "off": 13640,
    "bytes": 50,
    "jp": "にゃははー！@nサキさんだ。@nもしかして偵察かな～？",
-   "en": ""
+   "en": "Nyahaha! It's Saki-san. Could you be scouting~?"
   },
   {
    "id": "sys_07_05#0239",
@@ -1920,7 +1920,7 @@
    "off": 13714,
    "bytes": 10,
    "jp": "は、はい。",
-   "en": ""
+   "en": "Y-yes."
   },
   {
    "id": "sys_07_05#0241",
@@ -1936,7 +1936,7 @@
    "off": 13772,
    "bytes": 56,
    "jp": "そっかー。@nサキさんと私は、@n永遠のライバルだもんね～。",
-   "en": ""
+   "en": "Oh, right~! We're eternal rivals, Saki-san, after all~!"
   },
   {
    "id": "sys_07_05#0243",
@@ -1952,7 +1952,7 @@
    "off": 13868,
    "bytes": 38,
    "jp": "きっと戦ったら、@n接戦じゃないかなー？",
-   "en": ""
+   "en": "If we fight, I bet it'll be a close one!"
   },
   {
    "id": "sys_07_05#0245",
@@ -1968,7 +1968,7 @@
    "off": 13956,
    "bytes": 20,
    "jp": "でも、私負けないよ！",
-   "en": ""
+   "en": "But I won't lose!"
   },
   {
    "id": "sys_07_05#0247",
@@ -1984,7 +1984,7 @@
    "off": 14000,
    "bytes": 44,
    "jp": "え、永遠のライバルに@nされてしまいました…。",
-   "en": ""
+   "en": "S-somehow I've become her eternal rival..."
   },
   {
    "id": "sys_07_05#0249",
@@ -2000,7 +2000,7 @@
    "off": 14168,
    "bytes": 38,
    "jp": "ほえ？@nサキさん？@nさては偵察かな～♪",
-   "en": ""
+   "en": "Huh? Saki-san? You're scouting, aren't you~♪"
   },
   {
    "id": "sys_07_05#0251",
@@ -2016,7 +2016,7 @@
    "off": 14236,
    "bytes": 26,
    "jp": "まあ、その通りですけど…。",
-   "en": ""
+   "en": "Well, that's exactly right, but..."
   },
   {
    "id": "sys_07_05#0253",
@@ -2032,7 +2032,7 @@
    "off": 14300,
    "bytes": 52,
    "jp": "う～ん、なんだか@nサキさんより私の方が@n強いみたい！",
-   "en": ""
+   "en": "Hmm, looks like I'm kinda stronger than you, Saki-san!"
   },
   {
    "id": "sys_07_05#0255",
@@ -2048,7 +2048,7 @@
    "off": 14406,
    "bytes": 34,
    "jp": "コンテストも@nきっと私の勝ちだね♪",
-   "en": ""
+   "en": "I'm sure to win the contest too♪"
   },
   {
    "id": "sys_07_05#0257",
@@ -2064,7 +2064,7 @@
    "off": 14514,
    "bytes": 40,
    "jp": "瀬川さんには@nま、負けたくないですね…。",
-   "en": ""
+   "en": "I r-really don't want to lose to Segawa-san..."
   },
   {
    "id": "sys_07_05#0259",
@@ -2080,7 +2080,7 @@
    "off": 14700,
    "bytes": 20,
    "jp": "サキさん、なんか用？",
-   "en": ""
+   "en": "Saki-san, you need something?"
   },
   {
    "id": "sys_07_05#0261",
@@ -2096,7 +2096,7 @@
    "off": 14744,
    "bytes": 26,
    "jp": "桂先生の偵察に参りました。",
-   "en": ""
+   "en": "I've come to scout you, Katsura-sensei."
   },
   {
    "id": "sys_07_05#0263",
@@ -2112,7 +2112,7 @@
    "off": 14822,
    "bytes": 60,
    "jp": "それは嫌がらせなの……？@nどーせ私は@nメイドさんより格下よ。",
-   "en": ""
+   "en": "Is this harassment...? Yeah, yeah, I'm a notch below a maid."
   },
   {
    "id": "sys_07_05#0265",
@@ -2128,7 +2128,7 @@
    "off": 14934,
    "bytes": 28,
    "jp": "それをわざわざ偵察だなんて…",
-   "en": ""
+   "en": "And you come all this way to scout me anyway..."
   },
   {
    "id": "sys_07_05#0267",
@@ -2144,7 +2144,7 @@
    "off": 14998,
    "bytes": 46,
    "jp": "ご、ごめんなさい！@n気を悪くしたなら謝ります！",
-   "en": ""
+   "en": "I-I'm so sorry! If I offended you, I apologize!"
   },
   {
    "id": "sys_07_05#0269",
@@ -2160,7 +2160,7 @@
    "off": 15096,
    "bytes": 66,
    "jp": "ふーんだ、いいもーん！@nコンテストでは@n絶対勝ってやるんだもーん！",
-   "en": ""
+   "en": "Hmph, fine, whatever! I'm totally gonna win at the contest anyway!"
   },
   {
    "id": "sys_07_05#0271",
@@ -2176,7 +2176,7 @@
    "off": 15198,
    "bytes": 50,
    "jp": "ははは…@n桂先生に勝てるように、@n私も頑張ります！",
-   "en": ""
+   "en": "Hahaha... I'll work hard so I can beat you too, Katsura-sensei!"
   },
   {
    "id": "sys_07_05#0273",
@@ -2192,7 +2192,7 @@
    "off": 15356,
    "bytes": 30,
    "jp": "偵察ね！@n私の偵察に来たのね？",
-   "en": ""
+   "en": "Scouting, huh! You came to scout me?"
   },
   {
    "id": "sys_07_05#0275",
@@ -2208,7 +2208,7 @@
    "off": 15410,
    "bytes": 40,
    "jp": "…ええまあ。@n桂先生、調子はどうですか？",
-   "en": ""
+   "en": "...Well, yes. How are you doing, Katsura-sensei?"
   },
   {
    "id": "sys_07_05#0277",
@@ -2224,7 +2224,7 @@
    "off": 15502,
    "bytes": 14,
    "jp": "調子は普通よ！",
-   "en": ""
+   "en": "I'm doing average!"
   },
   {
    "id": "sys_07_05#0279",
@@ -2240,7 +2240,7 @@
    "off": 15568,
    "bytes": 64,
    "jp": "はっきり言って、@n同じぐらいの実力のあなたに@n勝てるかどうかで、",
-   "en": ""
+   "en": "Frankly, whether I can beat you, with skills about the same as mine,"
   },
   {
    "id": "sys_07_05#0281",
@@ -2256,7 +2256,7 @@
    "off": 15684,
    "bytes": 68,
    "jp": "私の未来、そして老後は@n決まってくるわね！@nというわけで覚悟なさい！",
-   "en": ""
+   "en": "will decide my future, and my retirement! So brace yourself!"
   },
   {
    "id": "sys_07_05#0283",
@@ -2272,7 +2272,7 @@
    "off": 15776,
    "bytes": 44,
    "jp": "……心配になってきました。@n先生の老後……。",
-   "en": ""
+   "en": "...Now I'm getting worried. About Sensei's retirement..."
   },
   {
    "id": "sys_07_05#0285",
@@ -2288,7 +2288,7 @@
    "off": 15930,
    "bytes": 60,
    "jp": "あれ、サキさん？@nちょっと今、頭痛くてさ～@nお金の事とかで。",
-   "en": ""
+   "en": "Oh, Saki-san? I've kinda got a headache right now~. Money stuff."
   },
   {
    "id": "sys_07_05#0287",
@@ -2304,7 +2304,7 @@
    "off": 16014,
    "bytes": 42,
    "jp": "す、すいません。@nおじゃまのようですね…。",
-   "en": ""
+   "en": "I-I'm sorry. It seems I'm intruding..."
   },
   {
    "id": "sys_07_05#0289",
@@ -2320,7 +2320,7 @@
    "off": 16108,
    "bytes": 74,
    "jp": "ああ、ひょっとして偵察？@nじゃあ教えといてあげるけど@n私の方が実力は上よ！",
-   "en": ""
+   "en": "Ah, are you scouting? Then lemme tell you: I'm the stronger one!"
   },
   {
    "id": "sys_07_05#0291",
@@ -2336,7 +2336,7 @@
    "off": 16218,
    "bytes": 80,
    "jp": "うう…　お金で頭が痛い人にまで@nなめられちゃってますけど…@n大丈夫ですかね、私…",
-   "en": ""
+   "en": "Ugh... Even someone with money headaches looks down on me... Will I be okay...?"
   },
   {
    "id": "sys_07_05#0293",
@@ -2352,7 +2352,7 @@
    "off": 16462,
    "bytes": 36,
    "jp": "サキさんですか…@n僕に何か用ですか？",
-   "en": ""
+   "en": "Saki-san... Do you need something from me?"
   },
   {
    "id": "sys_07_05#0295",
@@ -2368,7 +2368,7 @@
    "off": 16522,
    "bytes": 34,
    "jp": "ハヤテさんの@n偵察に来たんですが…",
-   "en": ""
+   "en": "I came to scout you, Hayate-san..."
   },
   {
    "id": "sys_07_05#0297",
@@ -2384,7 +2384,7 @@
    "off": 16618,
    "bytes": 60,
    "jp": "どうせ僕は弱いですよ。@nサキさんより@nめちゃくちゃ弱いです。",
-   "en": ""
+   "en": "I'm weak anyway. Way, way weaker than you, Saki-san."
   },
   {
    "id": "sys_07_05#0299",
@@ -2400,7 +2400,7 @@
    "off": 16740,
    "bytes": 32,
    "jp": "はぁ…@n呪いはいつ解けるのやら…",
-   "en": ""
+   "en": "Sigh... When will this curse ever be lifted..."
   },
   {
    "id": "sys_07_05#0301",
@@ -2416,7 +2416,7 @@
    "off": 16822,
    "bytes": 38,
    "jp": "サキさんにコンテストで@n勝ちたいなぁ…",
-   "en": ""
+   "en": "I'd love to beat you in a contest, Saki-san..."
   },
   {
    "id": "sys_07_05#0303",
@@ -2432,7 +2432,7 @@
    "off": 16928,
    "bytes": 68,
    "jp": "相当落ち込んでますね。@nでも、私、手を抜くわけには@nいかないですね。",
-   "en": ""
+   "en": "He's really down in the dumps. But I can't go easy on him."
   },
   {
    "id": "sys_07_05#0305",
@@ -2448,7 +2448,7 @@
    "off": 17114,
    "bytes": 16,
    "jp": "あ、サキさんっ！",
-   "en": ""
+   "en": "Ah, Saki-san!"
   },
   {
    "id": "sys_07_05#0307",
@@ -2464,7 +2464,7 @@
    "off": 17154,
    "bytes": 52,
    "jp": "ハヤテさんが、@n最近強くなっていると@n聞きましたが…",
-   "en": ""
+   "en": "I heard you've been getting stronger lately, Hayate-san..."
   },
   {
    "id": "sys_07_05#0309",
@@ -2480,7 +2480,7 @@
    "off": 17268,
    "bytes": 44,
    "jp": "前よりは@n強くなったかも@nしれませんけど…。",
-   "en": ""
+   "en": "I might be a bit stronger than before..."
   },
   {
    "id": "sys_07_05#0311",
@@ -2496,7 +2496,7 @@
    "off": 17374,
    "bytes": 48,
    "jp": "でも、まだまだ@nサキさんに勝てるか@nどうかは…。",
-   "en": ""
+   "en": "But whether I can beat you yet, Saki-san..."
   },
   {
    "id": "sys_07_05#0313",
@@ -2512,7 +2512,7 @@
    "off": 17484,
    "bytes": 54,
    "jp": "でも、@nコンテストで対戦したら、@nがんばりますからね！",
-   "en": ""
+   "en": "Still, if we face off in a contest, I'll do my best!"
   },
   {
    "id": "sys_07_05#0315",
@@ -2528,7 +2528,7 @@
    "off": 17562,
    "bytes": 26,
    "jp": "いい勝負になりそうですね。",
-   "en": ""
+   "en": "It looks like it'll be a good match."
   },
   {
    "id": "sys_07_05#0317",
@@ -2544,7 +2544,7 @@
    "off": 17708,
    "bytes": 24,
    "jp": "サキさん、何か用ですか？",
-   "en": ""
+   "en": "Saki-san, do you need something?"
   },
   {
    "id": "sys_07_05#0319",
@@ -2560,7 +2560,7 @@
    "off": 17764,
    "bytes": 36,
    "jp": "ええ、まあ…@nハヤテさんの偵察です。",
-   "en": ""
+   "en": "Yes, well... I'm scouting you, Hayate-san."
   },
   {
    "id": "sys_07_05#0321",
@@ -2576,7 +2576,7 @@
    "off": 17862,
    "bytes": 66,
    "jp": "今の僕は強いですよ～。@nなにせ、男に戻るために@n後がないですから！",
-   "en": ""
+   "en": "I'm strong right now~. I've got to win to become a boy again, so I can't lose!"
   },
   {
    "id": "sys_07_05#0323",
@@ -2592,7 +2592,7 @@
    "off": 17990,
    "bytes": 66,
    "jp": "後がない崖っぷちの強さを@n試合でご覧にいれて@n見せますよ！　じゃ！",
-   "en": ""
+   "en": "I'll show you the strength of a man with his back to the wall in the match! Bye!"
   },
   {
    "id": "sys_07_05#0325",
@@ -2608,7 +2608,7 @@
    "off": 18124,
    "bytes": 56,
    "jp": "私だって、@nコンテストに勝ちたいんです。@n頑張りますよ！",
-   "en": ""
+   "en": "I want to win the contest too, you know. I'll do my best!"
   }
  ]
 }

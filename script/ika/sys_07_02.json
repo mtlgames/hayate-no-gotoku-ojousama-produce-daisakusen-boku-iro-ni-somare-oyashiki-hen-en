@@ -16,7 +16,7 @@
    "off": 1578,
    "bytes": 52,
    "jp": "敵情視察なら、@n私のところに来たって、@n無意味だろ？",
-   "en": ""
+   "en": "If you're scouting the competition, coming to me is pointless, isn't it?"
   },
   {
    "id": "sys_07_02#0003",
@@ -32,7 +32,7 @@
    "off": 1670,
    "bytes": 52,
    "jp": "もっと強いやつのところに、@n行けばいいじゃないか…！",
-   "en": ""
+   "en": "Go to someone stronger, why don't you...!"
   },
   {
    "id": "sys_07_02#0005",
@@ -48,7 +48,7 @@
    "off": 1794,
    "bytes": 54,
    "jp": "たしかに意味はなかったかも。@nでも、油断大敵だし……。",
-   "en": ""
+   "en": "Maybe it was pointless. But carelessness is the real enemy..."
   },
   {
    "id": "sys_07_02#0007",
@@ -64,7 +64,7 @@
    "off": 1904,
    "bytes": 62,
    "jp": "まあ、とにかく、@n明日のコンテストは、@n頑張っていきたいわね！",
-   "en": ""
+   "en": "Well, anyway, I want to give tomorrow's contest my best!"
   },
   {
    "id": "sys_07_02#0009",
@@ -80,7 +80,7 @@
    "off": 2074,
    "bytes": 50,
    "jp": "なんだよ@nこそこそして。@nそんなに自信がないのか？",
-   "en": ""
+   "en": "What's with the sneaking around? Are you that unsure of yourself?"
   },
   {
    "id": "sys_07_02#0011",
@@ -96,7 +96,7 @@
    "off": 2196,
    "bytes": 34,
    "jp": "何よ！@n別に敵情視察は普通の……。",
-   "en": ""
+   "en": "What?! Scouting the competition is perfectly normal..."
   },
   {
    "id": "sys_07_02#0013",
@@ -112,7 +112,7 @@
    "off": 2288,
    "bytes": 58,
    "jp": "ううん、違うわ。@nこれはナギの作戦ね。@n熱くなったら負け。",
-   "en": ""
+   "en": "No, wait. This is Nagi's strategy. Whoever gets heated loses."
   },
   {
    "id": "sys_07_02#0015",
@@ -128,7 +128,7 @@
    "off": 2400,
    "bytes": 66,
    "jp": "実力が拮抗している相手だもの、ちょっとの油断が@n負けにつながるわ。",
-   "en": ""
+   "en": "We're evenly matched, after all. A moment of carelessness could cost me."
   },
   {
    "id": "sys_07_02#0017",
@@ -144,7 +144,7 @@
    "off": 2576,
    "bytes": 30,
    "jp": "なんだヒナギク。@n敵情視察か？",
-   "en": ""
+   "en": "What's this, Hinagiku? Scouting the competition?"
   },
   {
    "id": "sys_07_02#0019",
@@ -160,7 +160,7 @@
    "off": 2666,
    "bytes": 74,
    "jp": "まあ存分に見て行くがよい。@n私の練習はさぞかし、@n参考になるだろうからな。",
-   "en": ""
+   "en": "Well, watch to your heart's content. I'm sure my practice will be most instructive."
   },
   {
    "id": "sys_07_02#0021",
@@ -176,7 +176,7 @@
    "off": 2818,
    "bytes": 50,
    "jp": "ナギの方がお嬢様だって言うのはわかってるんだけど…",
-   "en": ""
+   "en": "I know Nagi's the bigger ojousama, but..."
   },
   {
    "id": "sys_07_02#0023",
@@ -192,7 +192,7 @@
    "off": 2932,
    "bytes": 38,
    "jp": "あの態度にはちょっと、@n腹が立つわね。",
-   "en": ""
+   "en": "That attitude of hers really gets on my nerves."
   },
   {
    "id": "sys_07_02#0025",
@@ -208,7 +208,7 @@
    "off": 3032,
    "bytes": 68,
    "jp": "まあ、いいわ。@n明日のコンテストでは絶対、@n驚かせてあげるんだから。",
-   "en": ""
+   "en": "Well, fine. I'll definitely surprise her in tomorrow's contest."
   },
   {
    "id": "sys_07_02#0027",
@@ -224,7 +224,7 @@
    "off": 3256,
    "bytes": 36,
    "jp": "ヒナギクさん、@n何か御用でしょうか？",
-   "en": ""
+   "en": "Hinagiku-san, is there something I can do for you?"
   },
   {
    "id": "sys_07_02#0029",
@@ -240,7 +240,7 @@
    "off": 3320,
    "bytes": 40,
    "jp": "いっ……いえ、@nただの敵情視察ですけど。",
-   "en": ""
+   "en": "N-no... I'm just scouting the competition."
   },
   {
    "id": "sys_07_02#0031",
@@ -256,7 +256,7 @@
    "off": 3414,
    "bytes": 50,
    "jp": "……どうせ私は、@nヒナギクさんには@n勝てませんよ♪",
-   "en": ""
+   "en": "...Not that I could ever beat you, Hinagiku-san♪"
   },
   {
    "id": "sys_07_02#0033",
@@ -272,7 +272,7 @@
    "off": 3544,
    "bytes": 52,
    "jp": "ちょ……、@nちょっと怖かったわね…@n今のマリアさん。",
-   "en": ""
+   "en": "Th-that... was a little scary... Maria-san just now."
   },
   {
    "id": "sys_07_02#0035",
@@ -288,7 +288,7 @@
    "off": 3658,
    "bytes": 66,
    "jp": "あの調子じゃ@n明日は本気の勝負になるかも…。@n覚悟しておかないと。",
-   "en": ""
+   "en": "At this rate, tomorrow could be a serious fight... I'd better brace myself."
   },
   {
    "id": "sys_07_02#0037",
@@ -304,7 +304,7 @@
    "off": 3834,
    "bytes": 60,
    "jp": "あら、ヒナギクさん、@n私なんか見ても、@n参考になりませんよ？",
-   "en": ""
+   "en": "Oh, Hinagiku-san. Watching me won't teach you anything, you know?"
   },
   {
    "id": "sys_07_02#0039",
@@ -320,7 +320,7 @@
    "off": 3928,
    "bytes": 50,
    "jp": "もっと強い方のところに、@n行かれた方がいいですよ？",
-   "en": ""
+   "en": "You'd do better to go see someone stronger."
   },
   {
    "id": "sys_07_02#0041",
@@ -336,7 +336,7 @@
    "off": 4050,
    "bytes": 36,
    "jp": "なんか、@nはぐらかされちゃったけど、",
-   "en": ""
+   "en": "She brushed me off, but..."
   },
   {
    "id": "sys_07_02#0043",
@@ -352,7 +352,7 @@
    "off": 4138,
    "bytes": 40,
    "jp": "私が偵察に来たから、@n焦ってるのかな…？",
-   "en": ""
+   "en": "Maybe she's nervous because I came to scout her...?"
   },
   {
    "id": "sys_07_02#0045",
@@ -368,7 +368,7 @@
    "off": 4240,
    "bytes": 78,
    "jp": "マリアさんの本心はともかく、@n明日のコンテストは、@n全力で頑張るしかないわね。",
-   "en": ""
+   "en": "Whatever Maria-san really thinks, I just have to give tomorrow's contest my all."
   },
   {
    "id": "sys_07_02#0047",
@@ -384,7 +384,7 @@
    "off": 4430,
    "bytes": 38,
    "jp": "あら、ヒナギクさん。@n敵情視察ですか？",
-   "en": ""
+   "en": "Oh, Hinagiku-san. Scouting the competition?"
   },
   {
    "id": "sys_07_02#0049",
@@ -400,7 +400,7 @@
    "off": 4528,
    "bytes": 40,
    "jp": "頑張ってくださいね。@n応援してますから。",
-   "en": ""
+   "en": "Do your best. I'm rooting for you."
   },
   {
    "id": "sys_07_02#0051",
@@ -416,7 +416,7 @@
    "off": 4646,
    "bytes": 50,
    "jp": "応援って……。@n敵に応援されて、@nどうするのよ…。",
-   "en": ""
+   "en": "Rooting for me...? What am I supposed to do with my rival cheering me on...?"
   },
   {
    "id": "sys_07_02#0053",
@@ -432,7 +432,7 @@
    "off": 4768,
    "bytes": 68,
    "jp": "見てなさい。@n明日のコンテストでは、@n絶対後悔させてあげるんだから。",
-   "en": ""
+   "en": "Just watch. I'll make her regret it in tomorrow's contest."
   },
   {
    "id": "sys_07_02#0055",
@@ -448,7 +448,7 @@
    "off": 5080,
    "bytes": 70,
    "jp": "敵情視察？　そやけど、@nウチのところに来るのは、@n時間の無駄やないの？",
-   "en": ""
+   "en": "Scoutin' the competition? But ain't comin' to me a waste of time?"
   },
   {
    "id": "sys_07_02#0057",
@@ -464,7 +464,7 @@
    "off": 5198,
    "bytes": 52,
    "jp": "ウチじゃ、@n生徒会長さんの相手には、@nならへんって。",
-   "en": ""
+   "en": "I'm no match for President-san."
   },
   {
    "id": "sys_07_02#0059",
@@ -480,7 +480,7 @@
    "off": 5328,
    "bytes": 52,
    "jp": "油断させておいて@n…というわけでも@nなさそうだけど。",
-   "en": ""
+   "en": "Lulling me into a false sense of security... doesn't seem to be it, either."
   },
   {
    "id": "sys_07_02#0061",
@@ -496,7 +496,7 @@
    "off": 5428,
    "bytes": 80,
    "jp": "でも、相手は愛沢家のお嬢様。@n明日のコンテスト、しっかり@n気を引き締めないとね。",
-   "en": ""
+   "en": "But she's the Aizawa family's ojousama. I must stay focused for tomorrow's contest."
   },
   {
    "id": "sys_07_02#0063",
@@ -512,7 +512,7 @@
    "off": 5616,
    "bytes": 24,
    "jp": "……敵情視察にきたんか？",
-   "en": ""
+   "en": "...Ya came to scout the competition?"
   },
   {
    "id": "sys_07_02#0065",
@@ -528,7 +528,7 @@
    "off": 5668,
    "bytes": 26,
    "jp": "ええ、まあね。@n愛沢さん。",
-   "en": ""
+   "en": "Yes, more or less, Aizawa-san."
   },
   {
    "id": "sys_07_02#0067",
@@ -544,7 +544,7 @@
    "off": 5734,
    "bytes": 78,
    "jp": "ま、どうでもええけど。@nなんぼ生徒会長さんが相手でも、@nうち、負けへんからな。",
-   "en": ""
+   "en": "Well, whatever. Even against President-san, I ain't gonna lose."
   },
   {
    "id": "sys_07_02#0069",
@@ -560,7 +560,7 @@
    "off": 5884,
    "bytes": 36,
    "jp": "こっちだって、@n負ける気はないわよ。",
-   "en": ""
+   "en": "I don't plan on losing either."
   },
   {
    "id": "sys_07_02#0071",
@@ -576,7 +576,7 @@
    "off": 5956,
    "bytes": 56,
    "jp": "愛沢さん、@n明日のコンテスト、@n楽しみにしてらっしゃい！",
-   "en": ""
+   "en": "Just you wait till tomorrow's contest, Aizawa-san!"
   },
   {
    "id": "sys_07_02#0073",
@@ -592,7 +592,7 @@
    "off": 6122,
    "bytes": 26,
    "jp": "なんや、@n敵情視察かいな？",
-   "en": ""
+   "en": "What, scoutin' the competition?"
   },
   {
    "id": "sys_07_02#0075",
@@ -608,7 +608,7 @@
    "off": 6206,
    "bytes": 58,
    "jp": "ま、別に見られて@n困ることもないしな。@nほな、ごゆっくり。",
-   "en": ""
+   "en": "Well, I got nothin' to hide. Take yer time, then."
   },
   {
    "id": "sys_07_02#0077",
@@ -624,7 +624,7 @@
    "off": 6342,
    "bytes": 46,
    "jp": "ごゆっくりって……、@nそんな暇はないんだけど。",
-   "en": ""
+   "en": "\"Take your time\"... I don't have time for that."
   },
   {
    "id": "sys_07_02#0079",
@@ -640,7 +640,7 @@
    "off": 6452,
    "bytes": 56,
    "jp": "愛沢さんが、@n余裕を見せていられるのも@n今のうちだけよ。",
-   "en": ""
+   "en": "Aizawa-san can only act this relaxed for now."
   },
   {
    "id": "sys_07_02#0081",
@@ -656,7 +656,7 @@
    "off": 6558,
    "bytes": 56,
    "jp": "明日のコンテストでは絶対、@n逆転してみせるんだからねっ！",
-   "en": ""
+   "en": "I'll turn things around in tomorrow's contest, just watch!"
   },
   {
    "id": "sys_07_02#0083",
@@ -672,7 +672,7 @@
    "off": 6768,
    "bytes": 26,
    "jp": "まさか、@n敵情視察ですか？",
-   "en": ""
+   "en": "Could it be... you are scouting the competition?"
   },
   {
    "id": "sys_07_02#0085",
@@ -688,7 +688,7 @@
    "off": 6822,
    "bytes": 22,
    "jp": "そうだけど、何かしら？",
-   "en": ""
+   "en": "That's right. What about it?"
   },
   {
    "id": "sys_07_02#0087",
@@ -704,7 +704,7 @@
    "off": 6894,
    "bytes": 48,
    "jp": "でも……@nあまり意味が……@nその……すみません。",
-   "en": ""
+   "en": "But... there is not much point... um... I am sorry."
   },
   {
    "id": "sys_07_02#0089",
@@ -720,7 +720,7 @@
    "off": 7014,
    "bytes": 64,
    "jp": "そう言いながらも、@n立ち居振る舞いは、@nさすがのお嬢様なのよね。",
-   "en": ""
+   "en": "Even while saying that, her manners are every bit an ojousama's."
   },
   {
    "id": "sys_07_02#0091",
@@ -736,7 +736,7 @@
    "off": 7114,
    "bytes": 36,
    "jp": "負ける気はしないけど@n油断は禁物ね。",
-   "en": ""
+   "en": "I don't think I'll lose, but I can't let my guard down."
   },
   {
    "id": "sys_07_02#0093",
@@ -752,7 +752,7 @@
    "off": 7258,
    "bytes": 20,
    "jp": "……敵情視察ですか？",
-   "en": ""
+   "en": "...Are you scouting the competition?"
   },
   {
    "id": "sys_07_02#0095",
@@ -768,7 +768,7 @@
    "off": 7306,
    "bytes": 14,
    "jp": "ええ、そうよ。",
-   "en": ""
+   "en": "Yes, I am."
   },
   {
    "id": "sys_07_02#0097",
@@ -784,7 +784,7 @@
    "off": 7372,
    "bytes": 16,
    "jp": "……負けません。",
-   "en": ""
+   "en": "...I will not lose."
   },
   {
    "id": "sys_07_02#0099",
@@ -800,7 +800,7 @@
    "off": 7468,
    "bytes": 42,
    "jp": "…鷺ノ宮さん、@n意外と負けず嫌いみたいね。",
-   "en": ""
+   "en": "...Saginomiya-san, you're more competitive than you look."
   },
   {
    "id": "sys_07_02#0101",
@@ -816,7 +816,7 @@
    "off": 7560,
    "bytes": 58,
    "jp": "でも私もやるからには勝つわよ。正々堂々と、@nいきましょう！",
-   "en": ""
+   "en": "But once I'm in, I play to win. Let's have a fair fight!"
   },
   {
    "id": "sys_07_02#0103",
@@ -832,7 +832,7 @@
    "off": 7728,
    "bytes": 50,
    "jp": "あの、生徒会長さん…@nもしかして……@n……ですか？",
-   "en": ""
+   "en": "Um, President-san... Could it be... that you are... ...?"
   },
   {
    "id": "sys_07_02#0105",
@@ -848,7 +848,7 @@
    "off": 7806,
    "bytes": 38,
    "jp": "え？@nええ、まあ……、@n敵情視察なの。",
-   "en": ""
+   "en": "Huh? Yes, well... I'm scouting the competition."
   },
   {
    "id": "sys_07_02#0107",
@@ -864,7 +864,7 @@
    "off": 7912,
    "bytes": 32,
    "jp": "そうですか。@n頑張ってください。",
-   "en": ""
+   "en": "I see. Please do your best."
   },
   {
    "id": "sys_07_02#0109",
@@ -880,7 +880,7 @@
    "off": 8022,
    "bytes": 46,
    "jp": "頑張ってください？@nもしかして、@n勝者の余裕？",
-   "en": ""
+   "en": "\"Please do your best\"? Is that the winner's confidence talking?"
   },
   {
    "id": "sys_07_02#0111",
@@ -896,7 +896,7 @@
    "off": 8132,
    "bytes": 70,
    "jp": "……って、私、@nちょっと発想がイジワルかも。@n余裕がないのは私の方ね。",
-   "en": ""
+   "en": "...Wait, maybe I'm being a little mean. I'm the one who isn't relaxed."
   },
   {
    "id": "sys_07_02#0113",
@@ -912,7 +912,7 @@
    "off": 8264,
    "bytes": 64,
    "jp": "余裕を取り戻すためにも、@n明日のコンテスト、@n絶対に勝たないと。",
-   "en": ""
+   "en": "To get my composure back, I have to win tomorrow's contest."
   },
   {
    "id": "sys_07_02#0115",
@@ -928,7 +928,7 @@
    "off": 8482,
    "bytes": 74,
    "jp": "え？　敵情視察ですか？@nいくら私が弱いからって、@n意地悪しないでください。",
-   "en": ""
+   "en": "Huh? Scouting the competition? Just because I'm weak, please don't be mean to me."
   },
   {
    "id": "sys_07_02#0117",
@@ -944,7 +944,7 @@
    "off": 8584,
    "bytes": 50,
    "jp": "……え？@nあの、サキさん、@n私そんなつもりは……。",
-   "en": ""
+   "en": "...Huh? Um, Saki-san, I didn't mean it like that..."
   },
   {
    "id": "sys_07_02#0119",
@@ -960,7 +960,7 @@
    "off": 8686,
    "bytes": 66,
    "jp": "放っといてください！@nこっ……これでも、@n頑張ってるんですからっ！",
-   "en": ""
+   "en": "Leave me alone! I-I'm doing my best, you know!"
   },
   {
    "id": "sys_07_02#0121",
@@ -976,7 +976,7 @@
    "off": 8824,
    "bytes": 64,
    "jp": "確かに頑張っていたわね。@nあれを見ると、@n勝たせてあげたいけど。",
-   "en": ""
+   "en": "She really was working hard. Seeing that makes me want to let her win, but..."
   },
   {
    "id": "sys_07_02#0123",
@@ -992,7 +992,7 @@
    "off": 8944,
    "bytes": 44,
    "jp": "本気の相手には、@n本気で挑まないと失礼よね。",
-   "en": ""
+   "en": "It'd be rude not to take on a serious opponent seriously."
   },
   {
    "id": "sys_07_02#0125",
@@ -1008,7 +1008,7 @@
    "off": 9096,
    "bytes": 24,
    "jp": "てっ……敵情視察ですか？",
-   "en": ""
+   "en": "S-scouting the competition?"
   },
   {
    "id": "sys_07_02#0127",
@@ -1024,7 +1024,7 @@
    "off": 9148,
    "bytes": 36,
    "jp": "ええ、サキさん。@nそんなところです。",
-   "en": ""
+   "en": "Yes, Saki-san. Something like that."
   },
   {
    "id": "sys_07_02#0129",
@@ -1040,7 +1040,7 @@
    "off": 9244,
    "bytes": 50,
    "jp": "そんなプレッシャーかけたって、私、負けませんから！",
-   "en": ""
+   "en": "Pressure me all you want, I won't lose!"
   },
   {
    "id": "sys_07_02#0131",
@@ -1056,7 +1056,7 @@
    "off": 9372,
    "bytes": 72,
    "jp": "……ずいぶんプレッシャーを、@n感じているみたいね。@nもしかしてチャンス？",
-   "en": ""
+   "en": "...She seems to be feeling a lot of pressure. Is this my chance?"
   },
   {
    "id": "sys_07_02#0133",
@@ -1072,7 +1072,7 @@
    "off": 9492,
    "bytes": 70,
    "jp": "でも、明日のコンテストは、@n気を抜かず、@n攻めの気持ちでいきたいわね。",
-   "en": ""
+   "en": "But in tomorrow's contest, I want to stay sharp and go on the offensive."
   },
   {
    "id": "sys_07_02#0135",
@@ -1088,7 +1088,7 @@
    "off": 9672,
    "bytes": 74,
    "jp": "どうして生徒会長さんが、@nこんな場所に？　あっ！@nまさか敵情視察ですか！？",
-   "en": ""
+   "en": "Why is President-san here? Ah! Don't tell me you're scouting the competition?!"
   },
   {
    "id": "sys_07_02#0137",
@@ -1104,7 +1104,7 @@
    "off": 9774,
    "bytes": 22,
    "jp": "その、まさかです……。",
-   "en": ""
+   "en": "That's exactly it..."
   },
   {
    "id": "sys_07_02#0139",
@@ -1120,7 +1120,7 @@
    "off": 9864,
    "bytes": 60,
    "jp": "そうですか～。@n私は強いですから、@nぜひ参考にしてください。",
-   "en": ""
+   "en": "Is that so~? I'm strong, so please, learn all you can from me."
   },
   {
    "id": "sys_07_02#0141",
@@ -1136,7 +1136,7 @@
    "off": 10002,
    "bytes": 44,
    "jp": "ああ勝ち誇られると、@nちょっと落ち込むわね。",
-   "en": ""
+   "en": "Being gloated at like that is a little depressing."
   },
   {
    "id": "sys_07_02#0143",
@@ -1152,7 +1152,7 @@
    "off": 10118,
    "bytes": 42,
    "jp": "でも、勝負は時の運！@n試合では頑張るわよ！",
-   "en": ""
+   "en": "But winning is partly luck! I'll do my best in the match!"
   },
   {
    "id": "sys_07_02#0145",
@@ -1168,7 +1168,7 @@
    "off": 10322,
    "bytes": 54,
    "jp": "……何だよ、生徒会長。@nまさか俺を@n笑いに来たのかよ。",
-   "en": ""
+   "en": "...What do you want, President? Come to laugh at me?"
   },
   {
    "id": "sys_07_02#0147",
@@ -1184,7 +1184,7 @@
    "off": 10404,
    "bytes": 64,
    "jp": "ちょ！@n笑ったりするわけないでしょ。@n真剣に頑張ってる橘君を…。",
-   "en": ""
+   "en": "Hey! Of course I wouldn't laugh at you, Tachibana-kun, when you're working so hard..."
   },
   {
    "id": "sys_07_02#0149",
@@ -1200,7 +1200,7 @@
    "off": 10522,
    "bytes": 62,
    "jp": "ちくしょう！　どうせオレは@n真剣にやったって、@nこの程度だよ！",
-   "en": ""
+   "en": "Dammit! Even when I'm serious, this is all I've got!"
   },
   {
    "id": "sys_07_02#0151",
@@ -1216,7 +1216,7 @@
    "off": 10656,
    "bytes": 68,
    "jp": "橘君、神経質になってるわね。@n……でも、それだけ@n真剣ってことよね。",
-   "en": ""
+   "en": "Tachibana-kun's on edge. ...But that just means he's serious."
   },
   {
    "id": "sys_07_02#0153",
@@ -1232,7 +1232,7 @@
    "off": 10788,
    "bytes": 40,
    "jp": "明日のコンテスト、@n心してかからないと。",
-   "en": ""
+   "en": "I'd better go into tomorrow's contest prepared."
   },
   {
    "id": "sys_07_02#0155",
@@ -1248,7 +1248,7 @@
    "off": 10944,
    "bytes": 28,
    "jp": "生徒会長……、@n敵情視察か？",
-   "en": ""
+   "en": "President... Scouting the competition?"
   },
   {
    "id": "sys_07_02#0157",
@@ -1264,7 +1264,7 @@
    "off": 11000,
    "bytes": 68,
    "jp": "そんなところね橘君。@nところで、ずいぶん、@nあわててるみたいだけど？",
-   "en": ""
+   "en": "Something like that, Tachibana-kun. By the way, you seem pretty flustered."
   },
   {
    "id": "sys_07_02#0159",
@@ -1280,7 +1280,7 @@
    "off": 11122,
    "bytes": 60,
    "jp": "べっ……、@n別に隠し事はねえよ。@n勝手に見ていけばいいだろ？",
-   "en": ""
+   "en": "I-I ain't hiding anything. Watch all you want."
   },
   {
    "id": "sys_07_02#0161",
@@ -1296,7 +1296,7 @@
    "off": 11254,
    "bytes": 68,
    "jp": "こちらが意識する程度には、@n相手も意識しているって、@nところかしら。",
-   "en": ""
+   "en": "I suppose he's as aware of me as I am of him."
   },
   {
    "id": "sys_07_02#0163",
@@ -1312,7 +1312,7 @@
    "off": 11378,
    "bytes": 54,
    "jp": "何だか、@n明日のコンテストが、@n楽しみになってきたわ。",
-   "en": ""
+   "en": "Somehow, I'm starting to look forward to tomorrow's contest."
   },
   {
    "id": "sys_07_02#0165",
@@ -1328,7 +1328,7 @@
    "off": 11544,
    "bytes": 48,
    "jp": "おっ、敵情視察か？@nまあ、せいぜい、@n頑張んな。",
-   "en": ""
+   "en": "Oh, scouting the competition? Well, knock yourself out."
   },
   {
    "id": "sys_07_02#0167",
@@ -1344,7 +1344,7 @@
    "off": 11672,
    "bytes": 36,
    "jp": "なんか完全に@n見下されてる感じね…。",
-   "en": ""
+   "en": "I feel like he's totally looking down on me..."
   },
   {
    "id": "sys_07_02#0169",
@@ -1360,7 +1360,7 @@
    "off": 11770,
    "bytes": 56,
    "jp": "悔しいな。@nいつもの私なら、@nあんなこと言わせないのに。",
-   "en": ""
+   "en": "That's frustrating. The usual me would never let him say something like that."
   },
   {
    "id": "sys_07_02#0171",
@@ -1376,7 +1376,7 @@
    "off": 11882,
    "bytes": 64,
    "jp": "もうこれ以上はダメ。@n明日は絶対勝って、@nいつもの私に戻るわよ！",
-   "en": ""
+   "en": "No more of this. I'll win tomorrow for sure and get back to my usual self!"
   },
   {
    "id": "sys_07_02#0173",
@@ -1392,7 +1392,7 @@
    "off": 12098,
    "bytes": 72,
    "jp": "敵情視察？　でも、あれですよ。見てもらうほどのものじゃ、@nないですから。",
-   "en": ""
+   "en": "Scouting the competition? But, y'know, I'm really not worth watching."
   },
   {
    "id": "sys_07_02#0175",
@@ -1408,7 +1408,7 @@
    "off": 12242,
    "bytes": 36,
    "jp": "……気弱になってるみたい？@nそうね。",
-   "en": ""
+   "en": "...She seems to be losing heart? Yes."
   },
   {
    "id": "sys_07_02#0177",
@@ -1424,7 +1424,7 @@
    "off": 12326,
    "bytes": 62,
    "jp": "でも、歩のことだから@nきっと本番までには@n立ち直ってくるわよ。",
-   "en": ""
+   "en": "But knowing Ayumu, she'll bounce back by the real thing."
   },
   {
    "id": "sys_07_02#0179",
@@ -1440,7 +1440,7 @@
    "off": 12460,
    "bytes": 46,
    "jp": "歩、明日のコンテスト、@n楽しみにしてるからね。",
-   "en": ""
+   "en": "Ayumu, I'm looking forward to tomorrow's contest."
   },
   {
    "id": "sys_07_02#0181",
@@ -1456,7 +1456,7 @@
    "off": 12618,
    "bytes": 42,
    "jp": "わあっ！　ヒナさん。@n来てくれたんですね！",
-   "en": ""
+   "en": "Wow! Hina-san. You came!"
   },
   {
    "id": "sys_07_02#0183",
@@ -1472,7 +1472,7 @@
    "off": 12688,
    "bytes": 42,
    "jp": "来てくれたって……、@n敵情視察だけど……。",
-   "en": ""
+   "en": "\"You came\"...? I'm scouting the competition, though..."
   },
   {
    "id": "sys_07_02#0185",
@@ -1488,7 +1488,7 @@
    "off": 12778,
    "bytes": 72,
    "jp": "敵情視察にくるぐらい、@nヒナさんが私のこと@n意識してるなんて嬉しいです。",
-   "en": ""
+   "en": "I'm so happy you see me as a real rival, Hina-san! You even came to scout me!"
   },
   {
    "id": "sys_07_02#0187",
@@ -1504,7 +1504,7 @@
    "off": 12918,
    "bytes": 46,
    "jp": "でも、だからと言って、@n勝負はまた別ですけど。",
-   "en": ""
+   "en": "But that doesn't mean I'll go easy in the match."
   },
   {
    "id": "sys_07_02#0189",
@@ -1520,7 +1520,7 @@
    "off": 13042,
    "bytes": 68,
    "jp": "歩、頑張ってるわね。@n私も頑張って、あなたの@n気持ちに応えないとね！",
-   "en": ""
+   "en": "You're giving it your all, Ayumu. I owe it to you to do the same!"
   },
   {
    "id": "sys_07_02#0191",
@@ -1536,7 +1536,7 @@
    "off": 13218,
    "bytes": 60,
    "jp": "あれ？　ヒナさん。@n寄ってくれたの？@nじゃあ、お茶でも……。",
-   "en": ""
+   "en": "Huh? Hina-san. You dropped by? Then how about some tea..."
   },
   {
    "id": "sys_07_02#0193",
@@ -1552,7 +1552,7 @@
    "off": 13306,
    "bytes": 40,
    "jp": "あっ……明日もあるから、@nじゃあね、歩。",
-   "en": ""
+   "en": "Oh... I've got tomorrow, so see you, Ayumu."
   },
   {
    "id": "sys_07_02#0195",
@@ -1568,7 +1568,7 @@
    "off": 13396,
    "bytes": 56,
    "jp": "ええっ！　そうなんだ。@n残念。じゃあ明日ね。@nヒナさん。",
-   "en": ""
+   "en": "Ehh! Really? Too bad. See you tomorrow, then, Hina-san."
   },
   {
    "id": "sys_07_02#0197",
@@ -1584,7 +1584,7 @@
    "off": 13524,
    "bytes": 40,
    "jp": "何だか、気勢を@nそがれちゃった感じね…。",
-   "en": ""
+   "en": "Somehow, she totally took the wind out of my sails..."
   },
   {
    "id": "sys_07_02#0199",
@@ -1600,7 +1600,7 @@
    "off": 13612,
    "bytes": 62,
    "jp": "まあ、いいわ。@n歩も頑張ってることだし、@n私も頑張らないとね。",
-   "en": ""
+   "en": "Well, fine. Ayumu's working hard, so I need to work hard too."
   },
   {
    "id": "sys_07_02#0201",
@@ -1616,7 +1616,7 @@
    "off": 13826,
    "bytes": 72,
    "jp": "敵情視察？@nでも、私のところに来るなんて、ヒナちゃんずいぶん余裕だね～。",
-   "en": ""
+   "en": "Scouting the competition? But coming to me? You sure are relaxed, Hina-chan~"
   },
   {
    "id": "sys_07_02#0203",
@@ -1632,7 +1632,7 @@
    "off": 13936,
    "bytes": 60,
    "jp": "せっかく偵察するなら、@nもっと強い人を@n偵察すればいいのに。",
-   "en": ""
+   "en": "If you're gonna scout, you should scout someone stronger."
   },
   {
    "id": "sys_07_02#0205",
@@ -1648,7 +1648,7 @@
    "off": 14068,
    "bytes": 70,
    "jp": "余裕なわけじゃないけど、@n……でも、たしかに@n少し気が緩んでいたかも。",
-   "en": ""
+   "en": "I'm not relaxed... but maybe I really was slacking off a little."
   },
   {
    "id": "sys_07_02#0207",
@@ -1664,7 +1664,7 @@
    "off": 14194,
    "bytes": 42,
    "jp": "明日のコンテストは、@n慎重にいかないとね。",
-   "en": ""
+   "en": "I need to be careful in tomorrow's contest."
   },
   {
    "id": "sys_07_02#0209",
@@ -1680,7 +1680,7 @@
    "off": 14342,
    "bytes": 32,
    "jp": "あっ！@nヒナちゃんの敵情視察だ！",
-   "en": ""
+   "en": "Ah! Hina-chan's scouting the competition!"
   },
   {
    "id": "sys_07_02#0211",
@@ -1696,7 +1696,7 @@
    "off": 14402,
    "bytes": 44,
    "jp": "なっ！　違っ……、@nう…　ち、違わないけど。",
-   "en": ""
+   "en": "Wha-! No... Ugh... W-well, I am, but..."
   },
   {
    "id": "sys_07_02#0213",
@@ -1712,7 +1712,7 @@
    "off": 14494,
    "bytes": 72,
    "jp": "ふふふ、ついに正体を現したな、怪人・ヒナちゃん！@n正義は必ず勝つのだよ！",
-   "en": ""
+   "en": "Fufufu, at last you show your true form, Monster Hina-chan! Justice always wins!"
   },
   {
    "id": "sys_07_02#0215",
@@ -1728,7 +1728,7 @@
    "off": 14638,
    "bytes": 58,
    "jp": "ちょっと！@n勝手にひとを怪人扱いして、@n立ち去らないでよ！",
-   "en": ""
+   "en": "Hey! Don't treat me like a monster and then just walk off!"
   },
   {
    "id": "sys_07_02#0217",
@@ -1744,7 +1744,7 @@
    "off": 14748,
    "bytes": 58,
    "jp": "まったくもう！@n明日のコンテスト、@n絶対に勝つからね、泉！",
-   "en": ""
+   "en": "Honestly! I'm winning tomorrow's contest no matter what, Izumi!"
   },
   {
    "id": "sys_07_02#0219",
@@ -1760,7 +1760,7 @@
    "off": 14920,
    "bytes": 44,
    "jp": "あっ、ヒナちゃんだ！@nもしかして、敵情視察？",
-   "en": ""
+   "en": "Ah, it's Hina-chan! Could it be you're scouting the competition?"
   },
   {
    "id": "sys_07_02#0221",
@@ -1776,7 +1776,7 @@
    "off": 14992,
    "bytes": 38,
    "jp": "まっ……まあ、@nそんなところだけど…。",
-   "en": ""
+   "en": "W-well... something like that..."
   },
   {
    "id": "sys_07_02#0223",
@@ -1792,7 +1792,7 @@
    "off": 15094,
    "bytes": 78,
    "jp": "甘いぞ、ヒナちゃん！@n表面ばかりの視察では、@nいいんちょさんは倒せないのだ～！",
-   "en": ""
+   "en": "Nice try, Hina-chan! It'll take more than a peek to beat the class representative~!"
   },
   {
    "id": "sys_07_02#0225",
@@ -1808,7 +1808,7 @@
    "off": 15250,
    "bytes": 50,
    "jp": "委員長どころか、私なんて、@n生徒会長なんだけど…。",
-   "en": ""
+   "en": "Class representative? I'm the student council president, you know..."
   },
   {
    "id": "sys_07_02#0227",
@@ -1824,7 +1824,7 @@
    "off": 15362,
    "bytes": 68,
    "jp": "まあ、言い返せないってことは@n気合いで押されてるって@nことかしらね。",
-   "en": ""
+   "en": "Well, if I can't talk back, I guess her spirit has me on the ropes."
   },
   {
    "id": "sys_07_02#0229",
@@ -1840,7 +1840,7 @@
    "off": 15502,
    "bytes": 42,
    "jp": "明日のコンテストでは、@n何とかしないとね。",
-   "en": ""
+   "en": "I'll have to do something about it in tomorrow's contest."
   },
   {
    "id": "sys_07_02#0231",
@@ -1856,7 +1856,7 @@
    "off": 15690,
    "bytes": 20,
    "jp": "あれ？　ヒナえもん。",
-   "en": ""
+   "en": "Huh? Hina-emon."
   },
   {
    "id": "sys_07_02#0233",
@@ -1872,7 +1872,7 @@
    "off": 15738,
    "bytes": 30,
    "jp": "頑張ってるわね、@nお姉ちゃん。",
-   "en": ""
+   "en": "You're working hard, Sis."
   },
   {
    "id": "sys_07_02#0235",
@@ -1888,7 +1888,7 @@
    "off": 15820,
    "bytes": 62,
    "jp": "どうせヒナには、@nかなわないわよ！@n私のことは、ほっとけー！！",
-   "en": ""
+   "en": "I can't beat you anyway, Hina! Just leave me alone!!"
   },
   {
    "id": "sys_07_02#0237",
@@ -1904,7 +1904,7 @@
    "off": 15954,
    "bytes": 44,
    "jp": "……でも、@nお姉ちゃん。@n頑張ってたわよね。",
-   "en": ""
+   "en": "...But Sis really was working hard."
   },
   {
    "id": "sys_07_02#0239",
@@ -1920,7 +1920,7 @@
    "off": 16062,
    "bytes": 44,
    "jp": "私も明日のコンテスト、@n頑張らなくっちゃね！",
-   "en": ""
+   "en": "I'd better work hard in tomorrow's contest too!"
   },
   {
    "id": "sys_07_02#0241",
@@ -1936,7 +1936,7 @@
    "off": 16220,
    "bytes": 62,
    "jp": "なっ！@n何でヒナがこんな場所に……。@nはっ！　もしや敵情視察？",
-   "en": ""
+   "en": "Wha--! Why is Hina here...? Ah! Don't tell me you're scouting?"
   },
   {
    "id": "sys_07_02#0243",
@@ -1952,7 +1952,7 @@
    "off": 16342,
    "bytes": 66,
    "jp": "ふん！@n勝利のためには、妹にだって、@n絶対、油断しないんだからね！",
-   "en": ""
+   "en": "Hmph! For victory, I won't let my guard down, even against my own sister!"
   },
   {
    "id": "sys_07_02#0245",
@@ -1968,7 +1968,7 @@
    "off": 16486,
    "bytes": 56,
    "jp": "何か感じ悪いけど、@n一生懸命やってるなら、@nまあいっか。",
-   "en": ""
+   "en": "That was kind of rude, but if she's trying her best, I guess that's fine."
   },
   {
    "id": "sys_07_02#0247",
@@ -1984,7 +1984,7 @@
    "off": 16606,
    "bytes": 46,
    "jp": "え？@n明日のコンテストは大丈夫よ。@n安心して。",
-   "en": ""
+   "en": "Hm? I'll be fine in tomorrow's contest. Don't worry."
   },
   {
    "id": "sys_07_02#0249",
@@ -2000,7 +2000,7 @@
    "off": 16714,
    "bytes": 70,
    "jp": "お姉ちゃんだからって、@n手加減してあげる気は、@nまったくないんだから！",
-   "en": ""
+   "en": "Sister or not, I have absolutely no intention of going easy on her!"
   },
   {
    "id": "sys_07_02#0251",
@@ -2016,7 +2016,7 @@
    "off": 16894,
    "bytes": 28,
    "jp": "あら、ヒナ。@n何、敵情視察？",
-   "en": ""
+   "en": "Oh, Hina. What, scouting the competition?"
   },
   {
    "id": "sys_07_02#0253",
@@ -2032,7 +2032,7 @@
    "off": 16950,
    "bytes": 64,
    "jp": "ちっ……違うわよ。@nお姉ちゃん、@n真面目にやってるかなって……。",
-   "en": ""
+   "en": "N-no, I'm not. I just wondered if you were taking this seriously, Sis..."
   },
   {
    "id": "sys_07_02#0255",
@@ -2048,7 +2048,7 @@
    "off": 17092,
    "bytes": 60,
    "jp": "モチのロンよ！@nだってお姉ちゃんってば、@nとっても強いしね！",
-   "en": ""
+   "en": "Of course I am! Your big sis is super strong, after all!"
   },
   {
    "id": "sys_07_02#0257",
@@ -2064,7 +2064,7 @@
    "off": 17230,
    "bytes": 42,
    "jp": "お姉ちゃんてば、@nずいぶん浮かれてたわね。",
-   "en": ""
+   "en": "Sis was really getting carried away."
   },
   {
    "id": "sys_07_02#0259",
@@ -2080,7 +2080,7 @@
    "off": 17344,
    "bytes": 72,
    "jp": "明日のコンテストで、@nなんとか勝たないと、@n調子に乗りすぎちゃいそうね。",
-   "en": ""
+   "en": "If I don't manage to win tomorrow's contest, she'll get way too full of herself."
   },
   {
    "id": "sys_07_02#0261",
@@ -2096,7 +2096,7 @@
    "off": 17586,
    "bytes": 38,
    "jp": "ひっ……ヒナギクさんっ！@nまさか……。",
-   "en": ""
+   "en": "H-Hinagiku-san! Don't tell me..."
   },
   {
    "id": "sys_07_02#0263",
@@ -2112,7 +2112,7 @@
    "off": 17652,
    "bytes": 22,
    "jp": "敵情視察よ、ハヤテ君。",
-   "en": ""
+   "en": "I'm scouting the competition, Hayate-kun."
   },
   {
    "id": "sys_07_02#0265",
@@ -2128,7 +2128,7 @@
    "off": 17736,
    "bytes": 62,
    "jp": "笑いにきたんですかっ？@nぼっ……僕なんて、@nどうせ僕なんてっ！",
-   "en": ""
+   "en": "Did you come to laugh at me? I-I'm just... I'm just a nobody anyway!"
   },
   {
    "id": "sys_07_02#0267",
@@ -2144,7 +2144,7 @@
    "off": 17862,
    "bytes": 62,
    "jp": "…情けないことを言いながら@nすごい勢いで@n走っていったわね…。",
-   "en": ""
+   "en": "...He ran off at an incredible speed while saying something so pathetic..."
   },
   {
    "id": "sys_07_02#0269",
@@ -2160,7 +2160,7 @@
    "off": 18006,
    "bytes": 50,
    "jp": "今の状況がどうであれ、@n潜在能力は侮れないわね…。",
-   "en": ""
+   "en": "Whatever his situation now, I can't underestimate his potential..."
   },
   {
    "id": "sys_07_02#0271",
@@ -2176,7 +2176,7 @@
    "off": 18180,
    "bytes": 58,
    "jp": "ひっ……ヒナギクさん！@n僕に恐れをなして@n敵情視察ですか？",
-   "en": ""
+   "en": "H-Hinagiku-san! Are you so afraid of me that you came to scout?"
   },
   {
    "id": "sys_07_02#0273",
@@ -2192,7 +2192,7 @@
    "off": 18266,
    "bytes": 76,
    "jp": "たしかに敵情視察だけど、@n別にハヤテ君に脅威を@n感じているわけじゃないわよ。",
-   "en": ""
+   "en": "I am scouting, but it's not like I see you as a threat, Hayate-kun."
   },
   {
    "id": "sys_07_02#0275",
@@ -2208,7 +2208,7 @@
    "off": 18404,
    "bytes": 64,
    "jp": "じゃ、じゃあ僕をからかいに@nきたんですか？@nひ…ひどいですっ！！",
-   "en": ""
+   "en": "Th-then did you come to tease me? Th-that's so mean!!"
   },
   {
    "id": "sys_07_02#0277",
@@ -2224,7 +2224,7 @@
    "off": 18558,
    "bytes": 60,
    "jp": "…なんでこう、@nいじめたくなるような@n態度を取るのかしら…。",
-   "en": ""
+   "en": "...Why does he always act in a way that makes you want to bully him...?"
   },
   {
    "id": "sys_07_02#0279",
@@ -2240,7 +2240,7 @@
    "off": 18690,
    "bytes": 68,
    "jp": "でも熱くなっては駄目ね。@n明日のコンテストは、@n冷静にいきましょう！",
-   "en": ""
+   "en": "But I can't get heated. Let's keep a cool head for tomorrow's contest!"
   },
   {
    "id": "sys_07_02#0281",
@@ -2256,7 +2256,7 @@
    "off": 18878,
    "bytes": 40,
    "jp": "あれ？@nヒナギクさん、@n敵情視察ですか？",
-   "en": ""
+   "en": "Huh? Hinagiku-san, are you scouting the competition?"
   },
   {
    "id": "sys_07_02#0283",
@@ -2272,7 +2272,7 @@
    "off": 18988,
    "bytes": 52,
    "jp": "ははは。@n僕は強いですから、@n参考にしてくださいね。",
-   "en": ""
+   "en": "Hahaha. I'm strong, so feel free to learn from me."
   },
   {
    "id": "sys_07_02#0285",
@@ -2288,7 +2288,7 @@
    "off": 19118,
    "bytes": 36,
    "jp": "強いって……、@n自分で言う？@n普通？",
-   "en": ""
+   "en": "\"Strong\"...? Who says that about themselves? Seriously?"
   },
   {
    "id": "sys_07_02#0287",
@@ -2304,7 +2304,7 @@
    "off": 19218,
    "bytes": 42,
    "jp": "…ハヤテ君には@nどうしても@n勝ちたいわね。",
-   "en": ""
+   "en": "...I really want to beat Hayate-kun."
   }
  ]
 }
