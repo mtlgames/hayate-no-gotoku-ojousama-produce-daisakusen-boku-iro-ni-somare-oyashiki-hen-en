@@ -37,14 +37,46 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
-PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+# Hayate (NDS): IKA fields (script/ika, @ codes, @n newline) and ARM9 strings (script/arm9.json, {br} newline, printf).
+# English is stored as paragraphs; tools/textfit.py word-wraps it at each window's cell budget, here and in the build.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import textfit  # noqa: E402
+
+TOKEN = textfit.TOKEN  # control codes and placeholders; must survive translation
+FREE = {"@n", "{br}"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
+VARIABLE = r"(?:@[pltN1-9]|%[-+ 0#]*\d*[ds])"  # a name or number the game draws: "1st" comes out as "1th"
+PRINTF = textfit.PRINTF  # sprintf'd text: EN keeps JP's conversions in order
+# D1: honorifics kept, hyphenated, after a glossary name (Hayate-kun, Nagi-ojousama)
+HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "様": "-sama", "お嬢様": "-ojousama",
+              "先輩": "-senpai", "先生": "-sensei"}
+NEWLINE = "@n"  # how the script writes a line break inside en (ARM9 entries use {br}; width_problems polices which)
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
-WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
+WIDTH_UNIT = "cells"  # 5 px ASCII glyph = 1, full-width CP932 glyph = 2 (textfit.cells)
+DERIVED = ("box", "max", "lines", "speaker")  # set by annotate() on load, never written back to script/
+BOXES = {}  # group -> (cells per line, lines, wraps) from docs/boxes.tsv
+for _line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines():
+    if _line and not _line.startswith("#"):
+        _g, _wrap, _max, _shot, _lines, *_ = _line.split("\t")
+        BOXES[_g] = (int(_max), int(_lines), _wrap != "none")
+ARM9_BOX = dict(line.split("\t") for line in (ROOT / "tbl/arm9_boxes.tsv").read_text(encoding="utf-8").splitlines()
+                if line and not line.startswith("#"))
+
+
+def annotate(entries):
+    """Window group, limits and speaker for each entry (DERIVED keys). IKA: role is the group; a dialogue's speaker
+    is the 3E field right before it. ARM9: tbl/arm9_boxes.tsv (tools/arm9_boxes.py). Banner: its own budget."""
+    prev = None
+    for e in entries:
+        role = e.get("role")
+        box = ARM9_BOX.get(e["id"], "prompt") if role == "arm9" else role
+        if e["id"] == "sys_map_02b#0001":
+            box = "narration"  # the one dialogue field shown without a name plate
+        e["box"] = box
+        if box in BOXES:
+            e["max"], e["lines"], _ = BOXES[box]
+        if role == "dialogue" and prev and prev.get("role") == "speaker":
+            e["speaker"] = prev["jp"]
+        prev = e
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
@@ -66,6 +98,7 @@ def docs():
             if isinstance(doc, dict) and ENTRIES not in doc:  # a config beside the script (yggdra's windows.json)
                 continue
             entries = doc[ENTRIES] if isinstance(doc, dict) else doc
+            annotate(entries)
         else:
             with open(path, encoding="utf-8-sig", newline="") as f:
                 reader = csv.DictReader(f, **dialect(path))
@@ -96,6 +129,8 @@ def dialect(path):
 
 def write_doc(path, doc):
     if path.suffix == ".json":
+        strip = [{k: v for k, v in e.items() if k not in DERIVED} for e in (doc[ENTRIES] if isinstance(doc, dict) else doc)]
+        doc = {**doc, ENTRIES: strip} if isinstance(doc, dict) else strip
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         return
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -106,7 +141,10 @@ def write_doc(path, doc):
 
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
+    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here.
+    Box "keep": functional ARM9 data (key-map space, name matches, printf helpers) the build leaves as retail bytes."""
+    if entry.get("box") == "keep":
+        return False
     return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
 
 
@@ -124,24 +162,38 @@ def entry_key(entry):
 
 
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    return f"{entry['max']}x{entry['lines']}" if entry.get("max") else ""  # cells per line x lines
 
 
-def lines(en):
-    """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+def lines(en, entry=None):
+    """The English as the box shows it, one string per line (codes kept: width() counts placeholders at their
+    widest). With an entry, word-wrapped as the build will wrap it for that window."""
+    entry = entry or {}
+    wraps = BOXES.get(entry.get("box"), (0, 0, False))[2]
+    return textfit.layout(en, entry.get("max", 0), wraps)
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One line's width in cells (textfit.cells)."""
+    return textfit.cells(line)
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Over the window's cells per line or its line count, after the build's word wrap; wrong break code."""
+    out = []
+    if entry.get("box") == "keep":
+        return ["functional entry: leave its English empty"] if en else []
+    wrong = "@n" if entry.get("role") in ("arm9", "banner") else "{br}"
+    if wrong in en:
+        out.append(f"line break here is {'{br}' if wrong == '@n' else '@n'}, not {wrong}")
+    if not entry.get("max"):
+        return out
+    shown = lines(en, entry)
+    if wide := [line for line in shown if width(line, entry) > entry["max"]]:
+        out.append(f"over the {entry['max']}-cell limit: {wide[0]!r}")
+    if len(shown) > entry["lines"]:
+        out.append(f"{len(shown)} lines after wrapping, the {entry['box']} window shows {entry['lines']}")
+    return out
 
 
 def story(synopsis):
@@ -159,7 +211,7 @@ def story(synopsis):
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
+TABLES = ["tbl/jp.tbl"]  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
 _glyphs = None
 
 
@@ -167,7 +219,7 @@ def encodable(char):
     """ASCII, or a glyph in TABLES (a heart, "‼"); replace for an encoding a .tbl doesn't describe."""
     global _glyphs
     if _glyphs is None:
-        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
+        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (Path(__file__).resolve().parents[1] / t).read_text(encoding="utf-8").splitlines()
                    if "=" in line and not line.startswith("#")}
     return " " <= char <= "~" or char in _glyphs
 # ---- end of ADAPTER ----
@@ -236,7 +288,7 @@ def problems(entry, en, terms):
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
-        out.append('ordinal suffix after a variable (write "No. [var]")')
+        out.append('ordinal suffix after a variable (write "No. @1")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
@@ -456,7 +508,7 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    for line in lines(text):
+    for line in lines(text, entry):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
     print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
@@ -560,8 +612,8 @@ def _selftest():
         TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
         SCRIPT.mkdir()
         GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
+        script = [{"id": "a", "role": "choice", "jp": "ミンが来た@n", "en": ""}, {"id": "b", "jp": "タイミング", "en": ""},
+                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "role": "choice", "jp": "@1番", "en": ""}]
         (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
         assert main(["split"]) is None
         assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
@@ -571,15 +623,15 @@ def _selftest():
         out = TL / "b001.out.tsv"
         out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tTiming\nd\t@1th\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
         assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. @1\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. @1\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
         assert main(["check"]) == 0
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. @1\n", encoding="utf-8")
         try:
             main(["merge", "b001"])
             raise AssertionError("merge replaced English")
