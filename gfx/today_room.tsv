@@ -48,5 +48,8 @@ plate_c13	Normal	Bg/myroom_obj_s:c13	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.t
 plate_c14	Cranky	Bg/myroom_obj_s:c14	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						ごきげんななめ			
 plate_c15	Grumpy	Bg/myroom_obj_s:c15	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	1	0:1		0:7						ふきげん			
 myroom_bg_s1		Bg/myroom_bg_s1:m=Bg/myroom_s1														名前 機嫌 マイルーム 日月火水木金土			
+myroom_type_s1		Bg/myroom_bg_s1:t														ツンデレ 可憐 クール 元気 不思議 萌え			
 myroom_bg_s2		Bg/myroom_bg_s2:m=Bg/myroom_s2														名前 機嫌 マイルーム 日月火水木金土			
+myroom_type_s2		Bg/myroom_bg_s2:t														ツンデレ 可憐 クール 元気 不思議 萌え			
 myroom_bg_s3		Bg/myroom_bg_s3:m=Bg/myroom_s3														名前 機嫌 マイルーム 日月火水木金土			
+myroom_type_s3		Bg/myroom_bg_s3:t														ツンデレ 可憐 クール 元気 不思議 萌え			

@@ -10,6 +10,8 @@ import re
 import sys
 from pathlib import Path
 
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import gfx  # noqa: E402
@@ -94,6 +96,11 @@ def main():
             text(img, en=en, box="%d,%d,%d,%d" % (x0, y0, x1 - x0, h), font=f, xscale=str(s),
                  align="r" if cell in ("c09", "c10") else "c", **ink)
         img.save(path)
+    # ---- buttons: nothing may land outside the text OBJs, or the base OBJs (shared by every button) change
+    for cell in BUTTONS:
+        path, img = load(GROUP, "Bg__myroom_obj_m.%s.png" % cell)
+        confine(img, cell)
+        img.save(path)
     # ---- My Room backgrounds
     DAYS = ("Su", "Mo", "Tu", "We", "Th", "Fr", "Sa")
     for n in (1, 2, 3):
@@ -108,7 +115,104 @@ def main():
             cx = round(20.5 + 24.7 * i)
             fill_rgb(img, (cx - 11, 147, 22, 16), (255, 189, 57), eight=True)
             rgb_text(img, d, (cx - 11, 152, 22, 10), "pixel-b", (222, 82, 66), rings=((255, 255, 255),), eight=True)
+        keep_blank_cells(img, n)
         img.save(path)
+        # the TYPE badges: six 96x32 strips in the bank's tile sheet that the engine maps in at run time
+        mimg = img
+        path, img = load(GROUP, "Bg__myroom_bg_s%d.t.png" % n)
+        type_badges(img)
+        mirror_map_tiles(img, mimg, n)
+        img.save(path)
+
+
+# (word, pill colour index, lettering RGB) from the top of the sheet's badge column down
+TYPES = (("Mystic", 165, (222, 41, 173)), ("Moe", 213, (255, 57, 165)), ("Cool", 137, (66, 107, 255)),
+         ("Graceful", 164, (41, 173, 255)), ("Peppy", 167, (0, 206, 16)), ("Tsundere", 215, (255, 156, 0)))
+BX, BY, WHITE = 120, 64, 255
+
+
+def type_badges(img):
+    px = img.load()
+    orig = img.copy()
+    for k, (en, pill, ink) in enumerate(TYPES):
+        y0 = BY + 32 * k
+        end = max(x for x in range(40, 99) if px[BX + x, y0 + 25] == pill)
+        for y in range(9, 32):
+            for x in range(33, 91):
+                if y >= 22 and x <= end - 2 * max(0, 25 - y):
+                    px[BX + x, y0 + y] = pill
+                else:
+                    px[BX + x, y0 + y] = WHITE
+        rgb_text(img, en, (BX + 33, y0 + 9, 58, 22), "LiberationSans-Bold.ttf@12", ink, rings=((255, 255, 255),),
+                 eight=True)
+        # a flat tile (all white or all pill colour) is shared with the rest of the bank and the sheet cannot move:
+        # leave those 8x8 blocks as retail so no new tiles are needed
+        for ty in range(y0, y0 + 32, 8):
+            for tx in range(BX + 32, BX + 96, 8):
+                blk = orig.crop((tx, ty, tx + 8, ty + 8))
+                if len(set(blk.getdata())) == 1:
+                    img.paste(blk, (tx, ty))
+
+
+BUTTONS = ("c14", "c15", "c16", "c29", "c30", "c34", "c35", "c36", "c37")
+
+
+def confine(img, cell):
+    """Put retail pixels back everywhere except inside the button's text OBJs (all but its last 4 OBJs)."""
+    files = _FILES or _FILES.update(gfx.retail_files()) or _FILES
+    view = gfx.View(files, "Bg/myroom_obj_m", cell)
+    mask = Image.new("L", view.size, 0)
+    for c, x, y, _, _ in view.layout[:len(view.layout) - 4]:
+        mask.paste(255, (x, y, x + c.w, y + c.h))
+    mask = mask.transpose(Image.Transpose.ROTATE_90)
+    orig = view.image()
+    out = Image.composite(img, orig, mask)
+    img.paste(out)
+
+
+def keep_blank_cells(img, n):
+    """Map cells that show the blank tile 0 stay blank: that tile is shared by dozens of cells and the tile sheet, which
+    cannot move, still holds it, so editing a few cells would need new tiles."""
+    key = "Bg/myroom_bg_s%d" % n
+    files = _FILES or _FILES.update(gfx.retail_files()) or _FILES
+    vm = gfx.View(files, key, "m=Bg/myroom_s%d" % n)
+    rot = Image.Transpose
+    ref = Image.open(ROOT / "work" / "gfx" / "src" / ("myroom_bg_s%d" % n) /
+                     ("Bg__myroom_bg_s%d.m=Bg__myroom_s%d.png" % (n, n))).transpose(rot.ROTATE_270)
+    st = img.transpose(rot.ROTATE_270)
+    for c, x, y, _, _ in vm.layout:
+        if c.t == 0:
+            st.paste(ref.crop((x, y, x + 8, y + 8)), (x, y))
+    img.paste(st.transpose(rot.ROTATE_90))
+
+
+def mirror_map_tiles(sheet, mapimg, n):
+    """The bank's tile sheet and its map are views of the same tiles and the sheet cannot move, so every tile the map
+    edits (labels, headings, weekdays) is written into the sheet as well; otherwise the importer must copy it."""
+    key = "Bg/myroom_bg_s%d" % n
+    files = _FILES or _FILES.update(gfx.retail_files()) or _FILES
+    vt = gfx.View(files, key, "t")
+    vm = gfx.View(files, key, "m=Bg/myroom_s%d" % n)
+    pos = {c.t: (x, y) for c, x, y, _, _ in vt.layout}
+    rot = gfx.Image.Transpose
+    ms, ss = mapimg.transpose(rot.ROTATE_270), sheet.transpose(rot.ROTATE_270)
+    ref = Image.open(ROOT / "work" / "gfx" / "src" / ("myroom_bg_s%d" % n) /
+                     ("Bg__myroom_bg_s%d.m=Bg__myroom_s%d.png" % (n, n))).transpose(rot.ROTATE_270)
+    done = set()
+    kept = {c.t for c, x, y, _, _ in vm.layout
+            if ms.crop((x, y, x + 8, y + 8)).tobytes() == ref.crop((x, y, x + 8, y + 8)).tobytes()}
+    for c, x, y, hf, vf in vm.layout:
+        blk = ms.crop((x, y, x + 8, y + 8))
+        # a tile some other map cell still shows unchanged stays as retail: the edited cells get a copy
+        if blk.tobytes() == ref.crop((x, y, x + 8, y + 8)).tobytes() or c.t in done or c.t in kept:
+            continue
+        done.add(c.t)
+        if hf:
+            blk = blk.transpose(rot.FLIP_LEFT_RIGHT)
+        if vf:
+            blk = blk.transpose(rot.FLIP_TOP_BOTTOM)
+        ss.paste(blk, pos[c.t])
+    sheet.paste(ss.transpose(rot.ROTATE_90))
 
 
 if __name__ == "__main__":

@@ -339,7 +339,8 @@ FOREIGN_MAPS = {
 }
 # Banks whose bare tile sheet also holds art no map shows at rest: adv_bg_m keeps the 22 location strips the
 # engine copies into the top-screen map at run time, so the sheet ("t") is a view beside its maps.
-SHEET_TOO = {"Bg/adv_bg_m"}
+# myroom_bg_s1-3 keep the six TYPE badges (tiles 480+), which the game patches into the map at run time.
+SHEET_TOO = {"Bg/adv_bg_m", "Bg/myroom_bg_s1", "Bg/myroom_bg_s2", "Bg/myroom_bg_s3"}
 
 
 def views_of(files, key):
