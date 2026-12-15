@@ -2219,3 +2219,50 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] adv_03_31#0082 - Her older brother still hasn't left - Carry the nickname through to adv_03_32#0092. - Huh? Big bro's still here? He never left?
 - [ ] adv_03_32#0044 - Sakuya's embarrassed protest after sharing their secret - “Unserious attitude” sounds stiff for her flustered voice. - ...Here I am sayin' somethin' sweet, and you can't keep a straight face?!
 - [ ] adv_03_32#0112 - Sakuya insists she means the professional bond - “Mistress” switches terminology after the established master-and-butler double act. - ...J-just so we're clear, I mean the bond between a master and her butler.
+- [ ] `sys_08_04#0170` - Isumi blushes at being called a princess - Excessive dots and asterisks obscure the shy beat - `A princess... Blush.`
+- [ ] `sys_08_04#0310` - Isumi builds up to calling a butler a hero - The redundant ellipses distract from #0312's punchline - `...After all... a butler is...`
+- [ ] `sys_08_04#0370` - She is secretly curious to see the absurd robbery - “See that a little” makes the deadpan admission awkward - `...I am a little curious to see it.`
+- [ ] `sys_08_04#0473` - The wish grants both agelessness and immortality - “Eternal life” leaves the unchanged appearance at #0541 and growing-up remark at #0559 less clearly motivated - `Or... ageless and immortal?`
+- [ ] `sys_08_04#0545` - Isumi giggles at imagining her butler as an old man - “It became a little fun” loses the gentle teasing - `Hehe. It is rather fun to picture you like that.`
+- [ ] `sys_08_04#0566` - The player smiles - Keep the action plain under the glossary's formatting rule - `Smile`
+- [ ] `sys_08_04#0578` - Isumi shyly attempts to return his smile - The punctuation and asterisks overwhelm her hesitant imitation - `...S-smile...`
+- [ ] `sys_08_04#0622` - Isumi questions the player's smile - Remove the asterisks for consistency with the choice - `...What is that... smile for?`
+- [ ] `sys_08_04#0711` - The head pat leaves her completely dreamy - Restore the verbal echo of #0707 and remove the formatting clutter - `...So dreamy...`
+- [ ] `sys_08_04#0858` - Isumi keeps checking whether he truly has no special move whatsoever - The broken escalation weakens her exaggerated disbelief before #0860 - `Truly... not a single move... not a trace... even in the marrow of your bones?`
+- [ ] `sys_08_04#0937` - Merely reaching the closed amusement park counts as accomplishing her goal - The current wording buries the deliciously literal punchline - `...Well, we did come to the amusement park. That was my aim...`
+- [ ] adv_04_02#0020 - Recognition of her new butler - “butler-san” conflicts with the established form of address - `You... our new Mr. Butler?`
+- [ ] adv_04_15#0068 - Isumi silently questions Yukiji's announcement - Empty English loses her puzzled reaction - `...?`
+- [ ] adv_04_19#0170 - Isumi casually exorcises the prize - Eighteen accumulated periods distract from the abrupt exorcism - `A prize with an evil spirit inside... Hah!`
+- [ ] adv_04_31#0040 - Where will Isumi obtain a Copy Robot? - The vague “what about” weakens the practical objection that makes her subsequent “Who knows” funny - `Oh? Where will I get a Copy Robot?`
+- [ ] adv_04_32#0048 - Reading Nagi's manga helps Isumi understand her friend - The unfinished English construction obscures the connection to the documentary anecdote - `...It helps me see... who Nagi really is...`
+- [ ] sys_07_04#0064 - Hinagiku reluctantly admits she might lose - “Annoyingly” sounds detached and weakens her competitive frustration - `Hate to admit it, but I'm off my game... I doubt I can beat you, Saginomiya-san.`
+- [ ] sys_07_04#0110 - Sakuya cannot afford to relax - “I ain't got that kinda slack” sounds unnatural and overstates her dialect - `I can't take it easy. I'm practicin' nonstop!`
+- [ ] sys_07_04#0114 - Sakuya points out their comparable abilities - Excessive dialect markers overwhelm her friendly challenge - `Ya sure you can talk? We're pretty evenly matched, y'know.`
+- [ ] sys_07_04#0250 - Izumi boasts about her powers of observation - The formal “class representative” loses her playful established title - `You can't fool this Class Rep! My prediction for the next match...`
+- [ ] *Recurring polish:** The supplied chapter contains 30 empty punctuation-only translations and 110 entries with six or more consecutive periods. Normalize these according to the house ellipsis rule. The emotional impact of empty fields depends on whether insertion preserves the original punctuation.
+- [ ] adv_05_15#0040 - Isumi asks about readiness before admitting she is unprepared - The misplaced comma disrupts her deadpan delivery - `...I am not ready yet.`
+- [ ] adv_05_15#0048 - Saki feels comfortable competing against Wataru - The dangling comparison muddies an otherwise warm admission - `No, that's not it... I don't get nervous with you like I do with the others.`
+- [ ] adv_05_18#0060 - Isumi smiles after winning - Match her other flat, spoken reactions and remove the asterisks - `...Smile.`
+- [ ] adv_05_19#0096 - Saki quotes the game's subtitle - Use the glossary's title capitalization to make the reference recognizable - `So it's "Be Dyed in My Colors!" then.`
+- [ ] adv_05_19#0116 - Yukiji mourns her lost money and parties - Remove the sound-effect markup and restore the drawn-out lament - `...Sniff. My money!! My victory party... my after-partyyy...!`
+- [ ] adv_05_22#0047 - Saki enthusiastically sews - Excessive periods interrupt the comic rhythm - `...Stitch, stitch! ...Stitch, stitch!`
+- [ ] adv_05_23#0041 - Saki searches for her glasses - Normalize the pause before the recurring glasses gag - `...Glasses, glasses.`
+- [ ] adv_05_24#0033 - Saki invents a ridiculous catchphrase - The original decorative ＠ disappears and “de Pon” feels unnecessarily untranslated - `Selfish @ Ojousama Saki, pon!`
+- [ ] adv_05_26#0006 - Saki struggles to begin her confession - Normalize both hesitation beats - `...U-um. ...I...`
+- [ ] adv_05_26#0008 - Nervous hiccups interrupt Saki's confession - The literal opening sounds mechanical and the sound effects use prohibited markup - `Th-the days we spent together... Hic!! W-were... Hic!!`
+- [ ] adv_05_26#0010 - Saki's hiccups escalate - Restore the initial stammer and plain sound effects - `...H-hic!! Hic!!`
+- [ ] adv_05_26#0012 - Saki explains her nervous hiccups - Remove the sound-effect markup - `...I-I-I'm so nervous I got the hiccups!! ...Hic!!`
+- [ ] adv_05_30#0100 - Saki applauds her own announcement - Keep the comic self-applause in plain text - `Clap clap clap clap!`
+- [ ] adv_05_31#0070 - The player requests an anime-style glasses glint - Remove the sound-effect markup - `Huh? Make my glasses gleam?`
+- [ ] adv_05_32#0102 - Saki quietly insists she would still prefer competence - Normalize the pause before her understated comeback - `...If it doesn't matter, I'd still rather be capable...`
+- [ ] The supplied chapter also has 22 empty English fields for standalone silences. Their intended rendering is `...` throughout. Particularly important for comic and emotional timing are adv_05_17#0188, adv_05_23#0017, adv_05_24#0035, adv_05_25#0040 and adv_05_26#0026. Whether these remain visible through automatic fallback is unverified.
+- [ ] sys_08_05#0204 - Saki catches herself agreeing with the butler - Awkward punctuation and phrasing interrupt her realization - `Ah... That way of thinking is fine for you,`
+- [ ] sys_08_05#0293 - Being denied the chance to serve him hurts her - The impersonal wording distances Saki from her disappointment - `...That hurts a little.`
+- [ ] sys_08_05#0355 - Embarrassed laughter after her misquotation - Excessive dots muddle the comic pause - `Ahahaha... Ha ha... I'm sorry.`
+- [ ] sys_08_05#0412 - She admires his composure despite her exaggerated answer - “I respected that a little” sounds dismissive - `I went a bit far, but you stayed so calm... I rather admire that.`
+- [ ] sys_08_05#0424 - A dark aside undercuts her heartfelt thanks - Nine dots dilute the sudden change in tone - `...Even if it's a lie.`
+- [ ] sys_08_05#0448 - Saki sniffles after imagining him abandoning her - Asterisks violate the sound-effect convention - `...Uuu, sniffle.`
+- [ ] sys_08_05#0450 - She unexpectedly starts crying - “Tears are coming out” sounds mechanical during a vulnerable moment - `...Oh dear... I'm tearing up.`
+- [ ] sys_08_05#0793 - She panics after accidentally confessing her feelings - The stiff retrospective phrasing weakens her embarrassment - `I-I usually keep those feelings to myself!`
+- [ ] sys_08_05#1045 - She delightedly matches his zero score - “Ojousama-ness” sounds awkward in her otherwise polite register - `Then I get zero as an ojousama too! ...Hehe. We match!`
+- [ ] The three apparently blank travel transitions (#1059, #1182, #1303) already contain `...@n...@n...` in the current script. No correction needed there.

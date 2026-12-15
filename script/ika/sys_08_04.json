@@ -1088,7 +1088,7 @@
    "off": 7027,
    "bytes": 40,
    "jp": "…えと…@n…執事さんは…@n…どんな風に…",
-   "en": "...Um... I was curious... how you, Butler-san..."
+   "en": "...Um, Mr. Butler... I was curious..."
   },
   {
    "id": "sys_08_04#0137",
@@ -1104,7 +1104,7 @@
    "off": 7099,
    "bytes": 52,
    "jp": "…思っているのかなということに…興味があったので……",
-   "en": "...would think of it......"
+   "en": "...what you thought..."
   },
   {
    "id": "sys_08_04#0139",
@@ -1280,7 +1280,7 @@
    "off": 8220,
    "bytes": 58,
    "jp": "…そこまでの意気込みとは…@n…さすがは…@n執事さんですね…",
-   "en": "...Such enthusiasm... just as expected... of you, Butler-san..."
+   "en": "...Such devotion... just as I expected of you, Mr. Butler..."
   },
   {
    "id": "sys_08_04#0161",
@@ -6896,7 +6896,7 @@
    "off": 45179,
    "bytes": 50,
    "jp": "なにか深いお考えが@nあっての（笑）なのでしょうか？",
-   "en": "Is that \"(lol)\" backed by some deep thought?"
+   "en": "Is there some deep meaning to \"(laughs)\"?"
   },
   {
    "id": "sys_08_04#0863",
@@ -7864,7 +7864,7 @@
    "off": 51580,
    "bytes": 54,
    "jp": "なんだか着きませんね。@nまた、@n今度来ましょう………。",
-   "en": "Somehow we never arrive. Let us come again another time........."
+   "en": "We are still not there... Let us try again another day..."
   },
   {
    "id": "sys_08_04#0984",
