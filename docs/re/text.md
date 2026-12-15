@@ -204,3 +204,15 @@ At 2521 the pointer reader touches 02279412–15. At 2989 the greeting is read a
 For phase 2, break on that load and find the script selection and entry dispatch.
 Other files may use different buffers. The retail probe's absolute addresses are not
 suitable for a relocated build.
+
+## English layout (phase 6)
+
+English is stored in script/ as paragraphs. `tools/textfit.py` word-wraps each entry at
+its window's cells per line (docs/boxes.tsv) and the English build must insert the
+breaks the same way: `@n` in IKA fields, `{br}` (0A) in ARM9 text. Choices have no
+stored separator, so the build pads the first line to 24 cells instead. Hard breaks the
+translator wrote stay. `batches.py` measures the wrapped result with the same function;
+one cell is a 5 px ASCII glyph, a full-width glyph is two, and placeholders count at
+their widest (`textfit.EXPAND`). Window groups for ARM9 strings come from
+`tbl/arm9_boxes.tsv` (`tools/arm9_boxes.py`, from `marker_build.arm_group`); its ten
+"keep" rows stay retail bytes. Speaker fields come from `tools/speakers.py`.

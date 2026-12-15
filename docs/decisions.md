@@ -15,3 +15,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-13 | Existing saves / savestates | user supplies, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-13 | Review agent | claude, codex, opencode | `claude` (harness setting). Replaced by D9. |
 | D9 | 2026-12-15 | Review agent | claude, codex, opencode | `codex` via the skill's review_agent.py, as specified by the current harness. |
+| D10 | 2026-12-15 | お嬢様 as address, role and title | "ojousama" everywhere; "young lady"/"milady" in prose | "ojousama" everywhere (Ojousama Contest, Ojousama Points, Nagi-ojousama). Controller default under the pre-approved run: keeps the title terms and D1's honorific consistent. |
+| D11 | 2026-12-15 | Contest type names | Graceful/Moe/Peppy/Mystic/Cool/Tsundere; Genki, Mysterious, Pretty | Graceful, Moe, Peppy, Mystic, Cool, Tsundere: fit the 8-16 cell labels, read as English. Controller default. |

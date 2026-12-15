@@ -47,9 +47,9 @@ Dry-run a long line: `python -X utf8 tools/batches.py fit "text" --id <id>` (tha
   window without losing meaning, condense the wording (dialogue is tight: 85 characters), keep the meaning, and if it
   still won't fit, report it as `LONG: id`.
 - Honorifics kept and hyphenated after names, Western name order (D1): ナギお嬢様 -> Nagi-ojousama, ハヤテ君 ->
-  Hayate-kun, 咲夜さん -> Sakuya-san, `@p`さん -> `@p`-san. お嬢様 alone, as a form of address -> "milady" when a
-  servant addresses his mistress, "young lady" / "ojousama" per the glossary row; the contest is the "Ojousama
-  Contest". The check flags a missing honorific after a glossary name.
+  Hayate-kun, 咲夜さん -> Sakuya-san, `@p`さん -> `@p`-san. お嬢様 is always "ojousama" (glossary D10): "Ojousama" as an
+  address, "-ojousama" after a name, "the ojousama" as the role, "Ojousama Contest". The check flags a missing
+  honorific after a glossary name.
 - Punctuation: 「」 -> "...", 『』 -> '...' (or italics-free quotes for titles), ・・・/… -> `...`, ！？ -> `?!`,
   ー/～ stretched vowels -> stretched English ("Sooo", "Hey~") only where it carries voice.
 - Placeholders and control codes: copy every `@p @t @l @j @N @1`-`@6`, `{3` ... `}` and printf `%s %d %2d` exactly,

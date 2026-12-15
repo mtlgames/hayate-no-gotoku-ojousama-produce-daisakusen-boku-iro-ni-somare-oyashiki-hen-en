@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (pending). Last build: `build/marker.nds`, 2026-12-15 16:03 Sydney, SHA-1 `500b598597d3f860a7a4cd7f19519018f3e45345`.
+- **Phase:** 6. Translate (in progress: batches.py adapted to the windows with word wrap, `tools/textfit.py`; 14,805 speaker fields filled by `tools/speakers.py`; translator brief written; synopsis/style reference/terms and the graphics pipeline (`tools/gfx.py`, pilot title_menu) being drafted by agents). Last build: `build/marker.nds`, 2026-12-15 16:03 Sydney, SHA-1 `500b598597d3f860a7a4cd7f19519018f3e45345`.
 - **Setup recheck:** `python -X utf8 tools/check_setup.py` passed under cmd.exe on 2026-12-15. It resolves the skill path in Python and runs the build, doctor with guard, and boot smoke test.
 - **Done:** Phase 0: repo wired (hooks, rom.sha1, tools/skill.py, check.py), DeSmuME QA fork qa-3 and xdelta3 in tools/, selfcheck ok (touch input `t128,96`; the title is "Touch Start", Start does nothing), boot route reaches the title menu, doctor.py passes. `build.py` already rebuilds the ROM byte-identical through `tools/ndsrom.save` (tests/test_identity.py).
 - **Phase 1 done:** `python -X utf8 tools/check_recon.py` passed on 2026-12-15. See [RE index](re/README.md) for the IKA walker (30,491 fields), ARM9 candidates, NFTR read trace, cartridge map, prior work and graphics survey. Static survey and opening tour only. Verify uncertain sources, later screens and shared maps during the warp and marker tours. Review agent is Codex (D9).
