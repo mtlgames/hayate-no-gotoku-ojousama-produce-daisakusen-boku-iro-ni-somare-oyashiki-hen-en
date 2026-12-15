@@ -328,6 +328,9 @@ def primary(files, key):
 # Maps that have an NCGR of their own but draw with another bank's tiles; their own "m" view is garbage and unused.
 # shop_bg_s1.NSCR is the dress-shop buy screen, drawn with shop_bg_s0 tiles (its own view overflows 1024 tiles).
 FOREIGN_MAPS = {"Bg/shop_bg_s1": "Bg/shop_bg_s0"}
+# Banks whose bare tile sheet also holds art no map shows at rest: adv_bg_m keeps the 22 location strips the
+# engine copies into the top-screen map at run time, so the sheet ("t") is a view beside its maps.
+SHEET_TOO = {"Bg/adv_bg_m"}
 
 
 def views_of(files, key):
@@ -345,7 +348,7 @@ def views_of(files, key):
                 and borrowed_bank(name[:-5]) == key:
             out.append("m=" + name[:-5])
     out += ["m=" + m for m, bank in FOREIGN_MAPS.items() if bank == key and m + ".NSCR" in files]
-    if not out:
+    if not out or key in SHEET_TOO:
         out.append("t")
     return out
 

@@ -1,0 +1,6 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track
+sign_clear		Bg/adv_eff_012:c00	38,19,31,21	159												見せられないよ！			
+sign_0	Can't	Bg/adv_eff_012:c00			38,19,31,7	pixel	1	147								見せられ/ないよ！			
+sign_1	Show	Bg/adv_eff_012:c00			38,26,31,7	pixel	1	147								見せられ/ないよ！			
+sign_2	You!	Bg/adv_eff_012:c00			38,33,31,7	pixel	1	147								見せられ/ないよ！			
+rumble_clear		Bg/eff_bg_014:m	0,0,192,256	15												ゴゴゴ			

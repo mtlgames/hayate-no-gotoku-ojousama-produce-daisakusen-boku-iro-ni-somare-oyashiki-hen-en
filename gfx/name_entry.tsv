@@ -1,0 +1,37 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track
+btn_ok	OK	Bg/name_obj_s:c01	0,0,48,29	under:4	5,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定			
+btn_ok_off	OK	Bg/name_obj_s:c02	0,0,48,29	under:4	5,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定			
+btn_ok_dn	OK	Bg/name_obj_s:c03	0,0,48,27	under:4	5,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定			
+btn_back	BACK	Bg/name_obj_s:c04	0,0,48,28	under:4	5,3,40,15	button	0.74	0:8	0:4	0:1,0:c	0:d	0,2				戻る			
+btn_back_off	BACK	Bg/name_obj_s:c05	0,0,48,28	under:4	5,3,40,15	button	0.74	1:8	1:4	1:1,1:c	1:d	0,2				戻る			
+btn_back_dn	BACK	Bg/name_obj_s:c06	0,0,48,26	under:4	5,3,40,15	button	0.74	0:8	0:4	0:1,0:c	0:d	0,2				戻る			
+btn_delete	Delete	Bg/name_obj_s:c07	10,5,54,14;13,19,48,2;14,4,46,1	2:b	11,4,52,16	button-s	1	2:f	2:e	2:7	2:9	0,1				一字消		0	
+btn_space	Space	Bg/name_obj_s:c08	10,5,54,14;13,19,48,2;14,4,46,1	2:b	11,4,52,16	button-s	1	2:f	2:e	2:7	2:9	0,1				スペース		-1	
+title	NAME ENTRY	Bg/name_obj_m:c01	0,0,128,40	0	3,3,122,31	LilitaOne-Regular.ttf@24	0.8	8	4	1,12	13	0,2				ネームエントリー			
+your_name_clear		Bg/name_obj_m:c02	14,0,105,14	0												あなたの名前			
+your_name_white		Bg/name_obj_m:c02	14,14,105,13	1															
+your_name_top8		Bg/name_obj_m:c02	13,14,106,1	8															
+your_name_topa		Bg/name_obj_m:c02	14,15,104,1	10															
+your_name_topf		Bg/name_obj_m:c02	15,16,102,1	15															
+your_name_wall8		Bg/name_obj_m:c02	118,14,1,9	8															
+your_name_walla		Bg/name_obj_m:c02	117,15,1,8	10															
+your_name_wallf		Bg/name_obj_m:c02	116,16,1,6	15															
+your_name	Your Name	Bg/name_obj_m:c02			17,3,98,16	LilitaOne-Regular.ttf@20	0.9	8	4	1,12	13	0,2				あなたの名前			
+hira_bg1_s	Hira	Bg/name_bg1_s:m	148,23,34,14	9	148,23,34,14	LilitaOne-Regular.ttf@15	1	15		4						かな			
+kata_bg1_s	Kata	Bg/name_bg1_s:m	130,49,34,14	15	130,49,34,14	LilitaOne-Regular.ttf@15	1	1								カナ			
+delete_bg1_s	Delete	Bg/name_bg1_s:m	134,133,46,14	15	134,133,46,14	LilitaOne-Regular.ttf@15	1	1								一字消			
+space_bg1_s	Space	Bg/name_bg1_s:m	131,159,52,15	15	131,159,52,14	LilitaOne-Regular.ttf@15	1	1								スペース			
+hira_bg2_s	Hira	Bg/name_bg2_s:m	148,23,34,14	15	148,23,34,14	LilitaOne-Regular.ttf@15	1	1								かな			
+kata_bg2_s	Kata	Bg/name_bg2_s:m	130,49,34,14	9	130,49,34,14	LilitaOne-Regular.ttf@15	1	15		4						カナ			
+delete_bg2_s	Delete	Bg/name_bg2_s:m	134,133,46,14	15	134,133,46,14	LilitaOne-Regular.ttf@15	1	1								一字消			
+space_bg2_s	Space	Bg/name_bg2_s:m	131,159,52,15	15	131,159,52,14	LilitaOne-Regular.ttf@15	1	1								スペース			
+hira_bg3_s	Hira	Bg/name_bg3_s:m	148,23,34,14	15	148,23,34,14	LilitaOne-Regular.ttf@15	1	1								かな			
+kata_bg3_s	Kata	Bg/name_bg3_s:m	130,49,34,14	15	130,49,34,14	LilitaOne-Regular.ttf@15	1	1								カナ			
+delete_bg3_s	Delete	Bg/name_bg3_s:m	134,133,46,14	15	134,133,46,14	LilitaOne-Regular.ttf@15	1	1								一字消			
+space_bg3_s	Space	Bg/name_bg3_s:m	131,159,52,15	15	131,159,52,14	LilitaOne-Regular.ttf@15	1	1								スペース			
+hira_bg4_s	Hira	Bg/name_bg4_s:m	148,23,34,14	15	148,23,34,14	LilitaOne-Regular.ttf@15	1	1								かな			
+kata_bg4_s	Kata	Bg/name_bg4_s:m	130,49,34,14	15	130,49,34,14	LilitaOne-Regular.ttf@15	1	1								カナ			
+delete_bg4_s	Delete	Bg/name_bg4_s:m	134,133,46,14	15	134,133,46,14	LilitaOne-Regular.ttf@15	1	1								一字消			
+space_bg4_s	Space	Bg/name_bg4_s:m	131,159,52,15	15	131,159,52,14	LilitaOne-Regular.ttf@15	1	1								スペース			
+small_moji1_s	Small	Bg/name_moji1_s:m	76,228,34,13	16	76,228,34,13	pixel	1	17								小字			
+small_moji2_s	Small	Bg/name_moji2_s:m	76,228,34,13	16	76,228,34,13	pixel	1	17								小字			

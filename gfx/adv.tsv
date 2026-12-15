@@ -1,0 +1,46 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track
+loc00_top		Bg/adv_bg_m:t	9,1,142,2	3												三千院別邸			
+loc00	Sanzenin Villa	Bg/adv_bg_m:t	9,3,142,13	5	9,2,142,13	LiberationSans-Bold.ttf@10	1.0	14								三千院別邸			
+loc01_top		Bg/adv_bg_m:t	9,17,142,2	3												ナギナギランド			
+loc01	NagiNagi Land	Bg/adv_bg_m:t	9,19,142,13	5	9,18,142,13	LiberationSans-Bold.ttf@10	1.0	14								ナギナギランド			
+loc02_top		Bg/adv_bg_m:t	9,33,142,2	3												住宅街			
+loc02	Residential Area	Bg/adv_bg_m:t	9,35,142,13	5	9,34,142,13	LiberationSans-Bold.ttf@10	1.0	14								住宅街			
+loc03_top		Bg/adv_bg_m:t	9,49,142,2	3												白皇学院　中庭			
+loc03	Hakuo Academy Courtyard	Bg/adv_bg_m:t	9,51,142,13	5	9,50,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　中庭			
+loc04_top		Bg/adv_bg_m:t	9,65,142,2	3												白皇学院　教室			
+loc04	Hakuo Academy Classroom	Bg/adv_bg_m:t	9,67,142,13	5	9,66,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　教室			
+loc05_top		Bg/adv_bg_m:t	9,81,142,2	3												白皇学院　生徒会室			
+loc05	Hakuo Acad. Student Council Room	Bg/adv_bg_m:t	9,83,142,13	5	9,82,142,13	LiberationSans-Bold.ttf@10	0.81	14								白皇学院　生徒会室			
+loc06_top		Bg/adv_bg_m:t	9,97,142,2	3												白皇学院　時計塔			
+loc06	Hakuo Academy Clock Tower	Bg/adv_bg_m:t	9,99,142,13	5	9,98,142,13	LiberationSans-Bold.ttf@10	0.97	14								白皇学院　時計塔			
+loc07_top		Bg/adv_bg_m:t	9,113,142,2	3												白皇学院　講堂			
+loc07	Hakuo Academy Auditorium	Bg/adv_bg_m:t	9,115,142,13	5	9,114,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　講堂			
+loc08_top		Bg/adv_bg_m:t	9,129,142,2	3												白皇学院　正門			
+loc08	Hakuo Academy Main Gate	Bg/adv_bg_m:t	9,131,142,13	5	9,130,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　正門			
+loc09_top		Bg/adv_bg_m:t	9,145,142,2	3												白皇学院　森			
+loc09	Hakuo Academy Forest	Bg/adv_bg_m:t	9,147,142,13	5	9,146,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　森			
+loc10_top		Bg/adv_bg_m:t	9,161,142,2	3												レンタルショップタチバナ			
+loc10	Rental Shop Tachibana	Bg/adv_bg_m:t	9,163,142,13	5	9,162,142,13	LiberationSans-Bold.ttf@10	1.0	14								レンタルショップタチバナ			
+loc11_top		Bg/adv_bg_m:t	9,177,142,2	3												ドレスショップ　タチバナ			
+loc11	Dress Shop Tachibana	Bg/adv_bg_m:t	9,179,142,13	5	9,178,142,13	LiberationSans-Bold.ttf@10	1.0	14								ドレスショップ　タチバナ			
+loc12_top		Bg/adv_bg_m:t	9,193,142,2	3												負け犬公園			
+loc12	Loser Dog Park	Bg/adv_bg_m:t	9,195,142,13	5	9,194,142,13	LiberationSans-Bold.ttf@10	1.0	14								負け犬公園			
+loc13_top		Bg/adv_bg_m:t	9,209,142,2	3												商店街			
+loc13	Shopping Street	Bg/adv_bg_m:t	9,211,142,13	5	9,210,142,13	LiberationSans-Bold.ttf@10	1.0	14								商店街			
+loc14_top		Bg/adv_bg_m:t	9,225,142,2	3												商店街　アイテムショップ			
+loc14	Shopping Street Item Shop	Bg/adv_bg_m:t	9,227,142,13	5	9,226,142,13	LiberationSans-Bold.ttf@10	1.0	14								商店街　アイテムショップ			
+loc15_top		Bg/adv_bg_m:t	9,241,142,2	3												伝説の樹の下			
+loc15	Under the Legendary Tree	Bg/adv_bg_m:t	9,243,142,13	5	9,242,142,13	LiberationSans-Bold.ttf@10	1.0	14								伝説の樹の下			
+loc16_top		Bg/adv_bg_m:t	9,257,142,2	3												控え室			
+loc16	Waiting Room	Bg/adv_bg_m:t	9,259,142,13	5	9,258,142,13	LiberationSans-Bold.ttf@10	1.0	14								控え室			
+loc17_top		Bg/adv_bg_m:t	9,273,142,2	3												白皇学院　講堂			
+loc17	Hakuo Academy Auditorium	Bg/adv_bg_m:t	9,275,142,13	5	9,274,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　講堂			
+loc18_top		Bg/adv_bg_m:t	9,289,142,2	3												イベントステージ			
+loc18	Event Stage	Bg/adv_bg_m:t	9,291,142,13	5	9,290,142,13	LiberationSans-Bold.ttf@10	1.0	14								イベントステージ			
+loc19_top		Bg/adv_bg_m:t	9,305,142,2	3												アレキサンマルコ教会			
+loc19	Alexan Marco Church	Bg/adv_bg_m:t	9,307,142,13	5	9,306,142,13	LiberationSans-Bold.ttf@10	1.0	14								アレキサンマルコ教会			
+loc20_top		Bg/adv_bg_m:t	9,321,142,2	3												マヤの宇宙船			
+loc20	Maya's Spaceship	Bg/adv_bg_m:t	9,323,142,13	5	9,322,142,13	LiberationSans-Bold.ttf@10	1.0	14								マヤの宇宙船			
+loc21_top		Bg/adv_bg_m:t	9,337,142,2	3												白皇学院　大講堂			
+loc21	Hakuo Academy Grand Hall	Bg/adv_bg_m:t	9,339,142,13	5	9,338,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　大講堂			
+selection_sub	Please Choose	Bg/adv_bg_s:m=Bg/adv_s	48,24,94,19	255	52,26,88,12	LilitaOne-Regular.ttf@14	0.9	62	103	255,30	91	0,2				選択してください			
