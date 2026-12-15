@@ -235,6 +235,9 @@ def m3():
     left = ["Strength", "Stamina", "Etiquette", "Smarts", "Expression", "Imagination"]
     right = ["Pride", "Freshness", "Kindness", "Diligence", "Sweetness", "Cuteness"]
     for top, ink, l, r in zip(bars, inks, left, right):
+        # NOTE: the English names are longer than the 3-4 kana they replace, so they cover bar tiles that are shared
+        # with every blank bar tile; those need private copies (26 new tiles in this BG tile file). Keeping the
+        # lettering inside the Japanese footprint (32-48 px) would mean abbreviating Imagination, Freshness, ...
         a.interp((3, top + 1, 59, 15))
         a.interp((64, top + 1, 68, 15))
         a.label(l, font, (4, top + 1, 52, 14), hexrgb(ink))
@@ -289,10 +292,70 @@ def tactics():
     a = Art(view_png(stem, name), out_png(stem, name))
     a.flat((9, 47, 52, 9), hexrgb("ff9c00"))
     a.label("Tactics", "LilitaOne-Regular.ttf@11", (9, 47, 52, 9), WHITE)
-    a.interp((22, 62, 146, 18))
-    a.label("Which tactic will you use?", "LilitaOne-Regular.ttf@14", (22, 62, 146, 18), hexrgb("847321"),
-            rings=[WHITE], shadow=hexrgb("ad9c6b"))
+    a.interp((24, 62, 144, 16))
+    a.label("Which tactic will you use?", "LilitaOne-Regular.ttf@14", (24, 62, 144, 16), hexrgb("847321"),
+            rings=[WHITE], shadow=hexrgb("ad9c6b"), dy=-1)
     a.save()
+
+
+def nearby():
+    """Bg/network_dataget_obj_s c01 (受信可能なスポット) and c02 (受信可能な相手) share their first 88 px of tiles
+    (受信可能な), so the English must be identical there too: "Nearby" fills x 0..87 in both, and only the second
+    word differs (Spots in c01's own 72 px, Users in c02's own 40 px)."""
+    stem = "network_dataget_obj_s"
+    for cell, word, box in (("c01", "Spots", (88, 3, 72, 15)), ("c02", "Users", (88, 3, 40, 15))):
+        a = Art(SRC / stem / f"Bg__{stem}.{cell}.png", OUT / f"Bg__{stem}.{cell}.png", fixedpal=2)
+        for y in range(a.H):
+            for x in range(a.W):
+                a.put(x, y, None)
+        c = lambda i: a.pal[32 + i]
+        for text, bx, al in (("Nearby", (0, 3, 88, 15), "r"), (word, box, "l")):
+            a.label(text, "LilitaOne-Regular.ttf@20", bx, c(0xf), top=c(0xe), rings=[c(9), c(8)], shadow=c(3), align=al)
+        a.save()
+
+
+def clip_footprint(group):
+    """Button cells (TSV rows with `paper under:N`): the first N OBJs hold the old lettering and the rest hold the
+    plate, which several buttons (OK/Back, normal/disabled, ...) share tile for tile. English pixels the importer
+    would have to put into a plate tile (outside the old lettering's footprint) force a private copy of the plate
+    (new tiles, which push other graphics out of VRAM), so every such pixel goes back to the original (plate)
+    value. Run after `gfx.py render <group>`; the group scripts call it last."""
+    n_clipped = 0
+    files = gfx.retail_files()
+    for line in (ROOT / f"gfx/{group}.tsv").read_text(encoding="utf8").split("\n")[1:]:
+        f = line.split("\t")
+        if len(f) < 17 or not f[4].startswith("under:") or ":c" not in f[2]:
+            continue
+        key, vid = f[2].split(":", 1)
+        stem = key.replace("Bg/", "")
+        n = f"Bg__{stem}.{vid}.png"
+        enp = ROOT / "gfx/out" / group / n
+        if not enp.exists():
+            continue
+        view = gfx.View(files, key, vid)
+        prime = gfx.primary(files, key)
+        en = Image.open(enp).transpose(Image.Transpose.ROTATE_270)
+        ex = en.load()
+        mask = 15 if prime.bpp == 4 else 255
+        first_plate = int(f[4][6:])
+        for _ in range(6):
+            canvas = [[ex[X, Y] for X in range(en.width)] for Y in range(en.height)]
+            view.demands(canvas)
+            fixes = {}
+            for k, (c, cx, cy, hf, vf) in enumerate(view.layout):
+                if k < first_plate:
+                    continue
+                for i, ((p, _), d) in enumerate(zip(prime.positions(c.t, c.w, c.h, True), c.demand)):
+                    if d is not None and prime.px[p] != d:
+                        old = prime.px[p]
+                        fixes[view._canvas_xy(c, cx, cy, hf, vf, i % c.w, i // c.w)] = (c.pal << 4 | old) if old else 0
+            if not fixes:
+                break
+            for (X, Y), v in fixes.items():
+                ex[X, Y] = v
+                n_clipped += 1
+        en.transpose(Image.Transpose.ROTATE_90).save(enp)
+    return n_clipped
 
 
 def main():
@@ -306,6 +369,8 @@ def main():
     subtitle("network_dataget_bg_s", "m", (131, 26, 51, 8), "Receive")
     subtitle("network_dataget_bg_s", "m=Bg__network_dataget_bg_s4", (131, 26, 51, 8), "Receive")
     subtitle("network_dataget_bg_s2", "m", (131, 26, 51, 8), "Receive")
+    nearby()
+    clip_footprint("network_data")
 
 
 if __name__ == "__main__":

@@ -25,13 +25,19 @@ def out_png(stem, name):
 
 def pills():
     stem = "network_fight_obj_m"
-    for cell, pal, text in [("c03", 3, "Manual"), ("c04", 2, "Manual"), ("c05", 4, "Manual"),
-                            ("c06", 3, "Auto"), ("c07", 2, "Auto"), ("c08", 4, "Auto")]:
+    for cell, pal, text in [("c03", 3, "Manual"), ("c04", 2, "Manual"),
+                            ("c06", 3, "Auto"), ("c07", 2, "Auto")]:
         a = nd.Art(src_png(stem, cell), out_png(stem, cell), fixedpal=pal)
         ink, edge = a.pal[pal * 16 + 0xF], a.pal[pal * 16 + (0x6 if pal == 2 else 0xA)]
         a.interp((18, 8, 85, 17))
         a.label(text, "LilitaOne-Regular.ttf@18", (18, 8, 85, 17), ink, rings=[edge])
         a.save()
+    # c05 / c08 are the palette-4 states of c03 / c06 and share their tiles: same indices, palette 4
+    for src, dst in (("c03", "c05"), ("c06", "c08")):
+        img = nd.Image.open(out_png(stem, src))
+        data = bytes((v & 15) | 0x40 if v & 15 else 0 for v in img.tobytes())
+        img.frombytes(data)
+        img.save(out_png(stem, dst))
 
 
 def operation_select():
@@ -49,6 +55,7 @@ def operation_select():
 def main():
     pills()
     operation_select()
+    nd.clip_footprint("network_fight")
 
 
 if __name__ == "__main__":

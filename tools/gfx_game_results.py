@@ -31,7 +31,7 @@ def items_tab():
     for y in range(138, 157):
         for x in range(16, 94):
             a.put(x, y, a.rgb(96, y) if y >= 141 else None)
-    a.label("Items Earned", "TitanOne-Regular.ttf@11", (16, 138, 78, 14), WHITE,
+    a.label("Rewards","TitanOne-Regular.ttf@11", (15, 138, 66, 14), WHITE,
             rings=[(255, 198, 66)], shadow=(148, 90, 0), shoff=(0, 1), dy=-1)
     a.save()
 
@@ -47,6 +47,7 @@ def gloss():
 def main():
     items_tab()
     gloss()
+    nd.clip_footprint("game_results")
 
 
 if __name__ == "__main__":

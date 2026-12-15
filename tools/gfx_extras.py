@@ -73,23 +73,26 @@ def now_playing(a):
 
 # ---------------------------------------------------------------- BGM screen (omake_bg_m4)
 INK = (115, 90, 33)
-PILLS = [  # English, white-fill rect (x,y,w,h), text starts at x+2
-    ("Previous Track", (38, 17, 112, 16)),
-    ("Play", (38, 42, 52, 16)),
-    ("Stop", (38, 67, 52, 16)),
-    ("Next Track", (38, 93, 112, 16)),
-    ("Play in Order", (89, 122, 73, 16)),
-    ("Loop", (89, 147, 73, 16)),
+# English, white-fill rect (x,y,w,h), text box (x,y,w,h), dy. This is a BG map: a tile the Japanese text never touched
+# is shared with every blank pill tile, so English that spills onto one forces a private copy (new tiles that push
+# other VRAM data out). The text boxes therefore stay inside the tiles the Japanese lettering covered (x, and the
+# rows of its tile rows).
+PILLS = [
+    ("Previous Track", (40, 19, 110, 12), (40, 17, 107, 16), 0),
+    ("Play", (40, 44, 32, 12), (40, 42, 32, 16), 0),
+    ("Stop", (40, 69, 32, 12), (40, 67, 32, 16), 0),
+    ("Next Track", (40, 95, 110, 12), (40, 93, 107, 16), 2),
+    ("Play All", (90, 124, 58, 12), (91, 122, 52, 16), 0),
+    ("Loop", (90, 148, 71, 12), (91, 147, 52, 16), -3),
 ]
 ORANGE_TAP = (230, 160, 40)
 
 
 def bgm_screen():
     a = art("omake_bg_m4", "m")
-    for text, rect in PILLS:
+    for text, rect, box, dy in PILLS:
         a.flat(rect, WHITE)
-        x, y, w, h = rect
-        a.label(text, "LilitaOne-Regular.ttf@14", (x + 2, y, w - 2, h), INK, align="l", dy=0)
+        a.label(text, "LilitaOne-Regular.ttf@14", box, INK, align="l", dy=dy)
     # "Tap to switch" gloss left of the two arrows: refill the dithered cream from the clean rows above it
     for y in range(122, 162):
         for x in range(2, 46):
@@ -97,21 +100,22 @@ def bgm_screen():
     a.label("Tap to", "LilitaOne-Regular.ttf@10", (2, 126, 43, 11), ORANGE_TAP)
     a.label("switch", "LilitaOne-Regular.ttf@10", (2, 139, 43, 11), ORANGE_TAP)
     # speech bubble: wipe the old brown text (brown and its anti-aliasing; the character art is left alone)
-    for y in range(194, 239):
+    for y in range(198, 239):
         for x in range(2, 127):
             c = a.rgb(x, y)
             if not c or c == WHITE:
                 continue
             if x < 117 or (y < 222 and x < 129) or (c[0] < 222 and 12 < c[0] - c[1] < 70 and 15 < c[1] - c[2] < 100):
                 a.put(x, y, WHITE)
-    for i, line in enumerate(["Plug in headphones", "and you can listen", "to BGM with the", "system closed!"]):
-        a.label(line, "LiberationSans-Bold.ttf@11", (5, 193 + i * 11, 111, 11), INK, align="l")
+    for i, line in enumerate(["Plug in headphones", "to keep listening", "with the lid shut!"]):
+        a.label(line, "LiberationSans-Bold.ttf@11", (5, 197 + i * 12, 111, 12), INK, align="l", dy=1)
     a.save()
 
 
 def main():
     glosses()
     bgm_screen()
+    nd.clip_footprint("extras")
 
 
 if __name__ == "__main__":
