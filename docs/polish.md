@@ -2338,3 +2338,129 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] `arm9#11e2bc` - Manly Romance? 1 - Same recurring joke - `Manly Romance? 1`
 - [ ] `arm9#1025bc` - Culprit at the punning temple - “Bonnou Temple” loses the localized joke used throughout the voice gallery - `The Perp's at Temptation Temple`
 - [ ] `arm9#102920` - Underwhelming campfire - Match the gallery's temperature pun - `A Lukewarm Campfire`
+- [ ] adv_op_00#0016 - Hayate names the game before revealing its new hero - The title differs from the glossary and weakens recognition of the title-screen callback - `In "Ojousama Produce Operation: Be Dyed in My Colors!"...`
+- [ ] adv_op_01#0006 - Hayate sheepishly wishes the player had spared him - The sing-song tilde makes his reluctant aside sound teasing - `I'd kind of hoped you'd spare me this one... Just kidding.`
+- [ ] adv_op_01#0028 - Hayate announces the game title again - Align both opening references with the glossary - `Now, Hayate the Combat Butler!@n"Ojousama Produce Operation:@nBe Dyed in My Colors!"`
+- [ ] sys_tut_04#0004 - Ordinary and Signature Appeals alone make winning difficult - The sentence begun in #0002 ends awkwardly, interrupting Hayate's conversational explanation - `and 'Signature Appeals' alone may not be enough.`
+- [ ] sys_sp_00#0004 - Hinagiku shyly acknowledges the White Day outfit - “Your White Day return gift” sounds transactional during an affectionate, embarrassed beat - `And this outfit you gave me for White Day... It's a bit embarrassing, but...`
+- [ ] `sys_08_00#0130` - Protecting someone feels different from butler work - Introducing a bodyguard distinction makes Nagi's assumption at #0446 sound contradictory - Though "someone to protect" doesn't sound quite like a butler's job.
+- [ ] `sys_08_00#0220` - Intrigued reaction to being called divine - Sing-song punctuation softens her smugness - Ohhh?
+- [ ] `sys_08_00#0362` - The player challenges her narrow sample of men - "Narrowing it down" obscures the joke about her sweeping generalization - ...Huh? Too narrow a sample?
+- [ ] `sys_08_00#0569` - Petulant objection - The tilde makes Nagi sound like Izumi - Ehhh? Why not?
+- [ ] `sys_08_00#0876` - Demanding a more impressive reward - Sing-song delivery weakens her imperious demand - Call that a reward? Give me something bigger!
+- [ ] `sys_08_00#0906` - Disappointed that he might not write her a song - The tilde makes her disappointment sound playful - I didn't care how good it'd be. I was looking forward to it a little...
+- [ ] `sys_08_00#1094` - Complaining that he wants to go home now - The tilde undercuts her irritation - Ehhh? Don't say that NOW!
+- [ ] `sys_08_00#1180` - Defending her school attendance - The awkward placement of "properly" blunts the joke about how rarely she attends - I don't skip because it's boring! I go like I should... once in a while.
+- [ ] `sys_08_00#1237` - Curious about his past - "Hehh~" gives her an uncharacteristically sing-song delivery - Oh? Then instead of going home, tell me about your past.
+- [ ] `sys_08_00#1279` - Echoing the player's promise at #1187 - Switching to "bottom" weakens the verbal callback before her underground-world tangent - The depths of the earth, huh...
+- [ ] sys_08_01#0085 - Maria promises to make him happy after the battle - “Properly happy” weakens the teasing anticipation of #0087 - `Once we're through this, I'll give you a real reason to smile.`
+- [ ] sys_08_01#0616 - Nagi's bright future is already Maria's daily wish - “Otherwise it stops being an idea” obscures her longstanding concern for Nagi - `That's hardly a new idea. I wish for that every single day.`
+- [ ] sys_08_01#0870 - His thoughtfulness means more than any reward - “I'm happy for the thought” sounds stiff at a tender moment - `What means the most... is that you thought of me.`
+- [ ] sys_08_01#1110 - Maria sighs at the suggestion of a date - Asterisks break the established rendering at #0041, #0382 and #0612 - `Sigh...`
+- [ ] sys_08_01#1154 - Maria innocently implies that he likes heights - The explicit question about his head being in the clouds makes her denial at #1156 less convincing - `I imagine you'd feel right at home up high... head in the clouds.`
+- [ ] sys_08_01#1156 - Maria denies any insinuation - “Anything deep” sounds like an explanation of the joke - `Oh, I didn't mean anything by that.`
+- [ ] sys_08_01#1311 - Maria retracts her newlywed suggestion with exaggerated innocence - “Just ki~dding” sounds closer to Izumi than Maria's poised teasing - `Oh, surely you knew I was teasing!`
+- [ ] adv_01_02#0030 - Maria processes the mistaken entry - Excessive punctuation distracts from her stunned reaction - ...Excuse me?
+- [ ] adv_01_11#0048 - Sakuya recoils at Maria's ruthlessness - Twelve dots dilute the comic pause - ...Um...
+- [ ] adv_01_13#0030 - Isumi wonders why she's there - Nine dots undermine her otherwise consistent deadpan delivery - ...Why?
+- [ ] adv_01_15#0060 - Maria blanks at Izumi's entrance - Normalize the pause - ...Huh?
+- [ ] adv_01_18#0076 - Saki celebrates avoiding a blunder - Preserve the explicit callback to her klutz anxiety before the match - I-I wasn't a klutz!
+- [ ] adv_01_19#0264 - Maria suggests singing together - The double negative obscures a particularly tender invitation - ...wouldn't it be nice to sing it together as we walk?
+- [ ] adv_01_22#0061 - Maria checks whether the player knows chess - The double negative interrupts her playful questioning - You do know the rules, don't you?
+- [ ] adv_01_32#0080 - Maria qualifies her complaint about eye contact - The abrupt “but.” breaks her embarrassed hesitation - ...Of course, it is polite to look someone in the eye, but...
+- [ ] adv_01_32#0082 - Maria now permits distraction - Sharpen the reversal of her earlier complaints about his wandering attention - It's all right to let your mind wander a little... really.
+- [ ] adv_01_32#0214 - Maria appeals to the person always beside her - Stilted syntax weakens the apparent confession before the age joke - You're always by my side... You understand, don't you?
+- [ ] sys_07_01#0024 - Nagi gloats about Maria scouting her - Romanised laughter clashes with her earlier villainous chuckle - Heh heh heh... So even Maria's scouting her rivals.
+- [ ] sys_07_01#0134 - Maria remarks on Saki's honesty - Restore her established あらあら mannerism - My, my... As honest as ever.
+- [ ] sys_07_01#0206 - Maria puzzles over Ayumu's reaction - Same mannerism - My, my... I only came to scout. What am I to do?
+- [ ] sys_07_01#0304 - Maria praises Hermione's perception - Same mannerism - My, my, how perceptive.
+- [ ] adv_00_13#0068 - Ayumu greets her upcoming opponent - "Next time" suggests a later encounter instead of the imminent match. - Oh, Nagi-chan! Let's have a good match!
+- [ ] adv_00_15#0044 - Isumi explains how she reaches every venue - The stiff phrasing weakens the setup for her navigation punchline. - My butler makes sure I get here.
+- [ ] adv_00_15#0046 - Isumi reveals the car navigation system - The literal phrasing distracts from her deadpan delivery. - With the GPS.
+- [ ] adv_00_17#0048 - Sakuya promises a different result next time - Her wording is almost identical to Hinagiku's at #0026, losing her distinctive comic voice. - Don't count on a repeat, ya hear?
+- [ ] adv_00_17#0286 - Nagi corrects her internet slang - Emphasize the correction from "mah" after the deliberate silence. - ...MY best!
+- [ ] adv_00_18#0114 - Izumi boasts about being the class representative - The formal title loses her playful self-reference and the established glossary nickname. - Hee hee hee! Never underestimate the Class Rep♪
+- [ ] adv_00_18#0126 - Yukiji declares that greed sustains her - "My desires" sounds unusually restrained and misses the verbal callback to #0166 in adv_00_17. - That's right! Greed keeps me going!
+- [ ] adv_00_22#0067 - Nagi discovers that the player enjoyed her manga despite his criticism - "As a work it's interesting" makes her surprised relief sound like an academic assessment. - Details aside... you liked it?
+- [ ] adv_00_24#0014 - Britney's formidable rival appears - "A total quagmire" dulls Nagi's excited manga-preview delivery. - Britney's got a fierce new rival! Things get messy fast!
+- [ ] adv_00_25#0006 - Nagi finds the Legendary Tree disappointingly ordinary - The trailing tilde contributes to the cutesy voice drift at #0010. - ...Huh. Looks rather ordinary to me.
+- [ ] adv_00_25#0062 - The tree says time will fulfill her wish - Match the wording Nagi immediately quotes back at #0074. - Thy wish shall grant itself when the time comes.
+- [ ] adv_00_26#0008 - Nagi asks what the player will do after the contest - The future framing sits awkwardly beside the completed contest and her explicit acknowledgment at #0024. - So... um... now that the contest's over, what will you do?
+- [ ] adv_00_28#0010 - Nagi declares her victory obvious - Restore the same boast she used when recruited at adv_00_02#0086. - It's plain as day I'd win anyway.
+- [ ] adv_00_31#0036 - Nagi explains Shiranui's tactical advantage - "Silly" sounds uncharacteristically sweet for her smug rebuttal. - Fool. Shiranui's so cute, they'll drop their guard before they know it.
+- [ ] sys_07_00#0020 - Maria laughs and anticipates their match - Her laugh abruptly changes from the established English "Hehe" to romanized Japanese. - Hehe. Then I look forward to our match.
+- [ ] sys_07_00#0026 - Maria knowingly catches Nagi scouting - Same inconsistency in her teasing laugh. - Hehe. You came to spy on me, didn't you?
+- [ ] sys_07_00#0030 - Maria cheerfully refuses to hold back - The third romanized laugh compounds the drift. Let her mock-stern encouragement carry the beat. - Either way, I won't hold back. Do your best, all right?
+- [ ] sys_08_02#0063 - She finds herself reassured by his presence - “I have no basis for it” sounds clinical during a tender admission - I can't say why, but... yeah. I'm sure... I'll be fine.
+- [ ] sys_08_02#0317 - She starts lecturing him about his lack of preparation - “Honestly, you, whether” interrupts the rhythm of her scolding across #0319 - Honestly, whether it's the Ojousama Contest or your butler duties...
+- [ ] sys_08_02#0430 - She admires his efforts as an aspiring butler - “Working to be a butler” sits awkwardly alongside her explicit recognition of his current role at #0424 and #0918 - Look how hard you work at being a butler. I think you're wonderful.
+- [ ] sys_08_02#0610 - She reluctantly admits an interest in romance - The double negative makes her embarrassed admission sound laboured - W-well... of course a girl my age thinks about it, but...
+- [ ] sys_08_02#0813 - The ultimate 竹刀 - The choice uses different terminology from her replies at #0840, #0872 and #0874 - The ultimate shinai
+- [ ] sys_08_02#0892 - She would feel uncomfortable swinging around a precious gift from him - The awkward construction obscures the affection behind #0890 - ...I don't think I'd want to swing it around like that.
+- [ ] sys_08_02#1003 - She anxiously repeats her question after the silence - “Really joking?” weakens the increasingly nervous delivery - You are, right?
+- [ ] adv_02_14#0062 - Izumi announces her superhero persona - Match the glossary and the returning Class Rep Red gag at adv_02_19#0126 - Yaaay! Class Rep Red, reporting for duty!
+- [ ] adv_02_19#0172 - Hinagiku realizes Hayate's bride fantasy has gotten worse - The wordy diagnosis blunts her deadpan reaction - Hayate-kun... It's worse than I thought...
+- [ ] adv_02_24#0054 - Hinagiku wishes for another equally happy birthday - "Greet next year's birthday" makes her heartfelt wish unnecessarily formal - I hope I'm this happy on my next birthday, too.
+- [ ] adv_02_25#0032 - Hinagiku finally snaps at the Tree - The literal wording weakens the outburst after two ominous silences - You've got some nerve saying all that!
+- [ ] adv_02_28#0020 - The player calls her signature move bossy - Align the move name with the glossary - "The President's Command!" sounds bossy, you say?
+- [ ] adv_02_31#0034 - Hinagiku discovers her command affects bystanders - Keep the same signature move name across affection tiers - I just realized "The President's Command!" affects everyone around me, too.
+- [ ] adv_02_31#0102 - Hinagiku translates her mysterious message - "In plain Japanese" immediately preceding an English quotation distracts from the running gag - Um... roughly translated, it says...
+- [ ] adv_02_32#0144 - Hinagiku blames his expression for her dreamy feelings - "Slack face" makes her embarrassed deflection sound oddly literal - I-it's that goofy look on your face!
+- [ ] sys_07_02#0162 - Hinagiku recognizes Wataru's reciprocal competitive interest - "As aware of me as I am of him" risks an unintended romantic implication - I guess we both see each other as rivals.
+- [ ] sys_07_02#0224 - Izumi boasts about her Class Rep persona - Preserve her established nickname and superhero patter - Nice try, Hina-chan! It'll take more than a peek to beat the Class Rep~!
+- [ ] sys_07_02#0226 - Hinagiku counters with her higher office - Echo Izumi's title directly to land the retort - Class Rep? I'm the student council president, you know...
+- [ ] adv_03_02#0038 - Mistaking the contest for a strike - The deliberately bad joke could use a recognizable verbal connection in English - The Ojousama Contest? What're we protestin'?
+- [ ] adv_03_09#0026 - Teasing Wataru for his sentimental stargazing - Four dialect markers crowd the line and make Sakuya sound more caricatured than usual - What's with all the sighin' at the stars? Gone soft on me?
+- [ ] adv_03_17#0122 - Yukiji's extraordinary skill at fooling herself - The literal phrasing blunts Sakuya's deadpan punchline - ...Self-deception maxed out... That's an adult for ya.
+- [ ] adv_03_22#0015 - Every viewing brings another discovery - The repeated compound wording makes her comedy lesson sound mechanical - Watch it a 50th time, learn a 50th thing!
+- [ ] adv_03_26#0026 - She realizes how happy he is and affectionately calls him an idiot - Excessive dots interrupt the final affectionate beat - ...Wait, look how happy ya are... Idiot!
+- [ ] adv_03_30#0088 - Denying she plans to cook his favorite food - Stacked dialect markers overwhelm her embarrassed denial - I-I'm just askin'! It ain't like I'm gonna make your favorite or anything!
+- [ ] adv_03_32#0044 - Scolding him for grinning during a tender moment - "Unserious attitude" sounds unusually stiff for Sakuya - ...Here I am sayin' somethin' sweet for once, and you can't take me seriously?!
+- [ ] adv_03_32#0112 - Insisting this is a master-butler bond - Switching to "mistress" weakens the echo of their double-act introduction at #0062 - ...J-just so we're clear, I mean the bond between master and butler!
+- [ ] sys_07_03#0096 - The real contest is still ahead - "The match ain't over yet" suggests Saturday scouting happens during the match - But we ain't faced off yet!
+- [ ] sys_07_03#0126 - The real contest is still ahead - Same premature-match implication in Isumi's scouting branch - But we ain't faced off yet!
+- [ ] sys_08_03#0077 - Sakuya volunteers a tsukkomi - "Retort" sounds academic for her comedy routine - My turn for a comeback!
+- [ ] sys_08_03#0150 - Dismisses an unfunny remark - The sentence fragment weakens her punchline - Some joke that was.
+- [ ] sys_08_03#0182 - Calls out insincere flattery - Overly formal phrasing dulls her angry comeback - Could ya sound any less sincere if ya tried?!
+- [ ] sys_08_03#0305 - A butler must notice subtle mood changes - "Read the fine points" sounds textbookish - A good butler's gotta pick up on every little change in his master's mood.
+- [ ] sys_08_03#0441 - Pretends she won't stop her partner quitting - Excessive dialect markers distract from her flustered denial - ...I-it ain't like I'll stop ya! D-don't come crying to me later!
+- [ ] sys_08_03#0491 - Praises the eating-contest idea - "Nice idea, you!" sounds unnatural - Nice one!
+- [ ] sys_08_03#0529 - Already knows her wish - Awkward opening blunts her confidence - My wish for the Legendary Tree? 'Course I know!
+- [ ] sys_08_03#0643 - Player is too moved to speak - Make the choice clearly silent to support the reactions at #0657, #0691 and #0711 - Too moved to speak
+- [ ] sys_08_03#0649 - Embarrassed demand for continued devotion - Dialect exceeds the house limit - Y-ya better keep devotin' yourself to me, got it?
+- [ ] sys_08_03#0838 - Retracts the stomach-medicine joke - Three dropped endings crowd the affectionate reassurance - Kidding, kidding! I'm really lookin' forward to it.
+- [ ] sys_08_03#0865 - Deadpan dismissal - Nine dots disrupt the established pause convention - ...Lame.
+- [ ] sys_08_03#0907 - Forbids keeping secrets from her - Unnatural phrasing weakens her mock authority - But no keepin' secrets from me.
+- [ ] sys_08_03#0947 - Questions whether the butler is human - Excessive ellipsis slows the punchline - ...Wait, ya ain't human?
+- [ ] sys_08_03#0972 - Teases him about the haunted house - Excessive dialect markers obscure the teasing delivery - You ain't draggin' me somewhere dark to try anything funny, are you?
+- [ ] sys_08_03#0974 - Wonders whether she guessed correctly - Nine dots overextend the embarrassed pause - ...What's that look? Don't tell me I guessed right...
+- [ ] sys_08_03#0995 - Merry-go-round spins - Normalize the first repeated pause - ...Round and round
+- [ ] sys_08_03#0996 - Merry-go-round spins again - Preserve the repeated beat with consistent punctuation - ...Round and round
+- [ ] sys_08_03#1123 - Fake laughter followed by dismissal - Nine dots delay the deadpan reversal - ...Not funny.
+- [ ] sys_08_03#1147 - Hesitant surprise - Normalize the ellipsis - ...Really?
+- [ ] sys_08_03#1153 - Fears being asked to wear a gakuran - Dialect density overwhelms her hesitation - Don't tell me ya want me to wear one...
+- [ ] sys_08_03#1272 - Reveals her praise was sarcastic - Excessive dots weaken the delayed reversal - ...I was bein' sarcastic, obviously.
+- [ ] sys_08_03#1276 - Flustered by his blush - Normalize the ellipsis - ...Wh-why's yer face turnin' red?!
+- [ ] sys_08_03#1282 - Demands he make her laugh before leaving - Four dialect markers crowd the final comic exchange - You ain't leavin' till you make me laugh!
+- [ ] sys_08_04#0162 - Please continue looking after me - “I look forward to working with you” sounds like a first meeting and loses the ongoing reliance established at #0158–0160. - `...I hope I can keep counting on you...`
+- [ ] sys_08_04#0170 - Blushing at being called a princess - Excessive dots and asterisks distract from the shy reaction. - `A princess... (blush)`
+- [ ] sys_08_04#0566 - Smile - Remove the asterisks to match the house style and the other action choices. - `Smile`
+- [ ] sys_08_04#0578 - Isumi awkwardly returns the player's smile - The punctuation overwhelms the hesitant imitation of #0566. - `...S-smile...`
+- [ ] sys_08_04#0622 - Asking what the player's smile means - Keep the callback to #0566 without asterisks. - `...What is that... smile for?`
+- [ ] sys_08_04#0671 - Being treated like a child, followed by a sigh - The literal phrasing and marked-up sigh weaken her subdued protest. - `...You are treating me like a child... Sigh...`
+- [ ] sys_08_04#0711 - Isumi drifts into the dreamy state she just described - Echo #0707 to preserve the delayed payoff after the silence. - `...So dreamy...`
+- [ ] sys_08_04#0858 - Incredulous insistence that he must have some special move - “Not down to the marrow” muddles the escalating absurdity before her disappointment. - `Truly... not a single one... not even a trace... deep in your bones...?`
+- [ ] adv_04_02#0020 - Recognizing her new butler - “butler-san” conflicts with the established form of address - Mr. Butler... you are to serve me?
+- [ ] adv_04_13#0034 - Isumi spaces out while Saki mistakes it for composure - The stage direction breaks the recurring deadpan delivery established in adv_04_28 - ...Spacing out.
+- [ ] adv_04_15#0048 - Isumi spaces out while Ayumu feels intimidated - Same recurring gag needs consistent wording - ...Spacing out.
+- [ ] adv_04_17#0146 - Isumi compliments Hermione before specifying the outfit - “You were wonderful” prematurely identifies the subject of the delayed compliment - ...But... that was wonderful...
+- [ ] adv_04_19#0060 - Sakuya admits she barely won - The wordy, neutral delivery loses her breezy Kansai rhythm - Whew, I won by a whisker! Ya nearly had me there!
+- [ ] adv_04_19#0170 - Isumi exorcises the prize - Eighteen dots overwhelm the deliberately abrupt exorcism - An evil spirit inside the prize... Hah!
+- [ ] adv_04_22#0012 - Isumi senses another spirit before realizing her mistake - The excessive punctuation distracts from the cat punchline - Another evil spirit... Oh...
+- [ ] adv_04_26#0004 - The opening interjection doubles as part of the expression for an instant - “How time flies” loses the wordplay across the two boxes - ...It was over before I could even say "Oh."
+- [ ] adv_04_31#0034 - Isumi names her new technique - The preceding “It is...” makes “is its name” a duplicated construction - ...Futari Hachiyou Juurokushiki...
+- [ ] adv_04_31#0040 - The player questions where she will obtain a Copy Robot - The vague question weakens her subsequent “Who knows” punchline - Oh? Where would I get a Copy Robot...?
+- [ ] adv_04_32#0048 - Reading Nagi's manga helps Isumi understand her friend - The unfinished English construction obscures their longstanding bond - ...It has helped me understand Nagi, too...
+- [ ] adv_04_32#0050 - Nagi anticipates becoming a professional manga artist - “Becomes a manga artist” sounds inconsistent with their established artist-reader relationship - So when Nagi goes pro and they film a documentary about the real Nagi...
+- [ ] sys_07_04#0114 - Sakuya warns Isumi that they are equally matched - Four dialect markers crowd a single line - Ya sure you can afford to say that? We're pretty evenly matched, ain't we?
+- [ ] sys_07_04#0250 - Izumi proudly invokes her Class Rep status - “Class representative” sounds unusually official and loses her established nickname - You can't fool this Class Rep! I predict the next match will go to...
