@@ -1,29 +1,41 @@
 id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	dy
 pow	POW	Bg/rentalshop_bg_m:m	12,42,22,10	7:5	12,42,22,10	pixel	1	7:f								威力	0
-bar_tsundere	Tsundere	Bg/rentalshop_bg_m:m	12,58,79,12	9:8	16,58,74,12	LilitaOne-Regular.ttf@12	1	9:2								ツンデレ	0
-bar_peppy	Peppy	Bg/rentalshop_bg_m:m	12,74,79,12	9:7	16,74,74,12	LilitaOne-Regular.ttf@12	1	9:1								元気	0
-bar_graceful	Graceful	Bg/rentalshop_bg_m:m	12,90,79,12	9:6	16,90,74,12	LilitaOne-Regular.ttf@12	1	9:f								可憐	0
-bar_cool	Cool	Bg/rentalshop_bg_m:m	12,106,79,12	10:6	16,106,74,12	LilitaOne-Regular.ttf@12	1	10:f								クール	0
-bar_moe	Moe	Bg/rentalshop_bg_m:m	12,122,79,12	10:8	16,122,74,12	LilitaOne-Regular.ttf@12	1	10:2								萌え	0
-bar_mystic	Mystic	Bg/rentalshop_bg_m:m	12,138,79,12	10:7	16,138,74,12	LilitaOne-Regular.ttf@12	1	10:1								不思議	0
+bar_tsundere	Tsundere	Bg/rentalshop_bg_m:m	12,58,36,12	9:8	12,58,36,12	LiberationSans-Bold.ttf@9	0.85	9:2								ツンデレ	0
+bar_peppy	Peppy	Bg/rentalshop_bg_m:m	12,74,36,12	9:7	12,74,36,12	LiberationSans-Bold.ttf@9	0.85	9:1								元気	0
+bar_graceful	Graceful	Bg/rentalshop_bg_m:m	12,90,36,12	9:6	12,90,36,12	LiberationSans-Bold.ttf@9	0.85	9:f								可憐	0
+bar_cool	Cool	Bg/rentalshop_bg_m:m	12,106,36,12	10:6	12,106,36,12	LiberationSans-Bold.ttf@9	0.85	10:f								クール	0
+bar_moe	Moe	Bg/rentalshop_bg_m:m	12,122,28,12	10:8	12,122,28,12	LiberationSans-Bold.ttf@9	0.85	10:2								萌え	0
+bar_mystic	Mystic	Bg/rentalshop_bg_m:m	12,138,36,12	10:7	12,138,36,12	LiberationSans-Bold.ttf@9	0.85	10:1								不思議	0
+sheet_bar0_tsundere	Tsundere	Bg/rentalshop_bg_m:t	67,66,60,12	8	70,66,53,12	LilitaOne-Regular.ttf@12	1	2								ツンデレ	0
+sheet_bar1_peppy	Peppy	Bg/rentalshop_bg_m:t	67,82,60,12	7	70,82,36,12	LilitaOne-Regular.ttf@12	1	1								元気	0
+sheet_bar2_graceful	Graceful	Bg/rentalshop_bg_m:t	67,98,60,12	6	70,98,51,12	LilitaOne-Regular.ttf@12	1	15								可憐	0
+sheet_bar3_cool	Cool	Bg/rentalshop_bg_m:t	67,114,60,12	6	70,114,26,12	LilitaOne-Regular.ttf@12	1	15								クール	0
+sheet_bar4_moe	Moe	Bg/rentalshop_bg_m:t	67,130,60,12	8	70,130,25,12	LilitaOne-Regular.ttf@12	1	2								萌え	0
+sheet_bar5_mystic	Mystic	Bg/rentalshop_bg_m:t	67,146,60,12	7	70,146,40,12	LilitaOne-Regular.ttf@12	1	1								不思議	0
+sheet_bar6_tsundere	Tsundere	Bg/rentalshop_bg_m:t	67,162,60,12	13	70,162,53,12	LilitaOne-Regular.ttf@12	1	10								ツンデレ	0
+sheet_bar7_peppy	Peppy	Bg/rentalshop_bg_m:t	67,178,60,12	12	70,178,36,12	LilitaOne-Regular.ttf@12	1	9								元気	0
+sheet_bar8_graceful	Graceful	Bg/rentalshop_bg_m:t	67,194,60,12	11	70,194,51,12	LilitaOne-Regular.ttf@12	1	9								可憐	0
+sheet_bar9_cool	Cool	Bg/rentalshop_bg_m:t	67,210,60,12	11	70,210,26,12	LilitaOne-Regular.ttf@12	1	9								クール	0
+sheet_bar10_moe	Moe	Bg/rentalshop_bg_m:t	67,226,60,12	13	70,226,25,12	LilitaOne-Regular.ttf@12	1	10								萌え	0
+sheet_bar11_mystic	Mystic	Bg/rentalshop_bg_m:t	67,242,60,12	12	70,242,40,12	LilitaOne-Regular.ttf@12	1	10								不思議	0
 appeal	Appeal	Bg/rentalshop_bg_m:m	10,165,58,11	5:8	10,165,58,11	LilitaOne-Regular.ttf@10	1	5:e								アピール技	0
 info_m	Info	Bg/rentalshop_bg_m:m	12,199,23,10	1:6	12,199,23,10	LilitaOne-Regular.ttf@10	1	1:f								詳細	0
 sub_s0	VIDEO RENTAL	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s0	103,23,83,8	2:e	103,23,83,8	LiberationSans-Bold.ttf@10	1	2:5	2:8							レンタルショップ	0
 sub_s1	VIDEO RENTAL	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s1	103,23,83,8	2:e	103,23,83,8	LiberationSans-Bold.ttf@10	1	2:5	2:8							レンタルショップ	0
 ask	Rent this video?	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s1	5,86,182,21	4:8	5,86,182,21	LilitaOne-Regular.ttf@16	1	4:f		4:e						このビデオをレンタルしますか？	0
 info_s1	Info	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s1	12,130,23,11	1:6	12,130,23,11	LilitaOne-Regular.ttf@10	1	1:f								詳細	0
-back_23	BACK	Bg/rentalshop_obj_s:c23	@-19,-16,40,24	under:4	@-17,-14,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				戻る	1
-back_24	BACK	Bg/rentalshop_obj_s:c24	@-19,-14,40,24	under:4	@-17,-12,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				戻る	1
-back_25	BACK	Bg/rentalshop_obj_s:c25	@-19,-16,40,24	under:4	@-17,-14,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				戻る	1
-rent_26	RENT	Bg/rentalshop_obj_s:c26	@-24,-15,48,24	under:4	@-18,-13,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				借りる	1
-rent_27	RENT	Bg/rentalshop_obj_s:c27	@-24,-13,48,22	under:4	@-18,-12,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				借りる	1
-rent_28	RENT	Bg/rentalshop_obj_s:c28	@-24,-15,48,24	under:4	@-18,-13,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				借りる	1
-no_29	NO	Bg/rentalshop_obj_s:c29	@-24,-13,48,24	under:4	@-20,-11,40,16	button	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	1
-no_30	NO	Bg/rentalshop_obj_s:c30	@-24,-13,48,24	under:4	@-20,-11,40,16	button	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	1
-no_31	NO	Bg/rentalshop_obj_s:c31	@-24,-13,48,24	under:4	@-20,-11,40,16	button	1	1:8	1:6	1:1,1:c	1:d	0,2				いいえ	1
-yes_32	YES	Bg/rentalshop_obj_s:c32	@-19,-13,40,24	under:4	@-17,-11,36,16	button	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	1
-yes_33	YES	Bg/rentalshop_obj_s:c33	@-19,-13,40,24	under:4	@-17,-11,36,16	button	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	1
-yes_34	YES	Bg/rentalshop_obj_s:c34	@-19,-13,40,24	under:4	@-17,-11,36,16	button	0.9	1:8	1:6	1:1,1:c	1:d	0,2				はい	1
+back_23	BACK	Bg/rentalshop_obj_s:c23	@-19,-16,40,24	under:4	@-17,-14,36,16	LilitaOne-Regular.ttf@15	0.85	0:8	0:6	0:1,0:c	0:d	0,2				戻る	-1
+back_24	BACK	Bg/rentalshop_obj_s:c24	@-19,-14,40,24	under:4	@-17,-12,36,16	LilitaOne-Regular.ttf@15	0.85	0:8	0:6	0:1,0:c	0:d	0,2				戻る	-1
+back_25	BACK	Bg/rentalshop_obj_s:c25	@-19,-16,40,24	under:4	@-17,-14,36,16	LilitaOne-Regular.ttf@15	0.85	1:8	1:6	1:1,1:c	1:d	0,2				戻る	-1
+rent_26	RENT	Bg/rentalshop_obj_s:c26	@-24,-15,48,24	under:4	@-18,-13,36,16	LilitaOne-Regular.ttf@16	0.85	0:8	0:6	0:1,0:c	0:d	0,2				借りる	0
+rent_27	RENT	Bg/rentalshop_obj_s:c27	@-24,-13,48,22	under:4	@-18,-12,36,16	LilitaOne-Regular.ttf@16	0.85	0:8	0:6	0:1,0:c	0:d	0,2				借りる	0
+rent_28	RENT	Bg/rentalshop_obj_s:c28	@-24,-15,48,24	under:4	@-18,-13,36,16	LilitaOne-Regular.ttf@16	0.85	1:8	1:6	1:1,1:c	1:d	0,2				借りる	0
+no_29	NO	Bg/rentalshop_obj_s:c29	@-24,-13,48,24	under:4	@-20,-11,40,16	LilitaOne-Regular.ttf@17	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	-1
+no_30	NO	Bg/rentalshop_obj_s:c30	@-24,-13,48,24	under:4	@-20,-11,40,16	LilitaOne-Regular.ttf@17	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	-1
+no_31	NO	Bg/rentalshop_obj_s:c31	@-24,-13,48,24	under:4	@-20,-11,40,16	LilitaOne-Regular.ttf@17	1	1:8	1:6	1:1,1:c	1:d	0,2				いいえ	-1
+yes_32	YES	Bg/rentalshop_obj_s:c32	@-19,-13,40,24	under:4	@-17,-11,36,16	LilitaOne-Regular.ttf@17	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	-1
+yes_33	YES	Bg/rentalshop_obj_s:c33	@-19,-13,40,24	under:4	@-17,-11,36,16	LilitaOne-Regular.ttf@17	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	-1
+yes_34	YES	Bg/rentalshop_obj_s:c34	@-19,-13,40,24	under:4	@-17,-11,36,16	LilitaOne-Regular.ttf@17	0.9	1:8	1:6	1:1,1:c	1:d	0,2				はい	-1
 tag_tsundere	Tsundere	Bg/rentalshop_obj_s:c58	0,0,48,16	0	1,2,46,9	LiberationSans-Bold.ttf@8	1.0	2:1		2:6,2:6	2:f	0,2				ツンデレ	0
 tag_peppy	Peppy	Bg/rentalshop_obj_s:c59	0,0,24,16	0	1,2,22,9	LiberationSans-Bold.ttf@8	0.75	2:1		2:d,2:d	2:f	0,2				元気	0
 tag_graceful	Graceful	Bg/rentalshop_obj_s:c60	0,0,32,16	0	1,2,30,9	LiberationSans-Bold.ttf@8	0.8	3:1		3:8,3:8	3:f	0,2				可憐	0

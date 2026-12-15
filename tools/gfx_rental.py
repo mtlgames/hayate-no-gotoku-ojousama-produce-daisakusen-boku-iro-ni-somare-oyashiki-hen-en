@@ -77,7 +77,124 @@ def save(img, stem):
     img.save(OUT / f"Bg__rentalshop_obj_m0{stem}.c01.png")
 
 
+def merge_sheet():
+    """Bg/rentalshop_bg_m: the bare tile sheet (the twelve POW bars the game copies into the map) is imported next to the
+    map, and every tile is a sheet consumer, so each tile the map edits must read the same on the sheet."""
+    files = gfx.retail_files()
+    vm = gfx.View(files, "Bg/rentalshop_bg_m", "m")
+    vt = gfx.View(files, "Bg/rentalshop_bg_m", "t")
+    pm, pt = OUT / "Bg__rentalshop_bg_m.m.png", OUT / "Bg__rentalshop_bg_m.t.png"
+    cm = Image.open(pm).transpose(Image.Transpose.ROTATE_270)
+    ct = Image.open(pt).transpose(Image.Transpose.ROTATE_270)
+    am, at = cm.load(), ct.load()
+    om = vm.image().transpose(Image.Transpose.ROTATE_270).load()
+    cols = vt.size[0] // 8
+    users = {}
+    for c, cx, cy, hf, vf in vm.layout:
+        users.setdefault(c.t, []).append((c, cx, cy, hf, vf))
+    n = 0
+    for t, uses in users.items():
+        for c, cx, cy, hf, vf in uses:
+            for y in range(8):
+                for x in range(8):
+                    X, Y = vm._canvas_xy(c, cx, cy, hf, vf, x, y)
+                    if am[X, Y] != om[X, Y] and len(uses) == 1:
+                        at[t % cols * 8 + x, t // cols * 8 + y] = am[X, Y] & 15
+                        n += 1
+    ct.transpose(Image.Transpose.ROTATE_90).save(pt)
+    print(f"rentalshop_bg_m sheet: {n} map-edited pixels copied")
+
+
+def pressed_rent(files):
+    """RENT: the three states share the upper strip of the lettering (tiles 132-133 and 142-145), which the pressed
+    cell (c27) draws 2 px lower than c26 while its lower lettering stays put (the retail button is squashed the same
+    way). The pressed lettering is therefore the normal lettering with its rows above -8 moved down 2 px and the two
+    rows that end up covered dropped."""
+    rows = gfx.read_tsv("rental")
+    vn = gfx.View(files, "Bg/rentalshop_obj_s", "c26")
+    vp = gfx.View(files, "Bg/rentalshop_obj_s", "c27")
+    base_n, base_p = vn.image(), vp.image()
+    for r in rows:
+        if r["src"] == "Bg/rentalshop_obj_s:c26":
+            gfx.draw_row(base_n, dict(r, en=""), vn)
+        if r["src"] == "Bg/rentalshop_obj_s:c27":
+            gfx.draw_row(base_p, dict(r, en=""), vp)
+    path_n, path_p = OUT / "Bg__rentalshop_obj_s.c26.png", OUT / "Bg__rentalshop_obj_s.c27.png"
+    normal = Image.open(path_n)
+    nx, ny = vn.origin
+    px, py = vp.origin
+    a, b, c = normal.load(), base_n.load(), base_p.load()
+    for y in range(normal.size[1]):
+        for x in range(normal.size[0]):
+            if a[x, y] == b[x, y]:
+                continue
+            rx, ry = x - nx, y - ny
+            if ry in (-7, -6):
+                continue
+            ty = ry + 2 if ry <= -8 else ry
+            c[px + rx, py + ty] = a[x, y]
+    base_p.save(path_p)
+
+
+def reconcile(files, cells, stem="rentalshop_obj_s"):
+    """Pixels two cells demand differently of one shared tile are put back to the plain button in both cells."""
+    rows = gfx.read_tsv("rental")
+    st, base, views, retail = {}, {}, {}, {}
+    for cell in cells:
+        v = gfx.View(files, f"Bg/{stem}", f"c{cell:02d}")
+        img = v.image()
+        retail[cell] = img.transpose(Image.Transpose.ROTATE_270)
+        for r in rows:
+            if r["src"] == f"Bg/{stem}:c{cell:02d}":
+                gfx.draw_row(img, dict(r, en=""), v)
+        views[cell] = v
+        base[cell] = img.transpose(Image.Transpose.ROTATE_270)
+        st[cell] = Image.open(OUT / f"Bg__{stem}.c{cell:02d}.png").transpose(Image.Transpose.ROTATE_270)
+    for _ in range(4):
+        seen, fixes = {}, []
+        for cell in cells:
+            v = views[cell]
+            px = st[cell].load()
+            W, H = st[cell].size
+            v.demands([[px[x, y] for x in range(W)] for y in range(H)])
+            for c, cx, cy, hf, vf in v.layout:
+                for t2, c2, d2, cell2 in seen.get(c.t, []):
+                    for i, (a, b) in enumerate(zip(c.demand, d2)):
+                        if a is not None and b is not None and a != b:
+                            fixes.append((cell, v._canvas_xy(c, cx, cy, hf, vf, i % c.w, i // c.w)))
+                            fixes.append((cell2, v._canvas_xy(c2[0], c2[1], c2[2], c2[3], c2[4], i % c.w, i // c.w)))
+                seen.setdefault(c.t, []).append((c.t, (c, cx, cy, hf, vf), list(c.demand), cell))
+        if not fixes:
+            break
+        for cell, xy in fixes:
+            if _ == 3:  # still clashing: leave the retail pixel in every cell
+                st[cell].putpixel(xy, retail[cell].getpixel(xy))
+            else:
+                st[cell].putpixel(xy, base[cell].getpixel(xy))
+    for cell in cells:
+        st[cell].transpose(Image.Transpose.ROTATE_90).save(OUT / f"Bg__{stem}.c{cell:02d}.png")
+
+
+def clean_buttons():
+    """Bg/rentalshop_obj_s c23-c34 are the shop buttons: the pill (last four OBJs) is shared by every label and state,
+    so an English pixel that would land in it is returned to the original (see tools/gfx_shops.py)."""
+    import gfx_shops
+    files = gfx.retail_files()
+    pressed_rent(files)
+    total = 0
+    for cell in range(23, 35):
+        path = OUT / f"Bg__rentalshop_obj_s.c{cell:02d}.png"
+        view = gfx.View(files, "Bg/rentalshop_obj_s", f"c{cell:02d}")
+        img, n = gfx_shops.clean(view, Image.open(path))
+        img.save(path)
+        total += n
+    reconcile(files, (26, 27, 28))
+    print(f"rentalshop_obj_s buttons: {total} pixels returned to the shared pill")
+
+
 def main():
+    merge_sheet()
+    clean_buttons()
     OUT.mkdir(parents=True, exist_ok=True)
     # a: Tsunbuster -- the metal band keeps its burst, the red lettering is replaced on a black plate
     im = cover("a")

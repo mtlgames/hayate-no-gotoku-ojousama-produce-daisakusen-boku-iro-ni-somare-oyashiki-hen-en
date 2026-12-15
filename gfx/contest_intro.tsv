@@ -71,11 +71,11 @@ c_btn_yes_a		Bg/contest_exp_bg11:m	308,183,47,7	0xb2											0x72	はい	0
 c_btn_yes_b	YES	Bg/contest_exp_bg11:m	308,190,47,16	0xde	311,188,41,17	LilitaOne-Regular.ttf@16	1	0xef		0xb6					0x72,0xb2	はい	0
 m_name_a9		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	9,108,10,12	6:0												名前	0
 m_name_a19		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	19,108,10,14	6:0												名前	0
-m_name_a29		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	29,108,12,16	6:0												名前	0
+m_name_a29		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	29,108,11,16	6:0												名前	0
 m_name_b9		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	9,120,10,8	6:8												名前	0
 m_name_b19		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	19,122,10,7	6:8												名前	0
-m_name_b29		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	29,124,12,6	6:8												名前	0
-m_name	Name	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2			8,109,36,16	LilitaOne-Regular.ttf@13	1	6:f		6:5	6:d	0,2				名前	0
+m_name_b29		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	29,124,11,6	6:8												名前	0
+m_name	Name	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2			9,109,31,16	LilitaOne-Regular.ttf@12	1	6:f		6:5	6:7	0,2				名前	0
 m_fans_clr145		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,145,88,14	6:0												現在ファン数	0
 m_fans_clr159		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,159,88,1	6:7												現在ファン数	0
 m_fans_clr160		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,160,88,1	6:2												現在ファン数	0
@@ -85,12 +85,12 @@ m_fans_clr164		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,164,88,1	6:8						
 m_fans_clr165		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,165,88,4	6:9												現在ファン数	0
 m_fans_clr163		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,163,88,1	6:6												現在ファン数	0
 m_fans	Current Fans	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2			105,147,84,17	LilitaOne-Regular.ttf@13	1	6:f		6:5	6:d	0,2				現在ファン数	0
-m_bar_tsundere	Tsundere	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	12,177,64,14;7,179,6,10	7:a	11,177,64,14	LilitaOne-Regular.ttf@12	1	7:1								ツンデレ	0
-m_bar_peppy	Peppy	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	12,194,64,14;7,196,6,10	8:9	11,194,64,14	LilitaOne-Regular.ttf@12	1	8:1								元気	0
-m_bar_graceful	Graceful	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	12,213,64,14;7,215,6,10	9:8	11,213,64,14	LilitaOne-Regular.ttf@12	1	9:1								可憐	0
-m_bar_cool	Cool	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	106,177,64,14;100,179,6,10	10:8	105,177,64,14	LilitaOne-Regular.ttf@12	1	10:1								クール	0
-m_bar_moe	Moe	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	106,194,64,14;100,196,6,10	11:9	105,194,64,14	LilitaOne-Regular.ttf@12	1	11:1								萌え	0
-m_bar_mystic	Mystic	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	106,213,64,14;100,215,6,10	12:8	105,213,64,14	LilitaOne-Regular.ttf@12	1	12:1								不思議	0
+m_bar_tsundere	Tsundere	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	8,176,40,16	7:a	9,177,38,14	LiberationSans-Bold.ttf@9	0.85	7:1							7:b,7:c,7:d,7:e,7:f	ツンデレ	0
+m_bar_peppy	Peppy	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	8,192,32,16	8:9	9,194,31,14	LiberationSans-Bold.ttf@9	0.85	8:1							8:a,8:b,8:c,8:d,8:e,8:f	元気	0
+m_bar_graceful	Graceful	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	8,208,32,24	9:8	9,213,31,14	LiberationSans-Bold.ttf@9	0.85	9:1							9:9,9:a,9:b,9:c,9:d,9:e,9:f	可憐	0
+m_bar_cool	Cool	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	96,176,40,16	10:8	99,177,37,14	LiberationSans-Bold.ttf@9	0.85	10:1							10:9,10:a,10:b,10:c,10:d,10:e,10:f	クール	0
+m_bar_moe	Moe	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,192,24,16	11:9	104,194,24,14	LiberationSans-Bold.ttf@9	0.85	11:1							11:a,11:b,11:c,11:d,11:e,11:f	萌え	0
+m_bar_mystic	Mystic	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	96,208,40,16;104,224,32,8	12:8	99,213,37,14	LiberationSans-Bold.ttf@9	0.85	12:1							12:9,12:a,12:b,12:c,12:d,12:e,12:f	不思議	0
 ban_00_clr		Bg/contest_exp_obj_s2:c00	20,12,168,40	14:1													0
 ban_00_0	And Thus the Legend Begins	Bg/contest_exp_obj_s2:c00			12,25,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
 ban_01_clr		Bg/contest_exp_obj_s2:c01	20,12,168,40	14:1													0
