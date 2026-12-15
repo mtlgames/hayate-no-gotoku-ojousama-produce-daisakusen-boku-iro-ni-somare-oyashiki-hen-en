@@ -1,0 +1,374 @@
+{
+ "source": "scra/adv_01_09.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_01_09#0001",
+   "role": "speaker",
+   "off": 295,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0002",
+   "role": "dialogue",
+   "off": 317,
+   "bytes": 24,
+   "jp": "はぁ…もう４回目ですか。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0003",
+   "role": "speaker",
+   "off": 361,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0004",
+   "role": "dialogue",
+   "off": 383,
+   "bytes": 48,
+   "jp": "まさかこんなに続けるとは@n思いませんでしたねぇ。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0005",
+   "role": "speaker",
+   "off": 455,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0006",
+   "role": "dialogue",
+   "off": 477,
+   "bytes": 14,
+   "jp": "それにしても…",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0007",
+   "role": "speaker",
+   "off": 527,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0008",
+   "role": "dialogue",
+   "off": 549,
+   "bytes": 42,
+   "jp": "今回のコンテスト、@nいったい何なんですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0009",
+   "role": "speaker",
+   "off": 617,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0010",
+   "role": "dialogue",
+   "off": 639,
+   "bytes": 44,
+   "jp": "どうしてまたこんな@n訳の分からない場所で…。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0011",
+   "role": "speaker",
+   "off": 695,
+   "bytes": 6,
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0012",
+   "role": "dialogue",
+   "off": 709,
+   "bytes": 8,
+   "jp": "あっ…！",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0013",
+   "role": "speaker",
+   "off": 899,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0014",
+   "role": "dialogue",
+   "off": 919,
+   "bytes": 8,
+   "jp": "痛い…。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0015",
+   "role": "speaker",
+   "off": 955,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0016",
+   "role": "dialogue",
+   "off": 975,
+   "bytes": 22,
+   "jp": "…なぜ私がこんな目に？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0017",
+   "role": "speaker",
+   "off": 1015,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0018",
+   "role": "dialogue",
+   "off": 1029,
+   "bytes": 14,
+   "jp": "大丈夫ですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0019",
+   "role": "speaker",
+   "off": 1079,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0020",
+   "role": "dialogue",
+   "off": 1099,
+   "bytes": 18,
+   "jp": "あ、マリアさん…。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0021",
+   "role": "speaker",
+   "off": 1135,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0022",
+   "role": "dialogue",
+   "off": 1149,
+   "bytes": 52,
+   "jp": "ふふっ、少し落ち着かれた方が@nいいんじゃないですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0023",
+   "role": "speaker",
+   "off": 1235,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0024",
+   "role": "dialogue",
+   "off": 1255,
+   "bytes": 24,
+   "jp": "そ、そうは言いますけど…",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0025",
+   "role": "speaker",
+   "off": 1299,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0026",
+   "role": "dialogue",
+   "off": 1319,
+   "bytes": 48,
+   "jp": "無事に帰れるのかさえも@n分からない状況ですし…。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0027",
+   "role": "speaker",
+   "off": 1379,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0028",
+   "role": "dialogue",
+   "off": 1393,
+   "bytes": 26,
+   "jp": "あ、それなら大丈夫ですよ。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0029",
+   "role": "speaker",
+   "off": 1469,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0030",
+   "role": "dialogue",
+   "off": 1489,
+   "bytes": 4,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0031",
+   "role": "speaker",
+   "off": 1511,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0032",
+   "role": "dialogue",
+   "off": 1525,
+   "bytes": 54,
+   "jp": "コンテストが終われば戻れる…とナギが言ってましたから。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0033",
+   "role": "speaker",
+   "off": 1611,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0034",
+   "role": "dialogue",
+   "off": 1631,
+   "bytes": 20,
+   "jp": "そ、そうなんですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0035",
+   "role": "speaker",
+   "off": 1675,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0036",
+   "role": "dialogue",
+   "off": 1687,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0037",
+   "role": "speaker",
+   "off": 1767,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0038",
+   "role": "dialogue",
+   "off": 1787,
+   "bytes": 70,
+   "jp": "じゃあ、せっかくですから@nマリアさんも一緒に景色を@n楽しみましょうよ！",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0039",
+   "role": "speaker",
+   "off": 1875,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0040",
+   "role": "dialogue",
+   "off": 1889,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0041",
+   "role": "speaker",
+   "off": 1921,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0042",
+   "role": "dialogue",
+   "off": 1935,
+   "bytes": 24,
+   "jp": "切り替え、早いんですね。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0043",
+   "role": "speaker",
+   "off": 2007,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0044",
+   "role": "dialogue",
+   "off": 2027,
+   "bytes": 62,
+   "jp": "……あ、いやそのっ！@nあんまり星がきれいだったので@nつい…！！",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0045",
+   "role": "speaker",
+   "off": 2107,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_09#0046",
+   "role": "dialogue",
+   "off": 2121,
+   "bytes": 10,
+   "jp": "ふふふっ。",
+   "en": ""
+  }
+ ]
+}

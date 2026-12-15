@@ -88,15 +88,18 @@ build came from the intro route with `tools/debug/modes.lua` and a read watch on
 
 ```powershell
 python -X utf8 tools/debug/view.py --list adv_00_02
-python -X utf8 tools/debug/view.py adv_00_02:12e adv_00_22:5fc cont_mesage:30d arm9:101bc8
+python -X utf8 tools/debug/view.py adv_00_02#0001 arm9#101bc8 cont_mesage#0001
 python -X utf8 tools/debug/view.py adv_op_00 --out work/qa/intro-fields
 python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayate_en.nds --out work/qa/probe --script tools/debug/modes.lua --var MODE=11 --var ARG=5 --var VM=1 --frames 350
 ```
 
-Specify one or more file stems or stem:hex offsets. IKA offsets point at the 5C
-tag, ARM9 offsets at the first byte. On the identity build the index has 30,491
-IKA fields and 1,841 ARM9 **candidates** from [recon](text.md). IDs reflect the
-current build. Replace offset IDs with stable extraction IDs when relocating fields.
+Stable extraction IDs from `script/` (`adv_00_02#0001`, `arm9#0ff288`; see
+`tools/extract.py`) are the canonical keys and survive relocation. A bare file stem lists
+stable IDs; `--list adv_00_02` prints them. A `stem#NNNN` is the source-order field number,
+an `arm9#xxxxxx` is the retail ARM9 offset. For the phase-2 proof tour the legacy
+retail-offset keys still work: `adv_00_02:12e` points at the 5C tag, `arm9:101bc8` at the
+first byte; the viewer's legacy index has 30,491 IKA fields and 1,841 ARM9 candidates from
+[recon](text.md).
 The viewer waits for the first opening pause, writes a counted 3C and a WAIT at
 script+300, redirects the interpreter PC and taps to advance. It checks for the
 expected new PC before each shot. The resulting state is disposable.

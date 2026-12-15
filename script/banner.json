@@ -1,0 +1,21 @@
+{
+ "source": "banner (0x16AE40, six 256-byte UTF-16LE slots)",
+ "kind": "banner",
+ "entries": [
+  {
+   "id": "banner#title",
+   "role": "banner",
+   "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "bytes": 59,
+   "jp": "ハヤテのごとく！2{br}おやしきへん{br}Konami Digital Entertainment",
+   "en": ""
+  }
+ ]
+}

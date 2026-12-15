@@ -62,9 +62,10 @@ Preserve case and order. Counts across fields are @n 14,840 (newline), @p 3 (pla
 @t 1 (greeting), @j 16, @l 2, @N 1 and @1 through @6 respectively 51, 44, 7, 4, 2, 1.
 **Guesses** are @j announcement alignment, @l selected character, digits contest
 substitutions and @N an alternate or mistyped newline. Fourteen announcements have
-`{3...}`, likely a style span with one selector and a closing brace. Preserve verbatim
-until those screens are probed. The VM command opcodes above are separate from these
-in-band sequences.
+`{3...}`, likely a style span with one selector and a closing brace. It is four literal
+CP932 characters (`7B 33 ... 7D`), not a table control; keep it verbatim until those
+screens are probed. The VM command opcodes above are separate from these in-band
+sequences.
 
 cont_mesage (spelling as stored) has 87 eight-byte 0C records at 40–2F8 pointing
 to labelled groups. After each label is a little-endian u16 count, then adjacent 5C
@@ -95,6 +96,61 @@ These are discovery windows, **not** writable spans. The conservative pointer sc
 data and misses computed references, unpointed arrays and symbol-only strings. Phase 4
 must classify these and scan around the tables, including the gaps, before insertion.
 The separate DS menu banner has six UTF-16LE copies (layout.md).
+
+## Phase 4 extraction (verified 2026-12-15)
+
+`python -X utf8 tools/check_extract.py` extracts the retail text into `script/` JSON and
+verifies every round trip and coverage gate. `python -X utf8 tools/extract.py dump
+[--force]` rewrites the files (without `--force` existing files are kept; with `--force`
+existing `en`/`status` are preserved by id). Target format, all with `indent=1` and
+`ensure_ascii=False`:
+
+- `script/ika/<stem>.json`: 176 files with text, each entry `{id, role, off, bytes, jp,
+  en}`. `id` is `<stem>#NNNN` in source order (stable when offsets move later); `role` is
+  `dialogue`/`speaker`/`choice`/`contest`; `off` is the retail 5C tag offset in the scra
+  file; `bytes` is the payload byte length. `jp` comes from `tbl/jp.tbl` length decoding
+  (`{br}` for newline, `@` tokens unchanged).
+- `script/arm9.json`: 1,854 entries `{id: "arm9#xxxxxx", role: "arm9", off, bytes, jp,
+  en}`, where the id hex is the retail ARM9 file offset of the string's first byte.
+- `script/banner.json`: one `banner#title` entry with `slots: [0..5]` and `jp` using the
+  same `{br}` convention. All six 256-byte UTF-16LE banner slots at 0x16AE40 are identical
+  and round-trip from `jp` via CP932 -> UTF-16LE with NUL padding.
+
+Counts, all verified against the dump: IKA 30,491 fields in 176 files (`speaker` 14,805,
+`dialogue` 15,070, `choice` 322, `contest` 294). The other 21 `scra/*.bin` files have no
+field: 18 `cont_appeal*`, `slg_eff`, `slg_start`, `cpu_param`. Every field payload is
+`encode(decode(bytes)) == bytes` through `tbl/jp.tbl` with no `[XX]` escapes. Coverage
+walks every scra file with the IKA record iterator, marks every 5C field range, and scans
+the remaining bytes for runs of two or more fullwidth Japanese characters: none. The only
+double-byte-looking pairs outside fields are operand bytes `E0 FC` at
+`cont_appeal_ch00:0xfb8` and `cont_appeal_ch09:0xbb3` (they decode as 珱, followed by an
+operand byte, not text).
+
+ARM9 coverage starts from every aligned u32 word pointing into ARM9, so accidental words
+in code include false targets. In the five discovery windows there are 4,454 pointer
+targets; 4,188 are valid NUL-terminated CP932 strings (266 target tables/code bytes that
+do not decode as text). Of the 4,188 strings: 1,854 are display text (1,847 strings with
+at least one double-byte CP932 character, 5 printf-style format templates `%s`/`%s%s`/
+`%d%s`, and 2 already-English menu titles `ScrambleDays!?` and `BOY...READY LADY!!!`) and
+2,334 are marked data: 10 name-entry key maps at 0F0D04-0F113C (functional tables), 5
+pointer targets inside a longer string (false/suffix hits: 103001, 1100C7, 11BEB8,
+1200B8, 1200D4), and 2,319 ASCII resource paths, asset/MID/VTR/adv IDs, single-byte false
+hits (`(` `v` `d` `P` `6` `ﾛ` etc.), `IKA SEQ`, `CHILD`, `scra/slg_*.bin`. Japanese
+display text is classified by its double-byte CP932 characters; all other ASCII strings in
+the windows are paths/IDs, not display text. A scan of every window offset for
+NUL-terminated CP932 strings with two or more consecutive fullwidth Japanese characters
+outside the pointer-targeted strings finds nothing unexplained. ARM9 outside the five
+windows has only 4 noise runs (binary), and ARM7 only 1; non-scra NitroFS files are
+tile/model/audio data (graphics-text survey covers tile/3D lettering separately).
+
+`tbl/jp.tbl` gained the 15 characters observed only in these strings (`! . ? B R e o r y`
+and fullwidth `Ｒ Ｗ Ｘ ｂ ｉ ｎ`); every extracted `jp` has no `[XX]` escapes. The repo
+copy of `tbl.py` also treats an unknown `{...}` span such as `{3...}` as literal text on
+encode instead of raising as an unknown control.
+
+The viewer now accepts stable extraction IDs (`adv_00_02#0001`, `arm9#101bc8`) as its
+canonical keys and still accepts the phase-2 retail-offset keys (`adv_00_02:12e`,
+`arm9:101bc8`) for the proof tour.
 
 ## Reproduce from the repository root
 

@@ -1,0 +1,822 @@
+{
+ "source": "scra/adv_04_29.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_29#0001",
+   "role": "speaker",
+   "off": 444,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0002",
+   "role": "dialogue",
+   "off": 464,
+   "bytes": 16,
+   "jp": "………ぽわーっ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0003",
+   "role": "speaker",
+   "off": 530,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0004",
+   "role": "dialogue",
+   "off": 550,
+   "bytes": 14,
+   "jp": "………ふふっ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0005",
+   "role": "speaker",
+   "off": 592,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0006",
+   "role": "dialogue",
+   "off": 612,
+   "bytes": 22,
+   "jp": "なんだか…@nこの空気…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0007",
+   "role": "speaker",
+   "off": 692,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0008",
+   "role": "dialogue",
+   "off": 712,
+   "bytes": 26,
+   "jp": "とても…@n楽しいですね～。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0009",
+   "role": "speaker",
+   "off": 794,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0010",
+   "role": "dialogue",
+   "off": 806,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0011",
+   "role": "speaker",
+   "off": 840,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0012",
+   "role": "dialogue",
+   "off": 860,
+   "bytes": 8,
+   "jp": "……え？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0013",
+   "role": "speaker",
+   "off": 918,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0014",
+   "role": "dialogue",
+   "off": 938,
+   "bytes": 12,
+   "jp": "…今は少し…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0015",
+   "role": "speaker",
+   "off": 986,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0016",
+   "role": "dialogue",
+   "off": 1006,
+   "bytes": 60,
+   "jp": "ぼーっっとするのに忙しいので…それは今度にしてください……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0017",
+   "role": "speaker",
+   "off": 1118,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0018",
+   "role": "dialogue",
+   "off": 1138,
+   "bytes": 36,
+   "jp": "私…@n新必殺技を考えてみたのですが…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0019",
+   "role": "speaker",
+   "off": 1202,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0020",
+   "role": "dialogue",
+   "off": 1222,
+   "bytes": 8,
+   "jp": "ええと…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0021",
+   "role": "speaker",
+   "off": 1278,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0022",
+   "role": "dialogue",
+   "off": 1298,
+   "bytes": 36,
+   "jp": "…フットソープ…@n…というのですが。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0023",
+   "role": "speaker",
+   "off": 1372,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0024",
+   "role": "dialogue",
+   "off": 1392,
+   "bytes": 26,
+   "jp": "え？　どんな技なのかって？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0025",
+   "role": "speaker",
+   "off": 1472,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0026",
+   "role": "dialogue",
+   "off": 1492,
+   "bytes": 14,
+   "jp": "…………さあ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0027",
+   "role": "speaker",
+   "off": 1593,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0028",
+   "role": "dialogue",
+   "off": 1613,
+   "bytes": 10,
+   "jp": "…うーん。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0029",
+   "role": "speaker",
+   "off": 1635,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0030",
+   "role": "dialogue",
+   "off": 1655,
+   "bytes": 38,
+   "jp": "これは代々受け継いできた@n巫女の力で…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0031",
+   "role": "speaker",
+   "off": 1725,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0032",
+   "role": "dialogue",
+   "off": 1745,
+   "bytes": 36,
+   "jp": "なかなか説明するのが@n難しいのです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0033",
+   "role": "speaker",
+   "off": 1793,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0034",
+   "role": "dialogue",
+   "off": 1813,
+   "bytes": 22,
+   "jp": "まあ簡単にいいますと…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0035",
+   "role": "speaker",
+   "off": 1875,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0036",
+   "role": "dialogue",
+   "off": 1895,
+   "bytes": 8,
+   "jp": "えいっ！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0037",
+   "role": "speaker",
+   "off": 1943,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0038",
+   "role": "dialogue",
+   "off": 1963,
+   "bytes": 18,
+   "jp": "……って感じです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0039",
+   "role": "speaker",
+   "off": 2173,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0040",
+   "role": "dialogue",
+   "off": 2193,
+   "bytes": 28,
+   "jp": "ナギのマンガの@n魅力ですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0041",
+   "role": "speaker",
+   "off": 2241,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0042",
+   "role": "dialogue",
+   "off": 2261,
+   "bytes": 12,
+   "jp": "そうですね…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0043",
+   "role": "speaker",
+   "off": 2323,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0044",
+   "role": "dialogue",
+   "off": 2343,
+   "bytes": 12,
+   "jp": "静寂と迫力…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0045",
+   "role": "speaker",
+   "off": 2403,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0046",
+   "role": "dialogue",
+   "off": 2423,
+   "bytes": 28,
+   "jp": "…リアリティ、そしてＳＦ……",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0047",
+   "role": "speaker",
+   "off": 2501,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0048",
+   "role": "dialogue",
+   "off": 2521,
+   "bytes": 32,
+   "jp": "とにかくそんな…@n…バラエティ…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0049",
+   "role": "speaker",
+   "off": 2589,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0050",
+   "role": "dialogue",
+   "off": 2609,
+   "bytes": 14,
+   "jp": "…でしょうか。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0051",
+   "role": "speaker",
+   "off": 2666,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0052",
+   "role": "dialogue",
+   "off": 2686,
+   "bytes": 26,
+   "jp": "そんなに…@n言われるほど…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0053",
+   "role": "speaker",
+   "off": 2770,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0054",
+   "role": "dialogue",
+   "off": 2790,
+   "bytes": 28,
+   "jp": "…迷子になんか@nなりません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0055",
+   "role": "speaker",
+   "off": 2858,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0056",
+   "role": "dialogue",
+   "off": 2878,
+   "bytes": 28,
+   "jp": "ナギの家に遊びにいくのにも…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0057",
+   "role": "speaker",
+   "off": 2926,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0058",
+   "role": "dialogue",
+   "off": 2946,
+   "bytes": 38,
+   "jp": "だいたい、その日の内には@n着けますし…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0059",
+   "role": "speaker",
+   "off": 3034,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0060",
+   "role": "dialogue",
+   "off": 3054,
+   "bytes": 24,
+   "jp": "………だいたい、ですが。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0061",
+   "role": "speaker",
+   "off": 3114,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0062",
+   "role": "dialogue",
+   "off": 3134,
+   "bytes": 50,
+   "jp": "迷子キャラと@n言われるのには…@n納得がいきません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0063",
+   "role": "speaker",
+   "off": 3235,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0064",
+   "role": "dialogue",
+   "off": 3255,
+   "bytes": 22,
+   "jp": "ええと…@nスカート…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0065",
+   "role": "speaker",
+   "off": 3317,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0066",
+   "role": "dialogue",
+   "off": 3337,
+   "bytes": 34,
+   "jp": "…えっと、@nはいて欲しいんですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0067",
+   "role": "speaker",
+   "off": 3397,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0068",
+   "role": "dialogue",
+   "off": 3417,
+   "bytes": 22,
+   "jp": "………その、@nそれは…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0069",
+   "role": "speaker",
+   "off": 3489,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0070",
+   "role": "dialogue",
+   "off": 3509,
+   "bytes": 18,
+   "jp": "…きゃ、却下です。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0071",
+   "role": "speaker",
+   "off": 3584,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0072",
+   "role": "dialogue",
+   "off": 3604,
+   "bytes": 22,
+   "jp": "くっ…！@nこ、これは…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0073",
+   "role": "speaker",
+   "off": 3666,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0074",
+   "role": "dialogue",
+   "off": 3686,
+   "bytes": 20,
+   "jp": "早く除霊しないと…！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0075",
+   "role": "speaker",
+   "off": 3830,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0076",
+   "role": "dialogue",
+   "off": 3850,
+   "bytes": 54,
+   "jp": "…今回のコンテストの賞品、@nやはりかなり強い呪いが…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0077",
+   "role": "speaker",
+   "off": 3942,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0078",
+   "role": "dialogue",
+   "off": 3962,
+   "bytes": 60,
+   "jp": "次の大会も優勝して@n賞品を手に入れないと…@n誰かに危険が…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0079",
+   "role": "speaker",
+   "off": 4064,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0080",
+   "role": "dialogue",
+   "off": 4084,
+   "bytes": 24,
+   "jp": "………あ、あなたのこと、",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0081",
+   "role": "speaker",
+   "off": 4146,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0082",
+   "role": "dialogue",
+   "off": 4166,
+   "bytes": 18,
+   "jp": "頼りにしています。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0083",
+   "role": "speaker",
+   "off": 4233,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0084",
+   "role": "dialogue",
+   "off": 4253,
+   "bytes": 46,
+   "jp": "決して@n心が折れたと@nいうわけではないのです…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0085",
+   "role": "speaker",
+   "off": 4341,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0086",
+   "role": "dialogue",
+   "off": 4361,
+   "bytes": 50,
+   "jp": "でも、小さくて…@nフワフワしていて…@n柔らかくて…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0087",
+   "role": "speaker",
+   "off": 4461,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0088",
+   "role": "dialogue",
+   "off": 4481,
+   "bytes": 48,
+   "jp": "…愛らしい子猫に…@n拒まれるのは、ショックです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0089",
+   "role": "speaker",
+   "off": 4555,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0090",
+   "role": "dialogue",
+   "off": 4575,
+   "bytes": 36,
+   "jp": "……猫に好かれる人に@nなりたいです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0091",
+   "role": "speaker",
+   "off": 4662,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0092",
+   "role": "dialogue",
+   "off": 4682,
+   "bytes": 28,
+   "jp": "…そう…@n…知っていますか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0093",
+   "role": "speaker",
+   "off": 4760,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0094",
+   "role": "dialogue",
+   "off": 4780,
+   "bytes": 64,
+   "jp": "…吸血鬼チュパカブリ…@nという生物が…@n目撃されていることを…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0095",
+   "role": "speaker",
+   "off": 4884,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0096",
+   "role": "dialogue",
+   "off": 4904,
+   "bytes": 64,
+   "jp": "それは人や動物に…@nチュパっとカブリつく…@n小動物らしいのです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0097",
+   "role": "speaker",
+   "off": 4980,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0098",
+   "role": "dialogue",
+   "off": 5000,
+   "bytes": 58,
+   "jp": "なんでも最新情報では…@n食べる物のない@n小さなオジサンが…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0099",
+   "role": "speaker",
+   "off": 5090,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0100",
+   "role": "dialogue",
+   "off": 5110,
+   "bytes": 44,
+   "jp": "その正体だった…@nという説があるのです……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0101",
+   "role": "speaker",
+   "off": 5204,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_29#0102",
+   "role": "dialogue",
+   "off": 5224,
+   "bytes": 36,
+   "jp": "信じるか信じないかは…@nあなた次第…",
+   "en": ""
+  }
+ ]
+}

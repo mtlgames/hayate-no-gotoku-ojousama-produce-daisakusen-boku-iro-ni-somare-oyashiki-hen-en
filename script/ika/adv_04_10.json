@@ -1,0 +1,246 @@
+{
+ "source": "scra/adv_04_10.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_10#0001",
+   "role": "speaker",
+   "off": 303,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0002",
+   "role": "dialogue",
+   "off": 323,
+   "bytes": 12,
+   "jp": "…この教会。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0003",
+   "role": "speaker",
+   "off": 359,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0004",
+   "role": "dialogue",
+   "off": 379,
+   "bytes": 12,
+   "jp": "…やっぱり。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0005",
+   "role": "speaker",
+   "off": 411,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0006",
+   "role": "dialogue",
+   "off": 431,
+   "bytes": 30,
+   "jp": "…地下から不穏な気を感じます。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0007",
+   "role": "speaker",
+   "off": 473,
+   "bytes": 6,
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0008",
+   "role": "dialogue",
+   "off": 487,
+   "bytes": 46,
+   "jp": "どうした伊澄。@nなんか、心配事でも@nあるのか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0009",
+   "role": "speaker",
+   "off": 705,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0010",
+   "role": "dialogue",
+   "off": 717,
+   "bytes": 18,
+   "jp": "あら…@nワタル君。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0011",
+   "role": "speaker",
+   "off": 767,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0012",
+   "role": "dialogue",
+   "off": 789,
+   "bytes": 40,
+   "jp": "オレでよければ、@nその…相談に乗るけど。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0013",
+   "role": "speaker",
+   "off": 841,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0014",
+   "role": "dialogue",
+   "off": 853,
+   "bytes": 6,
+   "jp": "…え？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0015",
+   "role": "speaker",
+   "off": 883,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0016",
+   "role": "dialogue",
+   "off": 905,
+   "bytes": 28,
+   "jp": "オレと伊澄の@n仲じゃねーか。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0017",
+   "role": "speaker",
+   "off": 957,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0018",
+   "role": "dialogue",
+   "off": 969,
+   "bytes": 16,
+   "jp": "でも、ワタル君…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0019",
+   "role": "speaker",
+   "off": 1027,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0020",
+   "role": "dialogue",
+   "off": 1049,
+   "bytes": 42,
+   "jp": "なんでも遠慮なく@n言ってくれていーんだぜ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0021",
+   "role": "speaker",
+   "off": 1125,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0022",
+   "role": "dialogue",
+   "off": 1137,
+   "bytes": 16,
+   "jp": "…頼りないから。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0023",
+   "role": "speaker",
+   "off": 1201,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0024",
+   "role": "dialogue",
+   "off": 1223,
+   "bytes": 20,
+   "jp": "…な、なにぃいい！！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0025",
+   "role": "speaker",
+   "off": 1281,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0026",
+   "role": "dialogue",
+   "off": 1303,
+   "bytes": 42,
+   "jp": "い、伊澄に、@n愛想を尽かされちまうなんて…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0027",
+   "role": "speaker",
+   "off": 1377,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0028",
+   "role": "dialogue",
+   "off": 1399,
+   "bytes": 24,
+   "jp": "………うわぁ～～～ん！！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0029",
+   "role": "speaker",
+   "off": 1599,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_10#0030",
+   "role": "dialogue",
+   "off": 1619,
+   "bytes": 26,
+   "jp": "……泣かせてしまいました。",
+   "en": ""
+  }
+ ]
+}

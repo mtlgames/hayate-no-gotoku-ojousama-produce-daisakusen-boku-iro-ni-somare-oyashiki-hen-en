@@ -1,0 +1,230 @@
+{
+ "source": "scra/sys_tut_00.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_tut_00#0001",
+   "role": "speaker",
+   "off": 260,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0002",
+   "role": "dialogue",
+   "off": 274,
+   "bytes": 48,
+   "jp": "さあ、お嬢様を@nプロデュース@nしていきましょう！",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0003",
+   "role": "speaker",
+   "off": 334,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0004",
+   "role": "dialogue",
+   "off": 348,
+   "bytes": 66,
+   "jp": "お嬢様をプロデュースするためのコマンドは、@n全部で１２個あります。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0005",
+   "role": "speaker",
+   "off": 426,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0006",
+   "role": "dialogue",
+   "off": 440,
+   "bytes": 88,
+   "jp": "これらのコマンドを使って、@nお嬢様の能力を示す１２種類の@nパラメーターをアップさせます。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0007",
+   "role": "speaker",
+   "off": 594,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0008",
+   "role": "dialogue",
+   "off": 608,
+   "bytes": 60,
+   "jp": "このピンクの@n顔アイコンがついている@nコマンドを選択すると、",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0009",
+   "role": "speaker",
+   "off": 680,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0010",
+   "role": "dialogue",
+   "off": 694,
+   "bytes": 50,
+   "jp": "失敗の確率が低い、確実な@nプロデュースを行います。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0011",
+   "role": "speaker",
+   "off": 756,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0012",
+   "role": "dialogue",
+   "off": 770,
+   "bytes": 44,
+   "jp": "堅実にいくなら、@nこちらをオススメしますよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0013",
+   "role": "speaker",
+   "off": 850,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0014",
+   "role": "dialogue",
+   "off": 864,
+   "bytes": 60,
+   "jp": "このブルーの@n顔アイコンがついている@nコマンドを選択すると、",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0015",
+   "role": "speaker",
+   "off": 936,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0016",
+   "role": "dialogue",
+   "off": 950,
+   "bytes": 80,
+   "jp": "失敗は多いですが、うまくいけばパラメーターをドーンとアップ@nさせる事ができます！",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0017",
+   "role": "speaker",
+   "off": 1042,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0018",
+   "role": "dialogue",
+   "off": 1056,
+   "bytes": 58,
+   "jp": "ちょっとギャンブル的な度胸が@n必要になっちゃいますけどね。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0019",
+   "role": "speaker",
+   "off": 1150,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0020",
+   "role": "dialogue",
+   "off": 1164,
+   "bytes": 52,
+   "jp": "このグリーンの@n顔アイコンがついている@nコマンドは、",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0021",
+   "role": "speaker",
+   "off": 1228,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0022",
+   "role": "dialogue",
+   "off": 1242,
+   "bytes": 70,
+   "jp": "そうですね、ピンクとブルーの@n中間ぐらい、と言ったところ@nでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0023",
+   "role": "speaker",
+   "off": 1348,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0024",
+   "role": "dialogue",
+   "off": 1362,
+   "bytes": 90,
+   "jp": "それぞれ特徴の違う、３種類の@nコマンドを使い分けていく事が@nうまいプロデュースのコツです。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0025",
+   "role": "speaker",
+   "off": 1464,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0026",
+   "role": "dialogue",
+   "off": 1478,
+   "bytes": 90,
+   "jp": "パラメーターの変化によっては、お嬢様の属性が変わってしまう@n場合がありますので、ご注意を。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0027",
+   "role": "speaker",
+   "off": 1580,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_00#0028",
+   "role": "dialogue",
+   "off": 1594,
+   "bytes": 72,
+   "jp": "お嬢様をどう育てていくかは、@n全てあなた次第です！@n頑張ってくださいね。",
+   "en": ""
+  }
+ ]
+}

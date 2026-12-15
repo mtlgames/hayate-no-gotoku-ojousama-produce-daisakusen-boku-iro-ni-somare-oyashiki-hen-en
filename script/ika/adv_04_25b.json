@@ -1,0 +1,102 @@
+{
+ "source": "scra/adv_04_25b.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_25b#0001",
+   "role": "speaker",
+   "off": 301,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0002",
+   "role": "dialogue",
+   "off": 329,
+   "bytes": 22,
+   "jp": "やっと、終わりました。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0003",
+   "role": "speaker",
+   "off": 363,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0004",
+   "role": "dialogue",
+   "off": 391,
+   "bytes": 36,
+   "jp": "めでたしめでたし…@nなのでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0005",
+   "role": "speaker",
+   "off": 451,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0006",
+   "role": "dialogue",
+   "off": 495,
+   "bytes": 38,
+   "jp": "まあ、今日のところは@n帰りましょうか。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0007",
+   "role": "speaker",
+   "off": 563,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0008",
+   "role": "dialogue",
+   "off": 575,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0009",
+   "role": "speaker",
+   "off": 609,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0010",
+   "role": "dialogue",
+   "off": 629,
+   "bytes": 14,
+   "jp": "……ところで。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0011",
+   "role": "speaker",
+   "off": 691,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_25b#0012",
+   "role": "dialogue",
+   "off": 711,
+   "bytes": 24,
+   "jp": "お屋敷はどちらでしょう？",
+   "en": ""
+  }
+ ]
+}

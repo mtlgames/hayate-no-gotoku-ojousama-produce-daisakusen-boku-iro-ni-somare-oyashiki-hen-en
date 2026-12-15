@@ -14,7 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [research.md](research.md) | Prior translations, engine notes and name sources | Search scope and links |
 | [layout.md](layout.md) | Header, NitroFS, compression, ARM9 layout and free-space candidate | Verified offsets, untested growth |
-| [text.md](text.md) | IKA interpreter, CP932, fields, controls, pointers, ARM9 ranges, cold route | Verified record walk and intro, partial control semantics |
+| [text.md](text.md) | IKA interpreter, CP932, fields, controls, pointers, ARM9 ranges, cold route, extraction | Verified record walk and intro, Phase 4 roundtrip/coverage, partial control semantics |
 | [debug.md](debug.md) | Dispatcher, script loading, scene states, item and gallery flags, string viewer | Cold boots on the retail layout |
 | [font.md](font.md) | NFTR layout, rotation and glyph read trace | Verified for title help |
 | [graphics.md](graphics.md) | Screen and asset inventory, models, alternate maps and redraw scope | Static review and opening tour, later warps pending |

@@ -1,0 +1,614 @@
+{
+ "source": "scra/adv_04_23.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_23#0001",
+   "role": "speaker",
+   "off": 339,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0002",
+   "role": "dialogue",
+   "off": 375,
+   "bytes": 42,
+   "jp": "あの…@nバレンタイン、って@n知ってますか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0003",
+   "role": "speaker",
+   "off": 435,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0004",
+   "role": "dialogue",
+   "off": 463,
+   "bytes": 66,
+   "jp": "なんでもお世話になっている方にチョコレートをあげる日なんだとか…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0005",
+   "role": "speaker",
+   "off": 541,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0006",
+   "role": "dialogue",
+   "off": 577,
+   "bytes": 50,
+   "jp": "それで……@n私も、御用意させて@nいただきました…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0007",
+   "role": "speaker",
+   "off": 657,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0008",
+   "role": "dialogue",
+   "off": 701,
+   "bytes": 38,
+   "jp": "か、感謝しています…@nど、どーぞっ…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0009",
+   "role": "speaker",
+   "off": 783,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0010",
+   "role": "dialogue",
+   "off": 795,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0011",
+   "role": "speaker",
+   "off": 829,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0012",
+   "role": "dialogue",
+   "off": 873,
+   "bytes": 46,
+   "jp": "………えっと…@nどうして固まっているのですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0013",
+   "role": "speaker",
+   "off": 937,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0014",
+   "role": "dialogue",
+   "off": 957,
+   "bytes": 38,
+   "jp": "う、受け取って@n欲しいのですけど……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0015",
+   "role": "speaker",
+   "off": 1019,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0016",
+   "role": "dialogue",
+   "off": 1047,
+   "bytes": 28,
+   "jp": "あの…私、何か変な事を……？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0017",
+   "role": "speaker",
+   "off": 1087,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0018",
+   "role": "dialogue",
+   "off": 1115,
+   "bytes": 60,
+   "jp": "その…バレンタイン、についてはよくわかっていないもので……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0019",
+   "role": "speaker",
+   "off": 1187,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0020",
+   "role": "dialogue",
+   "off": 1199,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0021",
+   "role": "speaker",
+   "off": 1221,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0022",
+   "role": "dialogue",
+   "off": 1249,
+   "bytes": 20,
+   "jp": "…し、失礼しますっ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0023",
+   "role": "choice",
+   "off": 1345,
+   "bytes": 22,
+   "jp": "障子の前でひたすら謝る",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0024",
+   "role": "choice",
+   "off": 1377,
+   "bytes": 36,
+   "jp": "障子を少しだけ開けて　　中を覗き見る",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0025",
+   "role": "choice",
+   "off": 1423,
+   "bytes": 10,
+   "jp": "正座で待機",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0026",
+   "role": "speaker",
+   "off": 1539,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0027",
+   "role": "dialogue",
+   "off": 1559,
+   "bytes": 32,
+   "jp": "なんであなたが@n謝るんですか…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0028",
+   "role": "speaker",
+   "off": 1603,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0029",
+   "role": "dialogue",
+   "off": 1623,
+   "bytes": 58,
+   "jp": "バレンタイン、の作法を@nわきまえていない私が@n悪いのです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0030",
+   "role": "speaker",
+   "off": 1710,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0031",
+   "role": "dialogue",
+   "off": 1730,
+   "bytes": 8,
+   "jp": "………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0032",
+   "role": "speaker",
+   "off": 1750,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0033",
+   "role": "dialogue",
+   "off": 1770,
+   "bytes": 40,
+   "jp": "……あの、@n覗きは立派な犯罪行為ですよ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0034",
+   "role": "speaker",
+   "off": 1836,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0035",
+   "role": "dialogue",
+   "off": 1856,
+   "bytes": 38,
+   "jp": "ば、バレンタインも知らない@n私には……",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0036",
+   "role": "speaker",
+   "off": 1906,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0037",
+   "role": "dialogue",
+   "off": 1926,
+   "bytes": 28,
+   "jp": "もう、構わないでください…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0038",
+   "role": "speaker",
+   "off": 1983,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0039",
+   "role": "dialogue",
+   "off": 2003,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0040",
+   "role": "speaker",
+   "off": 2025,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0041",
+   "role": "dialogue",
+   "off": 2045,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0042",
+   "role": "speaker",
+   "off": 2067,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0043",
+   "role": "dialogue",
+   "off": 2087,
+   "bytes": 20,
+   "jp": "…………こそーっと。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0044",
+   "role": "speaker",
+   "off": 2133,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0045",
+   "role": "dialogue",
+   "off": 2153,
+   "bytes": 18,
+   "jp": "あの、知ってます？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0046",
+   "role": "speaker",
+   "off": 2183,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0047",
+   "role": "dialogue",
+   "off": 2203,
+   "bytes": 38,
+   "jp": "正座をすると…@n足がしびれるんですよ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0048",
+   "role": "speaker",
+   "off": 2267,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0049",
+   "role": "dialogue",
+   "off": 2287,
+   "bytes": 10,
+   "jp": "それでは。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0050",
+   "role": "speaker",
+   "off": 2332,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0051",
+   "role": "dialogue",
+   "off": 2352,
+   "bytes": 32,
+   "jp": "え？@n私には落ち度はない…って？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0052",
+   "role": "speaker",
+   "off": 2396,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0053",
+   "role": "dialogue",
+   "off": 2416,
+   "bytes": 46,
+   "jp": "でも、受け取っては@nいただけませんでした……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0054",
+   "role": "speaker",
+   "off": 2576,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0055",
+   "role": "dialogue",
+   "off": 2588,
+   "bytes": 40,
+   "jp": "…これは…作った私が…@n処分しようと…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0056",
+   "role": "speaker",
+   "off": 2640,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0057",
+   "role": "dialogue",
+   "off": 2652,
+   "bytes": 36,
+   "jp": "え？@n受け取らなかったのではなく…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0058",
+   "role": "speaker",
+   "off": 2700,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0059",
+   "role": "dialogue",
+   "off": 2712,
+   "bytes": 58,
+   "jp": "…まさか私から…@nチョコをもらえるとは…@n思っていなくて…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0060",
+   "role": "speaker",
+   "off": 2782,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0061",
+   "role": "dialogue",
+   "off": 2794,
+   "bytes": 48,
+   "jp": "…嬉しさのあまり、@n思わず固まってしまったって？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0062",
+   "role": "speaker",
+   "off": 2854,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0063",
+   "role": "dialogue",
+   "off": 2866,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0064",
+   "role": "speaker",
+   "off": 2888,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0065",
+   "role": "dialogue",
+   "off": 2900,
+   "bytes": 18,
+   "jp": "私の…早とちり…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0066",
+   "role": "speaker",
+   "off": 2930,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0067",
+   "role": "dialogue",
+   "off": 2942,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0068",
+   "role": "speaker",
+   "off": 2964,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0069",
+   "role": "dialogue",
+   "off": 2976,
+   "bytes": 38,
+   "jp": "では、一緒に…@n食べていただけますか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0070",
+   "role": "speaker",
+   "off": 3026,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0071",
+   "role": "dialogue",
+   "off": 3038,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0072",
+   "role": "speaker",
+   "off": 3060,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0073",
+   "role": "dialogue",
+   "off": 3072,
+   "bytes": 42,
+   "jp": "本当は知ってます、@nバレンタインの事……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0074",
+   "role": "speaker",
+   "off": 3126,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0075",
+   "role": "dialogue",
+   "off": 3138,
+   "bytes": 28,
+   "jp": "……私も、@n女の子ですから。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_23#0076",
+   "role": "dialogue",
+   "off": 3254,
+   "bytes": 43,
+   "jp": "@jお嬢様は@n{3猫の飛翔！}@nをマスターした！",
+   "en": ""
+  }
+ ]
+}

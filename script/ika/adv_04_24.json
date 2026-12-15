@@ -1,0 +1,638 @@
+{
+ "source": "scra/adv_04_24.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_24#0001",
+   "role": "speaker",
+   "off": 345,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0002",
+   "role": "dialogue",
+   "off": 373,
+   "bytes": 34,
+   "jp": "なんだか…@n果たし状が届きました…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0003",
+   "role": "speaker",
+   "off": 431,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0004",
+   "role": "dialogue",
+   "off": 467,
+   "bytes": 16,
+   "jp": "………悪霊から。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0005",
+   "role": "speaker",
+   "off": 513,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0006",
+   "role": "dialogue",
+   "off": 541,
+   "bytes": 34,
+   "jp": "日本の郵便局って…@nすごいですね。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0007",
+   "role": "speaker",
+   "off": 601,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0008",
+   "role": "dialogue",
+   "off": 637,
+   "bytes": 36,
+   "jp": "あら…もう@n来ちゃったみたいですね。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0009",
+   "role": "speaker",
+   "off": 703,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0010",
+   "role": "dialogue",
+   "off": 731,
+   "bytes": 38,
+   "jp": "では謹んで、@n除霊させていただきます。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0011",
+   "role": "speaker",
+   "off": 857,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0012",
+   "role": "dialogue",
+   "off": 885,
+   "bytes": 18,
+   "jp": "…え？@n速い……！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0013",
+   "role": "speaker",
+   "off": 935,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0014",
+   "role": "dialogue",
+   "off": 963,
+   "bytes": 44,
+   "jp": "だ…大丈夫です…@n助けていただいたお陰で……",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0015",
+   "role": "speaker",
+   "off": 1031,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0016",
+   "role": "dialogue",
+   "off": 1059,
+   "bytes": 44,
+   "jp": "…あっ…お怪我をっ…@nだっ、大丈夫ですか！？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0017",
+   "role": "speaker",
+   "off": 1127,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0018",
+   "role": "dialogue",
+   "off": 1171,
+   "bytes": 20,
+   "jp": "…………許しません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0019",
+   "role": "speaker",
+   "off": 1285,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0020",
+   "role": "dialogue",
+   "off": 1297,
+   "bytes": 20,
+   "jp": "覚悟、してください。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0021",
+   "role": "speaker",
+   "off": 1329,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0022",
+   "role": "dialogue",
+   "off": 1349,
+   "bytes": 6,
+   "jp": "いざ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0023",
+   "role": "speaker",
+   "off": 1468,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0024",
+   "role": "dialogue",
+   "off": 1510,
+   "bytes": 14,
+   "jp": "成仏なさって。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0025",
+   "role": "speaker",
+   "off": 1576,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0026",
+   "role": "dialogue",
+   "off": 1620,
+   "bytes": 42,
+   "jp": "…お怪我、大丈夫ですか！？@n痛みますか…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0027",
+   "role": "choice",
+   "off": 1694,
+   "bytes": 16,
+   "jp": "気にしなくて良い",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0028",
+   "role": "choice",
+   "off": 1720,
+   "bytes": 14,
+   "jp": "無事でよかった",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0029",
+   "role": "choice",
+   "off": 1744,
+   "bytes": 24,
+   "jp": "じゃあなんかごほうびを…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0030",
+   "role": "speaker",
+   "off": 1886,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0031",
+   "role": "dialogue",
+   "off": 1930,
+   "bytes": 34,
+   "jp": "そ、そんな…@nだって、傷の手当を…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0032",
+   "role": "speaker",
+   "off": 1982,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0033",
+   "role": "dialogue",
+   "off": 2014,
+   "bytes": 18,
+   "jp": "……大丈夫って……",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0034",
+   "role": "speaker",
+   "off": 2056,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0035",
+   "role": "dialogue",
+   "off": 2088,
+   "bytes": 22,
+   "jp": "わ、私のせいです……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0036",
+   "role": "speaker",
+   "off": 2134,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0037",
+   "role": "dialogue",
+   "off": 2162,
+   "bytes": 76,
+   "jp": "……もう、あなたに、@nお怪我をさせるようなことは、@n二度としたくありません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0038",
+   "role": "speaker",
+   "off": 2279,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0039",
+   "role": "dialogue",
+   "off": 2307,
+   "bytes": 20,
+   "jp": "あなたのおかげです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0040",
+   "role": "speaker",
+   "off": 2351,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0041",
+   "role": "dialogue",
+   "off": 2383,
+   "bytes": 34,
+   "jp": "あなたが、@n助けてくれたから……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0042",
+   "role": "speaker",
+   "off": 2453,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0043",
+   "role": "dialogue",
+   "off": 2481,
+   "bytes": 42,
+   "jp": "私は平気ですけど…@nそれよりそのお怪我…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0044",
+   "role": "speaker",
+   "off": 2547,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0045",
+   "role": "dialogue",
+   "off": 2559,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0046",
+   "role": "speaker",
+   "off": 2593,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0047",
+   "role": "dialogue",
+   "off": 2621,
+   "bytes": 54,
+   "jp": "……もう、二度と、@nあなたに痛い思いは…@nさせません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0048",
+   "role": "speaker",
+   "off": 2716,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0049",
+   "role": "dialogue",
+   "off": 2752,
+   "bytes": 10,
+   "jp": "ごほうび？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0050",
+   "role": "speaker",
+   "off": 2792,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0051",
+   "role": "dialogue",
+   "off": 2820,
+   "bytes": 24,
+   "jp": "あの…@n具体的には何を？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0052",
+   "role": "speaker",
+   "off": 2856,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0053",
+   "role": "dialogue",
+   "off": 2892,
+   "bytes": 26,
+   "jp": "え？@n包帯とキズ薬ですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0054",
+   "role": "speaker",
+   "off": 2948,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0055",
+   "role": "dialogue",
+   "off": 2976,
+   "bytes": 18,
+   "jp": "…え？@n止血を…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0056",
+   "role": "speaker",
+   "off": 3018,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0057",
+   "role": "dialogue",
+   "off": 3062,
+   "bytes": 54,
+   "jp": "わかりました。@n出来るだけがんばって@nやってみますね。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0058",
+   "role": "speaker",
+   "off": 3146,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0059",
+   "role": "dialogue",
+   "off": 3174,
+   "bytes": 26,
+   "jp": "…………えいっ！　えいっ！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0060",
+   "role": "speaker",
+   "off": 3212,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0061",
+   "role": "dialogue",
+   "off": 3256,
+   "bytes": 22,
+   "jp": "…………あ、ミイラ男。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0062",
+   "role": "speaker",
+   "off": 3319,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0063",
+   "role": "dialogue",
+   "off": 3363,
+   "bytes": 44,
+   "jp": "……とにかく、今回は、@n私のミスでした……。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0064",
+   "role": "speaker",
+   "off": 3425,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0065",
+   "role": "dialogue",
+   "off": 3453,
+   "bytes": 16,
+   "jp": "私、決めました。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0066",
+   "role": "speaker",
+   "off": 3493,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0067",
+   "role": "dialogue",
+   "off": 3521,
+   "bytes": 56,
+   "jp": "あなたをもう@n悪霊退治に巻き込むわけには@nいきません…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0068",
+   "role": "speaker",
+   "off": 3601,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0069",
+   "role": "dialogue",
+   "off": 3633,
+   "bytes": 50,
+   "jp": "あなたを危険な目に@nあわせるわけには@nいきません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0070",
+   "role": "speaker",
+   "off": 3707,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0071",
+   "role": "dialogue",
+   "off": 3727,
+   "bytes": 12,
+   "jp": "でも………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0072",
+   "role": "speaker",
+   "off": 3775,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0073",
+   "role": "dialogue",
+   "off": 3819,
+   "bytes": 54,
+   "jp": "私が危険な目にあったら@nどうすればいいんでしょうか…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0074",
+   "role": "speaker",
+   "off": 3891,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0075",
+   "role": "dialogue",
+   "off": 3903,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0076",
+   "role": "speaker",
+   "off": 3937,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0077",
+   "role": "dialogue",
+   "off": 3957,
+   "bytes": 20,
+   "jp": "…………すいません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0078",
+   "role": "speaker",
+   "off": 4001,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_24#0079",
+   "role": "dialogue",
+   "off": 4029,
+   "bytes": 38,
+   "jp": "もう少し、@n頼りにしても@nいいですか？",
+   "en": ""
+  }
+ ]
+}

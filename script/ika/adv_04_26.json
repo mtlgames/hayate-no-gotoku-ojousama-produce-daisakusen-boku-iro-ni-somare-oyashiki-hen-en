@@ -1,0 +1,214 @@
+{
+ "source": "scra/adv_04_26.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_26#0001",
+   "role": "speaker",
+   "off": 357,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0002",
+   "role": "dialogue",
+   "off": 377,
+   "bytes": 8,
+   "jp": "あっ……",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0003",
+   "role": "speaker",
+   "off": 397,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0004",
+   "role": "dialogue",
+   "off": 425,
+   "bytes": 22,
+   "jp": "…っという間でしたね。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0005",
+   "role": "speaker",
+   "off": 459,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0006",
+   "role": "dialogue",
+   "off": 487,
+   "bytes": 40,
+   "jp": "初めてお会いしてから、@nもう３ヶ月も…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0007",
+   "role": "speaker",
+   "off": 563,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0008",
+   "role": "dialogue",
+   "off": 583,
+   "bytes": 58,
+   "jp": "なんだか…@nいろいろなことを@n教えていただいた気がします。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0009",
+   "role": "speaker",
+   "off": 659,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0010",
+   "role": "dialogue",
+   "off": 683,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0011",
+   "role": "speaker",
+   "off": 729,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0012",
+   "role": "dialogue",
+   "off": 749,
+   "bytes": 24,
+   "jp": "あ、あの…@nこれからは…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0013",
+   "role": "speaker",
+   "off": 797,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0014",
+   "role": "dialogue",
+   "off": 841,
+   "bytes": 42,
+   "jp": "………。@nどう…@nなされるのでしょうか…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0015",
+   "role": "speaker",
+   "off": 969,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0016",
+   "role": "dialogue",
+   "off": 981,
+   "bytes": 22,
+   "jp": "聞いていただけますか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0017",
+   "role": "speaker",
+   "off": 1029,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0018",
+   "role": "dialogue",
+   "off": 1041,
+   "bytes": 50,
+   "jp": "あの、これからも、@n私の事を助けて…くれませんか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0019",
+   "role": "speaker",
+   "off": 1121,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0020",
+   "role": "dialogue",
+   "off": 1133,
+   "bytes": 54,
+   "jp": "あ、え、違います、@nあの、@nお仕事の方だけじゃなくて。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0021",
+   "role": "speaker",
+   "off": 1217,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0022",
+   "role": "dialogue",
+   "off": 1229,
+   "bytes": 60,
+   "jp": "あなた…なら……@n一緒にいてくれるんじゃって…@n思えるから…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0023",
+   "role": "speaker",
+   "off": 1319,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0024",
+   "role": "dialogue",
+   "off": 1331,
+   "bytes": 28,
+   "jp": "一緒にいて、欲しいんです……",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0025",
+   "role": "speaker",
+   "off": 1389,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_26#0026",
+   "role": "dialogue",
+   "off": 1401,
+   "bytes": 12,
+   "jp": "私のそばに…",
+   "en": ""
+  }
+ ]
+}

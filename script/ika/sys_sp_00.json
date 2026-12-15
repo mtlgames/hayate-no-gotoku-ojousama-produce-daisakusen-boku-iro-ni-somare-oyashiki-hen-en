@@ -1,0 +1,38 @@
+{
+ "source": "scra/sys_sp_00.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_sp_00#0001",
+   "role": "speaker",
+   "off": 298,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "sys_sp_00#0002",
+   "role": "dialogue",
+   "off": 322,
+   "bytes": 38,
+   "jp": "発売日に買ってくれたのね。@n嬉しいわ。",
+   "en": ""
+  },
+  {
+   "id": "sys_sp_00#0003",
+   "role": "speaker",
+   "off": 388,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "sys_sp_00#0004",
+   "role": "dialogue",
+   "off": 412,
+   "bytes": 72,
+   "jp": "ホワイトデーのお返しにくれた@nこの衣装も……@nちょっと恥ずかしいけど……",
+   "en": ""
+  }
+ ]
+}

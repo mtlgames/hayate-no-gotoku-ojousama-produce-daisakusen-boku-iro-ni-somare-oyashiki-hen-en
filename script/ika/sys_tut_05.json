@@ -1,0 +1,70 @@
+{
+ "source": "scra/sys_tut_05.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_tut_05#0001",
+   "role": "speaker",
+   "off": 260,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0002",
+   "role": "dialogue",
+   "off": 274,
+   "bytes": 40,
+   "jp": "いよいよ、お嬢様コンテストの@n開始です！",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0003",
+   "role": "speaker",
+   "off": 326,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0004",
+   "role": "dialogue",
+   "off": 340,
+   "bytes": 72,
+   "jp": "コンテストは、お嬢様とお嬢様のプライドを賭けた一騎打ち方式で行われます。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0005",
+   "role": "speaker",
+   "off": 464,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0006",
+   "role": "dialogue",
+   "off": 478,
+   "bytes": 62,
+   "jp": "あなたが戦いたい、勝ちたい@nお嬢様は、@nいったいどなたですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0007",
+   "role": "speaker",
+   "off": 552,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_05#0008",
+   "role": "dialogue",
+   "off": 566,
+   "bytes": 26,
+   "jp": "さあ、指名をしてください。",
+   "en": ""
+  }
+ ]
+}

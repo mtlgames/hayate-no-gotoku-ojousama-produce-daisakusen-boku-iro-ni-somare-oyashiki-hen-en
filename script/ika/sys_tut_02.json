@@ -1,0 +1,86 @@
+{
+ "source": "scra/sys_tut_02.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_tut_02#0001",
+   "role": "speaker",
+   "off": 260,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0002",
+   "role": "dialogue",
+   "off": 274,
+   "bytes": 80,
+   "jp": "ここでは、現在のお嬢様の実力がどれくらいなのかが分かるようになっているんですよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0003",
+   "role": "speaker",
+   "off": 420,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0004",
+   "role": "dialogue",
+   "off": 434,
+   "bytes": 46,
+   "jp": "左画面にはお嬢様の属性や@n現在いるファンの数、",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0005",
+   "role": "speaker",
+   "off": 516,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0006",
+   "role": "dialogue",
+   "off": 530,
+   "bytes": 84,
+   "jp": "右画面にはパラメーターの高さや現在のコーディネイトについての情報が表示されています。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0007",
+   "role": "speaker",
+   "off": 626,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0008",
+   "role": "dialogue",
+   "off": 640,
+   "bytes": 80,
+   "jp": "パラメーターは高ければ@n高いほど、コンテストにおいて@n強い力を発揮するでしょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0009",
+   "role": "speaker",
+   "off": 756,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_02#0010",
+   "role": "dialogue",
+   "off": 770,
+   "bytes": 54,
+   "jp": "コンテストで勝つためには、@n自己管理は徹底的に…です！",
+   "en": ""
+  }
+ ]
+}

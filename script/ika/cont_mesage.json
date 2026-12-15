@@ -1,0 +1,2358 @@
+{
+ "source": "scra/cont_mesage.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "cont_mesage#0001",
+   "role": "contest",
+   "off": 781,
+   "bytes": 52,
+   "jp": "さぁここで、@nお嬢様コンテストの@n説明をしましょう。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0002",
+   "role": "contest",
+   "off": 837,
+   "bytes": 60,
+   "jp": "さて、このお嬢様@nコンテストとは、一体@nどうすればいいのか？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0003",
+   "role": "contest",
+   "off": 901,
+   "bytes": 48,
+   "jp": "ここで、この@nお嬢様コンテストの@n説明をします。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0004",
+   "role": "contest",
+   "off": 975,
+   "bytes": 54,
+   "jp": "よく理解して@nお嬢様コンテストを@n勝ち抜いてください。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0005",
+   "role": "contest",
+   "off": 1055,
+   "bytes": 46,
+   "jp": "こ、こら、@n説明中に「進む」を@nタッチすんな！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0006",
+   "role": "contest",
+   "off": 1105,
+   "bytes": 46,
+   "jp": "ちょっと、@n説明中に「進む」を@nタッチしない！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0007",
+   "role": "contest",
+   "off": 1155,
+   "bytes": 44,
+   "jp": "ダ、ダメ、@n説明は最後まで@n聞いてください！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0008",
+   "role": "contest",
+   "off": 1224,
+   "bytes": 60,
+   "jp": "といった観客を@nアピールによって多く@n獲得した方の勝ちです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0009",
+   "role": "contest",
+   "off": 1310,
+   "bytes": 58,
+   "jp": "ファン層にあわせて@n上手にアピールを@n使い分けてください。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0010",
+   "role": "contest",
+   "off": 1387,
+   "bytes": 52,
+   "jp": "白色の観客は@n無属性！どの属性の@nお嬢様でも大丈夫！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0011",
+   "role": "contest",
+   "off": 1459,
+   "bytes": 52,
+   "jp": "強力アピールで@n一気に獲得！@n実はかなりの浮気性！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0012",
+   "role": "contest",
+   "off": 1530,
+   "bytes": 38,
+   "jp": "黄色の観客は@n&0お嬢様の@nファンです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0013",
+   "role": "contest",
+   "off": 1588,
+   "bytes": 38,
+   "jp": "&0ファンは@n&0アピールに@nすごく弱い！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0014",
+   "role": "contest",
+   "off": 1645,
+   "bytes": 36,
+   "jp": "緑の観客は@n&1お嬢様の@nファンです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0015",
+   "role": "contest",
+   "off": 1701,
+   "bytes": 42,
+   "jp": "&1ファンは@n&1アピールが@nとにかく大好き！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0016",
+   "role": "contest",
+   "off": 1762,
+   "bytes": 38,
+   "jp": "水色の観客は@n&2お嬢様の@nファンです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0017",
+   "role": "contest",
+   "off": 1820,
+   "bytes": 40,
+   "jp": "&2ファンは@n&2アピールに@nまいっちゃう！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0018",
+   "role": "contest",
+   "off": 1879,
+   "bytes": 38,
+   "jp": "青色の観客は@n&3お嬢様の@nファンです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0019",
+   "role": "contest",
+   "off": 1937,
+   "bytes": 44,
+   "jp": "&3ファンは@n&3アピールに@nゾクゾクしちゃう！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0020",
+   "role": "contest",
+   "off": 2000,
+   "bytes": 40,
+   "jp": "ピンクの観客は@n&4お嬢様の@nファンです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0021",
+   "role": "contest",
+   "off": 2060,
+   "bytes": 40,
+   "jp": "&4ファンは@n&4アピールに@nもうメロメロ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0022",
+   "role": "contest",
+   "off": 2119,
+   "bytes": 38,
+   "jp": "紫色の観客は@n&5お嬢様の@nファンです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0023",
+   "role": "contest",
+   "off": 2177,
+   "bytes": 44,
+   "jp": "&5ファンは@n&5アピールで@n昇天しちゃいます！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0024",
+   "role": "contest",
+   "off": 2234,
+   "bytes": 56,
+   "jp": "さて、そろそろ@n画面右下のボタンを@nタッチしてください。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0025",
+   "role": "contest",
+   "off": 2294,
+   "bytes": 56,
+   "jp": "では、そろそろ@n画面右下のボタンを@nタッチしてください。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0026",
+   "role": "contest",
+   "off": 2354,
+   "bytes": 42,
+   "jp": "さぁ、コンテストの@n再開はまだでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0027",
+   "role": "contest",
+   "off": 2400,
+   "bytes": 58,
+   "jp": "さぁ、もしかして@nこのままコンテストは@n再開されないのか！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0028",
+   "role": "contest",
+   "off": 2462,
+   "bytes": 50,
+   "jp": "おっと、ここで放置@nしても隠し要素は@nないようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0029",
+   "role": "contest",
+   "off": 2530,
+   "bytes": 46,
+   "jp": "さぁ始まりました。@n第%d回@nお嬢様コンテスト！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0030",
+   "role": "contest",
+   "off": 2594,
+   "bytes": 46,
+   "jp": "さぁ始まりました。@n第%d回@nお嬢様コンテスト！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0031",
+   "role": "contest",
+   "off": 2644,
+   "bytes": 48,
+   "jp": "恒例となった@nお嬢様コンテストも@n今回で%d回目！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0032",
+   "role": "contest",
+   "off": 2696,
+   "bytes": 42,
+   "jp": "さぁ%d回目になりました@nお嬢様コンテスト！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0033",
+   "role": "contest",
+   "off": 2756,
+   "bytes": 56,
+   "jp": "さぁ、長かった@nお嬢様コンテストも@nいよいよファイナル！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0034",
+   "role": "contest",
+   "off": 2831,
+   "bytes": 58,
+   "jp": "さぁ、真の@nお嬢様はどちらなのか！@n白黒つける対戦プレイ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0035",
+   "role": "contest",
+   "off": 2893,
+   "bytes": 54,
+   "jp": "さぁ、ファン待望の@n夢の対決！@n対戦プレイの開始です！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0036",
+   "role": "contest",
+   "off": 2966,
+   "bytes": 28,
+   "jp": "@1と@n%1@n執事は、会場右側！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0037",
+   "role": "contest",
+   "off": 3013,
+   "bytes": 32,
+   "jp": "@2と@n%2@n執事は、左側に構えた！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0038",
+   "role": "contest",
+   "off": 3061,
+   "bytes": 46,
+   "jp": "会場にぞくぞくと観客が@n入場してまいりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0039",
+   "role": "contest",
+   "off": 3111,
+   "bytes": 50,
+   "jp": "さぁ一斉に観客が@n場内におしよせて@nまいりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0040",
+   "role": "contest",
+   "off": 3165,
+   "bytes": 52,
+   "jp": "会場の門が開いて@n観客がなだれこんで@nまいりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0041",
+   "role": "contest",
+   "off": 3221,
+   "bytes": 48,
+   "jp": "さぁ来ました！@n今日最初の観客たち@nの入場です。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0042",
+   "role": "contest",
+   "off": 3273,
+   "bytes": 58,
+   "jp": "観客も走って入場！@n場内のボルテージが@n一気にあがります！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0043",
+   "role": "contest",
+   "off": 3335,
+   "bytes": 62,
+   "jp": "まるで地鳴りです！@n観客の入場で地震の@nように揺れています！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0044",
+   "role": "contest",
+   "off": 3401,
+   "bytes": 60,
+   "jp": "すさまじい勢いで@n入場してくる観客たち！@n転ぶと危険だぞ！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0045",
+   "role": "contest",
+   "off": 3465,
+   "bytes": 62,
+   "jp": "これはすごいぞ！@nコンテストが始まるなり@nこの盛り上がりか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0046",
+   "role": "contest",
+   "off": 3531,
+   "bytes": 58,
+   "jp": "観客入場！！@nスタッフの注意を守って@n走らないでください！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0047",
+   "role": "contest",
+   "off": 3593,
+   "bytes": 58,
+   "jp": "感じます！@n観客の熱気を感じます！@nしょっぱなから大暴走！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0048",
+   "role": "contest",
+   "off": 3655,
+   "bytes": 46,
+   "jp": "お嬢様への愛が@n止まらない！@n観客入場です！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0049",
+   "role": "contest",
+   "off": 3717,
+   "bytes": 46,
+   "jp": "続けてぞくぞくと観客が@n入場してまいりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0050",
+   "role": "contest",
+   "off": 3767,
+   "bytes": 50,
+   "jp": "さぁ新たな観客が@n場内におしよせて@nまいりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0051",
+   "role": "contest",
+   "off": 3821,
+   "bytes": 60,
+   "jp": "待ちくたびれた様子も@nなく新しい観客が@n走ってまいりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0052",
+   "role": "contest",
+   "off": 3885,
+   "bytes": 50,
+   "jp": "続けて来ました！@n熱い観客たちが魂の@nの入場です。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0053",
+   "role": "contest",
+   "off": 3939,
+   "bytes": 62,
+   "jp": "観客も走って入場！@n場内のボルテージが@n再びあがっていきます！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0054",
+   "role": "contest",
+   "off": 4005,
+   "bytes": 66,
+   "jp": "皆さんの気合もすごい！@nお嬢様を少しでも早く@n見ようと猛ダッシュ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0055",
+   "role": "contest",
+   "off": 4075,
+   "bytes": 60,
+   "jp": "来たぞ、また来たぞ！？@n観客たちの勢いはもう@n止められない！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0056",
+   "role": "contest",
+   "off": 4139,
+   "bytes": 62,
+   "jp": "まだまだ終わらない！@n次の観客たちもどんどん@nやって来ました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0057",
+   "role": "contest",
+   "off": 4205,
+   "bytes": 62,
+   "jp": "さぁどれだけ来る！？@n次から次へと現れる@n観客たちの大奔流だ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0058",
+   "role": "contest",
+   "off": 4271,
+   "bytes": 56,
+   "jp": "驚きました！この熱狂は@n一体どこからやって@n来るのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0059",
+   "role": "contest",
+   "off": 4343,
+   "bytes": 38,
+   "jp": "さぁこれが最後の@n観客たちでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0060",
+   "role": "contest",
+   "off": 4385,
+   "bytes": 46,
+   "jp": "いよいよこれが@n最終ラウンドと@nなりそうです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0061",
+   "role": "contest",
+   "off": 4435,
+   "bytes": 40,
+   "jp": "さぁ大詰め。私も@nドキドキしてきました。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0062",
+   "role": "contest",
+   "off": 4479,
+   "bytes": 54,
+   "jp": "いよいよ最終ラウンド。@n@5が@n逃げ切ってしまうのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0063",
+   "role": "contest",
+   "off": 4537,
+   "bytes": 52,
+   "jp": "いよいよ最終ラウンド。@n@6の@n巻き返しはあるのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0064",
+   "role": "contest",
+   "off": 4604,
+   "bytes": 40,
+   "jp": "場内の観客は@n&aファンが@n多いようです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0065",
+   "role": "contest",
+   "off": 4648,
+   "bytes": 44,
+   "jp": "場内の観客では@n&aファンが@n優勢でしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0066",
+   "role": "contest",
+   "off": 4696,
+   "bytes": 40,
+   "jp": "&aファンの@n歓声が多く聞こえて@nきます。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0067",
+   "role": "contest",
+   "off": 4740,
+   "bytes": 42,
+   "jp": "見たところ、@n&aファンが@n多いようですね。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0068",
+   "role": "contest",
+   "off": 4786,
+   "bytes": 46,
+   "jp": "場内は多数の@n&aファンで@n溢れかえっています。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0069",
+   "role": "contest",
+   "off": 4836,
+   "bytes": 46,
+   "jp": "これは……？@n&aファンの姿が@n目立つようです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0070",
+   "role": "contest",
+   "off": 4886,
+   "bytes": 42,
+   "jp": "観客のメインは…@n&aファンの@nようですね。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0071",
+   "role": "contest",
+   "off": 4932,
+   "bytes": 34,
+   "jp": "&aファンが@n多数を占める模様です！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0072",
+   "role": "contest",
+   "off": 4970,
+   "bytes": 46,
+   "jp": "狙いどころは…@n&aファン@nじゃないでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0073",
+   "role": "contest",
+   "off": 5020,
+   "bytes": 50,
+   "jp": "そうですね、今は@n&aファンの@n期待が大きそうです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0074",
+   "role": "contest",
+   "off": 5085,
+   "bytes": 48,
+   "jp": "場内は&aファン@n&bファンが@n多数を占めています！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0075",
+   "role": "contest",
+   "off": 5137,
+   "bytes": 38,
+   "jp": "&aファン、@n&bファンと、@n互いに熱い！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0076",
+   "role": "contest",
+   "off": 5179,
+   "bytes": 42,
+   "jp": "&aファンか、@nそれともここは@n&bファンか？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0077",
+   "role": "contest",
+   "off": 5225,
+   "bytes": 48,
+   "jp": "&aファンと、@n&bファンの@nどちらも負けていない！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0078",
+   "role": "contest",
+   "off": 5277,
+   "bytes": 46,
+   "jp": "一体どっちが多い！？@n&aファンと、@n&bファン！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0079",
+   "role": "contest",
+   "off": 5327,
+   "bytes": 44,
+   "jp": "目に付くのは、@n&aファンと、@n&bファンです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0080",
+   "role": "contest",
+   "off": 5375,
+   "bytes": 46,
+   "jp": "&aファンと、@n&bファン。@nメインはこの２勢力！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0081",
+   "role": "contest",
+   "off": 5425,
+   "bytes": 46,
+   "jp": "どちらも譲らない！@n&aファンと、@n&bファンだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0082",
+   "role": "contest",
+   "off": 5475,
+   "bytes": 46,
+   "jp": "２大勢力が競り合う！@n&aファンと、@n&bファン！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0083",
+   "role": "contest",
+   "off": 5536,
+   "bytes": 42,
+   "jp": "場内は&aファン@n一色に染められて@nいます。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0084",
+   "role": "contest",
+   "off": 5582,
+   "bytes": 36,
+   "jp": "おっと今回は@n&aファンの@n独壇場だ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0085",
+   "role": "contest",
+   "off": 5622,
+   "bytes": 48,
+   "jp": "&aファンを@n互いに奪い合う展開に@nなりそうです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0086",
+   "role": "contest",
+   "off": 5674,
+   "bytes": 38,
+   "jp": "&a、&a@nどこかしこも&a@nファンばかり！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0087",
+   "role": "contest",
+   "off": 5716,
+   "bytes": 56,
+   "jp": "おおっと！世の中には@nこんなにも&a@nファンがいたのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0088",
+   "role": "contest",
+   "off": 5776,
+   "bytes": 48,
+   "jp": "これはびっくり！@n&aファンの@n多さに驚きました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0089",
+   "role": "contest",
+   "off": 5828,
+   "bytes": 54,
+   "jp": "なんということか！？@nそこにいるのは多数の@n&aファン！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0090",
+   "role": "contest",
+   "off": 5886,
+   "bytes": 56,
+   "jp": "&aファンが、@nこんなにいるとは！？@n予想も付かなかった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0091",
+   "role": "contest",
+   "off": 5946,
+   "bytes": 48,
+   "jp": "独占状態！！今回は@n&aファンが@nやたらに多いぞ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0092",
+   "role": "contest",
+   "off": 5998,
+   "bytes": 52,
+   "jp": "これはチャンスだ！@n&aファンを@n一点集中で狙えるぞ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0093",
+   "role": "contest",
+   "off": 6054,
+   "bytes": 50,
+   "jp": "圧倒的、ひたすら@n圧倒的な&a@nファンが会場を蹂躙！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0094",
+   "role": "contest",
+   "off": 6121,
+   "bytes": 48,
+   "jp": "さぁ場内に残った@n&aファンを@nどうしていくのか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0095",
+   "role": "contest",
+   "off": 6173,
+   "bytes": 52,
+   "jp": "この&aファンは@nキッチリとおさえて@nおきたいですね。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0096",
+   "role": "contest",
+   "off": 6229,
+   "bytes": 40,
+   "jp": "残った観客は@n&aファンが@n多いようです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0097",
+   "role": "contest",
+   "off": 6273,
+   "bytes": 44,
+   "jp": "残った観客では@n&aファンが@n優勢でしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0098",
+   "role": "contest",
+   "off": 6321,
+   "bytes": 48,
+   "jp": "残った&a@nファンの歓声が@n大きく聞こえてきます。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0099",
+   "role": "contest",
+   "off": 6389,
+   "bytes": 46,
+   "jp": "どうやら残ったのは@n&aファンが@n多いようです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0100",
+   "role": "contest",
+   "off": 6439,
+   "bytes": 56,
+   "jp": "さぁ次はどういった@nアピールの攻防に@nなるのでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0101",
+   "role": "contest",
+   "off": 6499,
+   "bytes": 50,
+   "jp": "さて次は両者とも@nどう動いてくるのか@n楽しみです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0102",
+   "role": "contest",
+   "off": 6553,
+   "bytes": 40,
+   "jp": "現時点では@n@5の@n方がリードしています。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0103",
+   "role": "contest",
+   "off": 6597,
+   "bytes": 60,
+   "jp": "ここは次のアピールが@n勝負の分かれ目に@nなるかもしれません。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0104",
+   "role": "contest",
+   "off": 6661,
+   "bytes": 42,
+   "jp": "まだまだ！勝負の行方は@n誰にも分りません！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0105",
+   "role": "contest",
+   "off": 6728,
+   "bytes": 30,
+   "jp": "@1も@n@2も@n一歩も譲りません。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0106",
+   "role": "contest",
+   "off": 6762,
+   "bytes": 46,
+   "jp": "この時点で両者@n同ファン数といった@n展開です。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0107",
+   "role": "contest",
+   "off": 6812,
+   "bytes": 44,
+   "jp": "素晴らしい互角の@n勝負模様となって@nいます。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0108",
+   "role": "contest",
+   "off": 6860,
+   "bytes": 34,
+   "jp": "@1、@n@2の@n２人とも一歩も引かず！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0109",
+   "role": "contest",
+   "off": 6898,
+   "bytes": 50,
+   "jp": "これは良い勝負！@n観客の皆さんも@n大満足でしょう！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0110",
+   "role": "contest",
+   "off": 6978,
+   "bytes": 44,
+   "jp": "まだまだ探り合い@nといった状況@nでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0111",
+   "role": "contest",
+   "off": 7037,
+   "bytes": 52,
+   "jp": "２人はどのような技を@n魅せてくれるのでしょう@nか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0112",
+   "role": "contest",
+   "off": 7093,
+   "bytes": 46,
+   "jp": "このコンテスト、@nまったく展開が@n読めません。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0113",
+   "role": "contest",
+   "off": 7143,
+   "bytes": 38,
+   "jp": "この場内、@n@1は@nどうもっていくのか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0114",
+   "role": "contest",
+   "off": 7185,
+   "bytes": 26,
+   "jp": "@1、@n@2@nともに気合充分。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0115",
+   "role": "contest",
+   "off": 7215,
+   "bytes": 54,
+   "jp": "この勝負、一瞬たりとも@n目をそらすことが@n出来ません！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0116",
+   "role": "contest",
+   "off": 7273,
+   "bytes": 32,
+   "jp": "@1、@n@2、@n２人とも負けるな～！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0117",
+   "role": "contest",
+   "off": 7309,
+   "bytes": 56,
+   "jp": "見てください、@n観客たちのこの興奮！@nこの盛り上がり！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0118",
+   "role": "contest",
+   "off": 7369,
+   "bytes": 34,
+   "jp": "@1、@n@2、@nどちらも応援してます！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0119",
+   "role": "contest",
+   "off": 7407,
+   "bytes": 56,
+   "jp": "さあ、この勝負どちらが@n先に仕掛けていく@nのでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0120",
+   "role": "contest",
+   "off": 7467,
+   "bytes": 66,
+   "jp": "目にこそ見えませんが、@n２人の間に、バチバチと@n火花が飛んでいる！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0121",
+   "role": "contest",
+   "off": 7537,
+   "bytes": 60,
+   "jp": "２人とも、お互いの@n出方をにらんでいる@n状態なのでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0122",
+   "role": "contest",
+   "off": 7601,
+   "bytes": 56,
+   "jp": "激しく揺れ動く！@n観客！観客！観客！@n一体どうなるんだ？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0123",
+   "role": "contest",
+   "off": 7661,
+   "bytes": 58,
+   "jp": "せつなさ大爆発！@n観客の皆さんの、@n熱いパトスを感じます！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0124",
+   "role": "contest",
+   "off": 7723,
+   "bytes": 54,
+   "jp": "吹き上げる烈風！@n２人のアピールが、@n会場を熱くする！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0125",
+   "role": "contest",
+   "off": 7781,
+   "bytes": 60,
+   "jp": "２人のアピールが、@nまるで稲妻のように@n場内を撃つでしょう。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0126",
+   "role": "contest",
+   "off": 7845,
+   "bytes": 50,
+   "jp": "@1は@n心臓に向かう折れた針！@n自爆、誘爆、ご用心。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0127",
+   "role": "contest",
+   "off": 7899,
+   "bytes": 48,
+   "jp": "@1が@nこれからどう仕掛けて@nいくのか、注目です！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0128",
+   "role": "contest",
+   "off": 7951,
+   "bytes": 42,
+   "jp": "@2の@n次のアピールが非常に@n気になります！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0129",
+   "role": "contest",
+   "off": 7997,
+   "bytes": 58,
+   "jp": "説明不要！！@n見てください、観客が@n巻き起こす大ウェーブ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0130",
+   "role": "contest",
+   "off": 8059,
+   "bytes": 50,
+   "jp": "光るカメラから、@nお嬢様に熱い視線が@n突き刺さる！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0131",
+   "role": "contest",
+   "off": 8113,
+   "bytes": 40,
+   "jp": "会場はココ、@n%a@nよりお送りしています。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0132",
+   "role": "contest",
+   "off": 8168,
+   "bytes": 46,
+   "jp": "このコンテスト、@nまだまだ展開が@n読めません。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0133",
+   "role": "contest",
+   "off": 8218,
+   "bytes": 38,
+   "jp": "この場内、@n@1は@nどうもっていくのか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0134",
+   "role": "contest",
+   "off": 8260,
+   "bytes": 26,
+   "jp": "@1、@n@2@nともに気合充分。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0135",
+   "role": "contest",
+   "off": 8290,
+   "bytes": 54,
+   "jp": "この勝負、一瞬たりとも@n目をそらすことが@n出来ません！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0136",
+   "role": "contest",
+   "off": 8348,
+   "bytes": 56,
+   "jp": "さぁ、この勝負は一体@nどうなってしまうの@nでしょうか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0137",
+   "role": "contest",
+   "off": 8408,
+   "bytes": 30,
+   "jp": "@1、@n@2、@n２人とも負けるな！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0138",
+   "role": "contest",
+   "off": 8442,
+   "bytes": 56,
+   "jp": "見てください、@n観客たちのこの興奮！@nこの盛り上がり！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0139",
+   "role": "contest",
+   "off": 8502,
+   "bytes": 34,
+   "jp": "@1、@n@2、@nどちらも応援してます！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0140",
+   "role": "contest",
+   "off": 8540,
+   "bytes": 50,
+   "jp": "中盤戦、どちらが@n先に仕掛けていく@nのでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0141",
+   "role": "contest",
+   "off": 8594,
+   "bytes": 54,
+   "jp": "これは……！@nどちらが勝っても@nおかしくはありません！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0142",
+   "role": "contest",
+   "off": 8652,
+   "bytes": 54,
+   "jp": "吹き上げる烈風！@n２人のアピールが、@n会場を熱くする！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0143",
+   "role": "contest",
+   "off": 8710,
+   "bytes": 46,
+   "jp": "@1、@nまだ実力の全ては@n見せてはいないのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0144",
+   "role": "contest",
+   "off": 8760,
+   "bytes": 50,
+   "jp": "@2、@nまだ実力の全てを出し@nきっていないはずです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0145",
+   "role": "contest",
+   "off": 8814,
+   "bytes": 44,
+   "jp": "まだ２人とも、本気には@nなっていないのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0146",
+   "role": "contest",
+   "off": 8862,
+   "bytes": 34,
+   "jp": "引き続き、@n%a@nよりお送りします。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0147",
+   "role": "contest",
+   "off": 8911,
+   "bytes": 52,
+   "jp": "この終盤戦、@nどんな展開が待っている@nのでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0148",
+   "role": "contest",
+   "off": 8967,
+   "bytes": 46,
+   "jp": "いよいよ最終局面を@nむかえようとして@nいます。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0149",
+   "role": "contest",
+   "off": 9017,
+   "bytes": 54,
+   "jp": "さぁラストへ向けて@nどんなドラマが待って@nいるのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0150",
+   "role": "contest",
+   "off": 9075,
+   "bytes": 48,
+   "jp": "@1は@nどんなアピールをもって@nくるのでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0151",
+   "role": "contest",
+   "off": 9127,
+   "bytes": 54,
+   "jp": "後半に差し掛かっても@nまだ決着の行方は@nわかりません。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0152",
+   "role": "contest",
+   "off": 9196,
+   "bytes": 38,
+   "jp": "少々、一方的な@n展開になってきました。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0153",
+   "role": "contest",
+   "off": 9238,
+   "bytes": 50,
+   "jp": "力の差がはっきりと@n表れる展開に@nなってきました。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0154",
+   "role": "contest",
+   "off": 9308,
+   "bytes": 28,
+   "jp": "@1、@n&hファンを@n狙いうち！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0155",
+   "role": "contest",
+   "off": 9340,
+   "bytes": 34,
+   "jp": "&hファンへ@n@1の@n華麗なアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0156",
+   "role": "contest",
+   "off": 9378,
+   "bytes": 32,
+   "jp": "@1、@n直接&hへ@n向けてアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0157",
+   "role": "contest",
+   "off": 9414,
+   "bytes": 28,
+   "jp": "@1、@n&hファンへ@nアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0158",
+   "role": "contest",
+   "off": 9446,
+   "bytes": 34,
+   "jp": "@1の@n狙いは、なんと@n&hファンだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0159",
+   "role": "contest",
+   "off": 9484,
+   "bytes": 28,
+   "jp": "@1、@n手堅く&hへ@nアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0160",
+   "role": "contest",
+   "off": 9516,
+   "bytes": 36,
+   "jp": "&hファンへ@n@1の@nアピールが決まる！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0161",
+   "role": "contest",
+   "off": 9556,
+   "bytes": 38,
+   "jp": "@1の@nアピールに場内の@n&hファン歓喜！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0162",
+   "role": "contest",
+   "off": 9614,
+   "bytes": 30,
+   "jp": "@2は@n&iファンを@n狙いうちだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0163",
+   "role": "contest",
+   "off": 9648,
+   "bytes": 28,
+   "jp": "そして、@n@2は@n&iを攻める！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0164",
+   "role": "contest",
+   "off": 9680,
+   "bytes": 42,
+   "jp": "@2も@n負けずに華麗な@nアピールで迎え撃つ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0165",
+   "role": "contest",
+   "off": 9726,
+   "bytes": 30,
+   "jp": "@2は@n&iファンへの@nアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0166",
+   "role": "contest",
+   "off": 9760,
+   "bytes": 32,
+   "jp": "@2、@n&iへ向けての@nアピールだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0167",
+   "role": "contest",
+   "off": 9796,
+   "bytes": 36,
+   "jp": "&iファンへ@n@2の@nアピールが決まる！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0168",
+   "role": "contest",
+   "off": 9836,
+   "bytes": 38,
+   "jp": "@2の@nアピールに場内の@n&iファン歓喜！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0169",
+   "role": "contest",
+   "off": 9894,
+   "bytes": 38,
+   "jp": "そして狙うは@n&hファンと@n&fファンだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0170",
+   "role": "contest",
+   "off": 9936,
+   "bytes": 40,
+   "jp": "&hファンと@n&fファンへ@n一気にアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0171",
+   "role": "contest",
+   "off": 9980,
+   "bytes": 46,
+   "jp": "&hファン、@n&fファンの@n歓声が同時にあがった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0172",
+   "role": "contest",
+   "off": 10046,
+   "bytes": 38,
+   "jp": "そして狙うは@n&iファンと@n&gファンだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0173",
+   "role": "contest",
+   "off": 10088,
+   "bytes": 40,
+   "jp": "&iファンと@n&gファンへ@n一気にアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0174",
+   "role": "contest",
+   "off": 10132,
+   "bytes": 46,
+   "jp": "&iファン、@n&gファンの@n歓声が同時にあがった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0175",
+   "role": "contest",
+   "off": 10200,
+   "bytes": 30,
+   "jp": "@1、@n&6ファンを@n直接狙った！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0176",
+   "role": "contest",
+   "off": 10234,
+   "bytes": 42,
+   "jp": "@1、@n強烈なアピールを@n&6ファンへ向ける！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0177",
+   "role": "contest",
+   "off": 10280,
+   "bytes": 40,
+   "jp": "@1、@nこれは&6ファンへ@nアピールなのか！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0178",
+   "role": "contest",
+   "off": 10324,
+   "bytes": 40,
+   "jp": "@1、@nここで&6ファンへ@n大勝負にでたー！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0179",
+   "role": "contest",
+   "off": 10386,
+   "bytes": 30,
+   "jp": "@2は@n&6ファンを@n直接狙った！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0180",
+   "role": "contest",
+   "off": 10420,
+   "bytes": 42,
+   "jp": "@2は@n強烈なアピールを@n&6ファンへ向ける！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0181",
+   "role": "contest",
+   "off": 10466,
+   "bytes": 40,
+   "jp": "@2は@nこれは&6ファンへ@nアピールなのか！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0182",
+   "role": "contest",
+   "off": 10510,
+   "bytes": 40,
+   "jp": "@2は@nここで&6ファンへ@n大勝負にでたー！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0183",
+   "role": "contest",
+   "off": 10571,
+   "bytes": 54,
+   "jp": "おおっと、両者ともに@n&hファンへ@nアピールをぶつけた！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0184",
+   "role": "contest",
+   "off": 10629,
+   "bytes": 50,
+   "jp": "なんと、お互いが同じ、@n&hファンへ@nアピールです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0185",
+   "role": "contest",
+   "off": 10683,
+   "bytes": 48,
+   "jp": "&hファンへ@n向けてお互いの@nアピールが交差する！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0186",
+   "role": "contest",
+   "off": 10735,
+   "bytes": 48,
+   "jp": "両者のアピールが@n&hファンへ@n同時にぶつかった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0187",
+   "role": "contest",
+   "off": 10787,
+   "bytes": 52,
+   "jp": "なんと、&i@nファンへアピールの@n真っ向勝負になった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0188",
+   "role": "contest",
+   "off": 10860,
+   "bytes": 32,
+   "jp": "これは意外な@n展開になりました！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0189",
+   "role": "contest",
+   "off": 10896,
+   "bytes": 50,
+   "jp": "&iファンには@nたまらない展開では@nないでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0190",
+   "role": "contest",
+   "off": 10950,
+   "bytes": 40,
+   "jp": "場内にいる@n&iファンが@n一気に動きます！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0191",
+   "role": "contest",
+   "off": 10994,
+   "bytes": 42,
+   "jp": "さぁ&i@nファンはどちらへ@n多く動くのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0192",
+   "role": "contest",
+   "off": 11057,
+   "bytes": 46,
+   "jp": "これはいったい！@n@1の@nアピールは空を切った！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0193",
+   "role": "contest",
+   "off": 11107,
+   "bytes": 44,
+   "jp": "@1の@nアピールは場内の@n観客に届かないのか！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0194",
+   "role": "contest",
+   "off": 11172,
+   "bytes": 46,
+   "jp": "これはいったい！@n@2の@nアピールは空を切った！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0195",
+   "role": "contest",
+   "off": 11222,
+   "bytes": 44,
+   "jp": "@2の@nアピールは場内の@n観客に届かないのか！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0196",
+   "role": "contest",
+   "off": 11291,
+   "bytes": 42,
+   "jp": "@1の@n&cアピールは@n観客には届いていない！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0197",
+   "role": "contest",
+   "off": 11337,
+   "bytes": 42,
+   "jp": "&cアピールは@n空振り！どうしたんだ、@n@1！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0198",
+   "role": "contest",
+   "off": 11404,
+   "bytes": 42,
+   "jp": "@2の@n&dアピールは@n観客には届いていない！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0199",
+   "role": "contest",
+   "off": 11450,
+   "bytes": 42,
+   "jp": "&dアピールは@n空振り！どうしたんだ、@n@2！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0200",
+   "role": "contest",
+   "off": 11510,
+   "bytes": 42,
+   "jp": "おおっと、ピッタリ@n同数のファンが動いた！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0201",
+   "role": "contest",
+   "off": 11556,
+   "bytes": 34,
+   "jp": "これは熱い！@n両者一歩も譲らない！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0202",
+   "role": "contest",
+   "off": 11594,
+   "bytes": 60,
+   "jp": "これは真っ二つ！@nお互いに同数のファンを@n獲得したようです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0203",
+   "role": "contest",
+   "off": 11672,
+   "bytes": 48,
+   "jp": "２人のアピール力は@nほぼ互角！！@n良い勝負です！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0204",
+   "role": "contest",
+   "off": 11724,
+   "bytes": 58,
+   "jp": "両者とも、まだ手の内は@n明かさないのか！@nほぼ互角の勝負！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0205",
+   "role": "contest",
+   "off": 11786,
+   "bytes": 58,
+   "jp": "若干の差はあるものの、@nこれは互角と言って@nいいでしょう。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0206",
+   "role": "contest",
+   "off": 11864,
+   "bytes": 38,
+   "jp": "@3の@nアピールが効いている@nかぁ～！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0207",
+   "role": "contest",
+   "off": 11906,
+   "bytes": 24,
+   "jp": "@3の@n方がやや優勢か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0208",
+   "role": "contest",
+   "off": 11934,
+   "bytes": 24,
+   "jp": "@3の@n方が一枚上手か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0209",
+   "role": "contest",
+   "off": 11962,
+   "bytes": 44,
+   "jp": "どうやら今回の数は@n@3の@n方が多いようです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0210",
+   "role": "contest",
+   "off": 12010,
+   "bytes": 44,
+   "jp": "どうやら差がついたか！@nこれはキツイ、@n@4！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0211",
+   "role": "contest",
+   "off": 12058,
+   "bytes": 32,
+   "jp": "@4、@n今回はわずかに@n劣勢か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0212",
+   "role": "contest",
+   "off": 12094,
+   "bytes": 44,
+   "jp": "@4、@n今回は少し狙いを@n読み間違えたのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0213",
+   "role": "contest",
+   "off": 12158,
+   "bytes": 26,
+   "jp": "@3、@nこれは圧倒的だ～！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0214",
+   "role": "contest",
+   "off": 12188,
+   "bytes": 26,
+   "jp": "@3、@n一気に決めるのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0215",
+   "role": "contest",
+   "off": 12218,
+   "bytes": 40,
+   "jp": "この数の差は大きい！@n@4は@nどうする！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0216",
+   "role": "contest",
+   "off": 12262,
+   "bytes": 28,
+   "jp": "ええい！@n@3は@n化け物か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0217",
+   "role": "contest",
+   "off": 12314,
+   "bytes": 46,
+   "jp": "圧倒的！@nこれが三千院家の力@nなのでしょうか！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0218",
+   "role": "contest",
+   "off": 12384,
+   "bytes": 46,
+   "jp": "なんと、ハムスター側へ@n一気にファンが走った！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0219",
+   "role": "contest",
+   "off": 12447,
+   "bytes": 56,
+   "jp": "さぁ、ここで@n優柔不断なお客さんは@nお帰り願いましょう。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0220",
+   "role": "contest",
+   "off": 12507,
+   "bytes": 52,
+   "jp": "新しいお客さんを@n入れて場内を@nリフレッシュします。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0221",
+   "role": "contest",
+   "off": 12563,
+   "bytes": 60,
+   "jp": "さぁ、今までの@nお客さんとはサヨナラ@nする時間になりました。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0222",
+   "role": "contest",
+   "off": 12627,
+   "bytes": 56,
+   "jp": "ここで、空気の@n読めないお客さんには@n帰ってもらいます。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0223",
+   "role": "contest",
+   "off": 12695,
+   "bytes": 30,
+   "jp": "さぁ、大勢が@n決したようです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0224",
+   "role": "contest",
+   "off": 12729,
+   "bytes": 32,
+   "jp": "この時点で決着が@nつきそうです！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0225",
+   "role": "contest",
+   "off": 12765,
+   "bytes": 52,
+   "jp": "とても白熱した@n好勝負だったのでは@nないでしょうか。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0226",
+   "role": "contest",
+   "off": 12839,
+   "bytes": 26,
+   "jp": "おおっと、でたー！@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0227",
+   "role": "contest",
+   "off": 12869,
+   "bytes": 12,
+   "jp": "@1の@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0228",
+   "role": "contest",
+   "off": 12885,
+   "bytes": 20,
+   "jp": "なんとここで@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0229",
+   "role": "contest",
+   "off": 12909,
+   "bytes": 20,
+   "jp": "さぁ来ました@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0230",
+   "role": "contest",
+   "off": 12933,
+   "bytes": 30,
+   "jp": "勝負に出たのか、ここで@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0231",
+   "role": "contest",
+   "off": 12985,
+   "bytes": 12,
+   "jp": "@2の@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0232",
+   "role": "contest",
+   "off": 13001,
+   "bytes": 20,
+   "jp": "なんとここで@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0233",
+   "role": "contest",
+   "off": 13025,
+   "bytes": 20,
+   "jp": "さぁ来ました@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0234",
+   "role": "contest",
+   "off": 13049,
+   "bytes": 30,
+   "jp": "勝負に出たのか、ここで@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0235",
+   "role": "contest",
+   "off": 13083,
+   "bytes": 20,
+   "jp": "待ってました@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0236",
+   "role": "contest",
+   "off": 13120,
+   "bytes": 34,
+   "jp": "さぁここは@n仕切りなおしでしょう。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0237",
+   "role": "contest",
+   "off": 13175,
+   "bytes": 36,
+   "jp": "@1、@n&jファンを@n謎のカベで防いだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0238",
+   "role": "contest",
+   "off": 13215,
+   "bytes": 50,
+   "jp": "おお、謎のカベによって@n&jファンが@n防がれている！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0239",
+   "role": "contest",
+   "off": 13269,
+   "bytes": 38,
+   "jp": "@1、@n&jファンに@n対して鉄壁ブロック！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0240",
+   "role": "contest",
+   "off": 13328,
+   "bytes": 36,
+   "jp": "@2、@n&kファンを@n謎のカベで防いだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0241",
+   "role": "contest",
+   "off": 13368,
+   "bytes": 50,
+   "jp": "おお、謎のカベによって@n&kファンが@n防がれている！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0242",
+   "role": "contest",
+   "off": 13422,
+   "bytes": 38,
+   "jp": "@2、@n&kファンに@n対して鉄壁ブロック！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0243",
+   "role": "contest",
+   "off": 13480,
+   "bytes": 48,
+   "jp": "なんと、謎の空間に@n@2の@nファンが吸い込まれた！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0244",
+   "role": "contest",
+   "off": 13532,
+   "bytes": 48,
+   "jp": "これはいったい、@n謎の空間が観客を@n吸い込んだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0245",
+   "role": "contest",
+   "off": 13600,
+   "bytes": 48,
+   "jp": "なんと、謎の空間に@n@1の@nファンが吸い込まれた！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0246",
+   "role": "contest",
+   "off": 13652,
+   "bytes": 48,
+   "jp": "これはいったい、@n謎の空間が観客を@n吸い込んだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0247",
+   "role": "contest",
+   "off": 13724,
+   "bytes": 46,
+   "jp": "@1、@nこれは、いつもより@nキレのいいアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0248",
+   "role": "contest",
+   "off": 13774,
+   "bytes": 42,
+   "jp": "@1、@nこれは、いつもより@n鋭いアピールだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0249",
+   "role": "contest",
+   "off": 13820,
+   "bytes": 36,
+   "jp": "@1、@n今回はアピールが@n冴えわたる！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0250",
+   "role": "contest",
+   "off": 13860,
+   "bytes": 40,
+   "jp": "@1、@n今回のアピールは@nいつもより熱い！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0251",
+   "role": "contest",
+   "off": 13924,
+   "bytes": 46,
+   "jp": "@2、@nこれは、いつもより@nキレのいいアピール！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0252",
+   "role": "contest",
+   "off": 13974,
+   "bytes": 42,
+   "jp": "@2、@nこれは、いつもより@n鋭いアピールだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0253",
+   "role": "contest",
+   "off": 14020,
+   "bytes": 36,
+   "jp": "@2、@n今回はアピールが@n冴えわたる！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0254",
+   "role": "contest",
+   "off": 14060,
+   "bytes": 40,
+   "jp": "@2、@n今回のアピールは@nいつもより熱い！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0255",
+   "role": "contest",
+   "off": 14124,
+   "bytes": 46,
+   "jp": "@1、@n今回のアピールは@n若干、キレが悪いか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0256",
+   "role": "contest",
+   "off": 14174,
+   "bytes": 44,
+   "jp": "@1、@nなんだかいつもより@n精度に欠けるか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0257",
+   "role": "contest",
+   "off": 14222,
+   "bytes": 40,
+   "jp": "@1、@nこれは本来の調子@nではないのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0258",
+   "role": "contest",
+   "off": 14266,
+   "bytes": 44,
+   "jp": "@1、@nなんだかアピールの@nキレが悪いようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0259",
+   "role": "contest",
+   "off": 14334,
+   "bytes": 46,
+   "jp": "@2、@n今回のアピールは@n若干、キレが悪いか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0260",
+   "role": "contest",
+   "off": 14384,
+   "bytes": 44,
+   "jp": "@2、@nなんだかいつもより@n精度に欠けるか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0261",
+   "role": "contest",
+   "off": 14432,
+   "bytes": 40,
+   "jp": "@2、@nこれは本来の調子@nではないのか！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0262",
+   "role": "contest",
+   "off": 14476,
+   "bytes": 44,
+   "jp": "@2、@nなんだかアピールの@nキレが悪いようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0263",
+   "role": "contest",
+   "off": 14541,
+   "bytes": 48,
+   "jp": "当たれば大きい、@nイチかバチかの@nアピールだ！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0264",
+   "role": "contest",
+   "off": 14613,
+   "bytes": 20,
+   "jp": "おお、これは@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0265",
+   "role": "contest",
+   "off": 14637,
+   "bytes": 18,
+   "jp": "@1、@n得意の&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0266",
+   "role": "contest",
+   "off": 14659,
+   "bytes": 24,
+   "jp": "ここで決めるのは@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0267",
+   "role": "contest",
+   "off": 14687,
+   "bytes": 30,
+   "jp": "ファンにはたまらない@n&vだ！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0268",
+   "role": "contest",
+   "off": 14721,
+   "bytes": 28,
+   "jp": "さぁ、ここで使ったか@n&v！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0269",
+   "role": "contest",
+   "off": 14773,
+   "bytes": 20,
+   "jp": "おお、これは@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0270",
+   "role": "contest",
+   "off": 14797,
+   "bytes": 18,
+   "jp": "@2、@n得意の&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0271",
+   "role": "contest",
+   "off": 14819,
+   "bytes": 24,
+   "jp": "ここで決めるのは@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0272",
+   "role": "contest",
+   "off": 14847,
+   "bytes": 30,
+   "jp": "ファンにはたまらない@n&wだ！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0273",
+   "role": "contest",
+   "off": 14881,
+   "bytes": 28,
+   "jp": "さぁ、ここで使ったか@n&w！！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0274",
+   "role": "contest",
+   "off": 14925,
+   "bytes": 50,
+   "jp": "@1、@n必殺Ｖアピールの封印@n効果を浴びてしまった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0275",
+   "role": "contest",
+   "off": 14991,
+   "bytes": 50,
+   "jp": "@2、@n必殺Ｖアピールの封印@n効果を浴びてしまった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0276",
+   "role": "contest",
+   "off": 15059,
+   "bytes": 48,
+   "jp": "@1、@n固有アピールの封印@n効果を浴びてしまった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0277",
+   "role": "contest",
+   "off": 15125,
+   "bytes": 48,
+   "jp": "@2、@n固有アピールの封印@n効果を浴びてしまった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0278",
+   "role": "contest",
+   "off": 15190,
+   "bytes": 56,
+   "jp": "封印されたアピールは、@nしばらく使用@nできなくなります。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0279",
+   "role": "contest",
+   "off": 15263,
+   "bytes": 46,
+   "jp": "あっ、お嬢様ポイントが@n@1に@n奪われたようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0280",
+   "role": "contest",
+   "off": 15313,
+   "bytes": 46,
+   "jp": "@1に@nお嬢様ポイントが@n幾つか奪われたようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0281",
+   "role": "contest",
+   "off": 15376,
+   "bytes": 46,
+   "jp": "あっ、お嬢様ポイントが@n@2に@n奪われたようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0282",
+   "role": "contest",
+   "off": 15426,
+   "bytes": 46,
+   "jp": "@2に@nお嬢様ポイントが@n幾つか奪われたようだ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0283",
+   "role": "contest",
+   "off": 15494,
+   "bytes": 38,
+   "jp": "@1の@nお嬢様ポイント奪取は@n失敗か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0284",
+   "role": "contest",
+   "off": 15554,
+   "bytes": 38,
+   "jp": "@2の@nお嬢様ポイント奪取は@n失敗か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0285",
+   "role": "contest",
+   "off": 15615,
+   "bytes": 40,
+   "jp": "ああっ！そして、@n%mが@n組み合わさった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0286",
+   "role": "contest",
+   "off": 15659,
+   "bytes": 36,
+   "jp": "%m@nとの組み合わせで@n効果倍増か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0287",
+   "role": "contest",
+   "off": 15699,
+   "bytes": 36,
+   "jp": "%mが@nアピール効果を@n倍増させるっ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0288",
+   "role": "contest",
+   "off": 15758,
+   "bytes": 40,
+   "jp": "ああっ！そして、@n%nが@n組み合わさった！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0289",
+   "role": "contest",
+   "off": 15802,
+   "bytes": 36,
+   "jp": "%n@nとの組み合わせで@n効果倍増か！？",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0290",
+   "role": "contest",
+   "off": 15842,
+   "bytes": 36,
+   "jp": "%nが@nアピール効果を@n倍増させるっ！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0291",
+   "role": "contest",
+   "off": 15900,
+   "bytes": 40,
+   "jp": "おっと、場にいた観客が@nキレイに掃けた！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0292",
+   "role": "contest",
+   "off": 15944,
+   "bytes": 52,
+   "jp": "これはスゴイ。@n今回は観客全員が@n移動したようです。",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0293",
+   "role": "contest",
+   "off": 16012,
+   "bytes": 44,
+   "jp": "お嬢様コンテスト@nファイナルの優勝は、@n@1！",
+   "en": ""
+  },
+  {
+   "id": "cont_mesage#0294",
+   "role": "contest",
+   "off": 16060,
+   "bytes": 40,
+   "jp": "おめでとうございます！@n@1、@n優勝です！",
+   "en": ""
+  }
+ ]
+}

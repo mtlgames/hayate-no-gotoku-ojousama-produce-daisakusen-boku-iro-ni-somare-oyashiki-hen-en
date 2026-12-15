@@ -1,0 +1,246 @@
+{
+ "source": "scra/adv_00_26.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_00_26#0001",
+   "role": "speaker",
+   "off": 357,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0002",
+   "role": "dialogue",
+   "off": 389,
+   "bytes": 12,
+   "jp": "…３ヶ月か。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0003",
+   "role": "speaker",
+   "off": 425,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0004",
+   "role": "dialogue",
+   "off": 473,
+   "bytes": 4,
+   "jp": "ん？",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0005",
+   "role": "speaker",
+   "off": 507,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0006",
+   "role": "dialogue",
+   "off": 535,
+   "bytes": 60,
+   "jp": "あぁ、おまえがうちに来てから@n３ヶ月経ったんだなって思って。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0007",
+   "role": "speaker",
+   "off": 619,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0008",
+   "role": "dialogue",
+   "off": 659,
+   "bytes": 64,
+   "jp": "それで…あの…@nコンテストが終わったら@nおまえはどうするのだ……",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0009",
+   "role": "speaker",
+   "off": 747,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0010",
+   "role": "dialogue",
+   "off": 803,
+   "bytes": 56,
+   "jp": "もしかして@n私の執事を辞めて@nどっかに行ってしまうのか？",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0011",
+   "role": "speaker",
+   "off": 889,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0012",
+   "role": "dialogue",
+   "off": 901,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0013",
+   "role": "speaker",
+   "off": 923,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0014",
+   "role": "dialogue",
+   "off": 973,
+   "bytes": 36,
+   "jp": "この樹は一応、@n伝説の樹なんだよな。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0015",
+   "role": "speaker",
+   "off": 1043,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0016",
+   "role": "dialogue",
+   "off": 1063,
+   "bytes": 74,
+   "jp": "まあ、例の高校にあるのとは@n違うけど。ほら、告白すると@nなんとかっていう…",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0017",
+   "role": "speaker",
+   "off": 1171,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0018",
+   "role": "dialogue",
+   "off": 1229,
+   "bytes": 84,
+   "jp": "いや！　ば！　勘違いするな！@nこ、告白などしようなんて@n思ってるわけじゃなくてだな！",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0019",
+   "role": "speaker",
+   "off": 1325,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0020",
+   "role": "dialogue",
+   "off": 1369,
+   "bytes": 48,
+   "jp": "でも……こ、ここでなら@n言えそうな気がするんだ。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0021",
+   "role": "speaker",
+   "off": 1511,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0022",
+   "role": "dialogue",
+   "off": 1523,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0023",
+   "role": "speaker",
+   "off": 1563,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0024",
+   "role": "dialogue",
+   "off": 1575,
+   "bytes": 36,
+   "jp": "コンテストは@n終わった訳だけどさ…。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0025",
+   "role": "speaker",
+   "off": 1641,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0026",
+   "role": "dialogue",
+   "off": 1653,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0027",
+   "role": "speaker",
+   "off": 1693,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0028",
+   "role": "dialogue",
+   "off": 1705,
+   "bytes": 24,
+   "jp": "おまえ、これからも私の…",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0029",
+   "role": "speaker",
+   "off": 1759,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_26#0030",
+   "role": "dialogue",
+   "off": 1771,
+   "bytes": 20,
+   "jp": "執事でいてくれるか？",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "source": "scra/adv_02_09.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_02_09#0001",
+   "role": "speaker",
+   "off": 305,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0002",
+   "role": "dialogue",
+   "off": 321,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0003",
+   "role": "speaker",
+   "off": 363,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0004",
+   "role": "dialogue",
+   "off": 379,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0005",
+   "role": "speaker",
+   "off": 443,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0006",
+   "role": "dialogue",
+   "off": 459,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0007",
+   "role": "speaker",
+   "off": 579,
+   "bytes": 2,
+   "jp": "泉",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0008",
+   "role": "dialogue",
+   "off": 589,
+   "bytes": 36,
+   "jp": "ねえねえ、ヒナちゃん！@n外行こうよ！",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0009",
+   "role": "speaker",
+   "off": 797,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0010",
+   "role": "dialogue",
+   "off": 813,
+   "bytes": 34,
+   "jp": "いっ……いいわよ。@n遠慮しとくわ。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0011",
+   "role": "speaker",
+   "off": 879,
+   "bytes": 2,
+   "jp": "泉",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0012",
+   "role": "dialogue",
+   "off": 897,
+   "bytes": 50,
+   "jp": "だって、なかなか、@n見れない光景だよ？@n宇宙だよ？",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0013",
+   "role": "speaker",
+   "off": 959,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0014",
+   "role": "dialogue",
+   "off": 975,
+   "bytes": 50,
+   "jp": "私はいいの。@nここに座って、@n心の目で見てるから。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0015",
+   "role": "speaker",
+   "off": 1081,
+   "bytes": 2,
+   "jp": "泉",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0016",
+   "role": "dialogue",
+   "off": 1099,
+   "bytes": 28,
+   "jp": "そんなこと@n言わないでさあ～",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0017",
+   "role": "speaker",
+   "off": 1145,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0018",
+   "role": "dialogue",
+   "off": 1161,
+   "bytes": 46,
+   "jp": "だって、こんな高い場所！@n落ちたらどうするの！",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0019",
+   "role": "speaker",
+   "off": 1231,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0020",
+   "role": "dialogue",
+   "off": 1247,
+   "bytes": 42,
+   "jp": "宇宙にはねっ！@nそっ……、@n底がないのよ！",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0021",
+   "role": "speaker",
+   "off": 1301,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0022",
+   "role": "dialogue",
+   "off": 1317,
+   "bytes": 40,
+   "jp": "とにかく！@n私はここから、@n出ないから！",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0023",
+   "role": "speaker",
+   "off": 1389,
+   "bytes": 2,
+   "jp": "泉",
+   "en": ""
+  },
+  {
+   "id": "adv_02_09#0024",
+   "role": "dialogue",
+   "off": 1407,
+   "bytes": 24,
+   "jp": "ひ…@nヒナちゃん怖い…。",
+   "en": ""
+  }
+ ]
+}

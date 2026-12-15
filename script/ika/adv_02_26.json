@@ -1,0 +1,230 @@
+{
+ "source": "scra/adv_02_26.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_02_26#0001",
+   "role": "speaker",
+   "off": 357,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0002",
+   "role": "dialogue",
+   "off": 389,
+   "bytes": 12,
+   "jp": "…３ヶ月か。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0003",
+   "role": "speaker",
+   "off": 413,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0004",
+   "role": "dialogue",
+   "off": 445,
+   "bytes": 50,
+   "jp": "長いようで、@n結構あっという間だったと@n思わない？",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0005",
+   "role": "speaker",
+   "off": 531,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0006",
+   "role": "dialogue",
+   "off": 555,
+   "bytes": 48,
+   "jp": "……もう私たち、@n執事とお嬢様じゃ@nないのよね。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0007",
+   "role": "speaker",
+   "off": 615,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0008",
+   "role": "dialogue",
+   "off": 631,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0009",
+   "role": "speaker",
+   "off": 677,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0010",
+   "role": "dialogue",
+   "off": 701,
+   "bytes": 18,
+   "jp": "それで、その……。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0011",
+   "role": "speaker",
+   "off": 731,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0012",
+   "role": "dialogue",
+   "off": 763,
+   "bytes": 30,
+   "jp": "あなたはこれから@nどうするの？",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0013",
+   "role": "speaker",
+   "off": 817,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0014",
+   "role": "dialogue",
+   "off": 849,
+   "bytes": 22,
+   "jp": "えっ？@nどうしてって？",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0015",
+   "role": "speaker",
+   "off": 895,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0016",
+   "role": "dialogue",
+   "off": 919,
+   "bytes": 24,
+   "jp": "いや、あの、それは……。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0017",
+   "role": "speaker",
+   "off": 967,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0018",
+   "role": "dialogue",
+   "off": 991,
+   "bytes": 22,
+   "jp": "その……@nえーっと……",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0019",
+   "role": "speaker",
+   "off": 1037,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0020",
+   "role": "dialogue",
+   "off": 1069,
+   "bytes": 44,
+   "jp": "いなくなっちゃったら……@nさびしいなって……",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0021",
+   "role": "speaker",
+   "off": 1207,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0022",
+   "role": "dialogue",
+   "off": 1223,
+   "bytes": 52,
+   "jp": "ねぇ、もう私たち、@nお嬢様と執事じゃ@nないのよね……",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0023",
+   "role": "speaker",
+   "off": 1305,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0024",
+   "role": "dialogue",
+   "off": 1321,
+   "bytes": 42,
+   "jp": "一緒にいられる理由が@n欲しいんだけど……。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0025",
+   "role": "speaker",
+   "off": 1393,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0026",
+   "role": "dialogue",
+   "off": 1409,
+   "bytes": 20,
+   "jp": "えっと、つまり……。",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0027",
+   "role": "speaker",
+   "off": 1459,
+   "bytes": 8,
+   "jp": "ヒナギク",
+   "en": ""
+  },
+  {
+   "id": "adv_02_26#0028",
+   "role": "dialogue",
+   "off": 1475,
+   "bytes": 26,
+   "jp": "私、あなたが…@n…………。",
+   "en": ""
+  }
+ ]
+}

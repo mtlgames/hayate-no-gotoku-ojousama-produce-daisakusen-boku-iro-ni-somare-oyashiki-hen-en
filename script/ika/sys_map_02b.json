@@ -1,0 +1,166 @@
+{
+ "source": "scra/sys_map_02b.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_map_02b#0001",
+   "role": "dialogue",
+   "off": 225,
+   "bytes": 16,
+   "jp": "どこに行こうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0002",
+   "role": "choice",
+   "off": 267,
+   "bytes": 16,
+   "jp": "アイテムショップ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0003",
+   "role": "choice",
+   "off": 293,
+   "bytes": 14,
+   "jp": "ドレスショップ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0004",
+   "role": "choice",
+   "off": 317,
+   "bytes": 14,
+   "jp": "やっぱりやめる",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0005",
+   "role": "speaker",
+   "off": 675,
+   "bytes": 4,
+   "jp": "咲夜",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0006",
+   "role": "dialogue",
+   "off": 695,
+   "bytes": 16,
+   "jp": "もうかりまっか？",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0007",
+   "role": "choice",
+   "off": 737,
+   "bytes": 10,
+   "jp": "買い物する",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0008",
+   "role": "choice",
+   "off": 757,
+   "bytes": 14,
+   "jp": "やっぱりやめる",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0009",
+   "role": "speaker",
+   "off": 896,
+   "bytes": 4,
+   "jp": "咲夜",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0010",
+   "role": "dialogue",
+   "off": 916,
+   "bytes": 42,
+   "jp": "ノリ悪いなぁ…。@nま、ぎょうさん買うてや。",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0011",
+   "role": "speaker",
+   "off": 1016,
+   "bytes": 4,
+   "jp": "咲夜",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0012",
+   "role": "dialogue",
+   "off": 1036,
+   "bytes": 26,
+   "jp": "なんや、冷やかしかいな…。",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0013",
+   "role": "speaker",
+   "off": 1339,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0014",
+   "role": "dialogue",
+   "off": 1359,
+   "bytes": 42,
+   "jp": "いらっしゃいませ。@nドレスをお求めですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0015",
+   "role": "choice",
+   "off": 1427,
+   "bytes": 10,
+   "jp": "買い物する",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0016",
+   "role": "choice",
+   "off": 1447,
+   "bytes": 14,
+   "jp": "やっぱりやめる",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0017",
+   "role": "speaker",
+   "off": 1587,
+   "bytes": 2,
+   "jp": "歩",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0018",
+   "role": "dialogue",
+   "off": 1605,
+   "bytes": 26,
+   "jp": "ごゆっくりご覧くださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0019",
+   "role": "speaker",
+   "off": 1690,
+   "bytes": 2,
+   "jp": "歩",
+   "en": ""
+  },
+  {
+   "id": "sys_map_02b#0020",
+   "role": "dialogue",
+   "off": 1708,
+   "bytes": 22,
+   "jp": "またおいでくださいね。",
+   "en": ""
+  }
+ ]
+}

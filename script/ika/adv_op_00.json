@@ -1,0 +1,198 @@
+{
+ "source": "scra/adv_op_00.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_op_00#0001",
+   "role": "speaker",
+   "off": 282,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0002",
+   "role": "dialogue",
+   "off": 296,
+   "bytes": 14,
+   "jp": "@t、@n@pさん。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0003",
+   "role": "speaker",
+   "off": 322,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0004",
+   "role": "dialogue",
+   "off": 336,
+   "bytes": 22,
+   "jp": "僕は綾崎ハヤテ１６歳。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0005",
+   "role": "speaker",
+   "off": 370,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0006",
+   "role": "dialogue",
+   "off": 384,
+   "bytes": 86,
+   "jp": "ハヤテのごとく！　の原作で、@n借金を背負いながらもなんとか@n執事になった元主人公です。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0007",
+   "role": "speaker",
+   "off": 482,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0008",
+   "role": "dialogue",
+   "off": 496,
+   "bytes": 70,
+   "jp": "ナギお嬢様に拾って頂いて、今も三千院家で執事をしています。@n幸せです。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0009",
+   "role": "speaker",
+   "off": 578,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0010",
+   "role": "dialogue",
+   "off": 592,
+   "bytes": 36,
+   "jp": "……もちろん、@n借金もそのままです。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0011",
+   "role": "speaker",
+   "off": 640,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0012",
+   "role": "dialogue",
+   "off": 654,
+   "bytes": 4,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0013",
+   "role": "speaker",
+   "off": 670,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0014",
+   "role": "dialogue",
+   "off": 684,
+   "bytes": 22,
+   "jp": "なんで元主人公かって？",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0015",
+   "role": "speaker",
+   "off": 718,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0016",
+   "role": "dialogue",
+   "off": 732,
+   "bytes": 74,
+   "jp": "それはあなたが、この@n「お嬢様プロデュース大作戦@n　ボク色にそまれっ！」の",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0017",
+   "role": "speaker",
+   "off": 818,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0018",
+   "role": "dialogue",
+   "off": 832,
+   "bytes": 20,
+   "jp": "主人公だからですよ。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0019",
+   "role": "speaker",
+   "off": 864,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0020",
+   "role": "dialogue",
+   "off": 878,
+   "bytes": 66,
+   "jp": "なんといっても、@n僕と違って１億５千万の借金は@nありませんからね！",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0021",
+   "role": "speaker",
+   "off": 956,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0022",
+   "role": "dialogue",
+   "off": 970,
+   "bytes": 40,
+   "jp": "心置きなく執事の仕事に@n励んでください。",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0023",
+   "role": "speaker",
+   "off": 1022,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "adv_op_00#0024",
+   "role": "dialogue",
+   "off": 1036,
+   "bytes": 42,
+   "jp": "さあさあ！@nどなたの執事になりたいですか？",
+   "en": ""
+  }
+ ]
+}

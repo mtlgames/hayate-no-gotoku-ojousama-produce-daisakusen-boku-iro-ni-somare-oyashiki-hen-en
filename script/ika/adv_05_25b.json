@@ -1,0 +1,86 @@
+{
+ "source": "scra/adv_05_25b.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_05_25b#0001",
+   "role": "speaker",
+   "off": 301,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0002",
+   "role": "dialogue",
+   "off": 329,
+   "bytes": 40,
+   "jp": "お嬢様コンテストの結果は@n残念でしたね。",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0003",
+   "role": "speaker",
+   "off": 393,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0004",
+   "role": "dialogue",
+   "off": 421,
+   "bytes": 70,
+   "jp": "でも、私はあなたと@n一緒に過ごすことができて、@nとても楽しかったです。",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0005",
+   "role": "speaker",
+   "off": 515,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0006",
+   "role": "dialogue",
+   "off": 535,
+   "bytes": 36,
+   "jp": "あなたとの日々を@n良い思い出にして、",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0007",
+   "role": "speaker",
+   "off": 583,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0008",
+   "role": "dialogue",
+   "off": 611,
+   "bytes": 68,
+   "jp": "明日からはメイドに戻って、@nどこかのご主人のために@nがんばりますわ。",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0009",
+   "role": "speaker",
+   "off": 691,
+   "bytes": 4,
+   "jp": "サキ",
+   "en": ""
+  },
+  {
+   "id": "adv_05_25b#0010",
+   "role": "dialogue",
+   "off": 719,
+   "bytes": 20,
+   "jp": "さてと、帰りますか！",
+   "en": ""
+  }
+ ]
+}

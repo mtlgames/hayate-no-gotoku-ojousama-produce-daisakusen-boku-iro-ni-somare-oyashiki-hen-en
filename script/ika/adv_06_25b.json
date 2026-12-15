@@ -1,0 +1,230 @@
+{
+ "source": "scra/adv_06_25b.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_06_25b#0001",
+   "role": "speaker",
+   "off": 339,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0002",
+   "role": "dialogue",
+   "off": 353,
+   "bytes": 30,
+   "jp": "はー……。@nやっと終わったぜ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0003",
+   "role": "speaker",
+   "off": 401,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0004",
+   "role": "dialogue",
+   "off": 431,
+   "bytes": 28,
+   "jp": "結構あっという間だったよな。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0005",
+   "role": "speaker",
+   "off": 483,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0006",
+   "role": "dialogue",
+   "off": 513,
+   "bytes": 50,
+   "jp": "ん？　なんだよ。@n言いたいことあるなら@n言えって。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0007",
+   "role": "speaker",
+   "off": 611,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0008",
+   "role": "dialogue",
+   "off": 633,
+   "bytes": 32,
+   "jp": "あぁ…。@n優勝出来なかったな…。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0009",
+   "role": "speaker",
+   "off": 677,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0010",
+   "role": "dialogue",
+   "off": 691,
+   "bytes": 8,
+   "jp": "………。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0011",
+   "role": "speaker",
+   "off": 747,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0012",
+   "role": "dialogue",
+   "off": 793,
+   "bytes": 40,
+   "jp": "な、なんだよ！@n別に泣いてなんかねーよ！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0013",
+   "role": "speaker",
+   "off": 863,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0014",
+   "role": "dialogue",
+   "off": 893,
+   "bytes": 46,
+   "jp": "やるだけのことは@nやったんだ！@n後悔してねぇ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0015",
+   "role": "speaker",
+   "off": 963,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0016",
+   "role": "dialogue",
+   "off": 985,
+   "bytes": 10,
+   "jp": "でも……。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0017",
+   "role": "speaker",
+   "off": 1019,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0018",
+   "role": "dialogue",
+   "off": 1049,
+   "bytes": 54,
+   "jp": "おまえ、いろいろ@nがんばってくれたのに@n…悪かったな。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0019",
+   "role": "speaker",
+   "off": 1127,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0020",
+   "role": "dialogue",
+   "off": 1157,
+   "bytes": 50,
+   "jp": "やっぱ…@n人に頼るな夢と金@nって、事なんだろーな。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0021",
+   "role": "speaker",
+   "off": 1219,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0022",
+   "role": "dialogue",
+   "off": 1233,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0023",
+   "role": "speaker",
+   "off": 1267,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0024",
+   "role": "dialogue",
+   "off": 1297,
+   "bytes": 14,
+   "jp": "……よしッ！！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0025",
+   "role": "speaker",
+   "off": 1323,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0026",
+   "role": "dialogue",
+   "off": 1345,
+   "bytes": 16,
+   "jp": "おい、帰るぞ！！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0027",
+   "role": "speaker",
+   "off": 1373,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25b#0028",
+   "role": "dialogue",
+   "off": 1419,
+   "bytes": 50,
+   "jp": "やっぱり男は@n自分で自分の道を@nひらかねぇとな！！",
+   "en": ""
+  }
+ ]
+}

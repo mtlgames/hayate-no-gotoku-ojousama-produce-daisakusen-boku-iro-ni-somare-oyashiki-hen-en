@@ -1,0 +1,150 @@
+{
+ "source": "scra/sys_tut_01.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_tut_01#0001",
+   "role": "speaker",
+   "off": 260,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0002",
+   "role": "dialogue",
+   "off": 274,
+   "bytes": 70,
+   "jp": "借りてきたビデオは、装備を@nしている時だけコンテストで@n使用できます。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0003",
+   "role": "speaker",
+   "off": 356,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0004",
+   "role": "dialogue",
+   "off": 370,
+   "bytes": 26,
+   "jp": "その数は、最高で５本まで。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0005",
+   "role": "speaker",
+   "off": 456,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0006",
+   "role": "dialogue",
+   "off": 470,
+   "bytes": 80,
+   "jp": "ビデオは自動で『スロット』に@n装備されますが、５本以上@n借りてしまっている場合、",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0007",
+   "role": "speaker",
+   "off": 562,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0008",
+   "role": "dialogue",
+   "off": 576,
+   "bytes": 86,
+   "jp": "使いたいビデオが『スロット』に入ってない時は、その中のものと入れ替える必要があります。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0009",
+   "role": "speaker",
+   "off": 674,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0010",
+   "role": "dialogue",
+   "off": 688,
+   "bytes": 58,
+   "jp": "まずは、『スロット』から@n交換したいビデオを@n選択します。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0011",
+   "role": "speaker",
+   "off": 782,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0012",
+   "role": "dialogue",
+   "off": 796,
+   "bytes": 78,
+   "jp": "そして、借りてきたビデオの@n一覧から、セットしたいビデオを選んで、決定します。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0013",
+   "role": "speaker",
+   "off": 910,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0014",
+   "role": "dialogue",
+   "off": 924,
+   "bytes": 48,
+   "jp": "これで新しいビデオを@nセットすることができます。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0015",
+   "role": "speaker",
+   "off": 984,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0016",
+   "role": "dialogue",
+   "off": 998,
+   "bytes": 58,
+   "jp": "コンテストで勝利するためには@nライバル達の力量を見極めて、",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0017",
+   "role": "speaker",
+   "off": 1068,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_01#0018",
+   "role": "dialogue",
+   "off": 1082,
+   "bytes": 60,
+   "jp": "対戦時に有利になれそうなものをセットしておくのがコツですね。",
+   "en": ""
+  }
+ ]
+}

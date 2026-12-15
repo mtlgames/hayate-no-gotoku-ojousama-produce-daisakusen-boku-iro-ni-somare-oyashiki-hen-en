@@ -1,0 +1,9982 @@
+{
+ "source": "scra/sys_08_04.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_08_04#0001",
+   "role": "speaker",
+   "off": 560,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0002",
+   "role": "dialogue",
+   "off": 572,
+   "bytes": 6,
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0003",
+   "role": "speaker",
+   "off": 644,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0004",
+   "role": "dialogue",
+   "off": 664,
+   "bytes": 18,
+   "jp": "お嬢様コンテスト？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0005",
+   "role": "speaker",
+   "off": 702,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0006",
+   "role": "dialogue",
+   "off": 722,
+   "bytes": 42,
+   "jp": "元々除霊のためですけど@n…頑張りたいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0007",
+   "role": "choice",
+   "off": 790,
+   "bytes": 10,
+   "jp": "協力します",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0008",
+   "role": "choice",
+   "off": 810,
+   "bytes": 16,
+   "jp": "楽しみましょう！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0009",
+   "role": "choice",
+   "off": 836,
+   "bytes": 14,
+   "jp": "黙って見つめる",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0010",
+   "role": "speaker",
+   "off": 1112,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0011",
+   "role": "dialogue",
+   "off": 1132,
+   "bytes": 8,
+   "jp": "…ええ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0012",
+   "role": "speaker",
+   "off": 1152,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0013",
+   "role": "dialogue",
+   "off": 1172,
+   "bytes": 32,
+   "jp": "…ご協力…@n…お願いしますね…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0014",
+   "role": "speaker",
+   "off": 1263,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0015",
+   "role": "dialogue",
+   "off": 1283,
+   "bytes": 20,
+   "jp": "…た…@n…楽しむ……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0016",
+   "role": "speaker",
+   "off": 1315,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0017",
+   "role": "dialogue",
+   "off": 1335,
+   "bytes": 36,
+   "jp": "…それも…@nいいかもしれませんね…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0018",
+   "role": "speaker",
+   "off": 1430,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0019",
+   "role": "dialogue",
+   "off": 1450,
+   "bytes": 46,
+   "jp": "えっ…@n…なにか…@n…ヘンなこと言いました…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0020",
+   "role": "speaker",
+   "off": 1508,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0021",
+   "role": "dialogue",
+   "off": 1520,
+   "bytes": 32,
+   "jp": "さ、さあ…@n…もう行きましょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0022",
+   "role": "speaker",
+   "off": 1681,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0023",
+   "role": "dialogue",
+   "off": 1701,
+   "bytes": 30,
+   "jp": "…ありがとう…@n…ございます…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0024",
+   "role": "speaker",
+   "off": 1743,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0025",
+   "role": "dialogue",
+   "off": 1763,
+   "bytes": 48,
+   "jp": "…ご迷惑かけちゃいますが…@n頼りにしています…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0026",
+   "role": "speaker",
+   "off": 1870,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0027",
+   "role": "dialogue",
+   "off": 1890,
+   "bytes": 22,
+   "jp": "…そ…@n…そうですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0028",
+   "role": "speaker",
+   "off": 1924,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0029",
+   "role": "dialogue",
+   "off": 1944,
+   "bytes": 44,
+   "jp": "…せっかくなので……@n…た…楽しんでみます！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0030",
+   "role": "speaker",
+   "off": 2047,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0031",
+   "role": "dialogue",
+   "off": 2067,
+   "bytes": 32,
+   "jp": "…えっ…@n…なな…なんでしょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0032",
+   "role": "speaker",
+   "off": 2111,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0033",
+   "role": "dialogue",
+   "off": 2131,
+   "bytes": 20,
+   "jp": "…ど…どうしました…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0034",
+   "role": "speaker",
+   "off": 2163,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0035",
+   "role": "dialogue",
+   "off": 2183,
+   "bytes": 26,
+   "jp": "…えと…@n大丈夫…ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0036",
+   "role": "speaker",
+   "off": 2348,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0037",
+   "role": "dialogue",
+   "off": 2368,
+   "bytes": 6,
+   "jp": "はい。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0038",
+   "role": "speaker",
+   "off": 2394,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0039",
+   "role": "dialogue",
+   "off": 2414,
+   "bytes": 34,
+   "jp": "私もできる限り@nやってみますので…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0040",
+   "role": "speaker",
+   "off": 2484,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0041",
+   "role": "dialogue",
+   "off": 2504,
+   "bytes": 20,
+   "jp": "ご協力お願いします。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0042",
+   "role": "speaker",
+   "off": 2603,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0043",
+   "role": "dialogue",
+   "off": 2623,
+   "bytes": 10,
+   "jp": "は…はい…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0044",
+   "role": "speaker",
+   "off": 2665,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0045",
+   "role": "dialogue",
+   "off": 2685,
+   "bytes": 44,
+   "jp": "あなたとなら…@n楽しみながら@nできそうです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0046",
+   "role": "speaker",
+   "off": 2808,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0047",
+   "role": "dialogue",
+   "off": 2828,
+   "bytes": 6,
+   "jp": "えと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0048",
+   "role": "speaker",
+   "off": 2892,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0049",
+   "role": "dialogue",
+   "off": 2912,
+   "bytes": 12,
+   "jp": "あ、@nあの…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0050",
+   "role": "speaker",
+   "off": 2980,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0051",
+   "role": "dialogue",
+   "off": 3000,
+   "bytes": 34,
+   "jp": "視線が、@nダイレクトすぎです……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0052",
+   "role": "speaker",
+   "off": 3163,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0053",
+   "role": "dialogue",
+   "off": 3183,
+   "bytes": 24,
+   "jp": "…ええ…@n…助かります…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0054",
+   "role": "speaker",
+   "off": 3219,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0055",
+   "role": "dialogue",
+   "off": 3239,
+   "bytes": 28,
+   "jp": "…それでは…@n…その方向で…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0056",
+   "role": "speaker",
+   "off": 3326,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0057",
+   "role": "dialogue",
+   "off": 3346,
+   "bytes": 12,
+   "jp": "……楽しむ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0058",
+   "role": "speaker",
+   "off": 3370,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0059",
+   "role": "dialogue",
+   "off": 3390,
+   "bytes": 30,
+   "jp": "…それは…@n…えーと…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0060",
+   "role": "speaker",
+   "off": 3432,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0061",
+   "role": "dialogue",
+   "off": 3452,
+   "bytes": 36,
+   "jp": "…気をひきしめて…@n…行きましょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0062",
+   "role": "speaker",
+   "off": 3547,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0063",
+   "role": "dialogue",
+   "off": 3567,
+   "bytes": 10,
+   "jp": "…えーと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0064",
+   "role": "speaker",
+   "off": 3589,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0065",
+   "role": "dialogue",
+   "off": 3609,
+   "bytes": 56,
+   "jp": "…平和のために戦う決意の瞳…@n…ということでしょうか……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0066",
+   "role": "speaker",
+   "off": 3677,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0067",
+   "role": "dialogue",
+   "off": 3697,
+   "bytes": 26,
+   "jp": "…が、頑張んばりましょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0068",
+   "role": "speaker",
+   "off": 3860,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0069",
+   "role": "dialogue",
+   "off": 3880,
+   "bytes": 18,
+   "jp": "ほ、@n本当ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0070",
+   "role": "speaker",
+   "off": 3920,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0071",
+   "role": "dialogue",
+   "off": 3940,
+   "bytes": 14,
+   "jp": "……でしたら、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0072",
+   "role": "speaker",
+   "off": 3990,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0073",
+   "role": "dialogue",
+   "off": 4010,
+   "bytes": 30,
+   "jp": "ちゃんと@n見ていてくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0074",
+   "role": "speaker",
+   "off": 4111,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0075",
+   "role": "dialogue",
+   "off": 4131,
+   "bytes": 34,
+   "jp": "そうですね。@nた…楽しみましょう！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0076",
+   "role": "speaker",
+   "off": 4185,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0077",
+   "role": "dialogue",
+   "off": 4197,
+   "bytes": 8,
+   "jp": "…………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0078",
+   "role": "speaker",
+   "off": 4225,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0079",
+   "role": "dialogue",
+   "off": 4245,
+   "bytes": 10,
+   "jp": "……おー！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0080",
+   "role": "speaker",
+   "off": 4279,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0081",
+   "role": "dialogue",
+   "off": 4299,
+   "bytes": 28,
+   "jp": "あれ？@n間違えちゃいました？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0082",
+   "role": "speaker",
+   "off": 4398,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0083",
+   "role": "dialogue",
+   "off": 4418,
+   "bytes": 12,
+   "jp": "あ…@nあの…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0084",
+   "role": "speaker",
+   "off": 4454,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0085",
+   "role": "dialogue",
+   "off": 4474,
+   "bytes": 11,
+   "jp": "あ、UFO…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0086",
+   "role": "speaker",
+   "off": 4497,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0087",
+   "role": "dialogue",
+   "off": 4509,
+   "bytes": 6,
+   "jp": "………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0088",
+   "role": "speaker",
+   "off": 4561,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0089",
+   "role": "dialogue",
+   "off": 4581,
+   "bytes": 24,
+   "jp": "だ、だまされませんね…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0090",
+   "role": "speaker",
+   "off": 4742,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0091",
+   "role": "dialogue",
+   "off": 4762,
+   "bytes": 6,
+   "jp": "協力…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0092",
+   "role": "speaker",
+   "off": 4844,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0093",
+   "role": "dialogue",
+   "off": 4864,
+   "bytes": 44,
+   "jp": "初めての共同作業@nですね…@nが、頑張ります。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0094",
+   "role": "speaker",
+   "off": 4975,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0095",
+   "role": "dialogue",
+   "off": 4995,
+   "bytes": 18,
+   "jp": "それもありですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0096",
+   "role": "speaker",
+   "off": 5035,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0097",
+   "role": "dialogue",
+   "off": 5055,
+   "bytes": 16,
+   "jp": "ゲームみたいに…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0098",
+   "role": "speaker",
+   "off": 5101,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0099",
+   "role": "dialogue",
+   "off": 5121,
+   "bytes": 34,
+   "jp": "裏技なんかも@nあるんでしょうか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0100",
+   "role": "speaker",
+   "off": 5260,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0101",
+   "role": "dialogue",
+   "off": 5280,
+   "bytes": 14,
+   "jp": "え…@nえっと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0102",
+   "role": "speaker",
+   "off": 5314,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0103",
+   "role": "dialogue",
+   "off": 5334,
+   "bytes": 32,
+   "jp": "も、もしかして…@nアイ…ビーム？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0104",
+   "role": "speaker",
+   "off": 5434,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0105",
+   "role": "dialogue",
+   "off": 5454,
+   "bytes": 10,
+   "jp": "そもそも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0106",
+   "role": "speaker",
+   "off": 5494,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0107",
+   "role": "dialogue",
+   "off": 5514,
+   "bytes": 34,
+   "jp": "「お嬢様」って@nなんなのでしょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0108",
+   "role": "speaker",
+   "off": 5570,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0109",
+   "role": "dialogue",
+   "off": 5590,
+   "bytes": 58,
+   "jp": "執事のあなたとしては、@n「お嬢様」についてどう思いますか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0110",
+   "role": "choice",
+   "off": 5674,
+   "bytes": 10,
+   "jp": "守るべき姫",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0111",
+   "role": "choice",
+   "off": 5694,
+   "bytes": 12,
+   "jp": "仕えるべき神",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0112",
+   "role": "choice",
+   "off": 5716,
+   "bytes": 10,
+   "jp": "わからない",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0113",
+   "role": "speaker",
+   "off": 5988,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0114",
+   "role": "dialogue",
+   "off": 6008,
+   "bytes": 20,
+   "jp": "…姫…@n…なるほど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0115",
+   "role": "speaker",
+   "off": 6040,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0116",
+   "role": "dialogue",
+   "off": 6060,
+   "bytes": 38,
+   "jp": "…なかなか…@n…貴重な存在なのですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0117",
+   "role": "speaker",
+   "off": 6157,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0118",
+   "role": "dialogue",
+   "off": 6177,
+   "bytes": 26,
+   "jp": "…か…@n…神…@n…ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0119",
+   "role": "speaker",
+   "off": 6215,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0120",
+   "role": "dialogue",
+   "off": 6235,
+   "bytes": 56,
+   "jp": "…えっと…@n…私に関しては人間ですので…@n…お構いなく…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0121",
+   "role": "speaker",
+   "off": 6350,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0122",
+   "role": "dialogue",
+   "off": 6370,
+   "bytes": 24,
+   "jp": "…そ…@n…そうですよね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0123",
+   "role": "speaker",
+   "off": 6406,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0124",
+   "role": "dialogue",
+   "off": 6426,
+   "bytes": 50,
+   "jp": "…正直なところ…@n…私もよくわかりません…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0125",
+   "role": "speaker",
+   "off": 6605,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0126",
+   "role": "dialogue",
+   "off": 6625,
+   "bytes": 22,
+   "jp": "…えっ…@n…姫ですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0127",
+   "role": "speaker",
+   "off": 6659,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0128",
+   "role": "dialogue",
+   "off": 6679,
+   "bytes": 34,
+   "jp": "…それはなんだか…@n…嬉しいです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0129",
+   "role": "speaker",
+   "off": 6772,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0130",
+   "role": "dialogue",
+   "off": 6792,
+   "bytes": 20,
+   "jp": "…か…@n…神ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0131",
+   "role": "speaker",
+   "off": 6824,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0132",
+   "role": "dialogue",
+   "off": 6844,
+   "bytes": 60,
+   "jp": "…そこまで…@n思っていらっしゃるなんて…@n…さ、さすがです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0133",
+   "role": "speaker",
+   "off": 6963,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0134",
+   "role": "dialogue",
+   "off": 6983,
+   "bytes": 12,
+   "jp": "…なるほど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0135",
+   "role": "speaker",
+   "off": 7007,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0136",
+   "role": "dialogue",
+   "off": 7027,
+   "bytes": 40,
+   "jp": "…えと…@n…執事さんは…@n…どんな風に…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0137",
+   "role": "speaker",
+   "off": 7079,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0138",
+   "role": "dialogue",
+   "off": 7099,
+   "bytes": 52,
+   "jp": "…思っているのかなということに…興味があったので……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0139",
+   "role": "speaker",
+   "off": 7292,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0140",
+   "role": "dialogue",
+   "off": 7312,
+   "bytes": 12,
+   "jp": "姫だなんて…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0141",
+   "role": "speaker",
+   "off": 7356,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0142",
+   "role": "dialogue",
+   "off": 7368,
+   "bytes": 8,
+   "jp": "…………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0143",
+   "role": "speaker",
+   "off": 7398,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0144",
+   "role": "dialogue",
+   "off": 7418,
+   "bytes": 20,
+   "jp": "て、照れちゃいます。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0145",
+   "role": "speaker",
+   "off": 7497,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0146",
+   "role": "dialogue",
+   "off": 7517,
+   "bytes": 14,
+   "jp": "神…@nですか。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0147",
+   "role": "speaker",
+   "off": 7553,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0148",
+   "role": "dialogue",
+   "off": 7573,
+   "bytes": 30,
+   "jp": "正直、@nそれはないなぁ、と…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0149",
+   "role": "speaker",
+   "off": 7670,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0150",
+   "role": "dialogue",
+   "off": 7690,
+   "bytes": 14,
+   "jp": "そうですよね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0151",
+   "role": "speaker",
+   "off": 7760,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0152",
+   "role": "dialogue",
+   "off": 7780,
+   "bytes": 16,
+   "jp": "お嬢様の意味は…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0153",
+   "role": "speaker",
+   "off": 7826,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0154",
+   "role": "dialogue",
+   "off": 7846,
+   "bytes": 48,
+   "jp": "人それぞれの@n心の中にあるのかも@nしれませんね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0155",
+   "role": "speaker",
+   "off": 8023,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0156",
+   "role": "dialogue",
+   "off": 8043,
+   "bytes": 14,
+   "jp": "…そうですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0157",
+   "role": "speaker",
+   "off": 8069,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0158",
+   "role": "dialogue",
+   "off": 8089,
+   "bytes": 52,
+   "jp": "…それは…@n…頼もしいです…@n…守って…くださいね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0159",
+   "role": "speaker",
+   "off": 8200,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0160",
+   "role": "dialogue",
+   "off": 8220,
+   "bytes": 58,
+   "jp": "…そこまでの意気込みとは…@n…さすがは…@n執事さんですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0161",
+   "role": "speaker",
+   "off": 8290,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0162",
+   "role": "dialogue",
+   "off": 8310,
+   "bytes": 40,
+   "jp": "…これからも…@n…よろしくお願いします…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0163",
+   "role": "speaker",
+   "off": 8409,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0164",
+   "role": "dialogue",
+   "off": 8429,
+   "bytes": 18,
+   "jp": "そう…@n…ですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0165",
+   "role": "speaker",
+   "off": 8459,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0166",
+   "role": "dialogue",
+   "off": 8479,
+   "bytes": 32,
+   "jp": "…少しですが…@n…残念…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0167",
+   "role": "speaker",
+   "off": 8652,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0168",
+   "role": "dialogue",
+   "off": 8672,
+   "bytes": 8,
+   "jp": "本当に？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0169",
+   "role": "speaker",
+   "off": 8722,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0170",
+   "role": "dialogue",
+   "off": 8742,
+   "bytes": 28,
+   "jp": "姫だなんて…@n…………ぽっ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0171",
+   "role": "speaker",
+   "off": 8837,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0172",
+   "role": "dialogue",
+   "off": 8857,
+   "bytes": 32,
+   "jp": "そんなこと@n言わないでください。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0173",
+   "role": "speaker",
+   "off": 8945,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0174",
+   "role": "dialogue",
+   "off": 8965,
+   "bytes": 34,
+   "jp": "私はただの…@n女の子なんですから。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0175",
+   "role": "speaker",
+   "off": 9066,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0176",
+   "role": "dialogue",
+   "off": 9086,
+   "bytes": 22,
+   "jp": "まあ@n難しいですよね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0177",
+   "role": "speaker",
+   "off": 9164,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0178",
+   "role": "dialogue",
+   "off": 9184,
+   "bytes": 22,
+   "jp": "お嬢様って…@n…でも、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0179",
+   "role": "speaker",
+   "off": 9236,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0180",
+   "role": "dialogue",
+   "off": 9256,
+   "bytes": 36,
+   "jp": "がんばって、@n何か言ってくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0181",
+   "role": "speaker",
+   "off": 9441,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0182",
+   "role": "dialogue",
+   "off": 9461,
+   "bytes": 16,
+   "jp": "…ということは！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0183",
+   "role": "speaker",
+   "off": 9543,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0184",
+   "role": "dialogue",
+   "off": 9563,
+   "bytes": 38,
+   "jp": "あなたは@n正義のヒーロー@nなのですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0185",
+   "role": "speaker",
+   "off": 9678,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0186",
+   "role": "dialogue",
+   "off": 9698,
+   "bytes": 6,
+   "jp": "あら…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0187",
+   "role": "speaker",
+   "off": 9736,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0188",
+   "role": "dialogue",
+   "off": 9756,
+   "bytes": 36,
+   "jp": "なんだか@n神様にされてしまいました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0189",
+   "role": "speaker",
+   "off": 9850,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0190",
+   "role": "dialogue",
+   "off": 9870,
+   "bytes": 14,
+   "jp": "………わーい。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0191",
+   "role": "speaker",
+   "off": 9963,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0192",
+   "role": "dialogue",
+   "off": 9983,
+   "bytes": 14,
+   "jp": "そ、@nそんな…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0193",
+   "role": "speaker",
+   "off": 10017,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0194",
+   "role": "dialogue",
+   "off": 10037,
+   "bytes": 50,
+   "jp": "…あなたは私を@nどう思って@nいらっしゃるんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0195",
+   "role": "speaker",
+   "off": 10107,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0196",
+   "role": "dialogue",
+   "off": 10127,
+   "bytes": 16,
+   "jp": "お、怒りますよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0197",
+   "role": "speaker",
+   "off": 10201,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0198",
+   "role": "dialogue",
+   "off": 10221,
+   "bytes": 18,
+   "jp": "あの、突然ですが…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0199",
+   "role": "speaker",
+   "off": 10259,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0200",
+   "role": "dialogue",
+   "off": 10279,
+   "bytes": 58,
+   "jp": "今、私があなたに@n何をして欲しいか…@n当ててみてください。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0201",
+   "role": "choice",
+   "off": 10363,
+   "bytes": 16,
+   "jp": "話を聞いて欲しい",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0202",
+   "role": "choice",
+   "off": 10389,
+   "bytes": 14,
+   "jp": "励まして欲しい",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0203",
+   "role": "choice",
+   "off": 10413,
+   "bytes": 16,
+   "jp": "付き合って欲しい",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0204",
+   "role": "speaker",
+   "off": 10711,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0205",
+   "role": "dialogue",
+   "off": 10731,
+   "bytes": 12,
+   "jp": "…なるほど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0206",
+   "role": "speaker",
+   "off": 10763,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0207",
+   "role": "dialogue",
+   "off": 10783,
+   "bytes": 30,
+   "jp": "…当たらずとも…@n…遠からず…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0208",
+   "role": "speaker",
+   "off": 10843,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0209",
+   "role": "dialogue",
+   "off": 10863,
+   "bytes": 42,
+   "jp": "…話なら…@n…いつも聞いてもらっています…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0210",
+   "role": "speaker",
+   "off": 10976,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0211",
+   "role": "dialogue",
+   "off": 10996,
+   "bytes": 32,
+   "jp": "…そうなのかも…@n…しれません…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0212",
+   "role": "speaker",
+   "off": 11058,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0213",
+   "role": "dialogue",
+   "off": 11078,
+   "bytes": 60,
+   "jp": "…でも…いつでも…@n…あなたの応援には…@n励まされています…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0214",
+   "role": "speaker",
+   "off": 11253,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0215",
+   "role": "dialogue",
+   "off": 11273,
+   "bytes": 24,
+   "jp": "…えっ…@n…そ…それは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0216",
+   "role": "speaker",
+   "off": 11329,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0217",
+   "role": "dialogue",
+   "off": 11349,
+   "bytes": 46,
+   "jp": "…どど、どういう…@n…意味でしょうか…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0218",
+   "role": "speaker",
+   "off": 11524,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0219",
+   "role": "dialogue",
+   "off": 11544,
+   "bytes": 28,
+   "jp": "…あっ…@n…それは正解です…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0220",
+   "role": "speaker",
+   "off": 11584,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0221",
+   "role": "dialogue",
+   "off": 11604,
+   "bytes": 58,
+   "jp": "…というか…@n…話を聞いて欲しいのは…@n…いつでもですよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0222",
+   "role": "speaker",
+   "off": 11721,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0223",
+   "role": "dialogue",
+   "off": 11741,
+   "bytes": 30,
+   "jp": "…ああ…@n…それも…いいです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0224",
+   "role": "speaker",
+   "off": 11783,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0225",
+   "role": "dialogue",
+   "off": 11803,
+   "bytes": 48,
+   "jp": "…えっと…@n…そ、それでは…@n…お願いしますっ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0226",
+   "role": "speaker",
+   "off": 11910,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0227",
+   "role": "dialogue",
+   "off": 11930,
+   "bytes": 38,
+   "jp": "…まあ…@n…なんという剛速球でしょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0228",
+   "role": "speaker",
+   "off": 11980,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0229",
+   "role": "dialogue",
+   "off": 12000,
+   "bytes": 40,
+   "jp": "…そのことに関しましては…@n…また後日…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0230",
+   "role": "speaker",
+   "off": 12177,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0231",
+   "role": "dialogue",
+   "off": 12197,
+   "bytes": 10,
+   "jp": "……はい。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0232",
+   "role": "speaker",
+   "off": 12239,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0233",
+   "role": "dialogue",
+   "off": 12259,
+   "bytes": 36,
+   "jp": "では、いっぱい@n話してもいいですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0234",
+   "role": "speaker",
+   "off": 12408,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0235",
+   "role": "dialogue",
+   "off": 12428,
+   "bytes": 12,
+   "jp": "あの、実は…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0236",
+   "role": "speaker",
+   "off": 12508,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0237",
+   "role": "dialogue",
+   "off": 12528,
+   "bytes": 34,
+   "jp": "そうして欲しいと…@n思ってました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0238",
+   "role": "speaker",
+   "off": 12641,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0239",
+   "role": "dialogue",
+   "off": 12661,
+   "bytes": 24,
+   "jp": "…えっ…？@nそ、それは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0240",
+   "role": "speaker",
+   "off": 12719,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0241",
+   "role": "dialogue",
+   "off": 12739,
+   "bytes": 34,
+   "jp": "あの…@nからかわないでください…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0242",
+   "role": "speaker",
+   "off": 12902,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0243",
+   "role": "dialogue",
+   "off": 12922,
+   "bytes": 32,
+   "jp": "…そうですね…@n…それはそれで…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0244",
+   "role": "speaker",
+   "off": 12966,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0245",
+   "role": "dialogue",
+   "off": 12986,
+   "bytes": 28,
+   "jp": "…正解…@n…かもしれません…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0246",
+   "role": "speaker",
+   "off": 13073,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0247",
+   "role": "dialogue",
+   "off": 13093,
+   "bytes": 44,
+   "jp": "…えっ…@n…私…@n…そんなに不安そうですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0248",
+   "role": "speaker",
+   "off": 13149,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0249",
+   "role": "dialogue",
+   "off": 13169,
+   "bytes": 34,
+   "jp": "…ご…@n…ご心配にはおよびません…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0250",
+   "role": "speaker",
+   "off": 13262,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0251",
+   "role": "dialogue",
+   "off": 13282,
+   "bytes": 30,
+   "jp": "…えっ…@n…私ってもしかして…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0252",
+   "role": "speaker",
+   "off": 13324,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0253",
+   "role": "dialogue",
+   "off": 13344,
+   "bytes": 46,
+   "jp": "…寂しそうに…@n…見えますか？@n…そ、それは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0254",
+   "role": "speaker",
+   "off": 13527,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0255",
+   "role": "dialogue",
+   "off": 13547,
+   "bytes": 30,
+   "jp": "そ…@nそれはそうなんですけど、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0256",
+   "role": "speaker",
+   "off": 13635,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0257",
+   "role": "dialogue",
+   "off": 13655,
+   "bytes": 8,
+   "jp": "…でも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0258",
+   "role": "speaker",
+   "off": 13721,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0259",
+   "role": "dialogue",
+   "off": 13741,
+   "bytes": 8,
+   "jp": "…でも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0260",
+   "role": "speaker",
+   "off": 13769,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0261",
+   "role": "dialogue",
+   "off": 13789,
+   "bytes": 34,
+   "jp": "それは@nいつでも聞いて欲しいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0262",
+   "role": "speaker",
+   "off": 13902,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0263",
+   "role": "dialogue",
+   "off": 13922,
+   "bytes": 8,
+   "jp": "はいっ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0264",
+   "role": "speaker",
+   "off": 13950,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0265",
+   "role": "dialogue",
+   "off": 13970,
+   "bytes": 22,
+   "jp": "これからも@n私のこと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0266",
+   "role": "speaker",
+   "off": 14022,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0267",
+   "role": "dialogue",
+   "off": 14042,
+   "bytes": 20,
+   "jp": "励ましてくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0268",
+   "role": "speaker",
+   "off": 14143,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0269",
+   "role": "dialogue",
+   "off": 14155,
+   "bytes": 12,
+   "jp": "そ、そんな…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0270",
+   "role": "speaker",
+   "off": 14223,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0271",
+   "role": "dialogue",
+   "off": 14243,
+   "bytes": 48,
+   "jp": "そんなこと言って、@n私を困らせないでください…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0272",
+   "role": "speaker",
+   "off": 14440,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0273",
+   "role": "dialogue",
+   "off": 14460,
+   "bytes": 40,
+   "jp": "私、そんなに@nおしゃべりな子でしょうか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0274",
+   "role": "speaker",
+   "off": 14530,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0275",
+   "role": "dialogue",
+   "off": 14550,
+   "bytes": 56,
+   "jp": "たしかに最近…@nおしゃべりかもです。@nき、気をつけます。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0276",
+   "role": "speaker",
+   "off": 14677,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0277",
+   "role": "dialogue",
+   "off": 14697,
+   "bytes": 30,
+   "jp": "え？@n応援してくれるんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0278",
+   "role": "speaker",
+   "off": 14747,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0279",
+   "role": "dialogue",
+   "off": 14767,
+   "bytes": 28,
+   "jp": "あの、見たいですっ！@nその…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0280",
+   "role": "speaker",
+   "off": 14853,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0281",
+   "role": "dialogue",
+   "off": 14873,
+   "bytes": 34,
+   "jp": "…衣装とかも@n着てくれるんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0282",
+   "role": "speaker",
+   "off": 14978,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0283",
+   "role": "dialogue",
+   "off": 14998,
+   "bytes": 30,
+   "jp": "…よくお解りになりましたね！？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0284",
+   "role": "speaker",
+   "off": 15060,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0285",
+   "role": "dialogue",
+   "off": 15080,
+   "bytes": 52,
+   "jp": "じ、実は…@n付き合って欲しいんです…@n…お買い物に。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0286",
+   "role": "speaker",
+   "off": 15208,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0287",
+   "role": "dialogue",
+   "off": 15228,
+   "bytes": 50,
+   "jp": "執事は…@n…強くないとって…@nそう、思いませんか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0288",
+   "role": "choice",
+   "off": 15312,
+   "bytes": 18,
+   "jp": "それはどうでしょう",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0289",
+   "role": "choice",
+   "off": 15340,
+   "bytes": 20,
+   "jp": "その通りでございます",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0290",
+   "role": "choice",
+   "off": 15370,
+   "bytes": 16,
+   "jp": "では強くなります",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0291",
+   "role": "speaker",
+   "off": 15648,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0292",
+   "role": "dialogue",
+   "off": 15668,
+   "bytes": 28,
+   "jp": "…強くなくても…@n…いいと？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0293",
+   "role": "speaker",
+   "off": 15708,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0294",
+   "role": "dialogue",
+   "off": 15728,
+   "bytes": 54,
+   "jp": "…でも…@n…もしもの時には…@n…守って欲しいものです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0295",
+   "role": "speaker",
+   "off": 15841,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0296",
+   "role": "dialogue",
+   "off": 15861,
+   "bytes": 28,
+   "jp": "…やはり…@n…そうですよね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0297",
+   "role": "speaker",
+   "off": 15901,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0298",
+   "role": "dialogue",
+   "off": 15921,
+   "bytes": 64,
+   "jp": "…執事とは…@n…私たちにとって…@n…とても頼もしい存在なのです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0299",
+   "role": "speaker",
+   "off": 16044,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0300",
+   "role": "dialogue",
+   "off": 16064,
+   "bytes": 22,
+   "jp": "…えっ…@n…あなたは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0301",
+   "role": "speaker",
+   "off": 16098,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0302",
+   "role": "dialogue",
+   "off": 16118,
+   "bytes": 30,
+   "jp": "…もう十分…@n…強い方ですわ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0303",
+   "role": "speaker",
+   "off": 16277,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0304",
+   "role": "dialogue",
+   "off": 16297,
+   "bytes": 24,
+   "jp": "…えっ…@n…違いますか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0305",
+   "role": "speaker",
+   "off": 16333,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0306",
+   "role": "dialogue",
+   "off": 16353,
+   "bytes": 66,
+   "jp": "…だって…もしもの時に…@n…守れない執事って…@n…なんか違います…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0307",
+   "role": "speaker",
+   "off": 16478,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0308",
+   "role": "dialogue",
+   "off": 16498,
+   "bytes": 20,
+   "jp": "…そうですそうです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0309",
+   "role": "speaker",
+   "off": 16530,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0310",
+   "role": "dialogue",
+   "off": 16550,
+   "bytes": 32,
+   "jp": "…やっぱり…@n…執事は…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0311",
+   "role": "speaker",
+   "off": 16594,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0312",
+   "role": "dialogue",
+   "off": 16614,
+   "bytes": 16,
+   "jp": "…ヒ、ヒーロー！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0313",
+   "role": "speaker",
+   "off": 16689,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0314",
+   "role": "dialogue",
+   "off": 16709,
+   "bytes": 24,
+   "jp": "…え…@n…もっとですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0315",
+   "role": "speaker",
+   "off": 16745,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0316",
+   "role": "dialogue",
+   "off": 16765,
+   "bytes": 46,
+   "jp": "…そ…@n…それは…@n…とっても頼もしいですっ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0317",
+   "role": "speaker",
+   "off": 16948,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0318",
+   "role": "dialogue",
+   "off": 16968,
+   "bytes": 16,
+   "jp": "力は必要ないと？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0319",
+   "role": "speaker",
+   "off": 17016,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0320",
+   "role": "dialogue",
+   "off": 17036,
+   "bytes": 50,
+   "jp": "……確かに@n心の強さが大切です。@n…その通りです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0321",
+   "role": "speaker",
+   "off": 17153,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0322",
+   "role": "dialogue",
+   "off": 17165,
+   "bytes": 32,
+   "jp": "一般的には@nそうみたいですけど、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0323",
+   "role": "speaker",
+   "off": 17229,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0324",
+   "role": "dialogue",
+   "off": 17249,
+   "bytes": 58,
+   "jp": "でも、@n強さ以外にも大切なことが@nあるような気がします…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0325",
+   "role": "speaker",
+   "off": 17386,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0326",
+   "role": "dialogue",
+   "off": 17406,
+   "bytes": 40,
+   "jp": "あの…@nそういうつもりで@n言ったんじゃ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0327",
+   "role": "speaker",
+   "off": 17478,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0328",
+   "role": "dialogue",
+   "off": 17498,
+   "bytes": 36,
+   "jp": "でも、@nそのお気持ちは@n嬉しいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0329",
+   "role": "speaker",
+   "off": 17663,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0330",
+   "role": "dialogue",
+   "off": 17683,
+   "bytes": 44,
+   "jp": "…でも…@n…強くないと…@n…守れないのでは？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0331",
+   "role": "speaker",
+   "off": 17739,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0332",
+   "role": "dialogue",
+   "off": 17759,
+   "bytes": 58,
+   "jp": "…まあ、護衛の手配に…@nぬかりがなければ@n問題ないですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0333",
+   "role": "speaker",
+   "off": 17876,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0334",
+   "role": "dialogue",
+   "off": 17896,
+   "bytes": 40,
+   "jp": "…そうです…@n…やはり…@n…強くないと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0335",
+   "role": "speaker",
+   "off": 17948,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0336",
+   "role": "dialogue",
+   "off": 17960,
+   "bytes": 34,
+   "jp": "…守れない執事…@n…なんて嫌です…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0337",
+   "role": "speaker",
+   "off": 18053,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0338",
+   "role": "dialogue",
+   "off": 18073,
+   "bytes": 40,
+   "jp": "…まあ…@n…なんという…@n…素直なお志…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0339",
+   "role": "speaker",
+   "off": 18125,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0340",
+   "role": "dialogue",
+   "off": 18145,
+   "bytes": 48,
+   "jp": "…きっとあなたは…@n…もの凄く、強くなりますね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0341",
+   "role": "speaker",
+   "off": 18342,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0342",
+   "role": "dialogue",
+   "off": 18362,
+   "bytes": 16,
+   "jp": "えっ…@nでも……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0343",
+   "role": "speaker",
+   "off": 18444,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0344",
+   "role": "dialogue",
+   "off": 18464,
+   "bytes": 48,
+   "jp": "…強くないと…@nピンチの時@n…どうするんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0345",
+   "role": "speaker",
+   "off": 18579,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0346",
+   "role": "dialogue",
+   "off": 18599,
+   "bytes": 18,
+   "jp": "はい、@n重要です。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0347",
+   "role": "speaker",
+   "off": 18629,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0348",
+   "role": "dialogue",
+   "off": 18649,
+   "bytes": 18,
+   "jp": "…それに、強いと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0349",
+   "role": "speaker",
+   "off": 18699,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0350",
+   "role": "dialogue",
+   "off": 18719,
+   "bytes": 22,
+   "jp": "…かっこ…いいです…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0351",
+   "role": "speaker",
+   "off": 18820,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0352",
+   "role": "dialogue",
+   "off": 18840,
+   "bytes": 14,
+   "jp": "…本当ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0353",
+   "role": "speaker",
+   "off": 18886,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0354",
+   "role": "dialogue",
+   "off": 18906,
+   "bytes": 46,
+   "jp": "あの…@n期待しちゃっても@nよろしいでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0355",
+   "role": "speaker",
+   "off": 18994,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0356",
+   "role": "dialogue",
+   "off": 19014,
+   "bytes": 14,
+   "jp": "……わくわく。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0357",
+   "role": "speaker",
+   "off": 19187,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0358",
+   "role": "dialogue",
+   "off": 19207,
+   "bytes": 30,
+   "jp": "そうですよね。@n強さ以外にも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0359",
+   "role": "speaker",
+   "off": 19257,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0360",
+   "role": "dialogue",
+   "off": 19277,
+   "bytes": 40,
+   "jp": "お料理とか…@n編み物とか…@nお洗濯とか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0361",
+   "role": "speaker",
+   "off": 19347,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0362",
+   "role": "dialogue",
+   "off": 19367,
+   "bytes": 38,
+   "jp": "…大切なことは@nたくさんありますよね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0363",
+   "role": "speaker",
+   "off": 19484,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0364",
+   "role": "dialogue",
+   "off": 19504,
+   "bytes": 34,
+   "jp": "そうです。@nもし執事が弱かったら…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0365",
+   "role": "speaker",
+   "off": 19568,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0366",
+   "role": "dialogue",
+   "off": 19588,
+   "bytes": 64,
+   "jp": "格闘家やプロレスラーや力士の@n強盗に襲われたら…@n大ピンチです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0367",
+   "role": "speaker",
+   "off": 19674,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0368",
+   "role": "dialogue",
+   "off": 19694,
+   "bytes": 6,
+   "jp": "でも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0369",
+   "role": "speaker",
+   "off": 19758,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0370",
+   "role": "dialogue",
+   "off": 19778,
+   "bytes": 26,
+   "jp": "…ちょっと見てみたいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0371",
+   "role": "speaker",
+   "off": 19871,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0372",
+   "role": "dialogue",
+   "off": 19891,
+   "bytes": 18,
+   "jp": "もしや@nあなたは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0373",
+   "role": "speaker",
+   "off": 19933,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0374",
+   "role": "dialogue",
+   "off": 19953,
+   "bytes": 22,
+   "jp": "強く@nないんですか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0375",
+   "role": "speaker",
+   "off": 20007,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0376",
+   "role": "dialogue",
+   "off": 20027,
+   "bytes": 30,
+   "jp": "そ、そんな…@n信じてたのに……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0377",
+   "role": "speaker",
+   "off": 20089,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0378",
+   "role": "dialogue",
+   "off": 20109,
+   "bytes": 16,
+   "jp": "………うるうる。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0379",
+   "role": "speaker",
+   "off": 20191,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0380",
+   "role": "dialogue",
+   "off": 20211,
+   "bytes": 28,
+   "jp": "あの…@nふと思ったんですが、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0381",
+   "role": "speaker",
+   "off": 20259,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0382",
+   "role": "dialogue",
+   "off": 20279,
+   "bytes": 74,
+   "jp": "お嬢様コンテストではなく@n執事コンテストの方が@n楽しそうじゃないですか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0383",
+   "role": "choice",
+   "off": 20379,
+   "bytes": 22,
+   "jp": "それは全力で頑張ります",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0384",
+   "role": "choice",
+   "off": 20411,
+   "bytes": 46,
+   "jp": "いえ、　　　　　　　　　お嬢様コンテストの方が",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0385",
+   "role": "choice",
+   "off": 20467,
+   "bytes": 36,
+   "jp": "メイドコンテストは　　　どうでしょう",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0386",
+   "role": "speaker",
+   "off": 20765,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0387",
+   "role": "dialogue",
+   "off": 20785,
+   "bytes": 40,
+   "jp": "…まあ…@n…さすが…@n…よい心がけです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0388",
+   "role": "speaker",
+   "off": 20837,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0389",
+   "role": "dialogue",
+   "off": 20857,
+   "bytes": 42,
+   "jp": "…きっと…@n…活躍してくれることでしょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0390",
+   "role": "speaker",
+   "off": 20958,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0391",
+   "role": "dialogue",
+   "off": 20978,
+   "bytes": 16,
+   "jp": "…そう…ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0392",
+   "role": "dialogue",
+   "off": 21014,
+   "bytes": 22,
+   "jp": "…なぜ…なのでしょう？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0393",
+   "role": "speaker",
+   "off": 21048,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0394",
+   "role": "dialogue",
+   "off": 21068,
+   "bytes": 54,
+   "jp": "…まさか…@n…お嬢様マニア…@n…なんていうことは………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0395",
+   "role": "speaker",
+   "off": 21181,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0396",
+   "role": "dialogue",
+   "off": 21201,
+   "bytes": 28,
+   "jp": "…ああ…@n…それも楽しそう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0397",
+   "role": "speaker",
+   "off": 21241,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0398",
+   "role": "dialogue",
+   "off": 21253,
+   "bytes": 80,
+   "jp": "…私達は…観戦にまわれますし……彼女達の実力も…@n…コンテスト開催に値するはず…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0399",
+   "role": "speaker",
+   "off": 21462,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0400",
+   "role": "dialogue",
+   "off": 21482,
+   "bytes": 22,
+   "jp": "…え…@n…本当ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0401",
+   "role": "speaker",
+   "off": 21516,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0402",
+   "role": "dialogue",
+   "off": 21536,
+   "bytes": 38,
+   "jp": "…それは…@n…かなり興味ありなのです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0403",
+   "role": "speaker",
+   "off": 21586,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0404",
+   "role": "dialogue",
+   "off": 21606,
+   "bytes": 48,
+   "jp": "…執事コンテスト…@n是非開催してほしいものです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0405",
+   "role": "speaker",
+   "off": 21713,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0406",
+   "role": "dialogue",
+   "off": 21733,
+   "bytes": 36,
+   "jp": "…そうですか…@n…でも…私達は逆に…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0407",
+   "role": "speaker",
+   "off": 21781,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0408",
+   "role": "dialogue",
+   "off": 21801,
+   "bytes": 62,
+   "jp": "…執事が実力を披露し…@n…凌ぎを削る戦いに…@n…興味深々です…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0409",
+   "role": "speaker",
+   "off": 21922,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0410",
+   "role": "dialogue",
+   "off": 21942,
+   "bytes": 34,
+   "jp": "…えっ…@n…あなたは…@n…もしや…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0411",
+   "role": "speaker",
+   "off": 21988,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0412",
+   "role": "dialogue",
+   "off": 22008,
+   "bytes": 58,
+   "jp": "…メイドさんラブ…@n…その道の方…@n…だったのですか……？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0413",
+   "role": "speaker",
+   "off": 22203,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0414",
+   "role": "dialogue",
+   "off": 22223,
+   "bytes": 16,
+   "jp": "頼もしいですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0415",
+   "role": "speaker",
+   "off": 22271,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0416",
+   "role": "dialogue",
+   "off": 22291,
+   "bytes": 36,
+   "jp": "是非その勇姿を@n拝見したいものです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0417",
+   "role": "speaker",
+   "off": 22406,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0418",
+   "role": "dialogue",
+   "off": 22426,
+   "bytes": 16,
+   "jp": "そうでしょうか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0419",
+   "role": "speaker",
+   "off": 22462,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0420",
+   "role": "dialogue",
+   "off": 22482,
+   "bytes": 48,
+   "jp": "執事さん同士の勝負は…@nご都合が@n悪いのですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0421",
+   "role": "speaker",
+   "off": 22597,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0422",
+   "role": "dialogue",
+   "off": 22617,
+   "bytes": 10,
+   "jp": "なるほど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0423",
+   "role": "speaker",
+   "off": 22639,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0424",
+   "role": "dialogue",
+   "off": 22659,
+   "bytes": 24,
+   "jp": "それも興味ありますけど、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0425",
+   "role": "speaker",
+   "off": 22749,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0426",
+   "role": "dialogue",
+   "off": 22769,
+   "bytes": 44,
+   "jp": "…ひょっとして@n私も出場するのでしょうか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0427",
+   "role": "speaker",
+   "off": 22942,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0428",
+   "role": "dialogue",
+   "off": 22962,
+   "bytes": 14,
+   "jp": "…そうですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0429",
+   "role": "speaker",
+   "off": 22988,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0430",
+   "role": "dialogue",
+   "off": 23008,
+   "bytes": 46,
+   "jp": "…では…@n…その時を…@n…楽しみにしています…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0431",
+   "role": "speaker",
+   "off": 23113,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0432",
+   "role": "dialogue",
+   "off": 23133,
+   "bytes": 62,
+   "jp": "…そうですか？@n…私達の戦いを見て…@n…ご満足いただけますか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0433",
+   "role": "speaker",
+   "off": 23207,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0434",
+   "role": "dialogue",
+   "off": 23227,
+   "bytes": 66,
+   "jp": "…ご興味を持って…@n…見ていただけるなら…@n…最善を、尽くします…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0435",
+   "role": "speaker",
+   "off": 23352,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0436",
+   "role": "dialogue",
+   "off": 23372,
+   "bytes": 22,
+   "jp": "…ああ…@n…なるほど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0437",
+   "role": "speaker",
+   "off": 23406,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0438",
+   "role": "dialogue",
+   "off": 23426,
+   "bytes": 40,
+   "jp": "あなたは…@nメイドさんファン…でしたか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0439",
+   "role": "speaker",
+   "off": 23478,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0440",
+   "role": "dialogue",
+   "off": 23498,
+   "bytes": 32,
+   "jp": "…そのお気持ち…@n…解りますよ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0441",
+   "role": "speaker",
+   "off": 23671,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0442",
+   "role": "dialogue",
+   "off": 23691,
+   "bytes": 32,
+   "jp": "し、執事さんたちが@n全力で……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0443",
+   "role": "speaker",
+   "off": 23765,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0444",
+   "role": "dialogue",
+   "off": 23785,
+   "bytes": 34,
+   "jp": "執事コンテスト@n…わくわくします。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0445",
+   "role": "speaker",
+   "off": 23898,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0446",
+   "role": "dialogue",
+   "off": 23918,
+   "bytes": 14,
+   "jp": "…そうですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0447",
+   "role": "speaker",
+   "off": 23952,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0448",
+   "role": "dialogue",
+   "off": 23972,
+   "bytes": 68,
+   "jp": "…でもでも…@n私も出場する側ではなくて、@n応援する側になりたいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0449",
+   "role": "speaker",
+   "off": 24119,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0450",
+   "role": "dialogue",
+   "off": 24139,
+   "bytes": 26,
+   "jp": "メイドコンテストですか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0451",
+   "role": "speaker",
+   "off": 24197,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0452",
+   "role": "dialogue",
+   "off": 24217,
+   "bytes": 48,
+   "jp": "それ…いいかもしれませんね。@n是非、見たいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0453",
+   "role": "speaker",
+   "off": 24416,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0454",
+   "role": "dialogue",
+   "off": 24436,
+   "bytes": 14,
+   "jp": "じゃ…じゃあ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0455",
+   "role": "speaker",
+   "off": 24492,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0456",
+   "role": "dialogue",
+   "off": 24512,
+   "bytes": 40,
+   "jp": "私も…負けませんっ！@n全力で頑張ります。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0457",
+   "role": "speaker",
+   "off": 24631,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0458",
+   "role": "dialogue",
+   "off": 24651,
+   "bytes": 20,
+   "jp": "そうだったんですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0459",
+   "role": "speaker",
+   "off": 24691,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0460",
+   "role": "dialogue",
+   "off": 24711,
+   "bytes": 38,
+   "jp": "そんなにお嬢様ファン@nだったのですね？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0461",
+   "role": "speaker",
+   "off": 24816,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0462",
+   "role": "dialogue",
+   "off": 24836,
+   "bytes": 20,
+   "jp": "……反対の反対です。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0463",
+   "role": "speaker",
+   "off": 24922,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0464",
+   "role": "dialogue",
+   "off": 24934,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0465",
+   "role": "speaker",
+   "off": 24976,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0466",
+   "role": "dialogue",
+   "off": 24996,
+   "bytes": 30,
+   "jp": "…えっと、賛成ということです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0467",
+   "role": "speaker",
+   "off": 25058,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0468",
+   "role": "dialogue",
+   "off": 25078,
+   "bytes": 52,
+   "jp": "もし開催されたら@n私もメイドとして@n出てみたいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0469",
+   "role": "speaker",
+   "off": 25196,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0470",
+   "role": "dialogue",
+   "off": 25216,
+   "bytes": 50,
+   "jp": "え？　伝説の樹への@nお願いですか？@nそうですね……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0471",
+   "role": "choice",
+   "off": 25292,
+   "bytes": 38,
+   "jp": "お金、なわけ　　　　　　ないですよね？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0472",
+   "role": "choice",
+   "off": 25340,
+   "bytes": 24,
+   "jp": "やはり『愛』でしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0473",
+   "role": "choice",
+   "off": 25374,
+   "bytes": 24,
+   "jp": "いやむしろ、不老不死…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0474",
+   "role": "speaker",
+   "off": 25660,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0475",
+   "role": "dialogue",
+   "off": 25680,
+   "bytes": 20,
+   "jp": "…そう…@n…ですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0476",
+   "role": "speaker",
+   "off": 25712,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0477",
+   "role": "dialogue",
+   "off": 25732,
+   "bytes": 68,
+   "jp": "…願うほどに…不足した経験は……ありません…@n…普通、そうですよね？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0478",
+   "role": "speaker",
+   "off": 25859,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0479",
+   "role": "dialogue",
+   "off": 25879,
+   "bytes": 20,
+   "jp": "…そう…@n…ですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0480",
+   "role": "speaker",
+   "off": 25911,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0481",
+   "role": "dialogue",
+   "off": 25931,
+   "bytes": 36,
+   "jp": "…確かに…@n…願って手に入るのなら…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0482",
+   "role": "speaker",
+   "off": 25979,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0483",
+   "role": "dialogue",
+   "off": 25999,
+   "bytes": 42,
+   "jp": "…願うに値する…@n…モノかもしれませんね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0484",
+   "role": "speaker",
+   "off": 26100,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0485",
+   "role": "dialogue",
+   "off": 26120,
+   "bytes": 42,
+   "jp": "…ええ…@n…そんな…@n…不老不死だなんて…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0486",
+   "role": "speaker",
+   "off": 26174,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0487",
+   "role": "dialogue",
+   "off": 26186,
+   "bytes": 32,
+   "jp": "…考えても…@n…みませんでした…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0488",
+   "role": "speaker",
+   "off": 26347,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0489",
+   "role": "dialogue",
+   "off": 26367,
+   "bytes": 58,
+   "jp": "…もちろんです…@n…お金を願う方なんて…@n…いるんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0490",
+   "role": "speaker",
+   "off": 26437,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0491",
+   "role": "dialogue",
+   "off": 26457,
+   "bytes": 64,
+   "jp": "…そんな大切な時に…@n…お金を願うなんて…@n…もったいないです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0492",
+   "role": "speaker",
+   "off": 26580,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0493",
+   "role": "dialogue",
+   "off": 26600,
+   "bytes": 30,
+   "jp": "…愛ですか…@n…どうでしょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0494",
+   "role": "speaker",
+   "off": 26642,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0495",
+   "role": "dialogue",
+   "off": 26662,
+   "bytes": 56,
+   "jp": "…願って…@n…手に入れてしまって…@n…いいものかどうか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0496",
+   "role": "speaker",
+   "off": 26730,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0497",
+   "role": "dialogue",
+   "off": 26750,
+   "bytes": 30,
+   "jp": "…そこが悩みどころなんですっ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0498",
+   "role": "speaker",
+   "off": 26839,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0499",
+   "role": "dialogue",
+   "off": 26859,
+   "bytes": 22,
+   "jp": "…あっ…そんな作戦が…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0500",
+   "role": "speaker",
+   "off": 26893,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0501",
+   "role": "dialogue",
+   "off": 26913,
+   "bytes": 70,
+   "jp": "…もし不老不死になれば…@n…時間をかけて…@n…なんでも解決できるかも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0502",
+   "role": "speaker",
+   "off": 26995,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0503",
+   "role": "dialogue",
+   "off": 27015,
+   "bytes": 50,
+   "jp": "…でも寂しそうでもありますし……難しい決断ですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0504",
+   "role": "speaker",
+   "off": 27202,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0505",
+   "role": "dialogue",
+   "off": 27222,
+   "bytes": 22,
+   "jp": "なぜそう思うのですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0506",
+   "role": "speaker",
+   "off": 27268,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0507",
+   "role": "dialogue",
+   "off": 27288,
+   "bytes": 64,
+   "jp": "でも、世のため人のため…@n恵まれぬ人々のために@n使うのであれば…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0508",
+   "role": "speaker",
+   "off": 27384,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0509",
+   "role": "dialogue",
+   "off": 27404,
+   "bytes": 22,
+   "jp": "それも良いことですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0510",
+   "role": "speaker",
+   "off": 27505,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0511",
+   "role": "dialogue",
+   "off": 27525,
+   "bytes": 14,
+   "jp": "……違います。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0512",
+   "role": "speaker",
+   "off": 27571,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0513",
+   "role": "dialogue",
+   "off": 27591,
+   "bytes": 58,
+   "jp": "愛は@n欲しがる物ではなく、@n与える物ではないでしょうか…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0514",
+   "role": "speaker",
+   "off": 27738,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0515",
+   "role": "dialogue",
+   "off": 27758,
+   "bytes": 18,
+   "jp": "不老不死ですか…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0516",
+   "role": "speaker",
+   "off": 27808,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0517",
+   "role": "dialogue",
+   "off": 27828,
+   "bytes": 52,
+   "jp": "でも、一人で@n生きていくのは、@n…寂しいと思います。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0518",
+   "role": "speaker",
+   "off": 28009,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0519",
+   "role": "dialogue",
+   "off": 28029,
+   "bytes": 10,
+   "jp": "…まさか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0520",
+   "role": "speaker",
+   "off": 28051,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0521",
+   "role": "dialogue",
+   "off": 28071,
+   "bytes": 34,
+   "jp": "…もちろんお金…@nではありません…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0522",
+   "role": "speaker",
+   "off": 28117,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0523",
+   "role": "dialogue",
+   "off": 28137,
+   "bytes": 48,
+   "jp": "…お金はつかえば…@n…無くなってしまいますから…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0524",
+   "role": "speaker",
+   "off": 28244,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0525",
+   "role": "dialogue",
+   "off": 28264,
+   "bytes": 42,
+   "jp": "…そう…@n…なるのでしょうか…@n…やはり…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0526",
+   "role": "speaker",
+   "off": 28318,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0527",
+   "role": "dialogue",
+   "off": 28338,
+   "bytes": 56,
+   "jp": "…愛は…@n…本当の愛なら…@n…無くならないはずですから…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0528",
+   "role": "speaker",
+   "off": 28453,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0529",
+   "role": "dialogue",
+   "off": 28473,
+   "bytes": 52,
+   "jp": "…いいえ…@n生き続けることは@n目的、ではありません…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0530",
+   "role": "speaker",
+   "off": 28537,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0531",
+   "role": "dialogue",
+   "off": 28557,
+   "bytes": 42,
+   "jp": "…願うとすれば…@n…その内容…@n…ですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0532",
+   "role": "speaker",
+   "off": 28758,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0533",
+   "role": "dialogue",
+   "off": 28778,
+   "bytes": 20,
+   "jp": "お金ではありません。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0534",
+   "role": "speaker",
+   "off": 28840,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0535",
+   "role": "dialogue",
+   "off": 28860,
+   "bytes": 34,
+   "jp": "…あなたは@nお金が欲しいんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0536",
+   "role": "speaker",
+   "off": 29053,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0537",
+   "role": "dialogue",
+   "off": 29073,
+   "bytes": 14,
+   "jp": "そっ、そんな…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0538",
+   "role": "speaker",
+   "off": 29145,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0539",
+   "role": "dialogue",
+   "off": 29165,
+   "bytes": 34,
+   "jp": "愛だなんて…@n…アダルトすぎます。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0540",
+   "role": "speaker",
+   "off": 29278,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0541",
+   "role": "dialogue",
+   "off": 29298,
+   "bytes": 42,
+   "jp": "…そうすると、@n私はずっとこのままの姿で…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0542",
+   "role": "speaker",
+   "off": 29372,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0543",
+   "role": "dialogue",
+   "off": 29392,
+   "bytes": 22,
+   "jp": "あなたはお爺さん……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0544",
+   "role": "speaker",
+   "off": 29456,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0545",
+   "role": "dialogue",
+   "off": 29476,
+   "bytes": 58,
+   "jp": "ふふっ。@nそう考えると、ちょっと@n楽しくなっちゃいました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0546",
+   "role": "speaker",
+   "off": 29683,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0547",
+   "role": "dialogue",
+   "off": 29703,
+   "bytes": 14,
+   "jp": "お金ですか…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0548",
+   "role": "speaker",
+   "off": 29773,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0549",
+   "role": "dialogue",
+   "off": 29793,
+   "bytes": 52,
+   "jp": "…お金の事ばかりいうのは@nお行儀がよくありませんよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0550",
+   "role": "speaker",
+   "off": 29924,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0551",
+   "role": "dialogue",
+   "off": 29944,
+   "bytes": 16,
+   "jp": "あ、愛ですか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0552",
+   "role": "speaker",
+   "off": 29992,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0553",
+   "role": "dialogue",
+   "off": 30012,
+   "bytes": 42,
+   "jp": "それって、@nためらわないこと…でしたっけ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0554",
+   "role": "speaker",
+   "off": 30086,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0555",
+   "role": "dialogue",
+   "off": 30106,
+   "bytes": 30,
+   "jp": "…なら、@nちょっと欲しいかも。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0556",
+   "role": "speaker",
+   "off": 30215,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0557",
+   "role": "dialogue",
+   "off": 30235,
+   "bytes": 20,
+   "jp": "なるほど…。@nでも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0558",
+   "role": "speaker",
+   "off": 30287,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0559",
+   "role": "dialogue",
+   "off": 30307,
+   "bytes": 64,
+   "jp": "私は…@n年をとらないことよりも、@n大人になってみたいと思います。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0560",
+   "role": "speaker",
+   "off": 30449,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0561",
+   "role": "dialogue",
+   "off": 30469,
+   "bytes": 44,
+   "jp": "え？@nコンテストに出て@n良かった事、ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0562",
+   "role": "speaker",
+   "off": 30545,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0563",
+   "role": "dialogue",
+   "off": 30565,
+   "bytes": 50,
+   "jp": "そうですね…@nあなたのお陰でその、@nいろいろと…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0564",
+   "role": "choice",
+   "off": 30641,
+   "bytes": 18,
+   "jp": "それなら嬉しいです",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0565",
+   "role": "choice",
+   "off": 30669,
+   "bytes": 22,
+   "jp": "もっと面白くしますから",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0566",
+   "role": "choice",
+   "off": 30701,
+   "bytes": 6,
+   "jp": "ニコッ",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0567",
+   "role": "speaker",
+   "off": 30969,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0568",
+   "role": "dialogue",
+   "off": 30989,
+   "bytes": 50,
+   "jp": "…だって…@n…ずっと…@n…協力していただけていて…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0569",
+   "role": "speaker",
+   "off": 31051,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0570",
+   "role": "dialogue",
+   "off": 31071,
+   "bytes": 38,
+   "jp": "…とても…@n…楽しくできていますから…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0571",
+   "role": "speaker",
+   "off": 31168,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0572",
+   "role": "dialogue",
+   "off": 31188,
+   "bytes": 34,
+   "jp": "…ありがとうございます…@n…でも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0573",
+   "role": "speaker",
+   "off": 31234,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0574",
+   "role": "dialogue",
+   "off": 31254,
+   "bytes": 44,
+   "jp": "…もう…@n…私は十分…@n…楽しんでいますよ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0575",
+   "role": "speaker",
+   "off": 31357,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0576",
+   "role": "dialogue",
+   "off": 31377,
+   "bytes": 22,
+   "jp": "…えっ……@nあ…あの…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0577",
+   "role": "speaker",
+   "off": 31411,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0578",
+   "role": "dialogue",
+   "off": 31431,
+   "bytes": 30,
+   "jp": "………@n…ニ…@n…ニコッ………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0579",
+   "role": "speaker",
+   "off": 31590,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0580",
+   "role": "dialogue",
+   "off": 31610,
+   "bytes": 50,
+   "jp": "…でも…@n…油断しないように…@n…気をつけないと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0581",
+   "role": "speaker",
+   "off": 31672,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0582",
+   "role": "dialogue",
+   "off": 31692,
+   "bytes": 44,
+   "jp": "…楽しすぎると…@n…目的を忘れてしまうかも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0583",
+   "role": "speaker",
+   "off": 31795,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0584",
+   "role": "dialogue",
+   "off": 31815,
+   "bytes": 8,
+   "jp": "…まあ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0585",
+   "role": "speaker",
+   "off": 31835,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0586",
+   "role": "dialogue",
+   "off": 31855,
+   "bytes": 58,
+   "jp": "…それじゃあ…@n…これからも…@n…楽しみに…していますね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0587",
+   "role": "speaker",
+   "off": 31972,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0588",
+   "role": "dialogue",
+   "off": 31992,
+   "bytes": 16,
+   "jp": "…あっ…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0589",
+   "role": "speaker",
+   "off": 32020,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0590",
+   "role": "dialogue",
+   "off": 32040,
+   "bytes": 54,
+   "jp": "…ふふっ…@n…これからも…@n…よろしくお願いしますね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0591",
+   "role": "speaker",
+   "off": 32231,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0592",
+   "role": "dialogue",
+   "off": 32251,
+   "bytes": 16,
+   "jp": "わたしの方こそ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0593",
+   "role": "speaker",
+   "off": 32299,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0594",
+   "role": "dialogue",
+   "off": 32319,
+   "bytes": 52,
+   "jp": "あなたが執事で@nいてくれて、@nとても嬉しいんですよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0595",
+   "role": "speaker",
+   "off": 32476,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0596",
+   "role": "dialogue",
+   "off": 32496,
+   "bytes": 32,
+   "jp": "その…@nあんまり頑張りすぎると…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0597",
+   "role": "speaker",
+   "off": 32560,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0598",
+   "role": "dialogue",
+   "off": 32580,
+   "bytes": 34,
+   "jp": "いい結果にならない@n気がします…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0599",
+   "role": "speaker",
+   "off": 32685,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0600",
+   "role": "dialogue",
+   "off": 32705,
+   "bytes": 12,
+   "jp": "そ、それは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0601",
+   "role": "speaker",
+   "off": 32737,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0602",
+   "role": "dialogue",
+   "off": 32757,
+   "bytes": 26,
+   "jp": "そのスマイルは…@nその……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0603",
+   "role": "speaker",
+   "off": 32841,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0604",
+   "role": "dialogue",
+   "off": 32861,
+   "bytes": 18,
+   "jp": "ず、ずるいです…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0605",
+   "role": "speaker",
+   "off": 33008,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0606",
+   "role": "dialogue",
+   "off": 33028,
+   "bytes": 8,
+   "jp": "…ええ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0607",
+   "role": "speaker",
+   "off": 33048,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0608",
+   "role": "dialogue",
+   "off": 33068,
+   "bytes": 48,
+   "jp": "…いつも…@n…楽しませて…@n…いただいています…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0609",
+   "role": "speaker",
+   "off": 33128,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0610",
+   "role": "dialogue",
+   "off": 33148,
+   "bytes": 28,
+   "jp": "…これからもお願いしますね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0611",
+   "role": "speaker",
+   "off": 33235,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0612",
+   "role": "dialogue",
+   "off": 33255,
+   "bytes": 22,
+   "jp": "…もっと…@n…そんな…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0613",
+   "role": "speaker",
+   "off": 33289,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0614",
+   "role": "dialogue",
+   "off": 33309,
+   "bytes": 42,
+   "jp": "…今で十分なんです…@n…最近…気がつくと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0615",
+   "role": "speaker",
+   "off": 33363,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0616",
+   "role": "dialogue",
+   "off": 33383,
+   "bytes": 52,
+   "jp": "…いつも自然とコンテストを…@n…楽しめているんです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0617",
+   "role": "speaker",
+   "off": 33494,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0618",
+   "role": "dialogue",
+   "off": 33514,
+   "bytes": 8,
+   "jp": "…ええ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0619",
+   "role": "speaker",
+   "off": 33534,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0620",
+   "role": "dialogue",
+   "off": 33554,
+   "bytes": 18,
+   "jp": "…そ…@n…それは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0621",
+   "role": "speaker",
+   "off": 33584,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0622",
+   "role": "dialogue",
+   "off": 33604,
+   "bytes": 30,
+   "jp": "…何の……@n…ニコッでしょう？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0623",
+   "role": "speaker",
+   "off": 33783,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0624",
+   "role": "dialogue",
+   "off": 33803,
+   "bytes": 18,
+   "jp": "私も嬉しいです…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0625",
+   "role": "speaker",
+   "off": 33841,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0626",
+   "role": "dialogue",
+   "off": 33861,
+   "bytes": 34,
+   "jp": "その…@n思ってもみませんでした…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0627",
+   "role": "speaker",
+   "off": 33937,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0628",
+   "role": "dialogue",
+   "off": 33957,
+   "bytes": 52,
+   "jp": "こんなに…@nコンテストが@n楽しいものだったなんて…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0629",
+   "role": "speaker",
+   "off": 34080,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0630",
+   "role": "dialogue",
+   "off": 34100,
+   "bytes": 22,
+   "jp": "まさかとは思いますが…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0631",
+   "role": "speaker",
+   "off": 34142,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0632",
+   "role": "dialogue",
+   "off": 34162,
+   "bytes": 48,
+   "jp": "オリジナルなギャグでも@n制作中なのでしょうか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0633",
+   "role": "speaker",
+   "off": 34266,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0634",
+   "role": "dialogue",
+   "off": 34286,
+   "bytes": 14,
+   "jp": "……心配です。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0635",
+   "role": "speaker",
+   "off": 34379,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0636",
+   "role": "dialogue",
+   "off": 34399,
+   "bytes": 28,
+   "jp": "あなたが@n笑っているときは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0637",
+   "role": "speaker",
+   "off": 34447,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0638",
+   "role": "dialogue",
+   "off": 34467,
+   "bytes": 32,
+   "jp": "なにかを@nごまかしているとき…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0639",
+   "role": "speaker",
+   "off": 34523,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0640",
+   "role": "dialogue",
+   "off": 34535,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0641",
+   "role": "speaker",
+   "off": 34577,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0642",
+   "role": "dialogue",
+   "off": 34597,
+   "bytes": 20,
+   "jp": "……じょ、冗談です。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0643",
+   "role": "speaker",
+   "off": 34754,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0644",
+   "role": "dialogue",
+   "off": 34774,
+   "bytes": 18,
+   "jp": "たまに思うんです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0645",
+   "role": "speaker",
+   "off": 34812,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0646",
+   "role": "dialogue",
+   "off": 34832,
+   "bytes": 46,
+   "jp": "コンテストが@nいつまでも続けば@nいいのにって…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0647",
+   "role": "speaker",
+   "off": 34910,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0648",
+   "role": "dialogue",
+   "off": 34930,
+   "bytes": 26,
+   "jp": "……あなたの@nお陰ですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0649",
+   "role": "speaker",
+   "off": 35015,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0650",
+   "role": "dialogue",
+   "off": 35035,
+   "bytes": 14,
+   "jp": "あの～それは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0651",
+   "role": "speaker",
+   "off": 35081,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0652",
+   "role": "dialogue",
+   "off": 35101,
+   "bytes": 56,
+   "jp": "あなたが@nお嬢様コンテストに@n出るとかではないですよね？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0653",
+   "role": "speaker",
+   "off": 35215,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0654",
+   "role": "dialogue",
+   "off": 35235,
+   "bytes": 36,
+   "jp": "……ぶっちゃけ、@n面白くないかと…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0655",
+   "role": "speaker",
+   "off": 35342,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0656",
+   "role": "dialogue",
+   "off": 35362,
+   "bytes": 4,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0657",
+   "role": "speaker",
+   "off": 35424,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0658",
+   "role": "dialogue",
+   "off": 35444,
+   "bytes": 16,
+   "jp": "す…すみません…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0659",
+   "role": "speaker",
+   "off": 35480,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0660",
+   "role": "dialogue",
+   "off": 35500,
+   "bytes": 40,
+   "jp": "…ブロックサインを@n忘れてしまいました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0661",
+   "role": "speaker",
+   "off": 35610,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0662",
+   "role": "dialogue",
+   "off": 35630,
+   "bytes": 36,
+   "jp": "え？@n私にご褒美を…くれるんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0663",
+   "role": "speaker",
+   "off": 35698,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0664",
+   "role": "dialogue",
+   "off": 35718,
+   "bytes": 34,
+   "jp": "ど、どんな@nご褒美なのでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0665",
+   "role": "choice",
+   "off": 35778,
+   "bytes": 12,
+   "jp": "頭をなでなで",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0666",
+   "role": "choice",
+   "off": 35800,
+   "bytes": 12,
+   "jp": "必殺褒め殺し",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0667",
+   "role": "choice",
+   "off": 35822,
+   "bytes": 10,
+   "jp": "激励の握手",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0668",
+   "role": "speaker",
+   "off": 36094,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0669",
+   "role": "dialogue",
+   "off": 36114,
+   "bytes": 28,
+   "jp": "…い…@n…いきなりそんなっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0670",
+   "role": "speaker",
+   "off": 36154,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0671",
+   "role": "dialogue",
+   "off": 36174,
+   "bytes": 46,
+   "jp": "…それは…@n…まるで子供扱いじゃ…@n…フゥ……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0672",
+   "role": "speaker",
+   "off": 36279,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0673",
+   "role": "dialogue",
+   "off": 36299,
+   "bytes": 38,
+   "jp": "…そんな…@n…褒めていただかなくても…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0674",
+   "role": "speaker",
+   "off": 36349,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0675",
+   "role": "dialogue",
+   "off": 36369,
+   "bytes": 38,
+   "jp": "………@n…えと…@n…そ…そんなに私は…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0676",
+   "role": "speaker",
+   "off": 36419,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0677",
+   "role": "dialogue",
+   "off": 36439,
+   "bytes": 28,
+   "jp": "…あ…ありがとうございます…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0678",
+   "role": "speaker",
+   "off": 36526,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0679",
+   "role": "dialogue",
+   "off": 36546,
+   "bytes": 8,
+   "jp": "…えっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0680",
+   "role": "speaker",
+   "off": 36566,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0681",
+   "role": "dialogue",
+   "off": 36578,
+   "bytes": 36,
+   "jp": "…痛っ…@n…ちょ…ちょっと強いです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0682",
+   "role": "speaker",
+   "off": 36626,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0683",
+   "role": "dialogue",
+   "off": 36646,
+   "bytes": 36,
+   "jp": "…もう少し…弱めで…@nお願いします…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0684",
+   "role": "speaker",
+   "off": 36811,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0685",
+   "role": "dialogue",
+   "off": 36831,
+   "bytes": 8,
+   "jp": "…わっ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0686",
+   "role": "speaker",
+   "off": 36851,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0687",
+   "role": "dialogue",
+   "off": 36871,
+   "bytes": 62,
+   "jp": "い、いきなり…@n…頭をなでなでなんて…@n…なでなでなんて………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0688",
+   "role": "speaker",
+   "off": 36945,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0689",
+   "role": "dialogue",
+   "off": 36965,
+   "bytes": 26,
+   "jp": "…ありがとう…ございます…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0690",
+   "role": "speaker",
+   "off": 37050,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0691",
+   "role": "dialogue",
+   "off": 37070,
+   "bytes": 8,
+   "jp": "…えっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0692",
+   "role": "speaker",
+   "off": 37090,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0693",
+   "role": "dialogue",
+   "off": 37110,
+   "bytes": 30,
+   "jp": "………@n…なんだか…@n…それ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0694",
+   "role": "speaker",
+   "off": 37152,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0695",
+   "role": "dialogue",
+   "off": 37172,
+   "bytes": 48,
+   "jp": "…落ち着きませんよ…@n…も…もういいですから……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0696",
+   "role": "speaker",
+   "off": 37279,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0697",
+   "role": "dialogue",
+   "off": 37299,
+   "bytes": 18,
+   "jp": "…あっ…そんなっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0698",
+   "role": "speaker",
+   "off": 37329,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0699",
+   "role": "dialogue",
+   "off": 37349,
+   "bytes": 18,
+   "jp": "………@n…手と手…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0700",
+   "role": "speaker",
+   "off": 37379,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0701",
+   "role": "dialogue",
+   "off": 37399,
+   "bytes": 32,
+   "jp": "…しかも…@n…かなりしっかりと…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0702",
+   "role": "speaker",
+   "off": 37443,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0703",
+   "role": "dialogue",
+   "off": 37463,
+   "bytes": 30,
+   "jp": "激励…ありがとう…ございます…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0704",
+   "role": "speaker",
+   "off": 37642,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0705",
+   "role": "dialogue",
+   "off": 37662,
+   "bytes": 6,
+   "jp": "あの…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0706",
+   "role": "speaker",
+   "off": 37688,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0707",
+   "role": "dialogue",
+   "off": 37708,
+   "bytes": 34,
+   "jp": "こ、これ@nぽーっとしちゃいます…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0708",
+   "role": "speaker",
+   "off": 37800,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0709",
+   "role": "dialogue",
+   "off": 37812,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0710",
+   "role": "speaker",
+   "off": 37842,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0711",
+   "role": "dialogue",
+   "off": 37862,
+   "bytes": 16,
+   "jp": "…………ぽーっ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0712",
+   "role": "speaker",
+   "off": 37993,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0713",
+   "role": "dialogue",
+   "off": 38013,
+   "bytes": 18,
+   "jp": "…褒め…@n…殺し？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0714",
+   "role": "speaker",
+   "off": 38051,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0715",
+   "role": "dialogue",
+   "off": 38071,
+   "bytes": 26,
+   "jp": "えっと…@n殺るんですか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0716",
+   "role": "speaker",
+   "off": 38176,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0717",
+   "role": "dialogue",
+   "off": 38196,
+   "bytes": 10,
+   "jp": "温かい手…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0718",
+   "role": "speaker",
+   "off": 38230,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0719",
+   "role": "dialogue",
+   "off": 38242,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0720",
+   "role": "speaker",
+   "off": 38310,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0721",
+   "role": "dialogue",
+   "off": 38330,
+   "bytes": 56,
+   "jp": "そういえば、@n心の温かい人は@n手が冷たいとかなんとか…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0722",
+   "role": "speaker",
+   "off": 38515,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0723",
+   "role": "dialogue",
+   "off": 38535,
+   "bytes": 8,
+   "jp": "…なっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0724",
+   "role": "speaker",
+   "off": 38555,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0725",
+   "role": "dialogue",
+   "off": 38575,
+   "bytes": 38,
+   "jp": "…そんな突然…@n…ふ…不覚っ…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0726",
+   "role": "speaker",
+   "off": 38672,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0727",
+   "role": "dialogue",
+   "off": 38692,
+   "bytes": 8,
+   "jp": "…えっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0728",
+   "role": "speaker",
+   "off": 38712,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0729",
+   "role": "dialogue",
+   "off": 38732,
+   "bytes": 52,
+   "jp": "…そんなの…@n…私には…@n…えっ…えっ…えっ…えっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0730",
+   "role": "speaker",
+   "off": 38796,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0731",
+   "role": "dialogue",
+   "off": 38816,
+   "bytes": 22,
+   "jp": "…まあ…@nう…嬉しい…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0732",
+   "role": "speaker",
+   "off": 38897,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0733",
+   "role": "dialogue",
+   "off": 38917,
+   "bytes": 8,
+   "jp": "…はっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0734",
+   "role": "speaker",
+   "off": 38937,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0735",
+   "role": "dialogue",
+   "off": 38957,
+   "bytes": 40,
+   "jp": "…そんな突然…@n…驚かさないでください…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0736",
+   "role": "speaker",
+   "off": 39009,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0737",
+   "role": "dialogue",
+   "off": 39029,
+   "bytes": 38,
+   "jp": "…えと…@n…ありがとう…ございます……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0738",
+   "role": "speaker",
+   "off": 39208,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0739",
+   "role": "dialogue",
+   "off": 39228,
+   "bytes": 6,
+   "jp": "…あ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0740",
+   "role": "speaker",
+   "off": 39276,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0741",
+   "role": "dialogue",
+   "off": 39296,
+   "bytes": 40,
+   "jp": "素敵なご褒美…@nありがとうございます…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0742",
+   "role": "speaker",
+   "off": 39415,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0743",
+   "role": "dialogue",
+   "off": 39435,
+   "bytes": 22,
+   "jp": "それは攻撃ですよね…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0744",
+   "role": "speaker",
+   "off": 39489,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0745",
+   "role": "dialogue",
+   "off": 39509,
+   "bytes": 50,
+   "jp": "でしたら、@n…本気でお相手させて@nいただきます…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0746",
+   "role": "speaker",
+   "off": 39638,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0747",
+   "role": "dialogue",
+   "off": 39658,
+   "bytes": 32,
+   "jp": "あったかいですね…@nあなたの手。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0748",
+   "role": "speaker",
+   "off": 39720,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0749",
+   "role": "dialogue",
+   "off": 39740,
+   "bytes": 54,
+   "jp": "ありがとうございます、@nなんだか元気が@n出てきました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0750",
+   "role": "speaker",
+   "off": 39935,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0751",
+   "role": "dialogue",
+   "off": 39955,
+   "bytes": 28,
+   "jp": "なんだか@nこうされていると…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0752",
+   "role": "speaker",
+   "off": 40025,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0753",
+   "role": "dialogue",
+   "off": 40045,
+   "bytes": 18,
+   "jp": "とっても安心……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0754",
+   "role": "speaker",
+   "off": 40093,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0755",
+   "role": "dialogue",
+   "off": 40113,
+   "bytes": 32,
+   "jp": "もうすこし、@n続けて欲しいです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0756",
+   "role": "speaker",
+   "off": 40212,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0757",
+   "role": "dialogue",
+   "off": 40232,
+   "bytes": 26,
+   "jp": "なんだか@n難しいですけど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0758",
+   "role": "speaker",
+   "off": 40278,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0759",
+   "role": "dialogue",
+   "off": 40298,
+   "bytes": 36,
+   "jp": "それはご褒美では@nないと思うのです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0760",
+   "role": "speaker",
+   "off": 40393,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0761",
+   "role": "dialogue",
+   "off": 40413,
+   "bytes": 6,
+   "jp": "あの…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0762",
+   "role": "speaker",
+   "off": 40451,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0763",
+   "role": "dialogue",
+   "off": 40471,
+   "bytes": 58,
+   "jp": "こういう勝負なのでしょうか？@nぎゅっとした方が勝ちという…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0764",
+   "role": "speaker",
+   "off": 40561,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0765",
+   "role": "dialogue",
+   "off": 40581,
+   "bytes": 16,
+   "jp": "え？　違う……？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0766",
+   "role": "speaker",
+   "off": 40655,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0767",
+   "role": "dialogue",
+   "off": 40675,
+   "bytes": 32,
+   "jp": "あの～@nちょっとお聞きしますが…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0768",
+   "role": "speaker",
+   "off": 40727,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0769",
+   "role": "dialogue",
+   "off": 40747,
+   "bytes": 46,
+   "jp": "執事の方は@nみなさん必殺技を@nお持ちだとか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0770",
+   "role": "choice",
+   "off": 40819,
+   "bytes": 8,
+   "jp": "当然です",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0771",
+   "role": "choice",
+   "off": 40837,
+   "bytes": 16,
+   "jp": "全くございません",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0772",
+   "role": "choice",
+   "off": 40863,
+   "bytes": 6,
+   "jp": "（笑）",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0773",
+   "role": "speaker",
+   "off": 41131,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0774",
+   "role": "dialogue",
+   "off": 41151,
+   "bytes": 8,
+   "jp": "…まあ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0775",
+   "role": "speaker",
+   "off": 41171,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0776",
+   "role": "dialogue",
+   "off": 41191,
+   "bytes": 38,
+   "jp": "…あの情報は…@n…本当だったのですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0777",
+   "role": "speaker",
+   "off": 41241,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0778",
+   "role": "dialogue",
+   "off": 41261,
+   "bytes": 62,
+   "jp": "…ではそのうち…@n…技を拝見できる時を…@n楽しみにしています…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0779",
+   "role": "speaker",
+   "off": 41382,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0780",
+   "role": "dialogue",
+   "off": 41402,
+   "bytes": 8,
+   "jp": "…あら…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0781",
+   "role": "speaker",
+   "off": 41422,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0782",
+   "role": "dialogue",
+   "off": 41442,
+   "bytes": 38,
+   "jp": "…あの情報は…@n…ウソだったのですね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0783",
+   "role": "speaker",
+   "off": 41492,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0784",
+   "role": "dialogue",
+   "off": 41512,
+   "bytes": 54,
+   "jp": "…まあ…技などなくても…@nあなたは十分強いですからね…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0785",
+   "role": "speaker",
+   "off": 41625,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0786",
+   "role": "dialogue",
+   "off": 41645,
+   "bytes": 8,
+   "jp": "…えっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0787",
+   "role": "speaker",
+   "off": 41665,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0788",
+   "role": "dialogue",
+   "off": 41677,
+   "bytes": 24,
+   "jp": "カ、カッコ笑い…@n………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0789",
+   "role": "speaker",
+   "off": 41713,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0790",
+   "role": "dialogue",
+   "off": 41733,
+   "bytes": 40,
+   "jp": "その…笑いの意味は…@n…なんでしょう……",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0791",
+   "role": "speaker",
+   "off": 41902,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0792",
+   "role": "dialogue",
+   "off": 41922,
+   "bytes": 12,
+   "jp": "…凄いです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0793",
+   "role": "speaker",
+   "off": 41946,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0794",
+   "role": "dialogue",
+   "off": 41966,
+   "bytes": 22,
+   "jp": "…では…ぜひ必殺技を！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0795",
+   "role": "speaker",
+   "off": 42000,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0796",
+   "role": "dialogue",
+   "off": 42020,
+   "bytes": 48,
+   "jp": "…………@n…今は…つかえない？@n…な、なるほど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0797",
+   "role": "speaker",
+   "off": 42127,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0798",
+   "role": "dialogue",
+   "off": 42147,
+   "bytes": 14,
+   "jp": "…そうですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0799",
+   "role": "speaker",
+   "off": 42173,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0800",
+   "role": "dialogue",
+   "off": 42193,
+   "bytes": 30,
+   "jp": "…なんだか…@n…それはそれで…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0801",
+   "role": "speaker",
+   "off": 42235,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0802",
+   "role": "dialogue",
+   "off": 42255,
+   "bytes": 46,
+   "jp": "…すっきりとしていて…@n…気持ちがいいですっ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0803",
+   "role": "speaker",
+   "off": 42360,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0804",
+   "role": "dialogue",
+   "off": 42380,
+   "bytes": 26,
+   "jp": "…なっ…@n…なんでしょう…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0805",
+   "role": "speaker",
+   "off": 42418,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0806",
+   "role": "dialogue",
+   "off": 42438,
+   "bytes": 62,
+   "jp": "…まさか…@n…笑って切り抜けておこう…@n…なんていう笑いでは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0807",
+   "role": "speaker",
+   "off": 42512,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0808",
+   "role": "dialogue",
+   "off": 42532,
+   "bytes": 16,
+   "jp": "…ないですよね？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0809",
+   "role": "speaker",
+   "off": 42689,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0810",
+   "role": "dialogue",
+   "off": 42709,
+   "bytes": 14,
+   "jp": "や、やっぱり。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0811",
+   "role": "speaker",
+   "off": 42755,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0812",
+   "role": "dialogue",
+   "off": 42775,
+   "bytes": 46,
+   "jp": "…なんだか執事さんのこと、@n尊敬しちゃいます。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0813",
+   "role": "speaker",
+   "off": 42851,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0814",
+   "role": "dialogue",
+   "off": 42871,
+   "bytes": 40,
+   "jp": "ぜひ今度、自慢の技を@n見せてくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0815",
+   "role": "speaker",
+   "off": 42990,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0816",
+   "role": "dialogue",
+   "off": 43010,
+   "bytes": 6,
+   "jp": "まあ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0817",
+   "role": "speaker",
+   "off": 43048,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0818",
+   "role": "dialogue",
+   "off": 43068,
+   "bytes": 86,
+   "jp": "でも、あきらめるのは早いです。地獄のような特訓をすれば、@nきっとあなたにも必殺技が…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0819",
+   "role": "speaker",
+   "off": 43186,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0820",
+   "role": "dialogue",
+   "off": 43206,
+   "bytes": 30,
+   "jp": "…さあ、特訓を@n始めましょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0821",
+   "role": "speaker",
+   "off": 43307,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0822",
+   "role": "dialogue",
+   "off": 43319,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0823",
+   "role": "speaker",
+   "off": 43353,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0824",
+   "role": "dialogue",
+   "off": 43365,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0825",
+   "role": "speaker",
+   "off": 43409,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0826",
+   "role": "dialogue",
+   "off": 43429,
+   "bytes": 38,
+   "jp": "……わ、笑って@nごまかすような人には…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0827",
+   "role": "speaker",
+   "off": 43489,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0828",
+   "role": "dialogue",
+   "off": 43501,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0829",
+   "role": "speaker",
+   "off": 43567,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0830",
+   "role": "dialogue",
+   "off": 43587,
+   "bytes": 32,
+   "jp": "……く、口をきいて@nあげません。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0831",
+   "role": "speaker",
+   "off": 43748,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0832",
+   "role": "dialogue",
+   "off": 43768,
+   "bytes": 14,
+   "jp": "…さすがです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0833",
+   "role": "speaker",
+   "off": 43794,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0834",
+   "role": "dialogue",
+   "off": 43814,
+   "bytes": 62,
+   "jp": "…では…@n…どのような技なのですか？@n…それは…企業…秘密…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0835",
+   "role": "speaker",
+   "off": 43888,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0836",
+   "role": "dialogue",
+   "off": 43908,
+   "bytes": 8,
+   "jp": "…………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0837",
+   "role": "speaker",
+   "off": 43975,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0838",
+   "role": "dialogue",
+   "off": 43995,
+   "bytes": 8,
+   "jp": "…まあ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0839",
+   "role": "speaker",
+   "off": 44015,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0840",
+   "role": "dialogue",
+   "off": 44035,
+   "bytes": 30,
+   "jp": "…必殺技無し…@nということは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0841",
+   "role": "speaker",
+   "off": 44077,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0842",
+   "role": "dialogue",
+   "off": 44097,
+   "bytes": 60,
+   "jp": "…通常技のレベルが高い…@nということですね…@n…さすがです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0843",
+   "role": "speaker",
+   "off": 44216,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0844",
+   "role": "dialogue",
+   "off": 44236,
+   "bytes": 8,
+   "jp": "…えっ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0845",
+   "role": "speaker",
+   "off": 44256,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0846",
+   "role": "dialogue",
+   "off": 44276,
+   "bytes": 44,
+   "jp": "カ…カッコ笑い……@n…そ、それはもしかして…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0847",
+   "role": "speaker",
+   "off": 44332,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0848",
+   "role": "dialogue",
+   "off": 44352,
+   "bytes": 44,
+   "jp": "…必殺技を持つ方の余裕…@n…そ、尊敬します…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0849",
+   "role": "speaker",
+   "off": 44545,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0850",
+   "role": "dialogue",
+   "off": 44565,
+   "bytes": 50,
+   "jp": "すごいです…。@nいったいどんな@n必殺技なんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0851",
+   "role": "speaker",
+   "off": 44647,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0852",
+   "role": "dialogue",
+   "off": 44667,
+   "bytes": 28,
+   "jp": "え？　使うと死んでしまう…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0853",
+   "role": "speaker",
+   "off": 44727,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0854",
+   "role": "dialogue",
+   "off": 44747,
+   "bytes": 38,
+   "jp": "だ、だめです！@nし、死んではだめです！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0855",
+   "role": "speaker",
+   "off": 44864,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0856",
+   "role": "dialogue",
+   "off": 44884,
+   "bytes": 10,
+   "jp": "……あの。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0857",
+   "role": "speaker",
+   "off": 44914,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0858",
+   "role": "dialogue",
+   "off": 44934,
+   "bytes": 72,
+   "jp": "本当に…まったく…@nひとかけらも…骨の髄まで…@n………ないのでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0859",
+   "role": "speaker",
+   "off": 45038,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0860",
+   "role": "dialogue",
+   "off": 45058,
+   "bytes": 22,
+   "jp": "…………がっかりです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0861",
+   "role": "speaker",
+   "off": 45159,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0862",
+   "role": "dialogue",
+   "off": 45179,
+   "bytes": 50,
+   "jp": "なにか深いお考えが@nあっての（笑）なのでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0863",
+   "role": "speaker",
+   "off": 45259,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0864",
+   "role": "dialogue",
+   "off": 45279,
+   "bytes": 48,
+   "jp": "だとしたら、@nとても私には@nついていけません…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0865",
+   "role": "speaker",
+   "off": 45361,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0866",
+   "role": "dialogue",
+   "off": 45381,
+   "bytes": 24,
+   "jp": "執事って…深いんですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0867",
+   "role": "speaker",
+   "off": 45542,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0868",
+   "role": "dialogue",
+   "off": 45562,
+   "bytes": 12,
+   "jp": "当然ですか。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0869",
+   "role": "speaker",
+   "off": 45594,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0870",
+   "role": "dialogue",
+   "off": 45614,
+   "bytes": 76,
+   "jp": "では見せて頂きましょう…@nその「ティーパックで@n美味しい紅茶をいれる技」を…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0871",
+   "role": "speaker",
+   "off": 45722,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0872",
+   "role": "dialogue",
+   "off": 45742,
+   "bytes": 24,
+   "jp": "え？　そんな技ではない？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0873",
+   "role": "speaker",
+   "off": 45845,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0874",
+   "role": "dialogue",
+   "off": 45865,
+   "bytes": 18,
+   "jp": "全くないのですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0875",
+   "role": "speaker",
+   "off": 45983,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0876",
+   "role": "dialogue",
+   "off": 46003,
+   "bytes": 56,
+   "jp": "でも、人間なにか一つぐらいは@n取り柄があると言いますし…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0877",
+   "role": "speaker",
+   "off": 46101,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0878",
+   "role": "dialogue",
+   "off": 46121,
+   "bytes": 24,
+   "jp": "……ファ、ファイトです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0879",
+   "role": "speaker",
+   "off": 46224,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0880",
+   "role": "dialogue",
+   "off": 46244,
+   "bytes": 40,
+   "jp": "主の私にも@n教えていただけないのですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0881",
+   "role": "speaker",
+   "off": 46314,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0882",
+   "role": "dialogue",
+   "off": 46334,
+   "bytes": 46,
+   "jp": "執事には秘密が必要…@nということでしょうか…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0883",
+   "role": "speaker",
+   "off": 46446,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0884",
+   "role": "dialogue",
+   "off": 46466,
+   "bytes": 36,
+   "jp": "あの…遊園地へ@nご一緒しませんか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0885",
+   "role": "speaker",
+   "off": 46522,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0886",
+   "role": "dialogue",
+   "off": 46542,
+   "bytes": 52,
+   "jp": "遊園地といっても@nナギの家の中に@nあるんですけど…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0887",
+   "role": "choice",
+   "off": 46620,
+   "bytes": 32,
+   "jp": "まだ終わっていない　　　仕事が…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0888",
+   "role": "choice",
+   "off": 46662,
+   "bytes": 18,
+   "jp": "もちろんお供します",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0889",
+   "role": "choice",
+   "off": 46690,
+   "bytes": 18,
+   "jp": "だ、大丈夫ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0890",
+   "role": "speaker",
+   "off": 46970,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0891",
+   "role": "dialogue",
+   "off": 46990,
+   "bytes": 28,
+   "jp": "だっ……ダメよ！@n観覧車は！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0892",
+   "role": "speaker",
+   "off": 47030,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0893",
+   "role": "dialogue",
+   "off": 47050,
+   "bytes": 30,
+   "jp": "え？@n理由はその…えっと……、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0894",
+   "role": "speaker",
+   "off": 47092,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0895",
+   "role": "dialogue",
+   "off": 47112,
+   "bytes": 36,
+   "jp": "とにかく、@nダメなものはダメなのっ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0896",
+   "role": "speaker",
+   "off": 47207,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0897",
+   "role": "dialogue",
+   "off": 47227,
+   "bytes": 36,
+   "jp": "何だかずいぶん@nお子様なセレクトね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0898",
+   "role": "speaker",
+   "off": 47275,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0899",
+   "role": "dialogue",
+   "off": 47295,
+   "bytes": 56,
+   "jp": "でも、たまには、@nこういう平和な乗り物も@n楽しいわよね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0900",
+   "role": "speaker",
+   "off": 47410,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0901",
+   "role": "dialogue",
+   "off": 47430,
+   "bytes": 34,
+   "jp": "あのね、@n私は乗り物って言ったの。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0902",
+   "role": "speaker",
+   "off": 47476,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0903",
+   "role": "dialogue",
+   "off": 47488,
+   "bytes": 36,
+   "jp": "お化け屋敷は@n乗り物じゃないでしょ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0904",
+   "role": "speaker",
+   "off": 47536,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0905",
+   "role": "dialogue",
+   "off": 47556,
+   "bytes": 42,
+   "jp": "…ということで、@n他にはないの？@n他には？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0906",
+   "role": "speaker",
+   "off": 47727,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0907",
+   "role": "dialogue",
+   "off": 47747,
+   "bytes": 58,
+   "jp": "ええっ！？@nせっかくストレス発散のために@n来たっていうのに",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0908",
+   "role": "speaker",
+   "off": 47817,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0909",
+   "role": "dialogue",
+   "off": 47837,
+   "bytes": 50,
+   "jp": "そんなことを言われたら、@nめいっぱい楽しめません！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0910",
+   "role": "speaker",
+   "off": 47899,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0911",
+   "role": "dialogue",
+   "off": 47919,
+   "bytes": 44,
+   "jp": "…はぁ、@n何だかテンションが@n下がりました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0912",
+   "role": "speaker",
+   "off": 48022,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0913",
+   "role": "dialogue",
+   "off": 48042,
+   "bytes": 40,
+   "jp": "あなたも一緒に@n遊んでくれるんですか！？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0914",
+   "role": "speaker",
+   "off": 48094,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0915",
+   "role": "dialogue",
+   "off": 48114,
+   "bytes": 54,
+   "jp": "あはは！@nこういうの私たち、@n初めてかもしれませんね！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0916",
+   "role": "speaker",
+   "off": 48180,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0917",
+   "role": "dialogue",
+   "off": 48200,
+   "bytes": 26,
+   "jp": "さ、思う存分遊びましょう！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0918",
+   "role": "speaker",
+   "off": 48285,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0919",
+   "role": "dialogue",
+   "off": 48305,
+   "bytes": 54,
+   "jp": "その方が、@n他人の目を気にせず@n遊べるじゃないですか！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0920",
+   "role": "speaker",
+   "off": 48371,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0921",
+   "role": "dialogue",
+   "off": 48391,
+   "bytes": 36,
+   "jp": "…でも、@n若干寂しいかもしれません。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0922",
+   "role": "speaker",
+   "off": 48439,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0923",
+   "role": "dialogue",
+   "off": 48459,
+   "bytes": 22,
+   "jp": "微妙なところですね…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0924",
+   "role": "speaker",
+   "off": 48618,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0925",
+   "role": "dialogue",
+   "off": 48638,
+   "bytes": 12,
+   "jp": "そうですか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0926",
+   "role": "speaker",
+   "off": 48682,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0927",
+   "role": "dialogue",
+   "off": 48702,
+   "bytes": 40,
+   "jp": "でしたら先に行って@nお待ちしていますね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0928",
+   "role": "speaker",
+   "off": 48766,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0929",
+   "role": "dialogue",
+   "off": 48786,
+   "bytes": 44,
+   "jp": "え？　一人では心配なので@n一緒にきてくれる？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0930",
+   "role": "speaker",
+   "off": 48862,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0931",
+   "role": "dialogue",
+   "off": 48882,
+   "bytes": 22,
+   "jp": "ありがとうございます。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0932",
+   "role": "speaker",
+   "off": 48983,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0933",
+   "role": "dialogue",
+   "off": 49003,
+   "bytes": 20,
+   "jp": "では行きましょうか。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0934",
+   "role": "speaker",
+   "off": 49093,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0935",
+   "role": "dialogue",
+   "off": 49113,
+   "bytes": 18,
+   "jp": "あれ？@n本日休業？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0936",
+   "role": "speaker",
+   "off": 49163,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0937",
+   "role": "dialogue",
+   "off": 49183,
+   "bytes": 48,
+   "jp": "………まあ、@n遊園地に来る目的は@n達しました…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0938",
+   "role": "speaker",
+   "off": 49310,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0939",
+   "role": "dialogue",
+   "off": 49330,
+   "bytes": 22,
+   "jp": "なにが心配なのですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0940",
+   "role": "speaker",
+   "off": 49376,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0941",
+   "role": "dialogue",
+   "off": 49396,
+   "bytes": 50,
+   "jp": "え？　コンクールに備えて@n練習した方がいいって…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0942",
+   "role": "speaker",
+   "off": 49502,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0943",
+   "role": "dialogue",
+   "off": 49522,
+   "bytes": 48,
+   "jp": "それはそうですが…@n……１日ぐらい楽しんでも…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0944",
+   "role": "speaker",
+   "off": 49699,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0945",
+   "role": "dialogue",
+   "off": 49719,
+   "bytes": 4,
+   "jp": "！！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0946",
+   "role": "speaker",
+   "off": 49735,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0947",
+   "role": "dialogue",
+   "off": 49755,
+   "bytes": 38,
+   "jp": "観覧車なんて、@nただ回るだけじゃない！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0948",
+   "role": "speaker",
+   "off": 49805,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0949",
+   "role": "dialogue",
+   "off": 49825,
+   "bytes": 38,
+   "jp": "面白くないわよ。@n別のものにしましょ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0950",
+   "role": "speaker",
+   "off": 49922,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0951",
+   "role": "dialogue",
+   "off": 49942,
+   "bytes": 48,
+   "jp": "非現実を体感する、@n遊園地にふさわしい乗り物ね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0952",
+   "role": "speaker",
+   "off": 50002,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0953",
+   "role": "dialogue",
+   "off": 50022,
+   "bytes": 12,
+   "jp": "楽しみだわ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0954",
+   "role": "speaker",
+   "off": 50093,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0955",
+   "role": "dialogue",
+   "off": 50113,
+   "bytes": 54,
+   "jp": "女の子をお化け屋敷に@n誘うなんて、@n見え透いてるわね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0956",
+   "role": "speaker",
+   "off": 50179,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0957",
+   "role": "dialogue",
+   "off": 50199,
+   "bytes": 38,
+   "jp": "まあ、別にいいけど、@n所詮、作り物よ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0958",
+   "role": "speaker",
+   "off": 50249,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0959",
+   "role": "dialogue",
+   "off": 50269,
+   "bytes": 28,
+   "jp": "怖がらなくても、いいわよね？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0960",
+   "role": "speaker",
+   "off": 50446,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0961",
+   "role": "dialogue",
+   "off": 50466,
+   "bytes": 36,
+   "jp": "お仕事、@n後回しじゃだめでしょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0962",
+   "role": "speaker",
+   "off": 50514,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0963",
+   "role": "dialogue",
+   "off": 50534,
+   "bytes": 10,
+   "jp": "それとも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0964",
+   "role": "speaker",
+   "off": 50586,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0965",
+   "role": "dialogue",
+   "off": 50606,
+   "bytes": 30,
+   "jp": "私が後回し@nなのでしょうか…？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0966",
+   "role": "speaker",
+   "off": 50715,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0967",
+   "role": "dialogue",
+   "off": 50735,
+   "bytes": 36,
+   "jp": "ほ、本当ですか？@nでは行きましょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0968",
+   "role": "speaker",
+   "off": 50849,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0969",
+   "role": "dialogue",
+   "off": 50869,
+   "bytes": 30,
+   "jp": "さて、@n何から乗りましょうか。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0970",
+   "role": "speaker",
+   "off": 50919,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0971",
+   "role": "dialogue",
+   "off": 50939,
+   "bytes": 10,
+   "jp": "でも………",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0972",
+   "role": "speaker",
+   "off": 50981,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0973",
+   "role": "dialogue",
+   "off": 51001,
+   "bytes": 28,
+   "jp": "……油断しないでくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0974",
+   "role": "speaker",
+   "off": 51108,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0975",
+   "role": "dialogue",
+   "off": 51128,
+   "bytes": 58,
+   "jp": "もちろんです。@nナギナギランドには…@n何度も行ってますし…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0976",
+   "role": "speaker",
+   "off": 51218,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0977",
+   "role": "dialogue",
+   "off": 51238,
+   "bytes": 14,
+   "jp": "行ってますし…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0978",
+   "role": "speaker",
+   "off": 51340,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0979",
+   "role": "dialogue",
+   "off": 51360,
+   "bytes": 18,
+   "jp": "行ってるんですが…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0980",
+   "role": "speaker",
+   "off": 51464,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0981",
+   "role": "dialogue",
+   "off": 51484,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0982",
+   "role": "speaker",
+   "off": 51560,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0983",
+   "role": "dialogue",
+   "off": 51580,
+   "bytes": 54,
+   "jp": "なんだか着きませんね。@nまた、@n今度来ましょう………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0984",
+   "role": "speaker",
+   "off": 51783,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0985",
+   "role": "dialogue",
+   "off": 51803,
+   "bytes": 16,
+   "jp": "名案があります。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0986",
+   "role": "speaker",
+   "off": 51839,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0987",
+   "role": "dialogue",
+   "off": 51859,
+   "bytes": 38,
+   "jp": "遊園地で仕事を@nするのはどうでしょう？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0988",
+   "role": "speaker",
+   "off": 51921,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0989",
+   "role": "dialogue",
+   "off": 51941,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0990",
+   "role": "speaker",
+   "off": 51983,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0991",
+   "role": "dialogue",
+   "off": 52003,
+   "bytes": 14,
+   "jp": "ダメですか…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0992",
+   "role": "speaker",
+   "off": 52096,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0993",
+   "role": "dialogue",
+   "off": 52116,
+   "bytes": 14,
+   "jp": "では出発です。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0994",
+   "role": "speaker",
+   "off": 52200,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0995",
+   "role": "dialogue",
+   "off": 52212,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0996",
+   "role": "speaker",
+   "off": 52292,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0997",
+   "role": "dialogue",
+   "off": 52304,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0998",
+   "role": "speaker",
+   "off": 52402,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#0999",
+   "role": "dialogue",
+   "off": 52422,
+   "bytes": 12,
+   "jp": "………あの、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1000",
+   "role": "speaker",
+   "off": 52548,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1001",
+   "role": "dialogue",
+   "off": 52568,
+   "bytes": 22,
+   "jp": "…ここはどこでしょう？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1002",
+   "role": "speaker",
+   "off": 52669,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1003",
+   "role": "dialogue",
+   "off": 52689,
+   "bytes": 22,
+   "jp": "一日ぐらい遊んだって…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1004",
+   "role": "speaker",
+   "off": 52735,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1005",
+   "role": "dialogue",
+   "off": 52755,
+   "bytes": 18,
+   "jp": "え？　ダメですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1006",
+   "role": "speaker",
+   "off": 52805,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1007",
+   "role": "dialogue",
+   "off": 52825,
+   "bytes": 20,
+   "jp": "……しょんぼりです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1008",
+   "role": "speaker",
+   "off": 52915,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1009",
+   "role": "dialogue",
+   "off": 52935,
+   "bytes": 42,
+   "jp": "これから@n白皇学院に行く用事がありまして…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1010",
+   "role": "speaker",
+   "off": 52997,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1011",
+   "role": "dialogue",
+   "off": 53017,
+   "bytes": 54,
+   "jp": "その…@nよければあなたにも@nついてきて欲しいのですが。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1012",
+   "role": "choice",
+   "off": 53097,
+   "bytes": 12,
+   "jp": "もちろんです",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1013",
+   "role": "choice",
+   "off": 53119,
+   "bytes": 16,
+   "jp": "あぁ…　眩暈が…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1014",
+   "role": "choice",
+   "off": 53145,
+   "bytes": 18,
+   "jp": "聞えないフリで逃亡",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1015",
+   "role": "speaker",
+   "off": 53425,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1016",
+   "role": "dialogue",
+   "off": 53445,
+   "bytes": 18,
+   "jp": "しょうがないわね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1017",
+   "role": "speaker",
+   "off": 53475,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1018",
+   "role": "dialogue",
+   "off": 53495,
+   "bytes": 46,
+   "jp": "まっ……生徒会の用事で@n力仕事もありそうだし。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1019",
+   "role": "speaker",
+   "off": 53553,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1020",
+   "role": "dialogue",
+   "off": 53573,
+   "bytes": 44,
+   "jp": "ついて来たいのなら、@n一緒に行きましょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1021",
+   "role": "speaker",
+   "off": 53676,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1022",
+   "role": "dialogue",
+   "off": 53696,
+   "bytes": 50,
+   "jp": "ばっ……バカ！@n体調悪いなら、@n早く言いなさいよ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1023",
+   "role": "speaker",
+   "off": 53758,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1024",
+   "role": "dialogue",
+   "off": 53778,
+   "bytes": 36,
+   "jp": "大丈夫？@nお医者さん呼びましょうか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1025",
+   "role": "speaker",
+   "off": 53873,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1026",
+   "role": "dialogue",
+   "off": 53893,
+   "bytes": 32,
+   "jp": "のん気なこと@n言わないで下さい！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1027",
+   "role": "speaker",
+   "off": 53937,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1028",
+   "role": "dialogue",
+   "off": 53949,
+   "bytes": 40,
+   "jp": "忙しいなら、@n別に無理しなくていいわよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1029",
+   "role": "speaker",
+   "off": 54001,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1030",
+   "role": "dialogue",
+   "off": 54021,
+   "bytes": 62,
+   "jp": "別にどうしても、@n来てもらいたいわけじゃ@nないんだから……。　",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1031",
+   "role": "speaker",
+   "off": 54212,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1032",
+   "role": "dialogue",
+   "off": 54232,
+   "bytes": 54,
+   "jp": "あ、あなたは@nこの森から出るルートを@n知りませんか！？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1033",
+   "role": "speaker",
+   "off": 54298,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1034",
+   "role": "dialogue",
+   "off": 54318,
+   "bytes": 22,
+   "jp": "ど、どうしましょう！？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1035",
+   "role": "speaker",
+   "off": 54352,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1036",
+   "role": "dialogue",
+   "off": 54372,
+   "bytes": 36,
+   "jp": "…はぁ、@nもうすぐ日が暮れそうです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1037",
+   "role": "speaker",
+   "off": 54467,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1038",
+   "role": "dialogue",
+   "off": 54487,
+   "bytes": 40,
+   "jp": "ここから建物に行くのが@n大変なんですよ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1039",
+   "role": "speaker",
+   "off": 54539,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1040",
+   "role": "dialogue",
+   "off": 54559,
+   "bytes": 54,
+   "jp": "あなたと一緒なら@n迷ってもあまり心配は@nないですけど…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1041",
+   "role": "speaker",
+   "off": 54625,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1042",
+   "role": "dialogue",
+   "off": 54645,
+   "bytes": 44,
+   "jp": "それにしても@n迷いすぎですよね！@nトホホホ…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1043",
+   "role": "speaker",
+   "off": 54748,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1044",
+   "role": "dialogue",
+   "off": 54768,
+   "bytes": 14,
+   "jp": "そうですよね！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1045",
+   "role": "speaker",
+   "off": 54794,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1046",
+   "role": "dialogue",
+   "off": 54814,
+   "bytes": 34,
+   "jp": "軽い森林浴を@nしにきたってことで！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1047",
+   "role": "speaker",
+   "off": 54860,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1048",
+   "role": "dialogue",
+   "off": 54880,
+   "bytes": 38,
+   "jp": "…まあ、@n本来の目的は忘れてますけど！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1049",
+   "role": "speaker",
+   "off": 55067,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1050",
+   "role": "dialogue",
+   "off": 55087,
+   "bytes": 32,
+   "jp": "嬉しいです…@nでは行きましょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1051",
+   "role": "speaker",
+   "off": 55197,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1052",
+   "role": "dialogue",
+   "off": 55217,
+   "bytes": 28,
+   "jp": "この道はとても好きなんです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1053",
+   "role": "speaker",
+   "off": 55257,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1054",
+   "role": "dialogue",
+   "off": 55277,
+   "bytes": 58,
+   "jp": "歩いていて気持ちがよくて…@nあなたと…@n歩けたらなーって…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1055",
+   "role": "speaker",
+   "off": 55413,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1056",
+   "role": "dialogue",
+   "off": 55433,
+   "bytes": 62,
+   "jp": "なーって……思っていたら、@n知らないところに@n出ちゃいました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1057",
+   "role": "speaker",
+   "off": 55574,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1058",
+   "role": "dialogue",
+   "off": 55594,
+   "bytes": 30,
+   "jp": "そ、そんな…@nもう……手遅れ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1059",
+   "role": "speaker",
+   "off": 55656,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1060",
+   "role": "dialogue",
+   "off": 55676,
+   "bytes": 50,
+   "jp": "………って、@nなんでしょう、その@nにやにや笑いは…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1061",
+   "role": "speaker",
+   "off": 55758,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1062",
+   "role": "dialogue",
+   "off": 55778,
+   "bytes": 38,
+   "jp": "ひ、ひどいです。@n本気で心配したのに…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1063",
+   "role": "speaker",
+   "off": 55895,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1064",
+   "role": "dialogue",
+   "off": 55915,
+   "bytes": 8,
+   "jp": "あの～…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1065",
+   "role": "speaker",
+   "off": 55935,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1066",
+   "role": "dialogue",
+   "off": 55947,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1067",
+   "role": "speaker",
+   "off": 55989,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1068",
+   "role": "dialogue",
+   "off": 56009,
+   "bytes": 42,
+   "jp": "もういいです…。@n一人で…いけるもん……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1069",
+   "role": "speaker",
+   "off": 56180,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1070",
+   "role": "dialogue",
+   "off": 56200,
+   "bytes": 32,
+   "jp": "いいわよ。@n一緒に行きましょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1071",
+   "role": "speaker",
+   "off": 56244,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1072",
+   "role": "dialogue",
+   "off": 56264,
+   "bytes": 36,
+   "jp": "たまには、@nこういうのもいいわよね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1073",
+   "role": "speaker",
+   "off": 56359,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1074",
+   "role": "dialogue",
+   "off": 56379,
+   "bytes": 46,
+   "jp": "癪と言うと、胸やお腹に起こる@n激痛の総称よね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1075",
+   "role": "speaker",
+   "off": 56437,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1076",
+   "role": "dialogue",
+   "off": 56457,
+   "bytes": 80,
+   "jp": "胆石の場合が多いけれど、@n虫垂炎の場合もあるから、@n救急車呼んだ方がいいかしら？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1077",
+   "role": "speaker",
+   "off": 56549,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1078",
+   "role": "dialogue",
+   "off": 56569,
+   "bytes": 38,
+   "jp": "……え、もう治ったって？@nふ～ん……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1079",
+   "role": "speaker",
+   "off": 56619,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1080",
+   "role": "dialogue",
+   "off": 56639,
+   "bytes": 26,
+   "jp": "一応、　@n薬は飲んでおく？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1081",
+   "role": "speaker",
+   "off": 56724,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1082",
+   "role": "dialogue",
+   "off": 56744,
+   "bytes": 18,
+   "jp": "１５分以内ならね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1083",
+   "role": "speaker",
+   "off": 56774,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1084",
+   "role": "dialogue",
+   "off": 56794,
+   "bytes": 44,
+   "jp": "無理？@nじゃあ、残念だけど、@n先に行くわね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1085",
+   "role": "speaker",
+   "off": 56850,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1086",
+   "role": "dialogue",
+   "off": 56870,
+   "bytes": 18,
+   "jp": "……ごめんなさい。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1087",
+   "role": "speaker",
+   "off": 57037,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1088",
+   "role": "dialogue",
+   "off": 57057,
+   "bytes": 28,
+   "jp": "いいんですか…@n嬉しいです…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1089",
+   "role": "speaker",
+   "off": 57107,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1090",
+   "role": "dialogue",
+   "off": 57127,
+   "bytes": 44,
+   "jp": "……あっ、でも@n今日は学校…@nお休みでした…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1091",
+   "role": "speaker",
+   "off": 57250,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1092",
+   "role": "dialogue",
+   "off": 57270,
+   "bytes": 32,
+   "jp": "これはきっと……@n鉄分不足です！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1093",
+   "role": "speaker",
+   "off": 57326,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1094",
+   "role": "dialogue",
+   "off": 57346,
+   "bytes": 44,
+   "jp": "今日は学校はやめて、@nレバーを食べないと…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1095",
+   "role": "speaker",
+   "off": 57461,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1096",
+   "role": "dialogue",
+   "off": 57473,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1097",
+   "role": "speaker",
+   "off": 57495,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1098",
+   "role": "dialogue",
+   "off": 57507,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1099",
+   "role": "speaker",
+   "off": 57537,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1100",
+   "role": "dialogue",
+   "off": 57557,
+   "bytes": 18,
+   "jp": "……は、速いです。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1101",
+   "role": "speaker",
+   "off": 57724,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1102",
+   "role": "dialogue",
+   "off": 57744,
+   "bytes": 10,
+   "jp": "では早速…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1103",
+   "role": "speaker",
+   "off": 57824,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1104",
+   "role": "dialogue",
+   "off": 57844,
+   "bytes": 14,
+   "jp": "……ってあれ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1105",
+   "role": "speaker",
+   "off": 57890,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1106",
+   "role": "dialogue",
+   "off": 57910,
+   "bytes": 38,
+   "jp": "白皇学院って、@n右ですか？　左ですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1107",
+   "role": "speaker",
+   "off": 57972,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1108",
+   "role": "dialogue",
+   "off": 57992,
+   "bytes": 38,
+   "jp": "え？　まだ門を出た@nばかりなのにって？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1109",
+   "role": "speaker",
+   "off": 58062,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1110",
+   "role": "dialogue",
+   "off": 58082,
+   "bytes": 30,
+   "jp": "……そ、そういう日もあります。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1111",
+   "role": "speaker",
+   "off": 58183,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1112",
+   "role": "dialogue",
+   "off": 58203,
+   "bytes": 40,
+   "jp": "こういう時には…@n鷺ノ宮家秘伝のお薬で…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1113",
+   "role": "speaker",
+   "off": 58263,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1114",
+   "role": "dialogue",
+   "off": 58283,
+   "bytes": 78,
+   "jp": "ちょっと…というかかなり強烈に@n七転八倒の苦さなのですが@n我慢してくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1115",
+   "role": "speaker",
+   "off": 58385,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1116",
+   "role": "dialogue",
+   "off": 58405,
+   "bytes": 16,
+   "jp": "…え？　治った？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1117",
+   "role": "speaker",
+   "off": 58492,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1118",
+   "role": "dialogue",
+   "off": 58512,
+   "bytes": 12,
+   "jp": "あ、あの～…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1119",
+   "role": "speaker",
+   "off": 58536,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1120",
+   "role": "dialogue",
+   "off": 58548,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1121",
+   "role": "speaker",
+   "off": 58578,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1122",
+   "role": "dialogue",
+   "off": 58598,
+   "bytes": 32,
+   "jp": "…そ、そんなに@n照れなくても…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1123",
+   "role": "speaker",
+   "off": 58708,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1124",
+   "role": "dialogue",
+   "off": 58728,
+   "bytes": 40,
+   "jp": "あの…ゲームセンターって@nご存じですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1125",
+   "role": "speaker",
+   "off": 58792,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1126",
+   "role": "dialogue",
+   "off": 58812,
+   "bytes": 58,
+   "jp": "な、なんだかナギの話を@n聞いていたら@n行ってみたくなって…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1127",
+   "role": "speaker",
+   "off": 58890,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1128",
+   "role": "dialogue",
+   "off": 58910,
+   "bytes": 32,
+   "jp": "連れて行って@nいただけませんか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1129",
+   "role": "choice",
+   "off": 58968,
+   "bytes": 14,
+   "jp": "お安いご用です",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1130",
+   "role": "choice",
+   "off": 58992,
+   "bytes": 16,
+   "jp": "道がわかりません",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1131",
+   "role": "choice",
+   "off": 59018,
+   "bytes": 22,
+   "jp": "なぜ行きたいのですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1132",
+   "role": "speaker",
+   "off": 59302,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1133",
+   "role": "dialogue",
+   "off": 59322,
+   "bytes": 28,
+   "jp": "お嬢様の出てくる@n文芸大作？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1134",
+   "role": "speaker",
+   "off": 59362,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1135",
+   "role": "dialogue",
+   "off": 59382,
+   "bytes": 36,
+   "jp": "気晴らしには、@nなりそうにないわね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1136",
+   "role": "speaker",
+   "off": 59430,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1137",
+   "role": "dialogue",
+   "off": 59450,
+   "bytes": 36,
+   "jp": "勉強のつもりで、@n観なさいってこと？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1138",
+   "role": "speaker",
+   "off": 59545,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1139",
+   "role": "dialogue",
+   "off": 59565,
+   "bytes": 46,
+   "jp": "執事とお嬢様の@n恋愛映画？@nへえ、面白そうね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1140",
+   "role": "speaker",
+   "off": 59623,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1141",
+   "role": "dialogue",
+   "off": 59643,
+   "bytes": 60,
+   "jp": "まあ、もちろん、@n私とあなたには、@n関係のない映画……よね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1142",
+   "role": "speaker",
+   "off": 59715,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1143",
+   "role": "dialogue",
+   "off": 59735,
+   "bytes": 10,
+   "jp": "……多分。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1144",
+   "role": "speaker",
+   "off": 59804,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1145",
+   "role": "dialogue",
+   "off": 59824,
+   "bytes": 48,
+   "jp": "箱入りの動物たちが@n繰り広げる愛と感動のドラマ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1146",
+   "role": "speaker",
+   "off": 59884,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1147",
+   "role": "dialogue",
+   "off": 59896,
+   "bytes": 24,
+   "jp": "お嬢様関係ないじゃない！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1148",
+   "role": "speaker",
+   "off": 59932,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1149",
+   "role": "dialogue",
+   "off": 59944,
+   "bytes": 54,
+   "jp": "いやあの……でも、@nけっこう可愛いわよね。@nその……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1150",
+   "role": "speaker",
+   "off": 60135,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1151",
+   "role": "dialogue",
+   "off": 60155,
+   "bytes": 66,
+   "jp": "あれ？@n冷蔵庫にはけっこう食べ物が@n入っていた気がしましたけど…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1152",
+   "role": "speaker",
+   "off": 60233,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1153",
+   "role": "dialogue",
+   "off": 60253,
+   "bytes": 30,
+   "jp": "すいません！@n見ちゃいました！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1154",
+   "role": "speaker",
+   "off": 60295,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1155",
+   "role": "dialogue",
+   "off": 60315,
+   "bytes": 74,
+   "jp": "お嬢様だから冷蔵庫は触るな！@n…ってあなたに@nキツく言われていましたのに！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1156",
+   "role": "speaker",
+   "off": 60448,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1157",
+   "role": "dialogue",
+   "off": 60468,
+   "bytes": 42,
+   "jp": "こ、この雑誌は@nあなたにはまだ早すぎます！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1158",
+   "role": "speaker",
+   "off": 60522,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1159",
+   "role": "dialogue",
+   "off": 60542,
+   "bytes": 42,
+   "jp": "できれば一生見ないことを@nオススメします！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1160",
+   "role": "speaker",
+   "off": 60596,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1161",
+   "role": "dialogue",
+   "off": 60616,
+   "bytes": 32,
+   "jp": "汚れなき執事に@nなってください！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1162",
+   "role": "speaker",
+   "off": 60707,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1163",
+   "role": "dialogue",
+   "off": 60727,
+   "bytes": 64,
+   "jp": "…そ、そんな私の目を@n見つめながら、@n真剣に言わないで下さいよ！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1164",
+   "role": "speaker",
+   "off": 60803,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1165",
+   "role": "dialogue",
+   "off": 60823,
+   "bytes": 36,
+   "jp": "し、心臓のドキドキが@n止まりません！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1166",
+   "role": "speaker",
+   "off": 60871,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1167",
+   "role": "dialogue",
+   "off": 60891,
+   "bytes": 26,
+   "jp": "ちょっと休ませてください…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1168",
+   "role": "speaker",
+   "off": 61066,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1169",
+   "role": "dialogue",
+   "off": 61086,
+   "bytes": 10,
+   "jp": "あ…でも…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1170",
+   "role": "speaker",
+   "off": 61116,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1171",
+   "role": "dialogue",
+   "off": 61136,
+   "bytes": 60,
+   "jp": "何か準備は@n必要ないのでしょうか？@nその…万が一にそなえて…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1172",
+   "role": "speaker",
+   "off": 61228,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1173",
+   "role": "dialogue",
+   "off": 61248,
+   "bytes": 30,
+   "jp": "それにその…@nまだ心の準備も…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1174",
+   "role": "speaker",
+   "off": 61302,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1175",
+   "role": "dialogue",
+   "off": 61322,
+   "bytes": 26,
+   "jp": "ま、また今度にしましょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1176",
+   "role": "speaker",
+   "off": 61427,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1177",
+   "role": "dialogue",
+   "off": 61447,
+   "bytes": 36,
+   "jp": "大丈夫です。@n私もわからないので…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1178",
+   "role": "speaker",
+   "off": 61507,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1179",
+   "role": "dialogue",
+   "off": 61527,
+   "bytes": 36,
+   "jp": "…………それは@n大丈夫とは言わない？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1180",
+   "role": "speaker",
+   "off": 61583,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1181",
+   "role": "dialogue",
+   "off": 61603,
+   "bytes": 52,
+   "jp": "で、でも、二人いれば@n心強いなーとか@n思いませんか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1182",
+   "role": "speaker",
+   "off": 61726,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1183",
+   "role": "dialogue",
+   "off": 61746,
+   "bytes": 12,
+   "jp": "……えっと。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1184",
+   "role": "speaker",
+   "off": 61778,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1185",
+   "role": "dialogue",
+   "off": 61798,
+   "bytes": 20,
+   "jp": "……なんででしょう？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1186",
+   "role": "speaker",
+   "off": 61830,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1187",
+   "role": "dialogue",
+   "off": 61842,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1188",
+   "role": "speaker",
+   "off": 61884,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1189",
+   "role": "dialogue",
+   "off": 61904,
+   "bytes": 40,
+   "jp": "……あ、あなたも一緒に@n考えてください！",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1190",
+   "role": "speaker",
+   "off": 62081,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1191",
+   "role": "dialogue",
+   "off": 62101,
+   "bytes": 48,
+   "jp": "お嬢様の出てくる@n文芸大作？@n勉強になりそうね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1192",
+   "role": "speaker",
+   "off": 62161,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1193",
+   "role": "dialogue",
+   "off": 62181,
+   "bytes": 48,
+   "jp": "映画に出てくる@nお嬢様のカットを@nよく分析して、",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1194",
+   "role": "speaker",
+   "off": 62241,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1195",
+   "role": "dialogue",
+   "off": 62261,
+   "bytes": 60,
+   "jp": "立ち居振る舞いの@n参考にしないと。@nあなたも手伝ってくれる？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1196",
+   "role": "speaker",
+   "off": 62380,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1197",
+   "role": "dialogue",
+   "off": 62400,
+   "bytes": 42,
+   "jp": "執事とお嬢様の、@n恋愛映画？@nそれは……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1198",
+   "role": "speaker",
+   "off": 62454,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1199",
+   "role": "dialogue",
+   "off": 62474,
+   "bytes": 50,
+   "jp": "私とあなたで見るには、@n少し問題があるような……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1200",
+   "role": "speaker",
+   "off": 62536,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1201",
+   "role": "dialogue",
+   "off": 62556,
+   "bytes": 64,
+   "jp": "どこが問題ですかって？@n……わからないなら、@n別にいいけど……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1202",
+   "role": "speaker",
+   "off": 62679,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1203",
+   "role": "dialogue",
+   "off": 62699,
+   "bytes": 48,
+   "jp": "箱入りの動物たちが@n繰り広げる愛と感動のドラマ？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1204",
+   "role": "speaker",
+   "off": 62759,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1205",
+   "role": "dialogue",
+   "off": 62779,
+   "bytes": 42,
+   "jp": "コンテストの@n参考にはならなさそうね……。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1206",
+   "role": "speaker",
+   "off": 62833,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1207",
+   "role": "dialogue",
+   "off": 62853,
+   "bytes": 20,
+   "jp": "他の映画にしましょ。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1208",
+   "role": "speaker",
+   "off": 63030,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1209",
+   "role": "dialogue",
+   "off": 63050,
+   "bytes": 26,
+   "jp": "そ、そんなに@nあっけなく…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1210",
+   "role": "speaker",
+   "off": 63100,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1211",
+   "role": "dialogue",
+   "off": 63120,
+   "bytes": 38,
+   "jp": "もっと反対されるかと@n思っていました。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1212",
+   "role": "speaker",
+   "off": 63182,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1213",
+   "role": "dialogue",
+   "off": 63202,
+   "bytes": 14,
+   "jp": "だって…その…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1214",
+   "role": "speaker",
+   "off": 63236,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1215",
+   "role": "dialogue",
+   "off": 63256,
+   "bytes": 28,
+   "jp": "………なんとなく、ですけど。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1216",
+   "role": "speaker",
+   "off": 63363,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1217",
+   "role": "dialogue",
+   "off": 63383,
+   "bytes": 46,
+   "jp": "い、いざと言う時に@n頼りに@nならないんですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1218",
+   "role": "speaker",
+   "off": 63441,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1219",
+   "role": "dialogue",
+   "off": 63461,
+   "bytes": 48,
+   "jp": "主をゲームセンターにすら@n連れて行けないなんて…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1220",
+   "role": "speaker",
+   "off": 63541,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1221",
+   "role": "dialogue",
+   "off": 63561,
+   "bytes": 16,
+   "jp": "執事失格です…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1222",
+   "role": "speaker",
+   "off": 63648,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1223",
+   "role": "dialogue",
+   "off": 63668,
+   "bytes": 38,
+   "jp": "それは…ナギが@nあんまり自慢するから…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1224",
+   "role": "speaker",
+   "off": 63726,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1225",
+   "role": "dialogue",
+   "off": 63746,
+   "bytes": 18,
+   "jp": "でもよく考えたら…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1226",
+   "role": "speaker",
+   "off": 63788,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1227",
+   "role": "dialogue",
+   "off": 63808,
+   "bytes": 40,
+   "jp": "私は私らしく@nしていればいいんですよね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1228",
+   "role": "speaker",
+   "off": 63868,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1229",
+   "role": "dialogue",
+   "off": 63888,
+   "bytes": 78,
+   "jp": "……もう、二度と@nゲームセンターに行きたいとは@n言いません。安心してください。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1230",
+   "role": "speaker",
+   "off": 64153,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1231",
+   "role": "dialogue",
+   "off": 64173,
+   "bytes": 32,
+   "jp": "なるほどここが@nゲームセンター…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1232",
+   "role": "speaker",
+   "off": 64217,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1233",
+   "role": "dialogue",
+   "off": 64237,
+   "bytes": 48,
+   "jp": "では、それと@nそのゲームを@nいただきましょう…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1234",
+   "role": "speaker",
+   "off": 64317,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1235",
+   "role": "dialogue",
+   "off": 64337,
+   "bytes": 60,
+   "jp": "え？　ゲームセンターでは@nゲームを買うんじゃ@nないんですか？",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1236",
+   "role": "speaker",
+   "off": 64484,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1237",
+   "role": "dialogue",
+   "off": 64504,
+   "bytes": 34,
+   "jp": "まあ…@nせっかくゲームセンターを…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1238",
+   "role": "speaker",
+   "off": 64550,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1239",
+   "role": "dialogue",
+   "off": 64570,
+   "bytes": 42,
+   "jp": "あなたにプレゼント@nしようと思ったのに…。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1240",
+   "role": "speaker",
+   "off": 64644,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1241",
+   "role": "dialogue",
+   "off": 64664,
+   "bytes": 46,
+   "jp": "今度はちゃんと@n場所を調べておいてくださいね。",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1242",
+   "role": "speaker",
+   "off": 64797,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1243",
+   "role": "dialogue",
+   "off": 64817,
+   "bytes": 44,
+   "jp": "それは…@n日々の感謝というか@nなんというか…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1244",
+   "role": "speaker",
+   "off": 64873,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1245",
+   "role": "dialogue",
+   "off": 64893,
+   "bytes": 42,
+   "jp": "あなたが@nゲームが好きだと言っていたので…",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1246",
+   "role": "speaker",
+   "off": 64967,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "sys_08_04#1247",
+   "role": "dialogue",
+   "off": 64987,
+   "bytes": 44,
+   "jp": "ゲームセンターを…@nプレゼントしたいなって…",
+   "en": ""
+  }
+ ]
+}

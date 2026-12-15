@@ -74,12 +74,10 @@ class Table:
         out, i = bytearray(), 0
         while i < len(text):
             m = TOKEN.match(text, i)
-            if m:
+            if m and (m[3] or m[1] in self.ctrl_enc):
                 if m[3]:
                     out.append(int(m[3], 16))
                 else:
-                    if m[1] not in self.ctrl_enc:
-                        raise ValueError(f"unknown control {{{m[1]}}} at {i} in {text!r}")
                     code, argc = self.ctrl_enc[m[1]]
                     args = bytes.fromhex(m[2] or "")
                     if len(args) != argc:
@@ -87,6 +85,7 @@ class Table:
                     out += code + args
                 i = m.end()
                 continue
+            # A literal brace span such as {3name} is text when the name is not a known control.
             for k in range(min(self.vallen, len(text) - i), 0, -1):
                 if text[i:i + k] in self.enc:
                     out += self.enc[text[i:i + k]]

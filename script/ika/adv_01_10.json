@@ -1,0 +1,342 @@
+{
+ "source": "scra/adv_01_10.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_01_10#0001",
+   "role": "speaker",
+   "off": 315,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0002",
+   "role": "dialogue",
+   "off": 337,
+   "bytes": 76,
+   "jp": "バレンタインの前日まで@nコンテストだなんて…@n女の子を敵に回す気でしょうか。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0003",
+   "role": "speaker",
+   "off": 445,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0004",
+   "role": "dialogue",
+   "off": 467,
+   "bytes": 36,
+   "jp": "あ、いえ…@n私は別にいいんですけど。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0005",
+   "role": "speaker",
+   "off": 527,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0006",
+   "role": "dialogue",
+   "off": 541,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0007",
+   "role": "speaker",
+   "off": 583,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0008",
+   "role": "dialogue",
+   "off": 605,
+   "bytes": 54,
+   "jp": "あ、でも会場が教会というのは@nなかなか素敵ですよね～。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0009",
+   "role": "speaker",
+   "off": 671,
+   "bytes": 6,
+   "jp": "？？？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0010",
+   "role": "dialogue",
+   "off": 685,
+   "bytes": 22,
+   "jp": "ふっ、それはどうかな？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0011",
+   "role": "speaker",
+   "off": 875,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0012",
+   "role": "dialogue",
+   "off": 895,
+   "bytes": 28,
+   "jp": "綺麗なバラには棘があるのだ！",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0013",
+   "role": "speaker",
+   "off": 935,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0014",
+   "role": "dialogue",
+   "off": 949,
+   "bytes": 14,
+   "jp": "…………ナギ？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0015",
+   "role": "speaker",
+   "off": 1011,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0016",
+   "role": "dialogue",
+   "off": 1031,
+   "bytes": 66,
+   "jp": "この誰の目にも美しい@n教会の地下には、ナント！@nよ、世にも奇妙な…",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0017",
+   "role": "speaker",
+   "off": 1115,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0018",
+   "role": "dialogue",
+   "off": 1129,
+   "bytes": 12,
+   "jp": "そうですか。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0019",
+   "role": "speaker",
+   "off": 1173,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0020",
+   "role": "dialogue",
+   "off": 1193,
+   "bytes": 66,
+   "jp": "え…まだ何も@n言ってないんだけど。@nで、詳しい事は分からないのだが",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0021",
+   "role": "speaker",
+   "off": 1301,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0022",
+   "role": "dialogue",
+   "off": 1321,
+   "bytes": 24,
+   "jp": "恐ろしい存在が眠って……",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0023",
+   "role": "speaker",
+   "off": 1367,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0024",
+   "role": "dialogue",
+   "off": 1381,
+   "bytes": 36,
+   "jp": "あの～、それ@n誰から聞いたんですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0025",
+   "role": "speaker",
+   "off": 1449,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0026",
+   "role": "dialogue",
+   "off": 1469,
+   "bytes": 24,
+   "jp": "ヒ、ヒナギク…から……。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0027",
+   "role": "speaker",
+   "off": 1525,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0028",
+   "role": "dialogue",
+   "off": 1545,
+   "bytes": 48,
+   "jp": "いや、その…マリアも@n驚かせてやろうと思って…。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0029",
+   "role": "speaker",
+   "off": 1641,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0030",
+   "role": "dialogue",
+   "off": 1661,
+   "bytes": 44,
+   "jp": "も、もうちょっと@n素直に怖がったらどうだ！？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0031",
+   "role": "speaker",
+   "off": 1723,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0032",
+   "role": "dialogue",
+   "off": 1737,
+   "bytes": 18,
+   "jp": "…あらあら、ナギ。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0033",
+   "role": "speaker",
+   "off": 1767,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0034",
+   "role": "dialogue",
+   "off": 1781,
+   "bytes": 54,
+   "jp": "そんな事ばかり言ってると@nもう一緒に寝てあげませんよ？",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0035",
+   "role": "speaker",
+   "off": 1883,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0036",
+   "role": "dialogue",
+   "off": 1903,
+   "bytes": 30,
+   "jp": "……え？@nちょ…！　それは…！",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0037",
+   "role": "speaker",
+   "off": 1951,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0038",
+   "role": "dialogue",
+   "off": 1965,
+   "bytes": 10,
+   "jp": "冗談です。",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0039",
+   "role": "speaker",
+   "off": 2033,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0040",
+   "role": "dialogue",
+   "off": 2053,
+   "bytes": 18,
+   "jp": "あ、あたりまえだ！",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0041",
+   "role": "speaker",
+   "off": 2089,
+   "bytes": 6,
+   "jp": "マリア",
+   "en": ""
+  },
+  {
+   "id": "adv_01_10#0042",
+   "role": "dialogue",
+   "off": 2103,
+   "bytes": 10,
+   "jp": "ふふふっ。",
+   "en": ""
+  }
+ ]
+}

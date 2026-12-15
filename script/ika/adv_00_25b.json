@@ -1,0 +1,214 @@
+{
+ "source": "scra/adv_00_25b.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_00_25b#0001",
+   "role": "speaker",
+   "off": 301,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0002",
+   "role": "dialogue",
+   "off": 329,
+   "bytes": 56,
+   "jp": "ふうっ。@nこの馬鹿げたコンテストも@nようやく終わったな。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0003",
+   "role": "speaker",
+   "off": 409,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0004",
+   "role": "dialogue",
+   "off": 437,
+   "bytes": 80,
+   "jp": "まあ、結果はあれだったが@n所詮こんなコンテストで@n私の魅力を測るなどムリなのだ。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0005",
+   "role": "speaker",
+   "off": 541,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0006",
+   "role": "dialogue",
+   "off": 569,
+   "bytes": 46,
+   "jp": "別に悔しいなどと@n思ってないって言ってるだろ！",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0007",
+   "role": "speaker",
+   "off": 639,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0008",
+   "role": "dialogue",
+   "off": 683,
+   "bytes": 30,
+   "jp": "でも、悔しいわけじゃないが…。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0009",
+   "role": "speaker",
+   "off": 743,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0010",
+   "role": "dialogue",
+   "off": 787,
+   "bytes": 38,
+   "jp": "…おまえには@n申し訳ないと思ってる…。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0011",
+   "role": "speaker",
+   "off": 849,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0012",
+   "role": "dialogue",
+   "off": 877,
+   "bytes": 26,
+   "jp": "い、いや、そうじゃなくて！",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0013",
+   "role": "speaker",
+   "off": 927,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0014",
+   "role": "dialogue",
+   "off": 947,
+   "bytes": 66,
+   "jp": "お、おまえが私の力を@n引き出せなかったのが@n最大の敗因なんだがな！",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0015",
+   "role": "speaker",
+   "off": 1037,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0016",
+   "role": "dialogue",
+   "off": 1057,
+   "bytes": 10,
+   "jp": "ただ……。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0017",
+   "role": "speaker",
+   "off": 1091,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0018",
+   "role": "dialogue",
+   "off": 1135,
+   "bytes": 48,
+   "jp": "それでもおまえ、@n一生懸命やってくれたからさ…。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0019",
+   "role": "speaker",
+   "off": 1195,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0020",
+   "role": "dialogue",
+   "off": 1207,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0021",
+   "role": "speaker",
+   "off": 1241,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0022",
+   "role": "dialogue",
+   "off": 1293,
+   "bytes": 18,
+   "jp": "あーー、もうっ！！",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0023",
+   "role": "speaker",
+   "off": 1329,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0024",
+   "role": "dialogue",
+   "off": 1349,
+   "bytes": 34,
+   "jp": "湿っぽいのは、@nやめだ！やめっ！！",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0025",
+   "role": "speaker",
+   "off": 1395,
+   "bytes": 4,
+   "jp": "ナギ",
+   "en": ""
+  },
+  {
+   "id": "adv_00_25b#0026",
+   "role": "dialogue",
+   "off": 1423,
+   "bytes": 54,
+   "jp": "帰るぞ！！@n今日は特別に、@n庭のカキを食わせてやる！！",
+   "en": ""
+  }
+ ]
+}

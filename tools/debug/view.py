@@ -1,6 +1,11 @@
-"""Show IKA fields or ARM9 text in the game's own dialogue box, in order."""
+"""Show IKA fields or ARM9 text in the game's own dialogue box, in order.
+
+Stable extraction IDs (adv_00_02#0001, arm9#0ff288) are the canonical keys. Legacy retail-offset
+IDs (adv_00_02:12e, arm9:101bc8) remain accepted for the phase-2 proof tour.
+"""
 import argparse
 from collections import Counter
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -11,6 +16,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 from check_rom import ROOT
 from recon import arm_candidates, records
 from skill import SCRIPTS
+from tbl import Table
 
 
 def fields(rom):
@@ -23,6 +29,21 @@ def fields(rom):
         yield f"arm9:{offset:x}", ("arm9", payload)
 
 
+def stable_fields(script=None):
+    """Stable extracted IDs from script/ JSON, carrying the CP932 payload the viewer draws."""
+    script = script or ROOT / "script"
+    table = Table.load(ROOT / "tbl/jp.tbl")
+    paths = sorted((script / "ika").glob("*.json")) if (script / "ika").is_dir() else []
+    if (script / "arm9.json").exists():
+        paths.append(script / "arm9.json")
+    for path in paths:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        for entry in doc.get("entries", []):
+            if entry.get("role") == "banner":
+                continue
+            yield entry["id"], (entry["role"], table.encode(entry["jp"]))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="+", help="file:hex tag offset, arm9:hex offset or file for a block")
@@ -31,13 +52,34 @@ def main():
     parser.add_argument("--list", action="store_true", help="print IDs without booting")
     parser.add_argument("--hold", type=int, default=300, help="frames to hold each page")
     args = parser.parse_args()
-    table = dict(fields(ndspy.rom.NintendoDSRom.fromFile(str(args.rom))))
+    legacy = dict(fields(ndspy.rom.NintendoDSRom.fromFile(str(args.rom))))
+    stable = dict(stable_fields())
+    table = {**legacy, **stable}
     pages = []
     for key in args.ids:
-        name, sep, offset = key.lower().partition(":")
-        ids = ([f"{name}:{int(offset,16):x}"] if sep else
-               [s for s in table if s.startswith(name+":")])
-        if not ids or ids[0] not in table:
+        ids = []
+        if key in table:
+            ids = [key]
+        elif "#" in key:
+            name, _, seq = key.partition("#")
+            if seq:
+                candidate = f"{name}#{seq}"
+                ids = [candidate] if candidate in stable else []
+            else:
+                ids = [s for s in stable if s.startswith(name + "#")]
+        elif ":" in key:
+            name, _, offset = key.lower().partition(":")
+            try:
+                candidate = f"{name}:{int(offset, 16):x}"
+            except ValueError:
+                candidate = ""
+            ids = [candidate] if candidate in legacy else []
+        else:
+            name = key.lower()
+            ids = [s for s in stable if s.startswith(name + "#")]
+            if not ids:
+                ids = [s for s in legacy if s.startswith(name + ":")]
+        if not ids or any(i not in table for i in ids):
             parser.error(f"unknown field or file {key}")
         pages.extend(ids)
     if args.list:

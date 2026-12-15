@@ -1,0 +1,70 @@
+{
+ "source": "scra/sys_tut_03.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_tut_03#0001",
+   "role": "speaker",
+   "off": 260,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0002",
+   "role": "dialogue",
+   "off": 274,
+   "bytes": 82,
+   "jp": "今日は土曜日にもかかわらず、@nライバルのお嬢様たちが、学校@nに来ているようですね。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0003",
+   "role": "speaker",
+   "off": 368,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0004",
+   "role": "dialogue",
+   "off": 382,
+   "bytes": 82,
+   "jp": "他の学校に通われているお嬢様@nまで来ているのは、対戦相手を@n偵察するためでしょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0005",
+   "role": "speaker",
+   "off": 476,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0006",
+   "role": "dialogue",
+   "off": 490,
+   "bytes": 86,
+   "jp": "うかうかしていられませんね。@n相手の力量を見極めるためにも@nしっかり調べておかないと！",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0007",
+   "role": "speaker",
+   "off": 762,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_03#0008",
+   "role": "dialogue",
+   "off": 776,
+   "bytes": 90,
+   "jp": "このように、学院内のどこかに@nお嬢様がいますので、行きたい@n場所をタッチしてみてください。",
+   "en": ""
+  }
+ ]
+}

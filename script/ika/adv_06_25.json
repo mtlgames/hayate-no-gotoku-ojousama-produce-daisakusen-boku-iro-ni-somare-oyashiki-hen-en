@@ -1,0 +1,470 @@
+{
+ "source": "scra/adv_06_25.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_06_25#0001",
+   "role": "speaker",
+   "off": 347,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0002",
+   "role": "dialogue",
+   "off": 363,
+   "bytes": 26,
+   "jp": "さぁ…願い事を言うがいい。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0003",
+   "role": "speaker",
+   "off": 401,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0004",
+   "role": "dialogue",
+   "off": 431,
+   "bytes": 30,
+   "jp": "これが伝説の樹って@nやつか…。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0005",
+   "role": "speaker",
+   "off": 485,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0006",
+   "role": "dialogue",
+   "off": 531,
+   "bytes": 62,
+   "jp": "しっかし、本当に@nこんな古くさい樹が@n願いを叶えてくれんのか？",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0007",
+   "role": "speaker",
+   "off": 611,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0008",
+   "role": "dialogue",
+   "off": 627,
+   "bytes": 34,
+   "jp": "もちろんだ。@n…お前の願いは何だ？",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0009",
+   "role": "speaker",
+   "off": 685,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0010",
+   "role": "dialogue",
+   "off": 707,
+   "bytes": 10,
+   "jp": "オレの…。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0011",
+   "role": "speaker",
+   "off": 763,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0012",
+   "role": "dialogue",
+   "off": 785,
+   "bytes": 16,
+   "jp": "オレの願いは…。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0013",
+   "role": "speaker",
+   "off": 813,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0014",
+   "role": "dialogue",
+   "off": 827,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0015",
+   "role": "speaker",
+   "off": 891,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0016",
+   "role": "dialogue",
+   "off": 913,
+   "bytes": 14,
+   "jp": "やっぱいいや。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0017",
+   "role": "speaker",
+   "off": 961,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0018",
+   "role": "dialogue",
+   "off": 977,
+   "bytes": 28,
+   "jp": "…願いは@n無いというのだな。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0019",
+   "role": "speaker",
+   "off": 1017,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0020",
+   "role": "dialogue",
+   "off": 1047,
+   "bytes": 6,
+   "jp": "おう！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0021",
+   "role": "speaker",
+   "off": 1065,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0022",
+   "role": "dialogue",
+   "off": 1095,
+   "bytes": 34,
+   "jp": "今までやって来て…@nよく分かった。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0023",
+   "role": "speaker",
+   "off": 1141,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0024",
+   "role": "dialogue",
+   "off": 1163,
+   "bytes": 42,
+   "jp": "人間、@nやってやれない事は@nないんだって！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0025",
+   "role": "speaker",
+   "off": 1217,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0026",
+   "role": "dialogue",
+   "off": 1247,
+   "bytes": 48,
+   "jp": "だから、橘グループも@nオレの力で再興してみせる！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0027",
+   "role": "speaker",
+   "off": 1307,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0028",
+   "role": "dialogue",
+   "off": 1337,
+   "bytes": 30,
+   "jp": "そうじゃなきゃ@n意味ねーしな！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0029",
+   "role": "speaker",
+   "off": 1379,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0030",
+   "role": "dialogue",
+   "off": 1395,
+   "bytes": 56,
+   "jp": "私をわざわざ呼び出しておいて@n…願いのひとつもないとは…",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0031",
+   "role": "speaker",
+   "off": 1463,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0032",
+   "role": "dialogue",
+   "off": 1479,
+   "bytes": 28,
+   "jp": "立派だな。@n………ちびっこ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0033",
+   "role": "speaker",
+   "off": 1567,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0034",
+   "role": "dialogue",
+   "off": 1589,
+   "bytes": 24,
+   "jp": "なっ…！@nなんだとぉ！？",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0035",
+   "role": "speaker",
+   "off": 1631,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0036",
+   "role": "dialogue",
+   "off": 1647,
+   "bytes": 24,
+   "jp": "がんばれよ。@nちびっこ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0037",
+   "role": "speaker",
+   "off": 1695,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0038",
+   "role": "dialogue",
+   "off": 1725,
+   "bytes": 44,
+   "jp": "ちょっ！　こら！@nオマエ何様のつもりだ！！！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0039",
+   "role": "speaker",
+   "off": 1781,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0040",
+   "role": "dialogue",
+   "off": 1797,
+   "bytes": 50,
+   "jp": "もう、用もないのに@n人を呼び出すなよ、@nちびっこ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0041",
+   "role": "speaker",
+   "off": 1859,
+   "bytes": 8,
+   "jp": "伝説の樹",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0042",
+   "role": "dialogue",
+   "off": 1875,
+   "bytes": 20,
+   "jp": "それではさらばじゃ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0043",
+   "role": "speaker",
+   "off": 1907,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0044",
+   "role": "dialogue",
+   "off": 1937,
+   "bytes": 20,
+   "jp": "さらばじゃねー！！！",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0045",
+   "role": "speaker",
+   "off": 2011,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0046",
+   "role": "dialogue",
+   "off": 2041,
+   "bytes": 14,
+   "jp": "…のやろ～～。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0047",
+   "role": "speaker",
+   "off": 2097,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0048",
+   "role": "dialogue",
+   "off": 2135,
+   "bytes": 48,
+   "jp": "え…。@nオレがスゴイって…@nどうしたんだよ急に。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0049",
+   "role": "speaker",
+   "off": 2213,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0050",
+   "role": "dialogue",
+   "off": 2243,
+   "bytes": 36,
+   "jp": "自分だったら@n迷わず、願い事してた？",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0051",
+   "role": "speaker",
+   "off": 2303,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0052",
+   "role": "dialogue",
+   "off": 2333,
+   "bytes": 60,
+   "jp": "人生、自分の力で@n切り開いてこそですよね@n…って、オマエ…。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0053",
+   "role": "speaker",
+   "off": 2481,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0054",
+   "role": "dialogue",
+   "off": 2495,
+   "bytes": 10,
+   "jp": "…ちぇっ。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0055",
+   "role": "speaker",
+   "off": 2517,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0056",
+   "role": "dialogue",
+   "off": 2531,
+   "bytes": 54,
+   "jp": "オマエにフォローされてもなぁ…しょうがねーんだけど…。",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0057",
+   "role": "speaker",
+   "off": 2597,
+   "bytes": 6,
+   "jp": "ワタル",
+   "en": ""
+  },
+  {
+   "id": "adv_06_25#0058",
+   "role": "dialogue",
+   "off": 2611,
+   "bytes": 20,
+   "jp": "……ま、ありがとよ。",
+   "en": ""
+  }
+ ]
+}

@@ -1,11 +1,13 @@
-# CP932 characters observed in IKA fields and ARM9 candidates. Decode payloads by byte length.
+# CP932 characters observed in IKA fields, ARM9 strings and the banner. Decode payloads by byte length.
 0A={br}
 20=\s
+21=!
 25=%
 26=&
 28=(
 29=)
 2D=-
+2E=.
 30=0
 31=1
 32=2
@@ -15,8 +17,10 @@
 36=6
 37=7
 3A=:
+3F=?
 40=@
 41=A
+42=B
 43=C
 44=D
 45=E
@@ -29,6 +33,7 @@
 4E=N
 4F=O
 50=P
+52=R
 53=S
 55=U
 56=V
@@ -38,6 +43,7 @@
 62=b
 63=c
 64=d
+65=e
 66=f
 67=g
 68=h
@@ -47,11 +53,14 @@
 6C=l
 6D=m
 6E=n
+6F=o
 70=p
+72=r
 73=s
 74=t
 76=v
 77=w
+79=y
 7B={
 7D=}
 8140=　
@@ -114,14 +123,20 @@
 826D=Ｎ
 826E=Ｏ
 826F=Ｐ
+8271=Ｒ
 8272=Ｓ
 8273=Ｔ
 8274=Ｕ
 8275=Ｖ
+8276=Ｗ
+8277=Ｘ
 8281=ａ
+8282=ｂ
 8285=ｅ
 8288=ｈ
+8289=ｉ
 828D=ｍ
+828E=ｎ
 828F=ｏ
 8293=ｓ
 8294=ｔ

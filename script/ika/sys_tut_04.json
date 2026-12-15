@@ -1,0 +1,166 @@
+{
+ "source": "scra/sys_tut_04.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_tut_04#0001",
+   "role": "speaker",
+   "off": 260,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0002",
+   "role": "dialogue",
+   "off": 274,
+   "bytes": 44,
+   "jp": "お嬢様コンテストで勝つためには『アピール』や",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0003",
+   "role": "speaker",
+   "off": 330,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0004",
+   "role": "dialogue",
+   "off": 344,
+   "bytes": 46,
+   "jp": "『キャラ固有アピール』だけでは厳しいでしょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0005",
+   "role": "speaker",
+   "off": 402,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0006",
+   "role": "dialogue",
+   "off": 416,
+   "bytes": 82,
+   "jp": "ですので、それを超える技@n『必殺ビデオアピール』を@nこのお店でレンタルしましょう！",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0007",
+   "role": "speaker",
+   "off": 510,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0008",
+   "role": "dialogue",
+   "off": 524,
+   "bytes": 76,
+   "jp": "ですがあくまでレンタルですから他のお客さんに貸し出されている場合があります。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0009",
+   "role": "speaker",
+   "off": 612,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0010",
+   "role": "dialogue",
+   "off": 626,
+   "bytes": 40,
+   "jp": "その場合は、@nあきらめるしかありません。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0011",
+   "role": "speaker",
+   "off": 708,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0012",
+   "role": "dialogue",
+   "off": 722,
+   "bytes": 50,
+   "jp": "必殺ビデオアピールは全部で@n６属性に分かれてます。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0013",
+   "role": "speaker",
+   "off": 784,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0014",
+   "role": "dialogue",
+   "off": 798,
+   "bytes": 56,
+   "jp": "属性を示すアイコンをタッチして棚を見て回るといいですよ。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0015",
+   "role": "speaker",
+   "off": 890,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0016",
+   "role": "dialogue",
+   "off": 904,
+   "bytes": 88,
+   "jp": "例えば、不思議属性の技なら@n不思議系お嬢様が好きなファンに強烈にアピール出来るでしょう。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0017",
+   "role": "speaker",
+   "off": 1028,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0018",
+   "role": "dialogue",
+   "off": 1042,
+   "bytes": 56,
+   "jp": "技によってはアピールだけでなく様々な特殊効果があります。",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0019",
+   "role": "speaker",
+   "off": 1110,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_tut_04#0020",
+   "role": "dialogue",
+   "off": 1124,
+   "bytes": 88,
+   "jp": "ですから、ビデオを選択した際@n左画面に出る『詳細』の内容も@nチェックしてみてくださいね。",
+   "en": ""
+  }
+ ]
+}

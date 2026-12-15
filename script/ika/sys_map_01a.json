@@ -1,0 +1,70 @@
+{
+ "source": "scra/sys_map_01a.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "sys_map_01a#0001",
+   "role": "speaker",
+   "off": 290,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0002",
+   "role": "dialogue",
+   "off": 304,
+   "bytes": 16,
+   "jp": "お疲れ様でした。",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0003",
+   "role": "speaker",
+   "off": 332,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0004",
+   "role": "dialogue",
+   "off": 346,
+   "bytes": 64,
+   "jp": "レンタルしたビデオは、@n自動的にお嬢様に@nセットアップされます。",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0005",
+   "role": "speaker",
+   "off": 422,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0006",
+   "role": "dialogue",
+   "off": 436,
+   "bytes": 76,
+   "jp": "たくさんビデオを借りた場合、@nコンテストで使うものを@n選ばないといけません。",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0007",
+   "role": "speaker",
+   "off": 550,
+   "bytes": 6,
+   "jp": "ハヤテ",
+   "en": ""
+  },
+  {
+   "id": "sys_map_01a#0008",
+   "role": "dialogue",
+   "off": 564,
+   "bytes": 78,
+   "jp": "その詳細については@n『アピールセットアップ』の@nところでおいおいお話しします。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "source": "scra/adv_04_02.bin",
+ "kind": "ika",
+ "entries": [
+  {
+   "id": "adv_04_02#0001",
+   "role": "speaker",
+   "off": 372,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0002",
+   "role": "dialogue",
+   "off": 392,
+   "bytes": 36,
+   "jp": "え？　機械は@n壊れてないんですか…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0003",
+   "role": "speaker",
+   "off": 464,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0004",
+   "role": "dialogue",
+   "off": 492,
+   "bytes": 38,
+   "jp": "……え？@nおふだでは買えないんですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0005",
+   "role": "speaker",
+   "off": 542,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0006",
+   "role": "dialogue",
+   "off": 586,
+   "bytes": 54,
+   "jp": "あの…@nあなたはなぜそんな事を@n教えてくれるのですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0007",
+   "role": "speaker",
+   "off": 658,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0008",
+   "role": "dialogue",
+   "off": 686,
+   "bytes": 34,
+   "jp": "なんとなく…@nでは…@n必要な気が？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0009",
+   "role": "speaker",
+   "off": 744,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0010",
+   "role": "dialogue",
+   "off": 772,
+   "bytes": 8,
+   "jp": "くすっ。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0011",
+   "role": "speaker",
+   "off": 792,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0012",
+   "role": "dialogue",
+   "off": 828,
+   "bytes": 22,
+   "jp": "おもしろい@n方ですね。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0013",
+   "role": "speaker",
+   "off": 888,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0014",
+   "role": "dialogue",
+   "off": 932,
+   "bytes": 82,
+   "jp": "ありがとう、ございます…@nおかげで「あったか～い」を@n手に入れることができました。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0015",
+   "role": "speaker",
+   "off": 1032,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0016",
+   "role": "dialogue",
+   "off": 1052,
+   "bytes": 14,
+   "jp": "ぜひ、お礼を…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0017",
+   "role": "speaker",
+   "off": 1090,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0018",
+   "role": "dialogue",
+   "off": 1118,
+   "bytes": 20,
+   "jp": "え？　当然のこと…？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0019",
+   "role": "speaker",
+   "off": 1150,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0020",
+   "role": "dialogue",
+   "off": 1186,
+   "bytes": 50,
+   "jp": "あなたが…あなたが私の@n新しい執事さんなんですか？",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0021",
+   "role": "speaker",
+   "off": 1254,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0022",
+   "role": "dialogue",
+   "off": 1282,
+   "bytes": 60,
+   "jp": "そうだったんですか…。@nそれではよろしく@nお願いいたします。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0023",
+   "role": "speaker",
+   "off": 1504,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0024",
+   "role": "dialogue",
+   "off": 1532,
+   "bytes": 14,
+   "jp": "あの…@n実は…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0025",
+   "role": "speaker",
+   "off": 1558,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0026",
+   "role": "dialogue",
+   "off": 1586,
+   "bytes": 52,
+   "jp": "お嬢様コンテストに@n出なくてはいけなく@nなりました。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0027",
+   "role": "speaker",
+   "off": 1662,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0028",
+   "role": "dialogue",
+   "off": 1682,
+   "bytes": 6,
+   "jp": "急に…",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0029",
+   "role": "speaker",
+   "off": 1712,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0030",
+   "role": "dialogue",
+   "off": 1756,
+   "bytes": 10,
+   "jp": "どよ～ん！",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0031",
+   "role": "speaker",
+   "off": 1778,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0032",
+   "role": "dialogue",
+   "off": 1798,
+   "bytes": 20,
+   "jp": "…としてきたんです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0033",
+   "role": "speaker",
+   "off": 1836,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0034",
+   "role": "dialogue",
+   "off": 1856,
+   "bytes": 44,
+   "jp": "お嬢様コンテストの@n賞品は、呪われています。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0035",
+   "role": "speaker",
+   "off": 1912,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0036",
+   "role": "dialogue",
+   "off": 1940,
+   "bytes": 30,
+   "jp": "なんとしても@n除霊しなくては。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0037",
+   "role": "speaker",
+   "off": 1982,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0038",
+   "role": "dialogue",
+   "off": 2010,
+   "bytes": 14,
+   "jp": "…こんな風に。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0039",
+   "role": "speaker",
+   "off": 2146,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0040",
+   "role": "dialogue",
+   "off": 2158,
+   "bytes": 62,
+   "jp": "これはその…えっと…@nハ、ハンドソープ…@nのようなものです…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0041",
+   "role": "speaker",
+   "off": 2238,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0042",
+   "role": "dialogue",
+   "off": 2266,
+   "bytes": 40,
+   "jp": "でも、今回の仕事は@n一人ではできません。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0043",
+   "role": "speaker",
+   "off": 2318,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0044",
+   "role": "dialogue",
+   "off": 2338,
+   "bytes": 50,
+   "jp": "コンテストに出るためには@n執事の方も必要なので…。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0045",
+   "role": "speaker",
+   "off": 2400,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0046",
+   "role": "dialogue",
+   "off": 2428,
+   "bytes": 58,
+   "jp": "そういうわけで@n申し訳ありませんが@n手伝って欲しいのです。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0047",
+   "role": "speaker",
+   "off": 2510,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0048",
+   "role": "dialogue",
+   "off": 2522,
+   "bytes": 10,
+   "jp": "…………。",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0049",
+   "role": "speaker",
+   "off": 2566,
+   "bytes": 4,
+   "jp": "伊澄",
+   "en": ""
+  },
+  {
+   "id": "adv_04_02#0050",
+   "role": "dialogue",
+   "off": 2594,
+   "bytes": 58,
+   "jp": "ありがとうございます。@nそれでは二人で@nがんばりましょう。",
+   "en": ""
+  }
+ ]
+}
