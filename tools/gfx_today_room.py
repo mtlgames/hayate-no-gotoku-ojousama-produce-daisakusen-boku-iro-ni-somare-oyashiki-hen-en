@@ -121,6 +121,7 @@ def main():
         mimg = img
         path, img = load(GROUP, "Bg__myroom_bg_s%d.t.png" % n)
         type_badges(img)
+        adventure_logo(img)
         mirror_map_tiles(img, mimg, n)
         img.save(path)
 
@@ -184,6 +185,38 @@ def keep_blank_cells(img, n):
         if c.t == 0:
             st.paste(ref.crop((x, y, x + 8, y + 8)), (x, y))
     img.paste(st.transpose(rot.ROTATE_90))
+
+
+LOGO_X = (126, 247)         # ADVENTURE logo in the sheet: columns it spans
+LOGO_PROFILE = (254, 255, 255, 191, 32, 32, 199)    # below a letter's fill: white edge, orange outline, shadow
+
+
+def adventure_logo(img):
+    """Drop the katakana gloss under the ADVENTURE logo: below each column's letter fill the sticker edge (white,
+    orange outline, grey shadow) is drawn again from a clean column's profile, and the gloss rows go white."""
+    px = img.load()
+    pal = img.getpalette()
+
+    def fill(v):
+        r, g, b = pal[v * 3:v * 3 + 3]
+        return r >= 240 and 150 <= g <= 215 and b <= 120
+    bottoms = {}
+    for x in range(*LOGO_X):
+        ys = [y for y in range(36, 50) if fill(px[x, y])]     # the gloss starts at row 50 or lower
+        bottoms[x] = max(ys) if ys else None
+    good = {x: y for x, y in bottoms.items() if y and 43 <= y <= 49}
+    for x in bottoms:
+        if x not in good:       # a gap between letters or a highlight stopped the scan: join the neighbours' edge
+            lo = max((g for g in good if g < x), default=None)
+            hi = min((g for g in good if g > x), default=None)
+            if lo is None or hi is None:
+                bottoms[x] = good[lo if hi is None else hi]
+            else:
+                bottoms[x] = round(good[lo] + (good[hi] - good[lo]) * (x - lo) / (hi - lo))
+    for x, yf in bottoms.items():
+        for y in range(yf + 1, 64):
+            k = y - yf - 1
+            px[x, y] = LOGO_PROFILE[k] if k < len(LOGO_PROFILE) else 255
 
 
 def mirror_map_tiles(sheet, mapimg, n):
