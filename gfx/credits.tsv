@@ -10,18 +10,18 @@ title4_b	School Edition	Bg/end_bg3a_l:m=Bg/end_bg3a2_l	60,208,88,8	14:f	60,208,8
 orig1	Original Work: Kenjiro Hata	Bg/end_bg3b2_l:m	4,169,184,9	14:f	4,169,184,9	pixel	1	14:2								原作　畑　健二郎	c
 orig2	(Weekly Shonen Sunday:	Bg/end_bg3b2_l:m	4,180,184,9	14:f	4,180,184,9	pixel	1	14:2								（週刊少年サンデー連載	c
 orig3	'Hayate the Combat Butler!')	Bg/end_bg3b2_l:m	4,191,184,9	14:f	4,191,184,9	pixel	1	14:2								『ハヤテのごとく！』）	c
-cast_c1	Isumi Saginomiya	Bg/end_bg3e2_l:m	2,148,91,9	14:f	2,148,91,9	pixel	1	14:2								鷺ノ宮伊澄	l
-cast_v1	Miyu Matsuki	Bg/end_bg3e2_l:m	115,148,76,9	14:f	115,148,76,9	pixel	1	14:2								松来 未祐	l
-cast_c2	Sakuya Aizawa	Bg/end_bg3e2_l:m	2,164,91,9	14:f	2,164,91,9	pixel	1	14:2								愛沢咲夜	l
-cast_v2	Kana Ueda	Bg/end_bg3e2_l:m	115,164,76,9	14:f	115,164,76,9	pixel	1	14:2								植田 佳奈	l
-cast_c3	Wataru Tachibana	Bg/end_bg3e2_l:m	2,180,91,9	14:f	2,180,91,9	pixel	1	14:2								橘ワタル	l
-cast_v3	Marina Inoue	Bg/end_bg3e2_l:m	115,180,76,9	14:f	115,180,76,9	pixel	1	14:2								井上 麻里奈	l
-cast_c4	Saki Kijima	Bg/end_bg3e2_l:m	2,196,91,9	14:f	2,196,91,9	pixel	1	14:2								貴嶋サキ	l
-cast_v4	Saki Nakajima	Bg/end_bg3e2_l:m	115,196,76,9	14:f	115,196,76,9	pixel	1	14:2								中島 沙樹	l
-cast_c5	Miki Hanabishi	Bg/end_bg3e2_l:m	2,212,91,9	14:f	2,212,91,9	pixel	1	14:2								花菱美希	l
-cast_v5	Eri Nakao	Bg/end_bg3e2_l:m	115,212,76,9	14:f	115,212,76,9	pixel	1	14:2								中尾 衣里	l
-cast_c6	Risa Asakaze	Bg/end_bg3e2_l:m	2,228,91,9	14:f	2,228,91,9	pixel	1	14:2								朝風理沙	l
-cast_v6	Masumi Asano	Bg/end_bg3e2_l:m	115,228,76,9	14:f	115,228,76,9	pixel	1	14:2								浅野 真澄	l
+cast_c1	Isumi Saginomiya	Bg/end_bg3e2_l:m	4,148,86,9	14:f	4,148,86,9	pixel	1.0	14:2								鷺ノ宮伊澄	l
+cast_v1	Miyu Matsuki	Bg/end_bg3e2_l:m	112,148,75,9	14:f	112,148,75,9	pixel	1.0	14:2								松来 未祐	l
+cast_c2	Sakuya Aizawa	Bg/end_bg3e2_l:m	4,164,86,9	14:f	4,164,86,9	pixel	1.0	14:2								愛沢咲夜	l
+cast_v2	Kana Ueda	Bg/end_bg3e2_l:m	112,164,75,9	14:f	112,164,75,9	pixel	1.0	14:2								植田 佳奈	l
+cast_c3	Wataru Tachibana	Bg/end_bg3e2_l:m	4,180,86,9	14:f	4,180,86,9	pixel	0.97	14:2								橘ワタル	l
+cast_v3	Marina Inoue	Bg/end_bg3e2_l:m	112,180,75,9	14:f	112,180,75,9	pixel	1.0	14:2								井上 麻里奈	l
+cast_c4	Saki Kijima	Bg/end_bg3e2_l:m	4,196,86,9	14:f	4,196,86,9	pixel	1.0	14:2								貴嶋サキ	l
+cast_v4	Saki Nakajima	Bg/end_bg3e2_l:m	112,196,75,9	14:f	112,196,75,9	pixel	1.0	14:2								中島 沙樹	l
+cast_c5	Miki Hanabishi	Bg/end_bg3e2_l:m	4,212,86,9	14:f	4,212,86,9	pixel	1.0	14:2								花菱美希	l
+cast_v5	Eri Nakao	Bg/end_bg3e2_l:m	112,212,75,9	14:f	112,212,75,9	pixel	1.0	14:2								中尾 衣里	l
+cast_c6	Risa Asakaze	Bg/end_bg3e2_l:m	4,228,86,9	14:f	4,228,86,9	pixel	1.0	14:2								朝風理沙	l
+cast_v6	Masumi Asano	Bg/end_bg3e2_l:m	112,228,75,9	14:f	112,228,75,9	pixel	1.0	14:2								浅野 真澄	l
 b_l_orig1	Original Work: Kenjiro Hata	Bg/end_bg3a_l:m=Bg/end_bg3b_l	4,169,184,9	14:f	4,169,184,9	pixel	1	14:2								原作　畑　健二郎	c
 b_l_orig1	Original Work: Kenjiro Hata	Bg/end_bg3a_l:m=Bg/end_bg3b_l	4,169,184,9	14:f	4,169,184,9	pixel	1	14:2								原作　畑　健二郎	c
 b_l_orig2	(Weekly Shonen Sunday:	Bg/end_bg3a_l:m=Bg/end_bg3b_l	4,180,184,9	14:f	4,180,184,9	pixel	1	14:2								（週刊少年サンデー連載	c
@@ -194,47 +194,47 @@ w_r_2	Studio Gash	Bg/end_bg3k_r:m=Bg/end_bg3w_r	25,171,126,11	14:f	26,172,125,9	
 w_r_3	Taikan Anime	Bg/end_bg3k_r:m=Bg/end_bg3w_r	25,187,126,11	14:f	26,188,125,9	pixel	1.0	14:2								太観アニメ	l
 w_r_4	Kusara	Bg/end_bg3k_r:m=Bg/end_bg3w_r	25,203,126,11	14:f	26,204,125,9	pixel	1.0	14:2								草羅	l
 w_r_5	HuneX Inc.	Bg/end_bg3k_r:m=Bg/end_bg3w_r	24,224,156,16	14:f	26,227,154,9	pixel	1.0	14:2								ヒューネックス 株式会社	l
-d_l_c1	Hayate Ayasaki	Bg/end_bg3c_l:m=Bg/end_bg3d_l	1,147,90,11	14:f	2,148,89,9	pixel	1.0	14:2								綾崎ハヤテ	l
-d_l_v1	Ryoko Shiraishi	Bg/end_bg3c_l:m=Bg/end_bg3d_l	112,155,79,11	14:f	113,156,78,9	pixel	1.0	14:2								白石 涼子	l
-d_l_c2	Hermione	Bg/end_bg3c_l:m=Bg/end_bg3d_l	1,159,90,11	14:f	2,160,89,9	pixel	1.0	14:2								ハーマイオニー	l
-d_l_c3	Nagi Sanzenin	Bg/end_bg3c_l:m=Bg/end_bg3d_l	1,179,90,11	14:f	2,180,89,9	pixel	1.0	14:2								三千院ナギ	l
-d_l_v3	Rie Kugimiya	Bg/end_bg3c_l:m=Bg/end_bg3d_l	112,179,79,11	14:f	113,180,78,9	pixel	1.0	14:2								釘宮 理恵	l
-d_l_c4	Maria	Bg/end_bg3c_l:m=Bg/end_bg3d_l	1,195,90,11	14:f	2,196,89,9	pixel	1.0	14:2								マリア	l
-d_l_v4	Rie Tanaka	Bg/end_bg3c_l:m=Bg/end_bg3d_l	112,195,79,11	14:f	113,196,78,9	pixel	1.0	14:2								田中 理恵	l
-d_l_c5	Hinagiku Katsura	Bg/end_bg3c_l:m=Bg/end_bg3d_l	1,211,90,11	14:f	2,212,89,9	pixel	1.0	14:2								桂ヒナギク	l
-d_l_v5	Shizuka Ito	Bg/end_bg3c_l:m=Bg/end_bg3d_l	112,211,79,11	14:f	113,212,78,9	pixel	1.0	14:2								伊藤 静	l
-d_r_c1	Isumi Saginomiya	Bg/end_bg3a_r:m=Bg/end_bg3d_r	1,147,90,11	14:f	2,148,89,9	pixel	1.0	14:2								鷺ノ宮伊澄	l
-d_r_v1	Miyu Matsuki	Bg/end_bg3a_r:m=Bg/end_bg3d_r	112,147,79,11	14:f	113,148,78,9	pixel	1.0	14:2								松来 未祐	l
-d_r_c2	Sakuya Aizawa	Bg/end_bg3a_r:m=Bg/end_bg3d_r	1,163,90,11	14:f	2,164,89,9	pixel	1.0	14:2								愛沢咲夜	l
-d_r_v2	Kana Ueda	Bg/end_bg3a_r:m=Bg/end_bg3d_r	112,163,79,11	14:f	113,164,78,9	pixel	1.0	14:2								植田 佳奈	l
-d_r_c3	Wataru Tachibana	Bg/end_bg3a_r:m=Bg/end_bg3d_r	1,179,90,11	14:f	2,180,89,9	pixel	1.0	14:2								橘ワタル	l
-d_r_v3	Marina Inoue	Bg/end_bg3a_r:m=Bg/end_bg3d_r	112,179,79,11	14:f	113,180,78,9	pixel	1.0	14:2								井上 麻里奈	l
-d_r_c4	Saki Kijima	Bg/end_bg3a_r:m=Bg/end_bg3d_r	1,195,90,11	14:f	2,196,89,9	pixel	1.0	14:2								貴嶋サキ	l
-d_r_v4	Saki Nakajima	Bg/end_bg3a_r:m=Bg/end_bg3d_r	112,195,79,11	14:f	113,196,78,9	pixel	1.0	14:2								中島 沙樹	l
-d2_r_c1	Ayumu Nishizawa	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	1,147,77,11	14:f	2,148,76,9	pixel	0.93	14:2								西沢歩	l
-d2_r_v1	Mikako Takahashi	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	101,147,90,11	14:f	102,148,89,9	pixel	1.0	14:2								高橋 美佳子	l
-d2_r_c2	Yukiji Katsura	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	1,163,77,11	14:f	2,164,76,9	pixel	1.0	14:2								桂雪路	l
-d2_r_v2	Hitomi Nabatame	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	101,163,90,11	14:f	102,164,89,9	pixel	1.0	14:2								生天目 仁美	l
-d2_r_c3	Izumi Segawa	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	1,179,77,11	14:f	2,180,76,9	pixel	1.0	14:2								瀬川泉	l
-d2_r_v3	Sayuri Yahagi	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	101,179,90,11	14:f	102,180,89,9	pixel	1.0	14:2								矢作 紗友里	l
-e_l_c1	Ayumu Nishizawa	Bg/end_bg3d_l:m=Bg/end_bg3e_l	1,147,90,11	14:f	2,148,89,9	pixel	1.0	14:2								西沢歩	l
-e_l_v1	Mikako Takahashi	Bg/end_bg3d_l:m=Bg/end_bg3e_l	112,147,79,11	14:f	113,148,78,9	pixel	0.92	14:2								高橋 美佳子	l
-e_l_c2	Yukiji Katsura	Bg/end_bg3d_l:m=Bg/end_bg3e_l	1,163,90,11	14:f	2,164,89,9	pixel	1.0	14:2								桂雪路	l
-e_l_v2	Hitomi Nabatame	Bg/end_bg3d_l:m=Bg/end_bg3e_l	112,163,79,11	14:f	113,164,78,9	pixel	0.98	14:2								生天目 仁美	l
-e_l_c3	Izumi Segawa	Bg/end_bg3d_l:m=Bg/end_bg3e_l	1,179,90,11	14:f	2,180,89,9	pixel	1.0	14:2								瀬川泉	l
-e_l_v3	Sayuri Yahagi	Bg/end_bg3d_l:m=Bg/end_bg3e_l	112,179,79,11	14:f	113,180,78,9	pixel	1.0	14:2								矢作 紗友里	l
-e_l_c4	Miki Hanabishi	Bg/end_bg3d_l:m=Bg/end_bg3e_l	1,195,90,11	14:f	2,196,89,9	pixel	1.0	14:2								花菱美希	l
-e_l_v4	Eri Nakao	Bg/end_bg3d_l:m=Bg/end_bg3e_l	112,195,79,11	14:f	113,196,78,9	pixel	1.0	14:2								中尾 衣里	l
-e_l_c5	Risa Asakaze	Bg/end_bg3d_l:m=Bg/end_bg3e_l	1,211,90,11	14:f	2,212,89,9	pixel	1.0	14:2								朝風理沙	l
-e_l_v5	Masumi Asano	Bg/end_bg3d_l:m=Bg/end_bg3e_l	112,211,79,11	14:f	113,212,78,9	pixel	1.0	14:2								浅野 真澄	l
-e_r_c1	Klaus	Bg/end_bg3a_r:m=Bg/end_bg3e_r	1,155,90,11	14:f	2,156,89,9	pixel	1.0	14:2								クラウス	l
-e_r_v1	Kenta Miyake	Bg/end_bg3a_r:m=Bg/end_bg3e_r	112,155,79,11	14:f	113,156,78,9	pixel	1.0	14:2								三宅 健太	l
-e_r_c2	Kotetsu	Bg/end_bg3a_r:m=Bg/end_bg3e_r	1,171,90,11	14:f	2,172,89,9	pixel	1.0	14:2								虎鉄	l
-e_r_v2	Hotaru Shinomiya	Bg/end_bg3a_r:m=Bg/end_bg3e_r	112,171,79,11	14:f	113,172,78,9	pixel	0.88	14:2								四宮 蛍	l
-e_r_c3	Tama	Bg/end_bg3a_r:m=Bg/end_bg3e_r	1,187,90,11	14:f	2,188,89,9	pixel	1.0	14:2								タマ	l
-e_r_v3	Jurota Kosugi	Bg/end_bg3a_r:m=Bg/end_bg3e_r	112,187,79,11	14:f	113,188,78,9	pixel	1.0	14:2								小杉 十郎太	l
-e_r_c4	Narrator (NR)	Bg/end_bg3a_r:m=Bg/end_bg3e_r	1,203,90,11	14:f	2,204,89,9	pixel	1.0	14:2								天の声（NR）	l
-e_r_v4	Norio Wakamoto	Bg/end_bg3a_r:m=Bg/end_bg3e_r	112,203,79,11	14:f	113,204,78,9	pixel	0.99	14:2								若本 規夫	l
+d_l_c1	Hayate Ayasaki	Bg/end_bg3c_l:m=Bg/end_bg3d_l	3,147,87,11	14:f	4,148,86,9	pixel	1.0	14:2								綾崎ハヤテ	l
+d_l_v1	Ryoko Shiraishi	Bg/end_bg3c_l:m=Bg/end_bg3d_l	111,155,76,11	14:f	112,156,75,9	pixel	0.97	14:2								白石 涼子	l
+d_l_c2	Hermione	Bg/end_bg3c_l:m=Bg/end_bg3d_l	3,159,87,11	14:f	4,160,86,9	pixel	1.0	14:2								ハーマイオニー	l
+d_l_c3	Nagi Sanzenin	Bg/end_bg3c_l:m=Bg/end_bg3d_l	3,179,87,11	14:f	4,180,86,9	pixel	1.0	14:2								三千院ナギ	l
+d_l_v3	Rie Kugimiya	Bg/end_bg3c_l:m=Bg/end_bg3d_l	111,179,76,11	14:f	112,180,75,9	pixel	1.0	14:2								釘宮 理恵	l
+d_l_c4	Maria	Bg/end_bg3c_l:m=Bg/end_bg3d_l	3,195,87,11	14:f	4,196,86,9	pixel	1.0	14:2								マリア	l
+d_l_v4	Rie Tanaka	Bg/end_bg3c_l:m=Bg/end_bg3d_l	111,195,76,11	14:f	112,196,75,9	pixel	1.0	14:2								田中 理恵	l
+d_l_c5	Hinagiku Katsura	Bg/end_bg3c_l:m=Bg/end_bg3d_l	3,211,87,11	14:f	4,212,86,9	pixel	1.0	14:2								桂ヒナギク	l
+d_l_v5	Shizuka Ito	Bg/end_bg3c_l:m=Bg/end_bg3d_l	111,211,76,11	14:f	112,212,75,9	pixel	1.0	14:2								伊藤 静	l
+d_r_c1	Isumi Saginomiya	Bg/end_bg3a_r:m=Bg/end_bg3d_r	3,147,87,11	14:f	4,148,86,9	pixel	1.0	14:2								鷺ノ宮伊澄	l
+d_r_v1	Miyu Matsuki	Bg/end_bg3a_r:m=Bg/end_bg3d_r	111,147,76,11	14:f	112,148,75,9	pixel	1.0	14:2								松来 未祐	l
+d_r_c2	Sakuya Aizawa	Bg/end_bg3a_r:m=Bg/end_bg3d_r	3,163,87,11	14:f	4,164,86,9	pixel	1.0	14:2								愛沢咲夜	l
+d_r_v2	Kana Ueda	Bg/end_bg3a_r:m=Bg/end_bg3d_r	111,163,76,11	14:f	112,164,75,9	pixel	1.0	14:2								植田 佳奈	l
+d_r_c3	Wataru Tachibana	Bg/end_bg3a_r:m=Bg/end_bg3d_r	3,179,87,11	14:f	4,180,86,9	pixel	0.97	14:2								橘ワタル	l
+d_r_v3	Marina Inoue	Bg/end_bg3a_r:m=Bg/end_bg3d_r	111,179,76,11	14:f	112,180,75,9	pixel	1.0	14:2								井上 麻里奈	l
+d_r_c4	Saki Kijima	Bg/end_bg3a_r:m=Bg/end_bg3d_r	3,195,87,11	14:f	4,196,86,9	pixel	1.0	14:2								貴嶋サキ	l
+d_r_v4	Saki Nakajima	Bg/end_bg3a_r:m=Bg/end_bg3d_r	111,195,76,11	14:f	112,196,75,9	pixel	1.0	14:2								中島 沙樹	l
+d2_r_c1	Ayumu Nishizawa	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	3,147,75,11	14:f	4,148,74,9	pixel	0.88	14:2								西沢歩	l
+d2_r_v1	Mikako Takahashi	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	99,147,87,11	14:f	100,148,86,9	pixel	1.0	14:2								高橋 美佳子	l
+d2_r_c2	Yukiji Katsura	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	3,163,75,11	14:f	4,164,74,9	pixel	1.0	14:2								桂雪路	l
+d2_r_v2	Hitomi Nabatame	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	99,163,87,11	14:f	100,164,86,9	pixel	1.0	14:2								生天目 仁美	l
+d2_r_c3	Izumi Segawa	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	3,179,75,11	14:f	4,180,74,9	pixel	1.0	14:2								瀬川泉	l
+d2_r_v3	Sayuri Yahagi	Bg/end_bg3b2_r:m=Bg/end_bg3d2_r	99,179,87,11	14:f	100,180,86,9	pixel	1.0	14:2								矢作 紗友里	l
+e_l_c1	Ayumu Nishizawa	Bg/end_bg3d_l:m=Bg/end_bg3e_l	3,147,87,11	14:f	4,148,86,9	pixel	1.0	14:2								西沢歩	l
+e_l_v1	Mikako Takahashi	Bg/end_bg3d_l:m=Bg/end_bg3e_l	111,147,76,11	14:f	112,148,75,9	pixel	0.86	14:2								高橋 美佳子	l
+e_l_c2	Yukiji Katsura	Bg/end_bg3d_l:m=Bg/end_bg3e_l	3,163,87,11	14:f	4,164,86,9	pixel	1.0	14:2								桂雪路	l
+e_l_v2	Hitomi Nabatame	Bg/end_bg3d_l:m=Bg/end_bg3e_l	111,163,76,11	14:f	112,164,75,9	pixel	0.94	14:2								生天目 仁美	l
+e_l_c3	Izumi Segawa	Bg/end_bg3d_l:m=Bg/end_bg3e_l	3,179,87,11	14:f	4,180,86,9	pixel	1.0	14:2								瀬川泉	l
+e_l_v3	Sayuri Yahagi	Bg/end_bg3d_l:m=Bg/end_bg3e_l	111,179,76,11	14:f	112,180,75,9	pixel	1.0	14:2								矢作 紗友里	l
+e_l_c4	Miki Hanabishi	Bg/end_bg3d_l:m=Bg/end_bg3e_l	3,195,87,11	14:f	4,196,86,9	pixel	1.0	14:2								花菱美希	l
+e_l_v4	Eri Nakao	Bg/end_bg3d_l:m=Bg/end_bg3e_l	111,195,76,11	14:f	112,196,75,9	pixel	1.0	14:2								中尾 衣里	l
+e_l_c5	Risa Asakaze	Bg/end_bg3d_l:m=Bg/end_bg3e_l	3,211,87,11	14:f	4,212,86,9	pixel	1.0	14:2								朝風理沙	l
+e_l_v5	Masumi Asano	Bg/end_bg3d_l:m=Bg/end_bg3e_l	111,211,76,11	14:f	112,212,75,9	pixel	1.0	14:2								浅野 真澄	l
+e_r_c1	Klaus	Bg/end_bg3a_r:m=Bg/end_bg3e_r	3,155,87,11	14:f	4,156,86,9	pixel	1.0	14:2								クラウス	l
+e_r_v1	Kenta Miyake	Bg/end_bg3a_r:m=Bg/end_bg3e_r	111,155,76,11	14:f	112,156,75,9	pixel	1.0	14:2								三宅 健太	l
+e_r_c2	Kotetsu	Bg/end_bg3a_r:m=Bg/end_bg3e_r	3,171,87,11	14:f	4,172,86,9	pixel	1.0	14:2								虎鉄	l
+e_r_v2	Hotaru Shinomiya	Bg/end_bg3a_r:m=Bg/end_bg3e_r	111,171,76,11	14:f	112,172,75,9	pixel	0.85	14:2								四宮 蛍	l
+e_r_c3	Tama	Bg/end_bg3a_r:m=Bg/end_bg3e_r	3,187,87,11	14:f	4,188,86,9	pixel	1.0	14:2								タマ	l
+e_r_v3	Jurota Kosugi	Bg/end_bg3a_r:m=Bg/end_bg3e_r	111,187,76,11	14:f	112,188,75,9	pixel	1.0	14:2								小杉 十郎太	l
+e_r_c4	Narrator (NR)	Bg/end_bg3a_r:m=Bg/end_bg3e_r	3,203,87,11	14:f	4,204,86,9	pixel	1.0	14:2								天の声（NR）	l
+e_r_v4	Norio Wakamoto	Bg/end_bg3a_r:m=Bg/end_bg3e_r	111,203,76,11	14:f	112,204,75,9	pixel	0.96	14:2								若本 規夫	l
 v_r_1	Production and Copyright	Bg/end_bg3i_r:m=Bg/end_bg3v_r	1,164,189,11	14:f	2,165,188,9	pixel	1.0	14:2								制作・著作	c
 v_r_2	KONAMI Digital Entertainment	Bg/end_bg3i_r:m=Bg/end_bg3v_r	0,186,191,11	14:f	2,187,188,9	pixel	1.0	14:2								株式会社コナミデジタルエンタテインメント	c
 v_r_3	Co., Ltd.	Bg/end_bg3i_r:m=Bg/end_bg3v_r	0,197,191,11	14:f	2,198,188,9	pixel	1.0	14:2									c
