@@ -16,7 +16,7 @@
    "off": 314,
    "bytes": 44,
    "jp": "コンテストも@n残すところ@nあと１回やな……。",
-   "en": ""
+   "en": "Just one contest left now..."
   },
   {
    "id": "adv_03_11#0003",
@@ -32,7 +32,7 @@
    "off": 410,
    "bytes": 38,
    "jp": "え？　なんや？@nウチを誇りに思うやと？",
-   "en": ""
+   "en": "Huh? What? Yer proud of me?"
   },
   {
    "id": "adv_03_11#0005",
@@ -48,7 +48,7 @@
    "off": 500,
    "bytes": 56,
    "jp": "ん？　最後まで諦めず@n一生懸命頑張ったうちは@n偉いやと？",
-   "en": ""
+   "en": "Hm? I'm great for givin' it my all and never givin' up till the end?"
   },
   {
    "id": "adv_03_11#0007",
@@ -64,7 +64,7 @@
    "off": 608,
    "bytes": 40,
    "jp": "そんなん言われると@n照れるやないか……。",
-   "en": ""
+   "en": "Sayin' stuff like that's gonna make me blush..."
   },
   {
    "id": "adv_03_11#0009",
@@ -80,7 +80,7 @@
    "off": 700,
    "bytes": 62,
    "jp": "……がんばれたんは、@n自分が応援してくれた@nからなんやで……。",
-   "en": ""
+   "en": "...The only reason I could keep goin' was 'cause you were cheerin' me on..."
   },
   {
    "id": "adv_03_11#0011",
@@ -96,7 +96,7 @@
    "off": 814,
    "bytes": 22,
    "jp": "ほんま、おおきにな…。",
-   "en": ""
+   "en": "Seriously, thanks a bunch..."
   },
   {
    "id": "adv_03_11#0013",
@@ -112,7 +112,7 @@
    "off": 888,
    "bytes": 12,
    "jp": "……けどな、",
-   "en": ""
+   "en": "...But listen,"
   },
   {
    "id": "adv_03_11#0015",
@@ -128,7 +128,7 @@
    "off": 952,
    "bytes": 38,
    "jp": "まだコンテストは@n終わってないんやで！",
-   "en": ""
+   "en": "the contest ain't over yet!"
   },
   {
    "id": "adv_03_11#0017",
@@ -144,7 +144,7 @@
    "off": 1042,
    "bytes": 52,
    "jp": "しっかり気合い入れて@nファイナルにのぞまな@nあかん！",
-   "en": ""
+   "en": "We gotta get fired up and take on the Final properly!"
   },
   {
    "id": "adv_03_11#0019",
@@ -160,7 +160,7 @@
    "off": 1162,
    "bytes": 16,
    "jp": "いくで、相方！！",
-   "en": ""
+   "en": "Let's go, partner!!"
   },
   {
    "id": "adv_03_11#0021",
@@ -176,7 +176,7 @@
    "off": 1381,
    "bytes": 30,
    "jp": "最後の舞台は@n白皇学院かいな。",
-   "en": ""
+   "en": "So the last stage is Hakuo Academy."
   },
   {
    "id": "adv_03_11#0023",
@@ -192,7 +192,7 @@
    "off": 1451,
    "bytes": 44,
    "jp": "今思い返すと、@nあっという間でしたね@n咲夜。",
-   "en": ""
+   "en": "Looking back now... it went by in the blink of an eye... didn't it, Sakuya?"
   },
   {
    "id": "adv_03_11#0025",
@@ -208,7 +208,7 @@
    "off": 1519,
    "bytes": 54,
    "jp": "伊澄さんかいな。@n…そやな。あっという間@nやったなあ。",
-   "en": ""
+   "en": "Oh, Isumi-san. ...Yeah. It sure went by in a flash."
   },
   {
    "id": "adv_03_11#0027",
@@ -224,7 +224,7 @@
    "off": 1625,
    "bytes": 56,
    "jp": "これが最後…@nこのファイナルには@n優勝したいものですね。",
-   "en": ""
+   "en": "This is the last one... I would like to win this Final..."
   },
   {
    "id": "adv_03_11#0029",
@@ -240,7 +240,7 @@
    "off": 1715,
    "bytes": 30,
    "jp": "やる気満々やないか@n伊澄さん。",
-   "en": ""
+   "en": "Yer all fired up, ain't ya, Isumi-san."
   },
   {
    "id": "adv_03_11#0031",
@@ -256,7 +256,7 @@
    "off": 1779,
    "bytes": 34,
    "jp": "ま、ウチも@n負ける気はないけどな！",
-   "en": ""
+   "en": "Well, I ain't plannin' on losin' either!"
   },
   {
    "id": "adv_03_11#0033",
@@ -272,7 +272,7 @@
    "off": 1865,
    "bytes": 36,
    "jp": "ふふふ……。@n咲夜もやる気満々です。",
-   "en": ""
+   "en": "Hehehe... You are all fired up as well, Sakuya."
   }
  ]
 }

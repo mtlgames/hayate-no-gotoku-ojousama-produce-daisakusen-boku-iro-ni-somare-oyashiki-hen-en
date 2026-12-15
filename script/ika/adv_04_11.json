@@ -16,7 +16,7 @@
    "off": 335,
    "bytes": 34,
    "jp": "コンテストも@nこれが最後ですね…。",
-   "en": ""
+   "en": "This is... the last contest, is it not..."
   },
   {
    "id": "adv_04_11#0003",
@@ -32,7 +32,7 @@
    "off": 421,
    "bytes": 70,
    "jp": "…いろいろありましたけど、@nあなたのお陰で、@nなんだか楽しかったです。",
-   "en": ""
+   "en": "...A great deal happened, but thanks to you... somehow, it was fun."
   },
   {
    "id": "adv_04_11#0005",
@@ -48,7 +48,7 @@
    "off": 543,
    "bytes": 58,
    "jp": "今日の大会が終わるまで、@nもう少し…@nお世話になりますね。",
-   "en": ""
+   "en": "Until today's contest is over... I will rely on you... a little longer."
   },
   {
    "id": "adv_04_11#0007",
@@ -64,7 +64,7 @@
    "off": 627,
    "bytes": 30,
    "jp": "あ、伊澄さんじゃ@nないですか。",
-   "en": ""
+   "en": "Oh, isn't that Isumi-san?"
   },
   {
    "id": "adv_04_11#0009",
@@ -80,7 +80,7 @@
    "off": 853,
    "bytes": 42,
    "jp": "サキさん…。@n今日はよろしくお願いします。",
-   "en": ""
+   "en": "Saki-san... I look forward to today."
   },
   {
    "id": "adv_04_11#0011",
@@ -96,7 +96,7 @@
    "off": 931,
    "bytes": 16,
    "jp": "………にっこり。",
-   "en": ""
+   "en": ".........*smile*"
   },
   {
    "id": "adv_04_11#0013",
@@ -112,7 +112,7 @@
    "off": 999,
    "bytes": 42,
    "jp": "や、やっぱり…@n本物のお嬢様は違いますね。",
-   "en": ""
+   "en": "J-just as I thought... a real ojousama is something else."
   },
   {
    "id": "adv_04_11#0015",
@@ -128,7 +128,7 @@
    "off": 1093,
    "bytes": 58,
    "jp": "私も…お嬢様として@nもっと磨きをかけないと@nいけませんね。",
-   "en": ""
+   "en": "I need to polish myself more as an ojousama too, don't I."
   },
   {
    "id": "adv_04_11#0017",
@@ -144,7 +144,7 @@
    "off": 1175,
    "bytes": 52,
    "jp": "…でも、@nサキさんのお嬢様姿、@nとっても可愛いです。",
-   "en": ""
+   "en": "...But, Saki-san... you look very cute as an ojousama."
   },
   {
    "id": "adv_04_11#0019",
@@ -160,7 +160,7 @@
    "off": 1313,
    "bytes": 78,
    "jp": "へ？　いやいやそんな！@n私なんか、やっぱりメイド姿の@n方がしっくりきますし…。",
-   "en": ""
+   "en": "Huh? No, no, not at all! Someone like me... a maid uniform suits me much more..."
   },
   {
    "id": "adv_04_11#0021",
@@ -176,7 +176,7 @@
    "off": 1443,
    "bytes": 74,
    "jp": "そりゃコンテストに出るのは@n楽しかったですけど…@nでも、これが終わったら…",
-   "en": ""
+   "en": "Sure, entering the contest was fun... but once this is over..."
   },
   {
    "id": "adv_04_11#0023",
@@ -192,7 +192,7 @@
    "off": 1541,
    "bytes": 50,
    "jp": "…コンテストが終わっても、@nサキさんは、サキさん。",
-   "en": ""
+   "en": "...Even after the contest is over... Saki-san is still Saki-san."
   },
   {
    "id": "adv_04_11#0025",
@@ -208,7 +208,7 @@
    "off": 1615,
    "bytes": 40,
    "jp": "だから…あの…@nうまく言えませんけれど…",
-   "en": ""
+   "en": "So... um... I cannot quite put it into words, but..."
   },
   {
    "id": "adv_04_11#0027",
@@ -224,7 +224,7 @@
    "off": 1707,
    "bytes": 12,
    "jp": "伊澄さん…。",
-   "en": ""
+   "en": "Isumi-san..."
   },
   {
    "id": "adv_04_11#0029",
@@ -240,7 +240,7 @@
    "off": 1771,
    "bytes": 72,
    "jp": "…ありがとうございます。@n最後のコンテスト、@nお互いがんばりましょうね。",
-   "en": ""
+   "en": "...Thank you so much. Let's both do our best in the last contest!"
   },
   {
    "id": "adv_04_11#0031",
@@ -256,7 +256,7 @@
    "off": 1867,
    "bytes": 6,
    "jp": "はい。",
-   "en": ""
+   "en": "Yes."
   }
  ]
 }

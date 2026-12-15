@@ -16,7 +16,7 @@
    "off": 1146,
    "bytes": 14,
    "jp": "私の勝ちです。",
-   "en": ""
+   "en": "I have won."
   },
   {
    "id": "adv_04_18#0003",
@@ -32,7 +32,7 @@
    "off": 1214,
    "bytes": 46,
    "jp": "きょ、今日のところは@n勝ちを譲ってやったんだ！",
-   "en": ""
+   "en": "F-for today, I let you have the win!"
   },
   {
    "id": "adv_04_18#0005",
@@ -48,7 +48,7 @@
    "off": 1306,
    "bytes": 32,
    "jp": "じゃあ次回も@n譲ってくださいね。",
-   "en": ""
+   "en": "Then please let me have it next time too."
   },
   {
    "id": "adv_04_18#0007",
@@ -64,7 +64,7 @@
    "off": 1424,
    "bytes": 46,
    "jp": "いや、そうストレートに@nお願いされてもだな…。",
-   "en": ""
+   "en": "Hey, you can't just come right out and ask me that..."
   },
   {
    "id": "adv_04_18#0009",
@@ -80,7 +80,7 @@
    "off": 1557,
    "bytes": 48,
    "jp": "これで私の方が、@nお嬢様として上って@nことだな！",
-   "en": ""
+   "en": "This proves I'm the better ojousama!"
   },
   {
    "id": "adv_04_18#0011",
@@ -96,7 +96,7 @@
    "off": 1629,
    "bytes": 18,
    "jp": "…く、悔しいです。",
-   "en": ""
+   "en": "...Th-this is frustrating."
   },
   {
    "id": "adv_04_18#0013",
@@ -112,7 +112,7 @@
    "off": 1709,
    "bytes": 20,
    "jp": "あら、@n私の勝ち…。",
-   "en": ""
+   "en": "Oh my, I won..."
   },
   {
    "id": "adv_04_18#0015",
@@ -128,7 +128,7 @@
    "off": 1783,
    "bytes": 56,
    "jp": "さすが伊澄さん。@n本物のお嬢様はやっぱり@n違いますね～。",
-   "en": ""
+   "en": "As expected of Isumi-san. A real ojousama really is something else~."
   },
   {
    "id": "adv_04_18#0017",
@@ -144,7 +144,7 @@
    "off": 1886,
    "bytes": 12,
    "jp": "私の負け…。",
-   "en": ""
+   "en": "I have lost..."
   },
   {
    "id": "adv_04_18#0019",
@@ -160,7 +160,7 @@
    "off": 1944,
    "bytes": 30,
    "jp": "あら、私@n勝っちゃいましたね。",
-   "en": ""
+   "en": "Oh my, I seem to have won."
   },
   {
    "id": "adv_04_18#0021",
@@ -176,7 +176,7 @@
    "off": 2006,
    "bytes": 16,
    "jp": "……残念、です。",
-   "en": ""
+   "en": "......What a pity."
   },
   {
    "id": "adv_04_18#0023",
@@ -192,7 +192,7 @@
    "off": 2084,
    "bytes": 6,
    "jp": "…あ。",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "adv_04_18#0025",
@@ -208,7 +208,7 @@
    "off": 2146,
    "bytes": 20,
    "jp": "さすが鷺ノ宮さんね。",
-   "en": ""
+   "en": "You're really something, Saginomiya-san."
   },
   {
    "id": "adv_04_18#0027",
@@ -224,7 +224,7 @@
    "off": 2202,
    "bytes": 14,
    "jp": "…勝ってます。",
-   "en": ""
+   "en": "...It seems I have won."
   },
   {
    "id": "adv_04_18#0029",
@@ -240,7 +240,7 @@
    "off": 2295,
    "bytes": 58,
    "jp": "私の勝ちのようね。@nこれも勝負だから、@n悪く思わないでね。",
-   "en": ""
+   "en": "Looks like I win. A match is a match, so no hard feelings, okay?"
   },
   {
    "id": "adv_04_18#0031",
@@ -256,7 +256,7 @@
    "off": 2377,
    "bytes": 18,
    "jp": "次は、負けません。",
-   "en": ""
+   "en": "Next time, I will not lose."
   },
   {
    "id": "adv_04_18#0033",
@@ -272,7 +272,7 @@
    "off": 2451,
    "bytes": 28,
    "jp": "ええ、楽しみに@nしているわ。",
-   "en": ""
+   "en": "Sure. I'll be looking forward to it."
   },
   {
    "id": "adv_04_18#0035",
@@ -288,7 +288,7 @@
    "off": 2541,
    "bytes": 16,
    "jp": "私の勝ちですね。",
-   "en": ""
+   "en": "It is my win."
   },
   {
    "id": "adv_04_18#0037",
@@ -304,7 +304,7 @@
    "off": 2609,
    "bytes": 58,
    "jp": "か、完敗や…@nコ、コールドゲームや…@nでも次は負けへん！！",
-   "en": ""
+   "en": "A t-total wipeout... They had to c-call the game... But I ain't losin' next time!!"
   },
   {
    "id": "adv_04_18#0039",
@@ -320,7 +320,7 @@
    "off": 2719,
    "bytes": 26,
    "jp": "絶対てっぺんとったるでぇ！",
-   "en": ""
+   "en": "I'm gonna make it to the top, no matter what!"
   },
   {
    "id": "adv_04_18#0041",
@@ -336,7 +336,7 @@
    "off": 2820,
    "bytes": 34,
    "jp": "どや、見たかー！！@nうちの勝ちや！",
-   "en": ""
+   "en": "How 'bout that, ya see?! I win!"
   },
   {
    "id": "adv_04_18#0043",
@@ -352,7 +352,7 @@
    "off": 2878,
    "bytes": 38,
    "jp": "咲夜にだけは@n負けたくなかったです…。",
-   "en": ""
+   "en": "Sakuya was the one person I did not want to lose to..."
   },
   {
    "id": "adv_04_18#0045",
@@ -368,7 +368,7 @@
    "off": 3002,
    "bytes": 32,
    "jp": "……うち、@nなめられとったんか。",
-   "en": ""
+   "en": "......So ya were lookin' down on me, huh?"
   },
   {
    "id": "adv_04_18#0047",
@@ -384,7 +384,7 @@
    "off": 3138,
    "bytes": 12,
    "jp": "勝った……。",
-   "en": ""
+   "en": "I won......"
   },
   {
    "id": "adv_04_18#0049",
@@ -400,7 +400,7 @@
    "off": 3174,
    "bytes": 16,
    "jp": "………良かった。",
-   "en": ""
+   "en": ".........Thank goodness."
   },
   {
    "id": "adv_04_18#0051",
@@ -416,7 +416,7 @@
    "off": 3242,
    "bytes": 56,
    "jp": "い、伊澄さんもプレッシャーを@n感じていたのでしょうか…？",
-   "en": ""
+   "en": "D-did Isumi-san feel the pressure too...?"
   },
   {
    "id": "adv_04_18#0053",
@@ -432,7 +432,7 @@
    "off": 3385,
    "bytes": 46,
    "jp": "わ、私が伊澄さんに…。@nこれはきっと偶然です。",
-   "en": ""
+   "en": "I-I beat Isumi-san... It must have been a fluke."
   },
   {
    "id": "adv_04_18#0055",
@@ -448,7 +448,7 @@
    "off": 3455,
    "bytes": 50,
    "jp": "偶然ではありません。@nサキさん、お強かったですよ。",
-   "en": ""
+   "en": "It was no fluke. You were very strong, Saki-san."
   },
   {
    "id": "adv_04_18#0057",
@@ -464,7 +464,7 @@
    "off": 3579,
    "bytes": 24,
    "jp": "おつかれさま、ワタル君。",
-   "en": ""
+   "en": "Good work, Wataru-kun."
   },
   {
    "id": "adv_04_18#0059",
@@ -480,7 +480,7 @@
    "off": 3657,
    "bytes": 38,
    "jp": "やっぱり伊澄、@n本物のお嬢様なんだな。",
-   "en": ""
+   "en": "You really are a true ojousama, Isumi."
   },
   {
    "id": "adv_04_18#0061",
@@ -496,7 +496,7 @@
    "off": 3749,
    "bytes": 48,
    "jp": "す、素敵だったっていうか…@nオレなんか足下にも…",
-   "en": ""
+   "en": "Y-you were wonderful... I mean, I'm not even in your league..."
   },
   {
    "id": "adv_04_18#0063",
@@ -512,7 +512,7 @@
    "off": 3829,
    "bytes": 12,
    "jp": "ありがとう。",
-   "en": ""
+   "en": "Thank you."
   },
   {
    "id": "adv_04_18#0065",
@@ -528,7 +528,7 @@
    "off": 3865,
    "bytes": 50,
    "jp": "ワタル君も、きっと@n素敵なお嬢様になれると思うわ。",
-   "en": ""
+   "en": "I am sure you can become a wonderful ojousama too, Wataru-kun."
   },
   {
    "id": "adv_04_18#0067",
@@ -544,7 +544,7 @@
    "off": 4003,
    "bytes": 28,
    "jp": "…いや、そう言われても……。",
-   "en": ""
+   "en": "...Uh, that's not exactly what I had in mind..."
   },
   {
    "id": "adv_04_18#0069",
@@ -560,7 +560,7 @@
    "off": 4078,
    "bytes": 12,
    "jp": "…私の負け？",
-   "en": ""
+   "en": "...I lost?"
   },
   {
    "id": "adv_04_18#0071",
@@ -576,7 +576,7 @@
    "off": 4178,
    "bytes": 16,
    "jp": "ご、ごめん伊澄！",
-   "en": ""
+   "en": "S-sorry, Isumi!"
   },
   {
    "id": "adv_04_18#0073",
@@ -592,7 +592,7 @@
    "off": 4230,
    "bytes": 14,
    "jp": "…おめでとう。",
-   "en": ""
+   "en": "...Congratulations."
   },
   {
    "id": "adv_04_18#0075",
@@ -608,7 +608,7 @@
    "off": 4360,
    "bytes": 80,
    "jp": "がーん…やっぱり私じゃ@n筋金入りのお嬢様である@n鷺ノ宮さんにはかなわないのかな。",
-   "en": ""
+   "en": "Waaah... Can I ever beat a born-and-bred ojousama like Saginomiya-san?"
   },
   {
    "id": "adv_04_18#0077",
@@ -624,7 +624,7 @@
    "off": 4516,
    "bytes": 28,
    "jp": "それは、@nあなたしだいです。",
-   "en": ""
+   "en": "That... is up to you."
   },
   {
    "id": "adv_04_18#0079",
@@ -640,7 +640,7 @@
    "off": 4594,
    "bytes": 38,
    "jp": "そ…そうだよね！@n私、がんばってみる！",
-   "en": ""
+   "en": "Y-you're right! I'll give it my best!"
   },
   {
    "id": "adv_04_18#0081",
@@ -656,7 +656,7 @@
    "off": 4705,
    "bytes": 42,
    "jp": "わわわ、勝っちゃった…。@nラ、ラッキー！！",
-   "en": ""
+   "en": "Whoa whoa whoa, I won... L-lucky!!"
   },
   {
    "id": "adv_04_18#0083",
@@ -672,7 +672,7 @@
    "off": 4771,
    "bytes": 40,
    "jp": "運じゃありません。@n西沢さんの実力です。",
-   "en": ""
+   "en": "It was not luck. It was your own skill, Nishizawa-san."
   },
   {
    "id": "adv_04_18#0085",
@@ -688,7 +688,7 @@
    "off": 4877,
    "bytes": 48,
    "jp": "ありがとう！@nなんだか私、@n自信がついてきたよ！",
-   "en": ""
+   "en": "Thank you! Somehow I'm starting to feel confident!"
   },
   {
    "id": "adv_04_18#0087",
@@ -704,7 +704,7 @@
    "off": 5005,
    "bytes": 12,
    "jp": "やりました。",
-   "en": ""
+   "en": "I did it."
   },
   {
    "id": "adv_04_18#0089",
@@ -720,7 +720,7 @@
    "off": 5067,
    "bytes": 38,
    "jp": "ええーっ、私の…負けなの？@nうそー！！",
-   "en": ""
+   "en": "Whaaat, I... lost? No way!!"
   },
   {
    "id": "adv_04_18#0091",
@@ -736,7 +736,7 @@
    "off": 5171,
    "bytes": 36,
    "jp": "でも、いい勝負が@nできて満足なのだ！",
-   "en": ""
+   "en": "But I'm happy we had a good match, is what I'm saying!"
   },
   {
    "id": "adv_04_18#0093",
@@ -752,7 +752,7 @@
    "off": 5268,
    "bytes": 10,
    "jp": "あらら…。",
-   "en": ""
+   "en": "Oh dear..."
   },
   {
    "id": "adv_04_18#0095",
@@ -768,7 +768,7 @@
    "off": 5344,
    "bytes": 40,
    "jp": "ふっふっふー！@nざっとこんなもんなのだ！",
-   "en": ""
+   "en": "Heh heh heh~! That's how it's done, is what I'm saying!"
   },
   {
    "id": "adv_04_18#0097",
@@ -784,7 +784,7 @@
    "off": 5438,
    "bytes": 16,
    "jp": "…ぱちぱちぱち。",
-   "en": ""
+   "en": "...Clap clap clap."
   },
   {
    "id": "adv_04_18#0099",
@@ -800,7 +800,7 @@
    "off": 5534,
    "bytes": 16,
    "jp": "私の勝ちですね。",
-   "en": ""
+   "en": "It is my win."
   },
   {
    "id": "adv_04_18#0101",
@@ -816,7 +816,7 @@
    "off": 5602,
    "bytes": 36,
    "jp": "そ、そんな～…@n金っ…@n私の金が…。",
-   "en": ""
+   "en": "N-no way~... My cash... My precious cash..."
   },
   {
    "id": "adv_04_18#0103",
@@ -832,7 +832,7 @@
    "off": 5729,
    "bytes": 78,
    "jp": "よっしゃー勝ったもんねー！@n一攫千金の夢のため、@n負けるわけにはいかないわー！",
-   "en": ""
+   "en": "Alright, I won! I can't afford to lose with my get-rich-quick dream on the line!"
   },
   {
    "id": "adv_04_18#0105",
@@ -848,7 +848,7 @@
    "off": 5845,
    "bytes": 24,
    "jp": "…ある意味、尊敬します。",
-   "en": ""
+   "en": "...In a way, I respect you."
   },
   {
    "id": "adv_04_18#0107",
@@ -864,7 +864,7 @@
    "off": 5977,
    "bytes": 34,
    "jp": "参りました、@nさすが伊澄さんです。",
-   "en": ""
+   "en": "I'm beaten. As expected of Isumi-san."
   },
   {
    "id": "adv_04_18#0109",
@@ -880,7 +880,7 @@
    "off": 6035,
    "bytes": 26,
    "jp": "なにが、さすがなんですか？",
-   "en": ""
+   "en": "What is \"as expected\" about it?"
   },
   {
    "id": "adv_04_18#0111",
@@ -896,7 +896,7 @@
    "off": 6123,
    "bytes": 28,
    "jp": "いやぁ…あの@nなんとなく…。",
-   "en": ""
+   "en": "Well... um... just because..."
   },
   {
    "id": "adv_04_18#0113",
@@ -912,7 +912,7 @@
    "off": 6248,
    "bytes": 22,
    "jp": "か、勝っちゃいました！",
-   "en": ""
+   "en": "I-I won!"
   },
   {
    "id": "adv_04_18#0115",
@@ -928,7 +928,7 @@
    "off": 6302,
    "bytes": 32,
    "jp": "お強いですね。@nさすがハヤテ様。",
-   "en": ""
+   "en": "You are strong. As expected of Hayate-sama."
   },
   {
    "id": "adv_04_18#0117",
@@ -944,7 +944,7 @@
    "off": 6396,
    "bytes": 30,
    "jp": "え？　なにがさすがなんですか？",
-   "en": ""
+   "en": "Huh? What's \"as expected\" about it?"
   },
   {
    "id": "adv_04_18#0119",
@@ -960,7 +960,7 @@
    "off": 6462,
    "bytes": 18,
    "jp": "……わかりません。",
-   "en": ""
+   "en": "......I do not know."
   },
   {
    "id": "adv_04_18#0121",
@@ -976,7 +976,7 @@
    "off": 6921,
    "bytes": 20,
    "jp": "良い、勝負でした…。",
-   "en": ""
+   "en": "That was... a good match..."
   },
   {
    "id": "adv_04_18#0123",
@@ -992,7 +992,7 @@
    "off": 6981,
    "bytes": 26,
    "jp": "ん？　なにか@nご不満でも？",
-   "en": ""
+   "en": "Hm? Is something not to your liking?"
   },
   {
    "id": "adv_04_18#0125",
@@ -1008,7 +1008,7 @@
    "off": 7039,
    "bytes": 28,
    "jp": "そんなはず@nないですよね…。",
-   "en": ""
+   "en": "Surely that cannot be..."
   },
   {
    "id": "adv_04_18#0127",
@@ -1024,7 +1024,7 @@
    "off": 7111,
    "bytes": 42,
    "jp": "私たち二人、協力して@n勝てたんですから…。",
-   "en": ""
+   "en": "After all, we won by working together, the two of us..."
   },
   {
    "id": "adv_04_18#0129",
@@ -1040,7 +1040,7 @@
    "off": 7205,
    "bytes": 4,
    "jp": "ね？",
-   "en": ""
+   "en": "Right?"
   },
   {
    "id": "adv_04_18#0131",
@@ -1056,7 +1056,7 @@
    "off": 7279,
    "bytes": 36,
    "jp": "やりました。@n私、勝っちゃいました。",
-   "en": ""
+   "en": "I did it. I won."
   },
   {
    "id": "adv_04_18#0133",
@@ -1072,7 +1072,7 @@
    "off": 7359,
    "bytes": 62,
    "jp": "なんだか優勝して、@n賞品をいただくのって@n…とても嬉しいです。",
-   "en": ""
+   "en": "Somehow, winning and receiving the prize... makes me very happy."
   },
   {
    "id": "adv_04_18#0135",
@@ -1088,7 +1088,7 @@
    "off": 7461,
    "bytes": 44,
    "jp": "ありがとうございます。@nあなたのおかげです。",
-   "en": ""
+   "en": "Thank you very much. It is all thanks to you."
   },
   {
    "id": "adv_04_18#0137",
@@ -1104,7 +1104,7 @@
    "off": 7545,
    "bytes": 32,
    "jp": "次も、二人で@nがんばりましょう。",
-   "en": ""
+   "en": "Let us do our best together next time, too."
   },
   {
    "id": "adv_04_18#0139",
@@ -1120,7 +1120,7 @@
    "off": 7647,
    "bytes": 14,
    "jp": "……良かった。",
-   "en": ""
+   "en": "......Thank goodness."
   },
   {
    "id": "adv_04_18#0141",
@@ -1136,7 +1136,7 @@
    "off": 7693,
    "bytes": 46,
    "jp": "私に力を貸してくれて…@nありがとうございます。",
-   "en": ""
+   "en": "Thank you... for lending me your strength."
   },
   {
    "id": "adv_04_18#0143",
@@ -1152,7 +1152,7 @@
    "off": 7779,
    "bytes": 72,
    "jp": "…勝負の間は@n少し緊張してしまったので、@n終わってほっとしちゃいました。",
-   "en": ""
+   "en": "...I was a little nervous during the match, so I am relieved it is over."
   },
   {
    "id": "adv_04_18#0145",
@@ -1168,7 +1168,7 @@
    "off": 7895,
    "bytes": 36,
    "jp": "また次も…@nほっとさせてくださいね。",
-   "en": ""
+   "en": "Please... let me feel relieved next time, too."
   },
   {
    "id": "adv_04_18#0147",
@@ -1184,7 +1184,7 @@
    "off": 8001,
    "bytes": 46,
    "jp": "とりあえず…@n無事に賞品を@nいただけましたね。",
-   "en": ""
+   "en": "For now... we have received the prize safely."
   },
   {
    "id": "adv_04_18#0149",
@@ -1200,7 +1200,7 @@
    "off": 8079,
    "bytes": 66,
    "jp": "でも、呪いの賞品を@n除霊していくためには@n勝ち続けることが大事…。",
-   "en": ""
+   "en": "But to exorcise the cursed prize, we must keep winning..."
   },
   {
    "id": "adv_04_18#0151",
@@ -1216,7 +1216,7 @@
    "off": 8197,
    "bytes": 58,
    "jp": "気を引き締めて、@nこれからも@n頑張らなくてはいけませんね。",
-   "en": ""
+   "en": "We must stay on our guard and keep doing our best."
   },
   {
    "id": "adv_04_18#0153",
@@ -1232,7 +1232,7 @@
    "off": 8299,
    "bytes": 24,
    "jp": "油断は常に…@n大敵です。",
-   "en": ""
+   "en": "Carelessness is always... our greatest enemy."
   },
   {
    "id": "adv_04_18#0155",
@@ -1248,7 +1248,7 @@
    "off": 8355,
    "bytes": 20,
    "jp": "さあ、行きましょう。",
-   "en": ""
+   "en": "Now, let us go."
   },
   {
    "id": "adv_04_18#0157",
@@ -1264,7 +1264,7 @@
    "off": 8437,
    "bytes": 40,
    "jp": "…やっと@n終わりましたね。@n………ほっ。",
-   "en": ""
+   "en": "...It is finally over. .........Phew."
   },
   {
    "id": "adv_04_18#0159",
@@ -1280,7 +1280,7 @@
    "off": 8517,
    "bytes": 62,
    "jp": "自信はなかったですけど、@n無事賞品をいただけて@n良かったです。",
-   "en": ""
+   "en": "I was not confident, but I am glad we received the prize safely."
   },
   {
    "id": "adv_04_18#0161",
@@ -1296,7 +1296,7 @@
    "off": 8623,
    "bytes": 38,
    "jp": "それで…、あの、@nどうだったでしょう？",
-   "en": ""
+   "en": "So... um... how was I?"
   },
   {
    "id": "adv_04_18#0163",
@@ -1312,7 +1312,7 @@
    "off": 8705,
    "bytes": 34,
    "jp": "どうしても@n気になってしまいます…",
-   "en": ""
+   "en": "I simply cannot help wondering..."
   },
   {
    "id": "adv_04_18#0165",
@@ -1328,7 +1328,7 @@
    "off": 8791,
    "bytes": 48,
    "jp": "……あなたが@n私の事を、@nどう思っているのか…。",
-   "en": ""
+   "en": "......what you think... of me..."
   },
   {
    "id": "adv_04_18#0167",
@@ -1360,7 +1360,7 @@
    "off": 8927,
    "bytes": 34,
    "jp": "でも、@n無事に勝てて良かったです。",
-   "en": ""
+   "en": "But I am glad we won safely."
   },
   {
    "id": "adv_04_18#0171",
@@ -1376,7 +1376,7 @@
    "off": 9013,
    "bytes": 42,
    "jp": "だから次回もちゃんと…@n見ていてください。",
-   "en": ""
+   "en": "So next time, too... please keep watching me."
   },
   {
    "id": "adv_04_18#0173",
@@ -1392,7 +1392,7 @@
    "off": 9117,
    "bytes": 30,
    "jp": "賞品、いただいちゃいましたね。",
-   "en": ""
+   "en": "We have received the prize."
   },
   {
    "id": "adv_04_18#0175",
@@ -1408,7 +1408,7 @@
    "off": 9179,
    "bytes": 34,
    "jp": "今日は、@nお祝いをしなくてはです。",
-   "en": ""
+   "en": "Today, we must celebrate."
   },
   {
    "id": "adv_04_18#0177",
@@ -1424,7 +1424,7 @@
    "off": 9253,
    "bytes": 42,
    "jp": "お祝いといえば@nやっぱりあれでしょうか…。",
-   "en": ""
+   "en": "And speaking of celebrations, I suppose it must be that..."
   },
   {
    "id": "adv_04_18#0179",
@@ -1440,7 +1440,7 @@
    "off": 9335,
    "bytes": 14,
    "jp": "………サンバ。",
-   "en": ""
+   "en": ".........Samba."
   },
   {
    "id": "adv_04_18#0181",
@@ -1456,7 +1456,7 @@
    "off": 9401,
    "bytes": 28,
    "jp": "……ということは、ブラジル？",
-   "en": ""
+   "en": "......Which means, Brazil?"
   },
   {
    "id": "adv_04_18#0183",
@@ -1488,7 +1488,7 @@
    "off": 9533,
    "bytes": 18,
    "jp": "あの…@n冗談です。",
-   "en": ""
+   "en": "Um... that was a joke."
   }
  ]
 }

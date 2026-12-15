@@ -16,7 +16,7 @@
    "off": 472,
    "bytes": 38,
    "jp": "なぁなぁ。@nなんかおもろいことないか？",
-   "en": ""
+   "en": "Hey, hey. Got anything fun?"
   },
   {
    "id": "adv_03_31#0003",
@@ -32,7 +32,7 @@
    "off": 570,
    "bytes": 14,
    "jp": "何もないやと？",
-   "en": ""
+   "en": "Nothin', ya say?"
   },
   {
    "id": "adv_03_31#0005",
@@ -48,7 +48,7 @@
    "off": 642,
    "bytes": 28,
    "jp": "…自分、なんか隠しとらんか？",
-   "en": ""
+   "en": "...Ain't you hidin' somethin'?"
   },
   {
    "id": "adv_03_31#0007",
@@ -64,7 +64,7 @@
    "off": 722,
    "bytes": 34,
    "jp": "なぁなぁ。@n隠さんと、教えてや～。",
-   "en": ""
+   "en": "Hey, hey. Quit hidin' it and tell me~."
   },
   {
    "id": "adv_03_31#0009",
@@ -80,7 +80,7 @@
    "off": 834,
    "bytes": 34,
    "jp": "教えてくれるまで、@n離れへんで～。",
-   "en": ""
+   "en": "I ain't leavin' yer side till ya tell me~."
   },
   {
    "id": "adv_03_31#0011",
@@ -96,7 +96,7 @@
    "off": 952,
    "bytes": 38,
    "jp": "あっち行けや。@nウチは機嫌が悪いねん。",
-   "en": ""
+   "en": "Go away. I'm in a bad mood."
   },
   {
    "id": "adv_03_31#0013",
@@ -112,7 +112,7 @@
    "off": 1080,
    "bytes": 12,
    "jp": "あ、アホ！！",
-   "en": ""
+   "en": "Y-you idiot!!"
   },
   {
    "id": "adv_03_31#0015",
@@ -128,7 +128,7 @@
    "off": 1142,
    "bytes": 26,
    "jp": "ほんまに去るヤツがおるか。",
-   "en": ""
+   "en": "Who actually leaves when they're told to?"
   },
   {
    "id": "adv_03_31#0017",
@@ -144,7 +144,7 @@
    "off": 1226,
    "bytes": 26,
    "jp": "人の気持ちも知らんと……。",
-   "en": ""
+   "en": "Not even thinkin' about how I feel..."
   },
   {
    "id": "adv_03_31#0019",
@@ -160,7 +160,7 @@
    "off": 1324,
    "bytes": 28,
    "jp": "もうええ！@n行ってしまえ！！",
-   "en": ""
+   "en": "Fine! Just go!!"
   },
   {
    "id": "adv_03_31#0021",
@@ -176,7 +176,7 @@
    "off": 1451,
    "bytes": 56,
    "jp": "ウチの必殺技、@n「姐さんのやさしさ！！」@nやけどな……。",
-   "en": ""
+   "en": "About my special move, \"Big Sis's Kindness!!\"..."
   },
   {
    "id": "adv_03_31#0023",
@@ -192,7 +192,7 @@
    "off": 1559,
    "bytes": 24,
    "jp": "何か足りひん思えわんか？",
-   "en": ""
+   "en": "Don't ya think it's missin' somethin'?"
   },
   {
    "id": "adv_03_31#0025",
@@ -208,7 +208,7 @@
    "off": 1653,
    "bytes": 64,
    "jp": "…ちなみに、自分に対する@nやさしさが足りんとか@nゆーのは却下や。",
-   "en": ""
+   "en": "...And don't give me that \"You could be nicer to me\" line!"
   },
   {
    "id": "adv_03_31#0027",
@@ -224,7 +224,7 @@
    "off": 1765,
    "bytes": 64,
    "jp": "なになに？@nウチのお姉さんらしさを@nもっと素直に出せばええやと？",
-   "en": ""
+   "en": "What's that? I should just show my big-sister side more openly?"
   },
   {
    "id": "adv_03_31#0029",
@@ -240,7 +240,7 @@
    "off": 1897,
    "bytes": 38,
    "jp": "……そうか。@nアドバイス、おおきにな。",
-   "en": ""
+   "en": "...I see. Thanks fer the advice."
   },
   {
    "id": "adv_03_31#0031",
@@ -256,7 +256,7 @@
    "off": 2015,
    "bytes": 46,
    "jp": "ウチの新しい必殺技を@n考えたんや。@nその名も…",
-   "en": ""
+   "en": "I came up with a new special move. It's called..."
   },
   {
    "id": "adv_03_31#0033",
@@ -272,7 +272,7 @@
    "off": 2123,
    "bytes": 24,
    "jp": "「虎の子ファイター！！」",
-   "en": ""
+   "en": "\"Tiger Cub Fighter!!\""
   },
   {
    "id": "adv_03_31#0035",
@@ -288,7 +288,7 @@
    "off": 2215,
    "bytes": 58,
    "jp": "どうや？@n自分のアドバイス通り、@nあみ出してみたんやけど。",
-   "en": ""
+   "en": "Well? I came up with it just like ya advised."
   },
   {
    "id": "adv_03_31#0037",
@@ -304,7 +304,7 @@
    "off": 2323,
    "bytes": 46,
    "jp": "は？　そんなアドバイスは@nした覚えがないやと？",
-   "en": ""
+   "en": "Huh? Ya don't remember givin' that advice?"
   },
   {
    "id": "adv_03_31#0039",
@@ -320,7 +320,7 @@
    "off": 2421,
    "bytes": 52,
    "jp": "…自分もタイガースは好きやって言うてたやないかあ！！",
-   "en": ""
+   "en": "...But you SAID you liked the Tigers too!!"
   },
   {
    "id": "adv_03_31#0041",
@@ -336,7 +336,7 @@
    "off": 2543,
    "bytes": 12,
    "jp": "…もおええ！",
-   "en": ""
+   "en": "...Oh, forget it!"
   },
   {
    "id": "adv_03_31#0043",
@@ -352,7 +352,7 @@
    "off": 2767,
    "bytes": 24,
    "jp": "自分に話があんねん……。",
-   "en": ""
+   "en": "I got somethin' to tell ya..."
   },
   {
    "id": "adv_03_31#0045",
@@ -368,7 +368,7 @@
    "off": 2851,
    "bytes": 16,
    "jp": "あのな…………。",
-   "en": ""
+   "en": "Y'know........."
   },
   {
    "id": "adv_03_31#0047",
@@ -384,7 +384,7 @@
    "off": 2925,
    "bytes": 26,
    "jp": "やっぱ、よう言わんわ……。",
-   "en": ""
+   "en": "Nah, I can't say it after all..."
   },
   {
    "id": "adv_03_31#0049",
@@ -400,7 +400,7 @@
    "off": 2995,
    "bytes": 26,
    "jp": "何やねん？@n気になるやと？",
-   "en": ""
+   "en": "What? Now you're curious?"
   },
   {
    "id": "adv_03_31#0051",
@@ -416,7 +416,7 @@
    "off": 3083,
    "bytes": 20,
    "jp": "……やっぱりアカン！",
-   "en": ""
+   "en": "...Nope, no good!"
   },
   {
    "id": "adv_03_31#0053",
@@ -432,7 +432,7 @@
    "off": 3161,
    "bytes": 22,
    "jp": "どうしても言われへん！",
-   "en": ""
+   "en": "I just can't say it!"
   },
   {
    "id": "adv_03_31#0055",
@@ -448,7 +448,7 @@
    "off": 3233,
    "bytes": 42,
    "jp": "天の邪鬼なところ、@n治さな思ったけど……。",
-   "en": ""
+   "en": "I figured I oughta fix my contrarian streak, but..."
   },
   {
    "id": "adv_03_31#0057",
@@ -464,7 +464,7 @@
    "off": 3337,
    "bytes": 46,
    "jp": "自分の顔見てたら@nなんやそんな気なくなったわ！",
-   "en": ""
+   "en": "Lookin' at yer face, I kinda lost the urge!"
   },
   {
    "id": "adv_03_31#0059",
@@ -480,7 +480,7 @@
    "off": 3446,
    "bytes": 42,
    "jp": "自分もだんだん、@n芸人らしくなってきたな。",
-   "en": ""
+   "en": "You're slowly startin' to look like a real comedian too."
   },
   {
    "id": "adv_03_31#0061",
@@ -496,7 +496,7 @@
    "off": 3550,
    "bytes": 42,
    "jp": "そろそろ本格的な漫才の@nネタでも作ろうか？",
-   "en": ""
+   "en": "How about we write a proper routine for our double act?"
   },
   {
    "id": "adv_03_31#0063",
@@ -512,7 +512,7 @@
    "off": 3662,
    "bytes": 46,
    "jp": "せや、自分はどっちや？@nボケか？　ツッコミか？",
-   "en": ""
+   "en": "Oh yeah, which are you? The funny man? Or the straight man?"
   },
   {
    "id": "adv_03_31#0065",
@@ -528,7 +528,7 @@
    "off": 3758,
    "bytes": 24,
    "jp": "ウチに決めてほしいやと？",
-   "en": ""
+   "en": "Ya want me to decide?"
   },
   {
    "id": "adv_03_31#0067",
@@ -544,7 +544,7 @@
    "off": 3850,
    "bytes": 30,
    "jp": "それくらい自分で決めんかい！！",
-   "en": ""
+   "en": "Decide that much yerself!!"
   },
   {
    "id": "adv_03_31#0069",
@@ -560,7 +560,7 @@
    "off": 3949,
    "bytes": 12,
    "jp": "……ふふっ。",
-   "en": ""
+   "en": "...Hehe."
   },
   {
    "id": "adv_03_31#0071",
@@ -576,7 +576,7 @@
    "off": 4001,
    "bytes": 30,
    "jp": "自分、@nネクタイ曲がっとるで。",
-   "en": ""
+   "en": "Hey, yer tie's crooked."
   },
   {
    "id": "adv_03_31#0073",
@@ -592,7 +592,7 @@
    "off": 4091,
    "bytes": 30,
    "jp": "アホ！@n余計曲がらせてるやん。",
-   "en": ""
+   "en": "Idiot! You're makin' it worse."
   },
   {
    "id": "adv_03_31#0075",
@@ -608,7 +608,7 @@
    "off": 4179,
    "bytes": 32,
    "jp": "しゃーない。@nウチがやったるわ。",
-   "en": ""
+   "en": "Can't be helped. I'll do it."
   },
   {
    "id": "adv_03_31#0077",
@@ -624,7 +624,7 @@
    "off": 4281,
    "bytes": 26,
    "jp": "ったく、世話焼かしおって。",
-   "en": ""
+   "en": "Jeez, makin' me fuss over ya."
   },
   {
    "id": "adv_03_31#0079",
@@ -640,7 +640,7 @@
    "off": 4376,
    "bytes": 16,
    "jp": "来客？　またか？",
-   "en": ""
+   "en": "A visitor? Again?"
   },
   {
    "id": "adv_03_31#0081",
@@ -656,7 +656,7 @@
    "off": 4460,
    "bytes": 48,
    "jp": "え？　兄貴がまだおるん？@nずっと帰ってへんのか？",
-   "en": ""
+   "en": "Huh? My brother's still here? He never left?"
   },
   {
    "id": "adv_03_31#0083",
@@ -672,7 +672,7 @@
    "off": 4568,
    "bytes": 26,
    "jp": "まあ、そのまま放っときや。",
-   "en": ""
+   "en": "Eh, just leave him be."
   },
   {
    "id": "adv_03_31#0085",
@@ -688,7 +688,7 @@
    "off": 4662,
    "bytes": 46,
    "jp": "どれくらい耐久できるか、@n見てみようやないか。",
-   "en": ""
+   "en": "Let's see how long he can hold out."
   },
   {
    "id": "adv_03_31#0087",
@@ -696,7 +696,7 @@
    "off": 4772,
    "bytes": 30,
    "jp": "…ま、忘れへんかったらやけど。",
-   "en": ""
+   "en": "...Well, if I don't forget about him, that is."
   },
   {
    "id": "adv_03_31#0088",
@@ -712,7 +712,7 @@
    "off": 4879,
    "bytes": 26,
    "jp": "どうや？　ウチの手料理は？",
-   "en": ""
+   "en": "Well? How's my cookin'?"
   },
   {
    "id": "adv_03_31#0090",
@@ -728,7 +728,7 @@
    "off": 4949,
    "bytes": 46,
    "jp": "こんなに美味しい料理を@n食べたのは初めてやと？",
-   "en": ""
+   "en": "It's the best food you've ever had?"
   },
   {
    "id": "adv_03_31#0092",
@@ -744,7 +744,7 @@
    "off": 5073,
    "bytes": 26,
    "jp": "そ、それは褒めすぎやろ…。",
-   "en": ""
+   "en": "Th-that's overdoin' the praise..."
   },
   {
    "id": "adv_03_31#0094",
@@ -760,7 +760,7 @@
    "off": 5147,
    "bytes": 28,
    "jp": "テキトーに作っただけやし…。",
-   "en": ""
+   "en": "I just threw it together..."
   },
   {
    "id": "adv_03_31#0096",
@@ -776,7 +776,7 @@
    "off": 5223,
    "bytes": 56,
    "jp": "そこまで喜んでくれるんなら、@nまた作ってやってもええで。",
-   "en": ""
+   "en": "If ya like it that much, I wouldn't mind makin' it again."
   },
   {
    "id": "adv_03_31#0098",
@@ -792,7 +792,7 @@
    "off": 5335,
    "bytes": 26,
    "jp": "ほな、後片付けは任したで！",
-   "en": ""
+   "en": "Right, I'm leavin' the cleanup to you!"
   },
   {
    "id": "adv_03_31#0100",
@@ -808,7 +808,7 @@
    "off": 5432,
    "bytes": 24,
    "jp": "自分、ええとこに来たわ。",
-   "en": ""
+   "en": "Ah, perfect timin'."
   },
   {
    "id": "adv_03_31#0102",
@@ -824,7 +824,7 @@
    "off": 5526,
    "bytes": 24,
    "jp": "四つん這いになってみい。",
-   "en": ""
+   "en": "Get down on all fours."
   },
   {
    "id": "adv_03_31#0104",
@@ -840,7 +840,7 @@
    "off": 5610,
    "bytes": 34,
    "jp": "警戒せんでも@n別に何もせえへんよ。",
-   "en": ""
+   "en": "Relax, I ain't gonna do nothin' to ya."
   },
   {
    "id": "adv_03_31#0106",
@@ -856,7 +856,7 @@
    "off": 5696,
    "bytes": 36,
    "jp": "ちょっと@n乗馬の室内練習するだけや。",
-   "en": ""
+   "en": "I'm just gonna do a little indoor horseback ridin' practice."
   },
   {
    "id": "adv_03_31#0108",
@@ -872,7 +872,7 @@
    "off": 5800,
    "bytes": 52,
    "jp": "こら、逃げんな！@n馬より速い足で@n逃げるんやない！！",
-   "en": ""
+   "en": "Hey, don't run! Don't run off faster than a horse!!"
   }
  ]
 }

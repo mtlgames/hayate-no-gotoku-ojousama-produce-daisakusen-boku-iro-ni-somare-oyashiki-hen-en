@@ -315,3 +315,457 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] adv_02_25#0032 - 「ずいぶん言いたい事いってくれたわね！」 angry accusation that the Tree has gone too far - "You've really said whatever you liked" lacks the force of Hinagiku's retort - You've got some nerve talking to me like that!
 - [ ] adv_02_25b#0004 - 「悔しくないのか、ですって？」 echoes the player's question about losing - "Aren't I frustrated, you ask?" sounds unusually literary for Hinagiku - Huh? You want to know if I'm upset we lost?
 - [ ] adv_02_25b#0024 - 「負けっ放しなのはやっぱりしゃくよね」 she hates leaving things on a defeat - "Leaving it at a loss" sounds unnatural and understates her competitiveness - Still, I hate ending on a loss.
+- [ ] adv_02_28#0018 - 「後ろにじっと立ってる」 means standing motionless behind her - "Staring" adds an action, and the sentence is cumbersome - ...Um, could you quit standing right behind me, too...?
+- [ ] adv_02_28#0024 - 「みんなの先頭に立って、いろいろって言う」 trails off while defending her leadership - "Say all sorts of things" sounds translated - As student council president, I have to take the lead and give directions and...
+- [ ] adv_02_28#0044 - 「いやなことはいやだと、正直に」 means openly saying what she dislikes - "Say so honestly when" is awkward - If I don't like something, I say so. That's all.
+- [ ] adv_02_29#0024 - 「なんだけどね」 introduces the topic of her move - "And all, but" is an awkward lead-in - About my "Men! Do! Kote! Tsukiiii!!" move...
+- [ ] adv_02_29#0064 - 「このぐらいは当然よ」 expresses effortless confidence - "This much is only natural" is a calque - Oh, that's nothing special.
+- [ ] adv_02_30#0004 - 「そこのピーコが」 introduces the chick by name - "The little Peeko" sounds as though Peeko is a species - and little Peeko is just ridiculously cute!
+- [ ] adv_02_30#0020 - 「疲れちゃったな～」 is a weary sigh - The sing-song tilde clashes with Hinagiku's tired delivery - ...I'm feeling a little worn out.
+- [ ] adv_02_30#0038 - 「少子化の影響かしら？」 asks whether the declining birthrate explains this - "Is that the falling birthrate?" muddles the causal question - Lots of kids are only children. I wonder if that's due to the falling birthrate?
+- [ ] adv_02_30#0104 - 「まさか......なんだろう？」 turns her ominous speculation into a self-deflating joke - The consecutive ellipses interrupt the punchline - Could it be... Wait, could it be what? Oh, forget it.
+- [ ] adv_02_31#0002 - 「何か面白いことないかな～」 is a drawn-out expression of boredom - The tilde gives Hinagiku an unnecessary sing-song delivery - I wish something fun would happen...
+- [ ] adv_02_31#0012 - 「デュエット曲」 means a duet - "Duet song" is redundant - There's a duet I've been wanting to try. I can't wait!
+- [ ] adv_02_31#0026 - 「デイジーの花を散りばめて」 Scattering daisies - "daisy flowers" is redundant - So I scatter daisies everywhere... "Enchanting Daisy"!
+- [ ] adv_02_31#0030 - 「その女の子っぽい技はなんですか...って......」 Echoing the player's question in disbelief - The trailing "you say" sounds translated and the quoted question lacks its question mark - You're asking me... "What's with the girly move?"
+- [ ] adv_02_31#0036 - 「私の号令に従って、動く感じになるでしょ？」 Even the player instinctively obeys her commands - "moving to my orders" is unnatural - See? Even you find yourself following my orders, right?
+- [ ] adv_02_31#0052 - 「......何となく。」 She cannot quite explain her dislike of losing - The isolated "Somehow" is a calque - Anyway... I hate feeling like I've lost. ...I just do.
+- [ ] adv_02_31#0088 - 「そんなに可愛い服を着せたいなら」 If he's so determined to dress her up - "want cute clothes on someone" sounds impersonal and awkward - Honestly! If you want me in cute clothes so badly, wear them yourself!
+- [ ] adv_02_31#0092 - 「いくらなんでも」 Surely, at the very least - "Whatever else" sounds stiff for her exasperated comeback - Geez... Surely they'd look better on me than on you...
+- [ ] adv_02_31#0094 - 「ましかもって思っただけで」 She only thought the clothes might look less bad on her - Singular "it" breaks continuity with the surrounding plural clothing references - ...!! N-no, I just thought they might look a little less awful on me!
+- [ ] adv_02_32#0028 - 「ちょっと情緒不安定かも」 A subdued apology for her emotional outburst - "emotionally unstable" sounds unnecessarily clinical - I guess my emotions are all over the place. I'm sorry.
+- [ ] adv_02_32#0060 - 「あくまでレアケースとして！」 Emphatically insisting those occasions were exceptions - "Strictly as a rare case!" is awkward English that weakens the escalating denial - But only sometimes! Hardly ever! Those were the exceptions!
+- [ ] adv_02_32#0070 - 「防具や竹刀が重くて、うまく動けない」 The equipment was too heavy for Nagi to move properly - "move in" incorrectly applies to the handheld shinai as well as the armor - She stopped coming. Said the armor and shinai were so heavy she could barely move.
+- [ ] adv_02_32#0100 - 「問題が起きないのが一番よね」 Ideally there would be so little trouble that heroes were unnecessary - "Best of all is no trouble happening" is a conspicuous calque - Wouldn't it be best if things were so peaceful we didn't need a champion of justice?
+- [ ] adv_02_32#0110 - 「すごい飛び級の天才少女」 A girl genius who skipped several grades - "grade-skipping genius girl" is an awkward cluster of modifiers - I heard a girl genius skipped several grades and served two terms in a row.
+- [ ] adv_02_32#0112 - 「負けていないつもりよ」 She's confident she cares just as much - "I don't think I lose to her" reads literally and weakens Hinagiku's confidence - But I care about the students every bit as much as she did.
+- [ ] adv_02_32#0144 - 「締まりのない顔」 His goofy, undisciplined expression - "slack face" sounds unnatural for her flustered accusation - I-it must be that goofy look on your face!
+- [ ] adv_03_02#0038 - 「コンテスト」「ストライキ」 A deliberately terrible joke linked by the shared スト sound - English loses the verbal connection entirely, making even Sakuya's failed gag harder to follow - The Ojousama Contest? What, some kinda protest? Are they on strike?
+- [ ] adv_03_09#0004 - 「えらいスケールどでかくなってきてるやん」 The contest keeps getting bigger - "The scale's gotten seriously huge" is stiff for Sakuya - They're really goin' big with this thing, huh?
+- [ ] adv_03_09#0012 - 「優雅に宇宙旅行やな」 Anticipating a stylish space vacation after winning - "it's an elegant space cruise" lacks her breezy excitement - Now we're talkin'! Once I win the contest, I'll cruise through space in style!
+- [ ] adv_03_09#0016 - 「べったべたやな」 The spaceship interior is utterly predictable - "Talk about cliche" is grammatically awkward and undersells the deadpan punchline - They used every cliche in the book.
+- [ ] adv_03_09#0026 - 「星空見つめて、おセンチにため息ついとんのや」 Teasing Wataru for getting sentimental - Four dialect markers and "starin' at the stars" make the line unnecessarily busy - Gazin' up at the stars, sighin' away... What's got you all sentimental?
+- [ ] adv_03_09#0028 - 「そないな男に育てた覚えはないで！」 Mock-parental reprimand - Three dialect markers exceed Sakuya's limit - I didn't raise ya to be that kind of man!
+- [ ] adv_03_10#0004 - 「そのわりに楽しそうやって？」 The player observes that she looks happy despite complaining - "for someone who says that" is stiff - Huh? For someone who's sick of it, I sure look like I'm havin' fun?
+- [ ] adv_03_10#0006 - 「別に楽しんでへんし、気合いも全然入ってへんで！」 Flustered denial - Repeated "ain't" and dropped endings overplay her dialect - I'm only here 'cause I have to! I-I'm not havin' fun! I'm not fired up one bit!
+- [ ] adv_03_10#0016 - 「バレンタインデー当日楽しみにしとけや。な？」 Embarrassed promise of Valentine's chocolate - "Valentine's Day itself" is stilted, and "Got it?" sounds unnecessarily stern - A-anyway, just you wait till Valentine's Day, okay?
+- [ ] adv_03_10#0022 - 「.........あの～！」 Saki tentatively calls out - Double ellipsis and sing-song tilde conflict with the punctuation and voice rules - ...Um!
+- [ ] adv_03_10#0044 - 「３年後の開通を目指して地下鉄の工事」 Subway construction scheduled for completion in three years - The dangling "aiming to open" weakens the mundane punchline - Others say it's just work on a new subway line due to open in three years.
+- [ ] adv_03_11#0010 - 「自分が応援してくれたからなんやで」 Sakuya credits the player's encouragement - Three dialect markers distract from the sincere moment - ...I only kept goin' because you were there cheerin' me on...
+- [ ] adv_03_11#0018 - 「しっかり気合い入れてファイナルにのぞまなあかん！」 Rallying her partner for the Final - "take on the Final properly" is a calque - We gotta get fired up for the Final!
+- [ ] adv_03_11#0030 - 「やる気満々やないか伊澄さん」 Teasing Isumi about her enthusiasm - Excessive dialect and a missing question mark - All fired up, ain't ya, Isumi-san?
+- [ ] adv_03_11#0032 - 「ウチも負ける気はないけどな！」 Sakuya declares her determination - Three dialect markers exceed the voice limit - Well, I don't plan on losin' either!
+- [ ] adv_03_13#0014 - 「私、負ける気がしないんですよ。」 Maria expresses poised confidence - "I just don't feel like I'll lose" sounds hesitant - I'm looking forward to the results. I can't quite picture myself losing.
+- [ ] adv_03_13#0016 - 「ウチも勝つ気しかせえへんでー！」 Sakuya matches Maria's confidence - "All I can feel is a win comin'" is unnatural - Funny, I was just thinkin' I've got this in the bag!
+- [ ] adv_03_13#0026 - 「やる気がみなぎっているようですね」 Isumi observes Sakuya's enthusiasm - "overflowing with drive" is awkward and weakens the setup for #0034 - Sakuya... you seem to be brimming with enthusiasm.
+- [ ] adv_03_13#0034 - 「やる気をみなぎらせているのです。」 Isumi deliberately imitates Sakuya's enthusiasm - Preserve the literal repetition for her deadpan punchline - I am... making myself brim with enthusiasm.
+- [ ] adv_03_13#0036 - 「伊澄さんをマジにさせてしもたやろか」 Sakuya worries she has made Isumi take this seriously - "make Isumi-san serious" is a calque - Uh-oh! Did I just get Isumi-san to take this seriously...?
+- [ ] adv_03_13#0040 - 「対決前にご機嫌うかがいやなんて、余裕やないか」 Sakuya interprets Saki's courtesy as confidence - "Checkin' on my mood" is overly literal - Time to ask how I'm doin' before a match? Pretty confident, eh, Saki-san?
+- [ ] adv_03_13#0050 - 「ワタルごときに手加減されたらたまらんわ」 Sakuya scoffs at Wataru offering her a handicap - Referring to Wataru in the third person while addressing him sounds awkward - Go easy on me? You of all people, Wataru?! Give me everything you've got!
+- [ ] adv_03_13#0062 - 「ウチは容赦せえへんで～。」 Sakuya teasingly threatens Izumi - Three dialect markers exceed the voice limit - Just so ya know, I'm showin' no mercy~
+- [ ] adv_03_13#0072 - 「誰が相手やろうと全力で倒しに行くんや」 Sakuya promises to fight anyone at full strength - Three dialect markers exceed the voice limit - I ain't backing down. Whoever I'm up against, I'm goin' all out to win.
+- [ ] adv_03_14#0006 - 「誰が弱い犬やねん」 Sakuya snaps back at Nagi - Excessive dialect crowds out the retort - Who're ya callin' a weak dog? Childhood friends or not, no mercy, Nagi!
+- [ ] adv_03_14#0008 - 「今日の友は明日の敵を地でいく展開だな」 Nagi remarks that the proverb is coming true - "played out for real" reads awkwardly as an appended fragment - Today's friend is tomorrow's enemy. Just like the saying goes! Let's go, Saku!
+- [ ] adv_03_14#0012 - 「あらあら。随分とはりきってるんですね。うふふっ。」 Maria laughs gently - "Ufufu" conflicts with her approved English laugh - My, my. You're certainly raring to go. Hehe.
+- [ ] adv_03_14#0020 - 「事実上の最強の座をかけた一戦」 Sakuya dramatically declares a showdown for supremacy - "for all intents and purposes" is excessively formal for her - So this is pretty much the showdown to see who's the strongest!
+- [ ] adv_03_14#0024 - 「いつまで待たせる気やねん！」 Sakuya complains about waiting - Dialect markers exceed her limit - You're late, Isumi-san! How long were ya gonna keep me waiting?!
+- [ ] adv_03_14#0032 - 「あんまり私で遊ばないで」 Isumi quietly asks Sakuya to stop teasing her - "toy with me" sounds more sinister than the exchange warrants - Um... please do not tease me quite so much...
+- [ ] adv_03_14#0044 - 「相変わらずかわいげのかけらもあらへんな」 Sakuya complains that Wataru is as uncharming as ever - "a shred of cuteness" is too literal for the jab - What's with the "tch"?! Still as charming as ever, I see!
+- [ ] adv_03_14#0054 - 「公立高校の意地を見せてあげるわ！」 Ayumu champions public-school students - "the pride of a public high school" sounds institutional and misses her ordinary-girl bravado - Hmph! I'll show you what we public school kids are made of!
+- [ ] adv_03_14#0064 - 「出よったなダメ大人！」 Sakuya announces the arrival of a hopeless adult - "so the useless grown-up shows up" lacks comic timing - Well, if it ain't the world's most useless grown-up!
+- [ ] adv_03_14#0084 - 「プロレスとかじゃないのにハリセンはひどい」 Hermione protests being hit with a slapstick paper fan - "Using a paper fan" leaves the physical gag unclear - ...This isn't pro wrestling! Did you have to whack me with a paper fan?!
+- [ ] adv_03_15#0010 - 「.........って、なにこの少年マンガ！？」 Nagi abruptly recognizes the shonen manga cliché - Duplicate ellipsis violates the punctuation rule - ...Wait, what is this, a shonen manga?!
+- [ ] adv_03_15#0024 - 「お強いあんたを最後に倒したい」 means she specifically wants to beat Hinagiku last because she's strong - "Someone as strong as you" makes the challenge less personal, and the dialect is overdone - I'm not takin' you lightly. You're tough, so I wanna beat you in the final!
+- [ ] adv_03_15#0026 - 「くすっ」 is a soft chuckle - Asterisked sound effect conflicts with the glossary ruling - Heh... Then I'll take you on, Aizawa-san.
+- [ ] adv_03_15#0066 - 「あかん...ダメ大人や」 is Sakuya's straight-man response to Yukiji's bribery - "Useless grown-up" sounds translated - Oh no... So much for bein' the grown-up here.
+- [ ] adv_03_17#0006 - 「めっちゃ悔しそうな顔」 means Nagi's frustration is written all over her face - "Makin' a seriously frustrated face" is stiff for teasing banter - Ho ho! Yer lookin' pretty frustrated there!
+- [ ] adv_03_17#0038 - 「いい線いっとったで」 means Hinagiku came close - Three dialect markers crowd the line and "pretty good" undersells her performance - Don't hang yer head like that. You gave me a real run for my money.
+- [ ] adv_03_17#0072 - 「今思えばあの時も」 trails into another unhappy recollection - Double ellipses and "that time too" read awkwardly - ...If anything, I'm the hopeless one... Now that I think of it, even back then...
+- [ ] adv_03_17#0122 - 「自分をごまかすスキルのこの高さ」 mocks Yukiji's exceptional self-deception - The literal construction buries the game-skill joke - ...She's maxed out her self-deception skill... That's an adult for ya.
+- [ ] adv_03_17#0130 - 「意外に先生っぽいことゆーんやな」 sets up Yukiji's indignant reply - "Said somethin' surprisingly teacher-like" is stilted - ...Huh. For a second there, ya actually sounded like a teacher.
+- [ ] adv_03_17#0136 - 「うっ...うっ...」 is Hermione sobbing - Remove asterisks per the sound-effect ruling and distinguish the sobs from the later sniffle - I knew it... I still need a lot more training... Sob... Sob...
+- [ ] adv_03_17#0140 - 「うっ...クスンっ」 is a sob followed by a sniffle - The sounds are reversed and asterisked - ...Sob... Sniff...
+- [ ] adv_03_17#0142 - 「泣くなやー！！」 is Sakuya's panicked protest - Three dialect markers exceed her voice guide's limit - Argh! Quit crying!! Yer makin' me look like the bad guy!!
+- [ ] adv_03_17#0146 - 「ファイトです！　おー！」 is enthusiastic encouragement - "Fight! Yeah!" is a Japanese cheer translated literally - Um... Sakuya-san, th-there's always next time! You can do it! Yeah!
+- [ ] adv_03_17#0154 - 「感動を噛み締めていた」 means the player was savoring the moment - "Savorin' the emotion" is an awkward calque - ...Huh? Ya were just takin' it all in?
+- [ ] adv_03_17#0156 - 「一人で感動しとらんと」 tells the player to stop quietly getting emotional and praise her - "Gettin' moved all by yerself" sounds unnatural - Idiot! Don't just sit there all misty-eyed! Tell me how great I was!
+- [ ] adv_03_17#0200 - 「結果もついてきた」 means her hard work earned her victory - "The results came" sounds translated - You're sayin' I earned that win 'cause I gave it my all?
+- [ ] adv_03_17#0212 - 「一番近くで見れた」 means the player had the best view of her triumph - "From the closest seat" is unnecessarily literal - You're happy too, right? Ya got a front-row seat to see yer master in all her glory!
+- [ ] adv_03_17#0228 - 「それはやな！　......なんやろ？」 pivots from confident explanation to sudden uncertainty - "What, actually?" weakens the comic reversal - What's beyond victory, ya ask? I'll tell ya! ...Hang on, what IS there?
+- [ ] adv_03_18#0010 - 「当然の結果だな」 Nagi considers her victory inevitable - "A natural result" sounds translated and lacks her haughty confidence - Well, that was a foregone conclusion. As if I'd lose to Saku.
+- [ ] adv_03_18#0012 - 「絶対勝ったるからなー！」 emphatic promise of victory - The combination of "gonna," "fer" and "ya" overdoes the dialect - N-next time... next time I'm gonna win for sure, ya hear?!
+- [ ] adv_03_18#0016 - 「潔く負けを認めますわ」 Maria accepts defeat gracefully - Announcing her own graciousness sounds self-congratulatory - I concede. You won fair and square.
+- [ ] adv_03_18#0018 - 「勝てるようにがんばりますね」 polite promise to try harder - "Do my best so that I can" is wordy - I'll do my very best to beat you next time, Sakuya-san.
+- [ ] adv_03_18#0022 - 「実力勝負の結果ですから♪」 Maria innocently implies the better contestant won - "Purely a match of skill" makes the teasing dig less pointed - Oh, don't look so glum... The better woman simply won♪
+- [ ] adv_03_18#0040 - 「敵ながらあっぱれや」 Sakuya admires her opponent despite their rivalry - "Hats off to ya, even as a rival" is awkward - You did great too, Isumi-san. Rival or not, I gotta hand it to ya.
+- [ ] adv_03_18#0050 - 「今日は調子が悪......」 Saki trails off while making an excuse - Cutting off "today" at "tod..." looks like a typo - Um, n-not that I'm making excuses or anything, but today I was feeling a bit...
+- [ ] adv_03_18#0072 - 「けっ！ってなんやー！！」 Sakuya indignantly echoes Wataru - The extra "fer" piles dialect onto an already lively retort - Whaddaya mean, "Tch"?! That does it! Next time I'm gonna win for sure!
+- [ ] adv_03_18#0088 - 「敵ながらアッパレや」 Sakuya praises Izumi's supposed smile in defeat - Awkward closing phrase and three dialect markers - Still smilin' after a loss! Rival or not, I gotta hand it to ya.
+- [ ] adv_03_18#0120 - 「ちゃんと見てたやろうな？」 Sakuya wants confirmation the player witnessed her victory - "Watchin' properly" sounds unnatural - I won! Easy as pie! Ya saw the whole thing, right?
+- [ ] adv_03_18#0130 - 「ウチと一緒に頑張れたことが賞品」 the player considers working alongside her a reward in itself - "Workin' hard together with me" is cumbersome - Huh? Just gettin' to team up with me was prize enough...?
+- [ ] adv_03_18#0142 - 「自分が喜んでくれへんかったら」 Sakuya needs the player to share her happiness - Three dialect markers distract from the sincere admission - If you ain't happy, what's the point of winnin'? Right?
+- [ ] adv_03_18#0160 - 「収穫の多い戦い」 she learned a lot from the match - "In that sense, maybe it was a match where I gained a lot" is stiff for Sakuya - Guess I learned a whole lot from that match, then.
+- [ ] adv_03_19#0004 - 「素直にサクの健闘を讃えよう」 Nagi reluctantly acknowledges Sakuya's valiant effort - "Honestly praise your fine fight" is conspicuously unnatural even in their shonen parody - ...It pains me to say it, Saku, but you fought valiantly.
+- [ ] adv_03_19#0008 - 「おまえとの戦いで締めくくれて」 Nagi is glad Sakuya was her final opponent - "End my last match fighting you" is redundant and awkward - I'm glad my final opponent was you... I'll grant you that much.
+- [ ] adv_03_19#0014 - 「素直に認めるで」 Sakuya freely admits defeat - "I'll admit it straight" is unidiomatic - I lost. I'll admit it fair and square. You were a cut above me, Nagi.
+- [ ] adv_03_19#0024 - 「私の完敗ですわ」 Maria acknowledges a decisive defeat - "It's my complete defeat" reads like a calque - You beat me soundly. Your talent is undeniable, Sakuya-san.
+- [ ] adv_03_19#0054 - 「私が認めてあげる」 Hinagiku offers acknowledgment that comes across as patronizing - "I'll give you my approval" sounds bureaucratic and overly deliberate - You gave it your all, Aizawa-san. I'll give you that.
+- [ ] adv_03_19#0060 - 「あんたの方がお嬢様」 Hinagiku is more of an ojousama - "Bigger ojousama" suggests physical size - It stings, but I gotta admit it. You're more of an ojousama than I am.
+- [ ] adv_03_19#0112 - 「ぐぅの音も出えへん」 Sakuya has no comeback after losing - The literal "let out a peep" is less effective here than in #0120, where it sets up Izumi's joke - I lost... I ain't even got a comeback for that...
+- [ ] adv_03_19#0154 - 「潔く負けを認めるわ」 means graciously conceding defeat - "Admit defeat fair and square" misplaces the idiom - You won fair and square. Congrats!
+- [ ] adv_03_19#0156 - 「自分に負けたうちのためにも」 asks the victor to do her proud - "For my sake, since I lost to ya" sounds translated - I lost to ya, so do me proud! Stay the strongest ojousama there is!
+- [ ] adv_03_19#0160 - 「どや、見とったか？」 is a triumphant challenge - Three dialect markers crowd the opening - How's that?! Were ya watchin'? I wrapped up the Final with a win!
+- [ ] adv_03_19#0168 - 「これからも...よろしゅうたのむな」 warmly asks him to continue serving her - "Keep on bein' ... from here on" is redundant - So, can I count on ya to stay on as my butler?
+- [ ] adv_03_19#0172 - 「もっと喜べや！」 demands a more exuberant celebration - "You should be happier too" sounds like advice - We won by a mile! C'mon, let's see a little more excitement outta you!
+- [ ] adv_03_19#0186 - 「ほんま感激やわ」 conveys overwhelming emotion before she starts crying - "I'm seriously moved" sounds detached - Man, I can't believe we won the Final... I'm gettin' all choked up.
+- [ ] adv_03_19#0200 - 「あんま見るなや」 asks him to stop staring - "Don't look at me so much" is a calque - C'mon, don't stare... It's embarrassin'...
+- [ ] adv_03_19#0202 - 「ま、こんなもんやろ？」 means the result was about what she expected - "That's about how it went" loses her casual confidence - Pretty much what I expected! I was hopin' for an even bigger blowout, though.
+- [ ] adv_03_19#0208 - 「あっさり関西風の味付け」 refers to lightly seasoned Kansai cooking - "I like my flavor light" sounds unnatural - Idiot! I like my food lightly seasoned, Kansai-style!
+- [ ] adv_03_19#0232 - 「ここでつっこみがないんは」 complains about the missing comeback - "No retort there means" sounds mechanical - Too late for excuses! If ya loved me, you'd have had a comeback ready!
+- [ ] adv_03_19#0234 - 「まだまだ修行が足りん」 says he needs considerably more practice - Three dialect markers exceed the voice guideline - Ya still need a whole lot of trainin'...
+- [ ] adv_03_22#0002 - 「お笑いセンスのかけらもない」 teases him for lacking a sense of humor - "For you, who ... comedy sense" is stiff and unidiomatic - Ya got no sense of humor, so I picked this out special for you today!
+- [ ] adv_03_22#0006 - 「全部、観終わるまで」 insists they finish the entire collection - Three dialect markers crowd the line - I ain't letting you sleep till we've watched the whole thing~!
+- [ ] adv_03_22#0015 - 「５０回目には５０回目の発見がある」 means even the fiftieth viewing offers something new - "50th-viewing discovery" is an awkward construction - Even the 50th time around, there's somethin' new to spot!
+- [ ] adv_03_22#0019 - 「............クビやな」 delivers a deadpan dismissal - Use one ellipsis per house style - ...You're fired.
+- [ ] adv_03_22#0033 - 「............えーっと」 is a hesitant pause - Use one ellipsis per house style - ...Uhh.
+- [ ] adv_03_22#0055 - 「............って！！」 is a delayed double take - Use one ellipsis per house style - ...Wait!!
+- [ ] adv_03_22#0065 - 「............その......ごめん」 is a subdued second apology - Repeated periods obscure the two distinct pauses - ...Um... sorry.
+- [ ] adv_03_22#0071 - 「.........んなこと...」 begins her embarrassed protest - Use one ellipsis per pause - ...Like I could...
+- [ ] adv_03_23#0002 - 「さがしとったで」 says she was looking for him - Repeated "ya" and multiple dialect markers make the greeting labored - Ah, there ya are! I've got somethin' for you.
+- [ ] adv_03_23#0061 - 「.........水、飲むか？」 awkwardly offers water after apologizing - Use one ellipsis per house style - Um, I'm real sorry. ...Want some water?
+- [ ] adv_03_23#0073 - 「つっこめや！」 demands the straight man's intervention - "Retort, will ya?!" is unnatural aloud - That's your cue! It ain't comin' up noses, it's comin' up ROSES!!!
+- [ ] adv_03_24#0002 - 「さがしとったで」 repeats the earlier greeting - Match the revised Valentine's scene - Ah, there ya are! I've got somethin' for you.
+- [ ] adv_03_24#0021 - 「破壊力満点の弁当」 jokingly calls her lunch devastating - "Bento of max destructive power" is a clumsy construction - You're safe, then! With stomach medicine, even a bento as deadly as mine...
+- [ ] adv_03_24#0025 - 「胃薬必須みたいな流れ」 protests the assumption that her cooking requires medication - "Stomach-medicine requirement" sounds bureaucratic - Since when do ya need stomach medicine to eat my cookin'?!
+- [ ] adv_03_25#0010 - 「人生ちゅーのは余裕と笑いがあってなんぼやで」 advocates taking life easy and finding humor in it - "Some slack" is an awkward rendering of 余裕 - Take it from me! Life's all about takin' it easy and havin' a laugh.
+- [ ] adv_03_25#0012 - 「いつでも何かに笑える」 means always finding something to laugh about - Awkward "have a heart" phrasing and excessive dialect markers - No sense rushin'. Ya gotta be able to find a laugh in anything.
+- [ ] adv_03_25#0016 - 「.........その話」 opens with a deadpan pause - Nine periods violate the single-ellipsis rule - ...Sounds like this could take a while. Can I go home?
+- [ ] adv_03_25#0042 - 「隣にいる者に願うがよかろう」 directs her to ask the person beside her - "wish it of" sounds unnatural even in mock-archaic English - Ask it of the one beside thee...
+- [ ] adv_03_25b#0008 - 「ウチらには次があるやろ！」 means they'll have another chance - "got a next time" is awkward English - There's always next time for us, right?!
+- [ ] adv_03_25b#0016 - 「中途半端が嫌いなだけや！」 is her flustered excuse - The current line piles up dialect markers beyond the voice guide's limit - Phew... Wait! I-it ain't like I'm happy or anything! I just hate half measures!
+- [ ] adv_03_25b#0022 - 「さっさと帰って特訓や！」 specifies special training - "fer trainin'" overplays the accent and drops "special" - Right, let's head home! Special training starts the second we get back, partner!
+- [ ] adv_03_26#0014 - 「.........ちゅーか...」 marks a hesitant transition - Nine periods violate the single-ellipsis rule - ...I mean...
+- [ ] adv_03_26#0026 - 「むちゃくちゃ嬉しそうやん。.........アホ！」 is an affectionate, embarrassed observation - "crazy happy" is awkward and the second pause has nine periods - ...Wait, look at that grin on yer face. You're thrilled... Idiot!
+- [ ] adv_03_28#0012 - 「やるやないか自分！！」 expresses impressed surprise - The literal trailing "you" sounds unnatural - N-not bad at all!!
+- [ ] adv_03_28#0056 - 「笑いの勉強って何やと！？」 incredulously echoes the player's question - The quotation alone reads like the player's dialogue and gives him Sakuya's dialect - Study comedy? Whaddaya mean, what's that?!
+- [ ] adv_03_28#0062 - 「がむしゃらに頑張るんや！」 urges wholehearted effort - Three instances of "ya" make the dialect intrusive - If ya really wanna be a comedian, give it everything you've got!
+- [ ] adv_03_28#0064 - 「一発ギャグ、千本ノック」 is a rapid-fire comedy drill - "one-liner gags" is redundant - Let's get crackin'! A thousand one-liners, rapid-fire!!
+- [ ] adv_03_28#0074 - 「ウチもたまには甘え......」 hints that she sometimes wants looking after too - "pampe--" is an awkward cutoff and weakens the contrast with caring for her siblings - But sometimes I want someone to look after me, t-- Never mind!!
+- [ ] adv_03_29#0006 - 「一発ギャグ」 means a quick gag - "one-liner gag" is redundant - Huh? Ya came up with a one-liner?
+- [ ] adv_03_29#0036 - 「芸人と言う名の金字塔」 grandly celebrates being a comedian - The literal "monument called comedian" obscures her mock-heroic boasting - The crowning glory etched into my soul... the title of comedian!
+- [ ] adv_03_29#0038 - 「ウチの芸人魂を目に焼け付けい！」 demands that he witness her comedian spirit - "Burn my comedian spirit into yer eyes" is a conspicuous calque - Feast yer eyes on my Comedian Soul!
+- [ ] adv_03_29#0070 - 「笑いの勉強」 refers to his comedy training - "comedy study" sounds unnatural - How's yer comedy training comin' along?
+- [ ] adv_03_29#0076 - 「夫婦漫才」 means a husband-and-wife comedy act - "married comedy duo act" is cumbersome and dulls the romantic implication - Huh? Ya wanna do a husband-and-wife comedy act with me?
+- [ ] adv_03_29#0078 - 「め、夫婦漫才て」 repeats the embarrassing suggestion - Match the revised wording in #0076 and emphasize her flustered reaction - H-husband and wife...?! D-don't tease yer teacher!!
+- [ ] adv_03_29#0080 - 「もしかして体調悪いんか？」 expresses genuine concern - Three dialect markers crowd out the softer emotional beat - H-hey, you... Are ya feelin' sick or something?
+- [ ] adv_03_29#0098 - 「主のプライベート覗くな」 means stop spying on your master - "peepin' on yer master's private life" is unnatural English - Quit spyin' on yer master, idiot!!
+- [ ] adv_03_29#0118 - 「気分に合わせて選べる」 choose according to her mood - "Pick to match" sounds incomplete - That way I can pick one to suit my mood, see?
+- [ ] adv_03_30#0040 - 「正直に認めるわ」 readily admits it - "I'll admit that honestly" is stiff and redundant - This special move's still a work in progress. I'll admit it.
+- [ ] adv_03_30#0042 - 「アネゴ肌」「包容力」 protective, reassuring big-sister qualities - "Warmth that takes everyone in" is ambiguous - I'm goin' for that big-sis thing, y'know? That warm, safe feeling...
+- [ ] adv_03_30#0044 - 「そんな感じを表現したいねん」 wants to convey that feeling - Awkward continuation and excessive dialect markers - That's the feeling I'm after.
+- [ ] adv_03_30#0060 - 「.........普通や」 deadpan answer - Nine periods instead of the prescribed single ellipsis - ...Normal.
+- [ ] adv_03_30#0068 - 「相方として、自分には期待しとんねんで」 expects great things from her partner - Dangling modifier makes Sakuya sound like her own partner - I've got high hopes for ya, partner.
+- [ ] adv_03_30#0072 - 「ウチに相談してみい」 invites him to confide in her - Four dialect markers crowd the line - If something's bothering ya, try talking to me about it.
+- [ ] adv_03_30#0076 - 「ご主人様のウチが解決したる」 personally promises to solve his problems - Passive construction loses her confident generosity - I'm your master, so leave your troubles to me!
+- [ ] adv_03_30#0088 - 「別にただ聞いただけやでっ」 flustered denial - Excessive dialect markers distract from her embarrassment - I-I'm just askin'! It's not like I'm gonna cook your favorite dish or anything!
+- [ ] adv_03_30#0102 - 「ツッコミの実践練習」 practicing her straight-man delivery - "Hands-on retort practice" sounds technical - Surprised ya? Just practicin' my straight man routine.
+- [ ] adv_03_31#0006 - 「なんか隠しとらんか？」 suspects he's hiding something - Three dialect markers in a short question - ...Ain't you hiding something?
+- [ ] adv_03_31#0010 - 「離れへんで～」 refuses to leave his side - Excessive dialect markers - I ain't leaving your side till ya tell me~.
+- [ ] adv_03_31#0024 - 「何か足りひん」 something is missing - Three dialect markers - Don't ya think it's missing something?
+- [ ] adv_03_31#0046 - 「あのな............」 hesitant lead-in - Excessive periods - Y'know...
+- [ ] adv_03_31#0068 - 「それくらい自分で決めんかい！！」 demands he make his own decision - "Decide that much" is a calque - At least decide that for yerself!!
+- [ ] adv_03_31#0076 - 「しゃーない」 affectionate resignation - "Can't be helped" sounds translated - Oh, fine. I'll fix it for ya.
+- [ ] adv_03_31#0093 - 「それは褒めすぎやろ」 embarrassed by extravagant praise - "Overdoin' the praise" is unnatural - Th-that's laying it on a bit thick...
+- [ ] adv_03_31#0105 - 「別に何もせえへんよ」 innocently reassures him - Excessive dialect markers and double negative - Relax. I ain't gonna do a thing to you.
+- [ ] adv_03_32#0026 - 「自然に出えへんから、相談しとるんやで？」 points out the absurdity of his advice - The English construction buries the comeback - ...If it came naturally, would I be askin' ya?
+- [ ] adv_03_32#0042 - 「.........ん？」 pauses before noticing his grin - Excessive periods - ...Hm? What're you grinnin' about?
+- [ ] adv_03_32#0044 - 「なんやその不真面目な態度は！！」 indignantly demands he take her seriously - "Unserious attitude" sounds bureaucratic - ...Here I am tryin' to be sweet, and you can't even keep a straight face?!
+- [ ] adv_03_32#0046 - 「天の邪鬼は卒業や！！」 declares she's done being contrary - "Graduatin' from bein'" is a literal rendering of the idiom - As of today, I'm done bein' a contrarian!!
+- [ ] adv_03_32#0054 - 「............あ、あほ！」 flustered insult - Excessive periods - ...I-idiot!
+- [ ] adv_03_32#0066 - 「ムネがドキドキや！！」 corrects the preceding word swap - Excessive dialect markers obscure an otherwise effective joke - You mean your HEART'S all a-PUMPIN'!! What are you, Sanpei the Fishin' Fool?!
+- [ ] adv_03_32#0078 - 「執事の仕事だけやなく、笑いの勉強も」 rewards his efforts in both fields - "Butler work AND comedy study, too" is awkward - All that butler work AND studyin' comedy! I'll make ya a late-night snack for that.
+- [ ] adv_03_32#0086 - 「かけがえのない執事」 irreplaceable butler - "One-and-only" can imply he's simply her sole butler, softening her heartfelt admission - No one could ever take your place as my butler. C'mon, dry those eyes!
+- [ ] adv_03_32#0098 - 「家には入れへん。おもろいと思わへんか？」 - Three dialect markers exceed Sakuya's two-marker guideline - I'll bring him snacks, but I'm not lettin' him inside. Ain't that a riot?
+- [ ] adv_03_32#0102 - 「ただのいじめっ子やと...？」 - Three dialect markers crowd the comeback - Huh? That ain't a love of comedy, that's just bein' a bully...?
+- [ ] adv_03_32#0110 - 「二人で一つのことをすれば」 means working together on something - "Doin' one thing together" sounds overly literal - Besides, workin' together brings people closer, right?
+- [ ] adv_03_32#0114 - 「料理がうまけりゃ、会話も弾む」 links good food with lively conversation - The English shifts the emphasis to cooking ability - Good food gets the conversation goin', too!
+- [ ] adv_03_32#0132 - 「おおきにーー！！」 stretches the thank-you - "Obligeeed" stretches a silent vowel - Much obliiiged!!
+- [ ] adv_04_02#0008 - 「なんとなく...では...必要な気が？」 echoes the player's explanation - The English obscures whose intuition Isumi is repeating - You just... felt I needed to know?
+- [ ] adv_04_02#0010 - 「くすっ。」 is a soft laugh - Asterisks conflict with the glossary's plain sound-effect convention - Hehe.
+- [ ] adv_04_09#0002 - 「.........宇宙...。」 - Reduce the opening pause to one ellipsis - ...Space...
+- [ ] adv_04_09#0016 - 「......あの、神秘はもうあきたんだが。」 - Reduce the opening pause to one ellipsis - ...Um, I'm already sick of "mystical".
+- [ ] adv_04_09#0022 - 「......帰れるわ。」 - Reduce the opening pause to one ellipsis - ...It will.
+- [ ] adv_04_09#0024 - 「伊澄がそう言うなら」 addresses Isumi directly - Third-person phrasing sounds unnatural here - Oh, if you say so, Isumi, I can relax.
+- [ ] adv_04_09#0026 - 「......たぶん。」 - Reduce the opening pause to one ellipsis - ...Probably.
+- [ ] adv_04_10#0028 - 「.........うわぁ～～～ん！！」 - Reduce the opening pause to one ellipsis - ...Waaaaaah!!
+- [ ] adv_04_10#0030 - 「......泣かせてしまいました。」 - Reduce the opening pause to one ellipsis - ...I have made him cry.
+- [ ] adv_04_11#0010 - 「今日はよろしくお願いします。」 is a courteous greeting between competitors - "I look forward to today" sounds unnatural - Saki-san... I look forward to our match.
+- [ ] adv_04_11#0012 - 「.........にっこり。」 - Use one ellipsis and plain presentation for the smile - ...Smile.
+- [ ] adv_04_11#0016 - 「もっと磨きをかけないと」 means further refining her conduct - "Polish myself" is a calque, and the tag question needs a question mark - I still have a lot to learn about being an ojousama, don't I?
+- [ ] adv_04_13#0016 - 「では......。」 - Reduce the closing pause to one ellipsis - Yes. Then...
+- [ ] adv_04_13#0020 - 「こちらこそ......。」 - Reduce the closing pause to one ellipsis - ...Yes... likewise...
+- [ ] adv_04_13#0034 - 「......ぽー。」 depicts Isumi staring into space, which Saki mistakes for composure - "*daze*" is awkward and uses nonstandard punctuation - ...Blank stare.
+- [ ] adv_04_13#0070 - 「往年......。」 - Reduce the closing pause to one ellipsis while preserving the age joke - Back in the day...
+- [ ] adv_04_13#0078 - 「.........うーん。」 - Reduce the opening pause to one ellipsis - ...Hmm.
+- [ ] adv_04_14#0010 - 「強敵ですね～。」 is Maria's gently teasing appraisal of Isumi - "That makes for a formidable opponent" sounds impersonal - Well, well, Isumi-san. You're quite the formidable opponent.
+- [ ] adv_04_14#0038 - 「程よい感じで」 is Saki hurriedly proposing they take things easier. "Just a moderate amount" sounds incomplete - ...Ah! Th-then let's take it easy, p-please!
+- [ ] adv_04_14#0042 - 「それは......」 introduces an explanation. Use one ellipsis and a natural lead-in - Because...
+- [ ] adv_04_14#0044 - 「......それは？」 echoes Isumi. Match #0042 and normalize the ellipsis - ...Because?
+- [ ] adv_04_14#0046 - 「......なんででしょう」 uses one continuous pause - ...I wonder why.
+- [ ] adv_04_14#0064 - 「......ということは」 uses one continuous pause. The English is unnecessarily cumbersome - ...So you admit you are not an ojousama yourself...
+- [ ] adv_04_14#0070 - 「よかった～」 expresses relief. Hermione's delivery does not need the sing-song tilde - So my opponent is Isumi-san. Thank goodness!
+- [ ] adv_04_14#0074 - 「なぜといわれましても」 means he cannot really explain why. The literal English is stiff - ...Well, I'm not sure how to explain it... J-just because, I guess.
+- [ ] adv_04_14#0076 - 「なんとなく、ですか」 is a questioning echo - ...Just because, you say?
+- [ ] adv_04_15#0008 - 「.........ですね」 uses one continuous pause - ...Indeed.
+- [ ] adv_04_15#0012 - 「.........ばっちり」 uses one continuous pause - ...Perfect.
+- [ ] adv_04_15#0016 - 「お楽しみに...です」 awkwardly adds politeness at the end. The current pause splits an English prepositional phrase - Yes. Do look forward to it... please.
+- [ ] adv_04_15#0038 - 「......今の話......」 uses one ellipsis per pause. Smooth Saki's question - ...Um, were you listening to what I just said...?
+- [ ] adv_04_15#0044 - 「あるんだけど......」 trails off with one ellipsis - Um... if I win this contest, there's something important I want to tell you...
+- [ ] adv_04_15#0048 - 「.........ぽーっ」 depicts Isumi spacing out. Remove the asterisks and repeated dots per house style - ...Daze...
+- [ ] adv_04_15#0056 - 「.........はい？」 uses one continuous pause - ...Pardon?
+- [ ] adv_04_15#0058 - 「よろしくー！」 has stray trailing whitespace in English - So I'm up against Saginomiya-san♪ Let's have fun!
+- [ ] adv_04_15#0064 - 「.........だぁ」 sleepily echoes Izumi's drawn-out final syllable. Preserve the stretched vowel and normalize the pause - ...Ooon.
+- [ ] adv_04_15#0072 - 「.........なんでしょう？」 uses one continuous pause - ...What might that be?
+- [ ] adv_04_15#0076 - 「......そろそろ始めても」 uses one continuous pause - ...May we begin now?
+- [ ] adv_04_15#0080 - 「.........ほがらか」 uses one continuous pause - ...So cheerful.
+- [ ] adv_04_15#0082 - 「元気ださないとしょうがない」 conveys making the best of the situation. The current rhetorical question feels translated - I've made peace with this outfit... Well, I might as well smile about it!
+- [ ] adv_04_15#0084 - 「.........あきらめ」 uses one continuous pause - ...Resignation.
+- [ ] adv_04_17#0020 - 「伊澄さんの勝ち」 sounds more natural as a verb in Maria's congratulation - That's right, Isumi-san. You won. I concede♪
+- [ ] adv_04_17#0026 - 「私の...負け......」 uses one ellipsis per pause - I have... lost...
+- [ ] adv_04_17#0038 - 「負けてしまいました......」 ends with one ellipsis - Oh, I have lost...
+- [ ] adv_04_17#0048 - 「落ち込むわホンマに」 is breezy Kansai banter. The English exceeds the two-dialect-marker limit - Yeah, yeah, ya won, Isumi-san. Don't rub it in. It's really gettin' me down.
+- [ ] adv_04_17#0050 - 「...ご......ごめんなさい...」 has an interrupted apology. Consolidate the adjacent ellipses - ...I... I am sorry...
+- [ ] adv_04_17#0054 - 「...あ......負け...」 has consecutive pauses across a Japanese wrap - ...Oh... I lost...
+- [ ] adv_04_17#0062 - 「...あ......勝ちました......」 has consecutive pauses across a Japanese wrap - ...Oh... I have won...
+- [ ] adv_04_17#0066 - 「.........はい」 uses one continuous pause - ...Yes.
+- [ ] adv_04_17#0072 - 「勝っちゃいましたね。私。」 conveys Saki's astonishment at winning. The English tag question needs appropriate punctuation - I-I actually won, didn't I? Me...
+- [ ] adv_04_17#0100 - 「量産型ポジション」 invokes the mass-produced model trope. Smooth the English while retaining the reference and repeated self-pity - I-I'm just... another mass-produced model... That's all I am...
+- [ ] adv_04_17#0102 - 「......あの？」 uses one continuous pause - ...Um?
+- [ ] adv_04_17#0104 - 「...私の......負けです」 has consecutive pauses across a Japanese wrap - ...It is... my loss.
+- [ ] adv_04_17#0108 - 「.........しょんぼり」 conveys dejection. Remove the asterisks and repeated dots - ...Droop.
+- [ ] adv_04_17#0110 - 「私の勝ちですね」 reads unnaturally as "It is my win" - I have won... it seems.
+- [ ] adv_04_17#0118 - 「......負けてしまいました」 uses one continuous pause - ...I have lost.
+- [ ] adv_04_17#0128 - 「.........ふぁいと！」 is gentle encouragement after a defeat. "Fight on!" sounds unusually martial here - ...Hang in there!
+- [ ] adv_04_17#0130 - 「うっ、うっ...うわーーん！」 has two audible sobs. Use plain sound effects - D-don't try to cheer me up! Th-that just makes it worse! Sob, sob... Waaaah!
+- [ ] adv_04_17#0142 - 「...私の勝ちですね」 reads unnaturally as "It is my win" - ...It seems I have won.
+- [ ] adv_04_17#0170 - 「...あなたの応援があれば......」 trails off with one ellipsis - ...as long as you cheer me on...
+- [ ] adv_04_17#0178 - 「賞品までいただけるなんて...」 Isumi marvels at receiving a prize too - Present-tense "receive" clashes with the preceding past-tense clause - `but we even got a prize...`
+- [ ] adv_04_17#0184 - 「.........@n...良かったです。」 Isumi expresses relief - Excessive periods violate the single-ellipsis rule - `...I am so glad.`
+- [ ] adv_04_17#0188 - 「緊張しすぎちゃって...ダメかもって......。」 Isumi feared her nerves would cost her the match - Excessive trailing periods and slightly stiff phrasing - `I get so nervous in matches... I thought I might not make it...`
+- [ ] adv_04_17#0192 - 「.........@n...良かった...。」 Isumi repeats her relief - Excessive leading periods - `...I am so glad...`
+- [ ] adv_04_17#0196 - 「もっと簡単にできるかと......。」 She expected an easier match - Excessive trailing periods - `I thought it would be... much easier...`
+- [ ] adv_04_17#0204 - 「なんだか緊張の糸が......。」 Isumi feels her tension unwinding - Stiff opening and excessive periods - `I can feel all that tension...`
+- [ ] adv_04_17#0206 - 「帯をスルスルと緩めるように解けていきます......。」 She compares relaxing to an obi coming undone - Smooth out the continuation and normalize the ellipsis - `unwinding... like an obi being gently loosened...`
+- [ ] adv_04_17#0208 - 「......あ～れ～。」 Isumi imitates the theatrical cry of someone having her obi unwound - Make the mock protest more recognizable and normalize the ellipsis - `...Ohhh, stooop~!`
+- [ ] adv_04_17#0216 - 「値札が...。しかも...ずいぶんとリーズナブル......。」 Isumi notices the surprisingly low price - "Rather reasonable" is awkwardly repetitive - `It still has its price tag... And it is... surprisingly affordable...`
+- [ ] adv_04_17#0218 - 「こ、こんなに安いと......」 Isumi begins a conditional thought about the low price - Preserve the setup for the punchline and normalize the ellipsis - `A-at a price like this...`
+- [ ] adv_04_17#0220 - 「.........とってもお得ですね。」 Isumi concludes it was a bargain - Excessive leading periods - `...What a wonderful bargain.`
+- [ ] adv_04_18#0016 - 「さすが伊澄さん。本物のお嬢様はやっぱり違いますね～。」 Maria gently praises Isumi - "A real ojousama really" is repetitive - `Just as I thought, Isumi-san. A true ojousama is something else.`
+- [ ] adv_04_18#0022 - 「......残念、です。」 Isumi conveys disappointment - Excessive leading periods and missing hesitant pause - `...How disappointing...`
+- [ ] adv_04_18#0036 - 「私の勝ちですね。」 Isumi acknowledges her victory - "It is my win" is a calque - `It seems I have won.`
+- [ ] adv_04_18#0042 - 「どや、見たかー！！うちの勝ちや！」 Sakuya gleefully boasts - "How 'bout that, ya see?!" sounds unnatural - `How 'bout that?! Did ya see that?! I win!`
+- [ ] adv_04_18#0046 - 「......うち、なめられとったんか。」 Sakuya realizes Isumi underestimated her - Excessive leading periods - `...So ya were lookin' down on me, huh?`
+- [ ] adv_04_18#0048 - 「勝った......。」 Isumi registers her victory - Excessive trailing periods - `I won...`
+- [ ] adv_04_18#0050 - 「.........良かった。」 Isumi expresses relief - Excessive leading periods - `...Thank goodness.`
+- [ ] adv_04_18#0100 - 「私の勝ちですね。」 Isumi acknowledges her victory - Same unnatural phrasing as #0036 - `It seems I have won.`
+- [ ] adv_04_18#0120 - 「......わかりません。」 Isumi delivers the deadpan punchline - Excessive leading periods - `...I do not know.`
+- [ ] adv_04_18#0140 - 「......良かった。」 Isumi expresses relief - Excessive leading periods - `...Thank goodness.`
+- [ ] adv_04_18#0146 - 「また次も...ほっとさせてくださいね。」 Isumi asks the player to put her at ease again - "Let me feel relieved" is stiff - `Please... put my mind at ease next time, too.`
+- [ ] adv_04_18#0148 - 「無事に賞品をいただけましたね。」 They obtained the prize without incident - "Received the prize safely" sounds like a delivery confirmation - `For now... we have secured the prize without incident.`
+- [ ] adv_04_18#0158 - 「...やっと終わりましたね。.........ほっ。」 Isumi sighs with relief - Excessive periods - `...It is finally over. ...Phew.`
+- [ ] adv_04_18#0160 - 「自信はなかったですけど、無事賞品をいただけて良かったです。」 Isumi is relieved they managed to obtain the prize - Literal "received the prize safely" sounds unnatural - `I had my doubts, but I am glad we managed to win the prize.`
+- [ ] adv_04_18#0166 - 「......あなたが私の事を、どう思っているのか...。」 Isumi hesitantly reveals her concern - Excessive leading periods - `...what you think... of me...`
+- [ ] adv_04_18#0170 - 「無事に勝てて良かったです。」 Isumi is relieved they pulled off a win - "Won safely" is a calque - `But I am glad we managed to win.`
+- [ ] adv_04_18#0180 - 「.........サンバ。」 Isumi delivers the unexpected answer - Excessive leading periods - `...Samba.`
+- [ ] adv_04_18#0182 - 「......ということは、ブラジル？」 Isumi makes the absurd leap to Brazil - Excessive periods and an awkward comma - `...Which means... Brazil?`
+- [ ] adv_04_19#0002 - 「私の勝ちですね、ナギ。」 Isumi acknowledges her victory over Nagi - "It is my win" is unnatural English - `It seems I have won, Nagi.`
+- [ ] adv_04_19#0012 - 「......ナギ、かっこいい。」 Isumi quietly admires Nagi - Fragmented English sounds less natural than her usual soft delivery - `...Nagi, you are so cool.`
+- [ ] adv_04_19#0060 - 「なんとかうちが勝てたけど今回はホンマぎりぎりのとこやったで。」 Sakuya admits she barely won - Redundant wording dilutes her breezy delivery - `I pulled it off, but man, ya really made me work for it this time!`
+- [ ] adv_04_19#0064 - 「......しょんぼり、です。」 Isumi solemnly declares her dejection - Excessive leading periods - `...I am crestfallen.`
+- [ ] adv_04_19#0068 - 「......まあ。」 Isumi reacts with quiet surprise - Excessive leading periods - `...Oh my.`
+- [ ] adv_04_19#0090 - 「......う！　......うわーーん！！」 Wataru bursts into tears - Excessive ellipses - `...Urk! ...Waaaaah!!`
+- [ ] adv_04_19#0096 - 「......えっと、そ、それはその......い、い、」 Wataru struggles to confess - Excessive opening ellipsis - `...Um, w-well, that's... I-I-I...`
+- [ ] adv_04_19#0098 - 「.........い、いい天気だな！」 Wataru chickens out - Nine dots and slightly unnatural weather remark - `...I-it's a nice day, huh?!`
+- [ ] adv_04_19#0102 - 「......う！　......うわーーん！！」 Wataru bursts into tears again - Excessive ellipses - `...Urk! ...Waaaaah!!`
+- [ ] adv_04_19#0104 - 「がびーん。ま、参りました...」 Ayumu reacts to defeat - Literal "Shock!" sounds mechanical - `Ouch! Y-you got me...`
+- [ ] adv_04_19#0108 - 「さらにがびーん！！！」 Ayumu gets a second shock - Match the revised reaction in #0104 - `Th-that was "nothing much"?! Double ouch!!!`
+- [ ] adv_04_19#0116 - 「.........ねんっ！」 Isumi echoes Izumi's final syllable - Excessive ellipsis - `...bad!`
+- [ ] adv_04_19#0120 - 「.........っへん。」 Isumi echoes Izumi again - Excessive ellipsis - `...hem.`
+- [ ] adv_04_19#0128 - 「.........難しい言葉はわかりません」 Isumi's deadpan dismissal - Excessive ellipsis - `...I do not understand difficult words.`
+- [ ] adv_04_19#0130 - 「夢にまで見た一攫千金が......」 Yukiji dreams of striking it rich - "The overnight fortune I've dreamed of" is awkward - `I-I did it! I really did it! My dream of striking it rich is...`
+- [ ] adv_04_19#0132 - 「すぐそこよ！」 Her dream is within reach - Complete the revised setup in #0130 - `within reach!`
+- [ ] adv_04_19#0136 - 「.........あの、日本語でお願いします」 Isumi treats Yukiji's rambling as incomprehensible - Excessive dots and the joke could land more naturally - `...Um, could you say that in plain Japanese, please?`
+- [ ] adv_04_19#0138 - 「勝たせていただきました」 Isumi acknowledges her victory politely - "I have taken the win" sounds like sports commentary - `It seems I have won.`
+- [ ] adv_04_19#0142 - 「......あの、大丈夫ですか？」 Isumi asks after Hermione - Excessive ellipsis - `...Um, are you all right?`
+- [ ] adv_04_19#0146 - 「......ああ、ハヤテ様が」 Isumi reacts to Hayate - Excessive ellipsis and dangling English copula - `...Oh, Hayate-sama...`
+- [ ] adv_04_19#0154 - 「.........賞品。」 Isumi identifies the prize - Excessive ellipsis - `...The prize.`
+- [ ] adv_04_19#0164 - 「あっけなく...勝っちゃいましたけど......」 They won surprisingly easily - Excessive closing ellipsis - `We won the last contest... rather easily, but...`
+- [ ] adv_04_19#0170 - 「悪霊入りの賞品......です。............えいっ！」 Isumi identifies the possessed prize and exorcises it - Two enormous adjacent ellipses obscure the comic timing - `The prize... comes with an evil spirit. ...Hah!`
+- [ ] adv_04_19#0176 - 「.........どーん！」 Isumi attempts to express her joy - Excessive ellipsis - `...Boom!`
+- [ ] adv_04_19#0184 - 「ふぅ......無事、終了。これにて、一件、落着...です」 Isumi closes the case - "Safely finished" is unnatural - `Phew... All done. And with that, the case is... closed.`
+- [ ] adv_04_19#0190 - 「......ダメだったかもしれませんね」 She might have failed - Excessive ellipsis - `...I might not have made it.`
+- [ ] adv_04_19#0206 - 「.........だから」 Isumi hesitantly draws her conclusion - Excessive ellipsis - `...So,`
+- [ ] adv_04_19#0216 - 「ほっとしたら、なんだか力がぬけちゃいました」 Relief leaves her weak - "Now that I am relieved, somehow" is a calque - `Now that I can relax... I seem to have lost all my strength.`
+- [ ] adv_04_19#0222 - 「...オロオロ......ってなっちゃうので」 Isumi gets flustered - Excessive dots and "lost" adds an unnecessary second meaning - `...I get all flustered...`
+- [ ] adv_04_19#0238 - 「......めでタイ、です」 Sea bream celebration pun - The English pun works, but the opening ellipsis is excessive - `...Let us sea-lebrate.`
+- [ ] adv_04_19#0242 - 「......だじゃれ。」 Isumi explains her own joke - Excessive ellipsis - `...A pun.`
+- [ ] adv_04_22#0006 - 「はあ、はあ......」 Isumi catches her breath - Excessive ellipsis - `Hah, hah...`
+- [ ] adv_04_22#0012 - 「他にもまだ悪霊が............って...」 Isumi mistakes a cat for another spirit - Adjacent ellipses weaken the setup - `Another evil spirit... Oh...`
+- [ ] adv_04_22#0016 - 「気がつくとすでに...真っ暗ですね......」 She notices the darkness - Excessive closing ellipsis - `...Before I knew it... it had grown pitch dark...`
+- [ ] adv_04_22#0020 - 「悪霊を前にすると、心細くなることがありますから......」 Even Isumi sometimes feels uneasy - Excessive closing ellipsis - `Even I... sometimes feel uneasy when facing an evil spirit...`
+- [ ] adv_04_22#0027 - 「...え......手っ...」 Isumi is startled by the suggestion - Adjacent ellipses are cumbersome - `...What... Hands...?`
+- [ ] adv_04_22#0029 - 「...そんな......肌と肌が...」 Isumi is embarrassed by physical contact - Adjacent ellipses are cumbersome - `...But... skin against skin...`
+- [ ] adv_04_22#0035 - 「お優しいんですね......」 Isumi appreciates the player's kindness - Excessive ellipsis - `You are very kind...`
+- [ ] adv_04_22#0037 - 「...とかやってる間に......」 Something happened during their exchange - Excessive ellipsis - `...And while we were doing that...`
+- [ ] adv_04_22#0039 - 「知らない場所に出てしまいました......」 They have wandered somewhere unfamiliar - Awkward phrasing and excessive ellipsis - `Somehow we have ended up... somewhere unfamiliar...`
+- [ ] adv_04_22#0047 - 「ころんでしまいました」 Isumi fell over - "I tripped" leaves the actual fall unclear before the player offers a hand - `There was a stone at my feet... I fell over...`
+- [ ] adv_04_22#0049 - 「失敗、失敗、......ですね」 Isumi ruefully acknowledges her mistake - "Oops, oops... I suppose" sounds unnatural - `How careless... How very careless of me.`
+- [ ] adv_04_22#0051 - 「...え......手...？」 Isumi notices the offered hand - Adjacent ellipses are cumbersome - `...Oh... Your hand...?`
+- [ ] adv_04_23#0012 - 「.........えっと...どうして固まっているのですか？」 Isumi wonders why the player froze - Excessive opening ellipsis - `...Um... why have you frozen up?`
+- [ ] adv_04_23#0014 - 「受け取って欲しいのですけど......」 She wants him to accept the chocolate - Excessive closing ellipsis - `I-I would like you to accept it...`
+- [ ] adv_04_23#0016 - 「私、何か変な事を......？」 She wonders whether she did something strange - "Say" unnecessarily restricts her concern to speech - `Um... did I do something strange...?`
+- [ ] adv_04_23#0018 - 「バレンタイン、についてはよくわかっていないもので......」 Isumi claims ignorance of Valentine's Day - Excessive ellipsis - `Well... I do not know much about this "Valentine's Day"...`
+- [ ] adv_04_23#0023 - 「障子の前でひたすら謝る」 Apologize repeatedly outside the shoji - "Apologize at the shoji" sounds as though the door is being addressed - `Keep apologizing outside the shoji`
+- [ ] adv_04_23#0033 - 「覗きは立派な犯罪行為ですよ」 Isumi formally admonishes the player - "A genuine criminal act" is unnecessarily cumbersome - `...Um, peeping is a crime, you know.`
+- [ ] adv_04_23#0035 - 「バレンタインも知らない私には......」 Isumi deprecates herself - Dangling English construction and excessive dots - `I-I do not even know what Valentine's Day is...`
+- [ ] adv_04_23#0053 - 「受け取ってはいただけませんでした......」 The player did not accept the chocolate - Excessive ellipsis - `But you did not accept it...`
+- [ ] adv_04_23#0055 - 「作った私が...処分しようと...」 She intended to dispose of the chocolate herself - "I, who made it" is a stiff relative-clause calque - `...Since I made it... I thought I should dispose of it myself...`
+- [ ] adv_04_23#0073 - 「本当は知ってます、バレンタインの事......」 Isumi reveals she knew all along - Excessive closing ellipsis - `Actually, I do know... about Valentine's Day...`
+- [ ] adv_04_23#0075 - 「......私も、女の子ですから」 Isumi's shy final admission - Excessive opening ellipsis - `...I am a girl too, after all.`
+- [ ] adv_04_24#0002 - 「果たし状が届きました」 Isumi receives a written challenge - "Challenge letter" is an awkward literal rendering - `It seems... someone has sent me a written challenge...`
+- [ ] adv_04_24#0004 - 「.........悪霊から」 The sender is an evil spirit - Excessive ellipsis - `...From an evil spirit.`
+- [ ] adv_04_24#0012 - 「速い......！」 The spirit is unexpectedly fast - Excessive ellipsis - `...What? So fast...!`
+- [ ] adv_04_24#0014 - 「助けていただいたお陰で......」 Isumi credits the player's rescue - "Thanks to you saving me" is slightly clumsy for her formal voice - `I... I am all right... thanks to your help...`
+- [ ] adv_04_24#0026 - 「お怪我、大丈夫ですか！？」 asks about the injury - "Your wound, are you all right?!" is an awkward topic calque - ...How is your wound?! Does it hurt...?
+- [ ] adv_04_24#0033 - 「大丈夫って」 echoes the player's reassurance - "Don't worry" misses the more immediate reassurance that he is fine - ...You say you are all right...?
+- [ ] adv_04_25#0030 - 「これからもよろしくお願いします」 expresses hope for continued support - "From now on as well" sounds translated - And... I hope I may keep counting on you...
+- [ ] adv_04_26#0018 - 「これからも、私の事を助けて」 asks for continued help - "From now on, too" is redundant alongside "keep" - Um... would you be willing to... keep helping me?
+- [ ] adv_04_26#0020 - 「お仕事の方だけじゃなくて」 hesitantly clarifies that she means more than work - "Only with the work" sounds stiff even for Isumi - Ah, no, um... I mean... more than just helping me with my work.
+- [ ] adv_04_28#0062 - 「なぜいつも和服なのかって」 echoes the player's question - The standalone indirect question sounds incomplete - Why do I always wear a kimono...?
+- [ ] adv_04_28#0090 - 「半透明の魚の骨状の物体」 describes a translucent fish skeleton - "See-through, fish-bone-like thing" is cumbersome and loses the precise visual - They say it looks like a translucent fish skeleton... darting through the air...
+- [ ] adv_04_29#0062 - 「迷子キャラ」 is a running character trope - "Lost-girl character" sounds unnatural and can suggest a missing child - I cannot accept being known as... the girl who always gets lost.
+- [ ] adv_04_30#0002 - 「あ...あの～」 hesitant opening - The tilde gives Isumi an uncharacteristically sing-song delivery - Ah... um...
+- [ ] adv_04_30#0004 - 「私と一緒に」 begins her invitation - "With me..." sounds awkward before the question in #0006 - Would you care to play...
+- [ ] adv_04_30#0006 - 「空想ゲーム、しませんか？」 completes the invitation - Complete the reordered English question naturally - ...the imagination game with me?
+- [ ] adv_04_30#0010 - 「ではよーい...はじめっ」 gives the starting signal - Adjacent ellipses unnecessarily interrupt the rhythm - Now then, ready... begin!
+- [ ] adv_04_30#0054 - 「ハラハラドキドキ」 combines suspense and a pounding heart - "So thrilling" flattens Isumi's delighted little sound-effect commentary - ...Such suspense. Thump, thump.
+- [ ] adv_04_30#0080 - 「小さくて...フワフワしていて...愛らしいのは」 sets up the kitten comparison - Repeated adjacent ellipses and Japanese word order make the English cumbersome - ...there are other things... just as small... fluffy... and adorable...
+- [ ] adv_04_30#0082 - 「子猫だけではないんですよね」 completes the comparison - "are not only kittens" is a calque - ...as kittens, are there not?
+- [ ] adv_04_31#0034 - 「二人八葉十六式...です」 completes the preceding "It is..." - "is its name" repeats the verb and breaks the sentence - ...Futari Hachiyou Juurokushiki...
+- [ ] adv_04_31#0040 - 「コピーロボットはどうするのかって？」 asks how she will obtain the robot - "what about the Copy Robot?" leaves the practical objection vague - Oh? You mean... where am I going to get a Copy Robot?
+- [ ] adv_04_31#0098 - 「狂おしく愛おしく...不確かな存在」 contrasts intense affection with kittens' elusive nature - "such uncertain creatures" sounds like the kittens are indecisive - ...maddeningly dear... and yet so elusive...?
+- [ ] adv_04_31#0104 - 「そう...知っていますか？」 repeats Isumi's urban-legend introduction - Match the identical introduction in the other scenes - ...Oh, yes... did you know?
+- [ ] adv_04_32#0030 - 「片手で描く、という常識を打ち破った」 overturns conventional wisdom - "shatters the common sense that" is a calque - It defies the very idea that one must draw with just one hand...
+- [ ] adv_04_32#0048 - 「ナギという人物を...理解する上でも」 concerns understanding Nagi as a person - The English is an awkward dangling fragment - ...It has helped me understand... who Nagi really is...
+- [ ] adv_04_32#0078 - 「次の除霊は私一人で行きます。」 means she will go alone next time - Awkward English topic construction - ...I will go alone... for the next exorcism.
+- [ ] adv_04_32#0112 - 「顔だけ人間の妖怪」 means a yokai whose face alone was human - "With only a human face" could suggest a disembodied face - ...until it became a yokai. Only its face was human... Such a sad tale...
+- [ ] adv_04_32#0114 - 「悲しいかどうかはさておき」 sets aside whether the story is sad - "Whether it is sad or not aside" is a calque - ...Sad or not...
+- [ ] adv_05_02#0024 - 「教育上よろしくない響き」 suggests something unsuitable for children - The English is wordy and loses Saki's prim concern about propriety - Th-that sounds like a bad influence on children!
+- [ ] adv_05_02#0030 - 「まあ、でも...」 introduces a reluctant concession - "Well, but..." sounds translated - Well... I did look into this Ojousama Contest myself...
+- [ ] adv_05_02#0034 - 「執事の方にとっては憧れの舞台」 describes a stage butlers dream of appearing on - "More or less" makes Saki sound dismissive - I see now why butlers dream of taking the stage there.
+- [ ] adv_05_09#0018 - 「宇宙を楽しむよりも」 contrasts space with the comforts of home - "Rather than enjoying space" is stiff - ...I'd be happier back home eating mandarins under the kotatsu...
+- [ ] adv_05_09#0030 - 「す、すごーい.........く、黒ーい。」 is Saki's painfully forced enthusiasm - The consecutive ellipses look accidental - W-wow... it's space... s-so amazing... s-so black.
+- [ ] adv_05_10#0030 - 「そんなんで本当に大丈夫なんですかっ！？」 questions whether that alone guarantees her safety - "Fine with just that" is awkward - ...A-are you s-sure that's enough to keep me safe?!
+- [ ] adv_05_11#0010 - 「メイドではできない貴重な体験」 means experiences they could never have as maids - "Got to have so many precious experiences" is cumbersome - We've done so many wonderful things we'd never get to do as maids!
+- [ ] adv_05_11#0022 - 「このお嬢様生活すべてが楽しかった」 means she enjoyed every moment of being an ojousama - "This whole ojousama life" sounds unnatural - But now I can proudly say I enjoyed every moment of being an ojousama.
+- [ ] adv_05_13#0036 - 「すっかりお嬢様って感じになったじゃねーか」 is Wataru's rough compliment - "Ya've" borrows Sakuya's dialect unnecessarily - Yo, Saki. You've turned into a real ojousama, huh?
+- [ ] adv_05_13#0054 - 「なんだか戦いづらい相手」 expresses discomfort about facing Yukiji - "Somehow hard to fight" is a literal rendering - ...Oh dear... How am I supposed to compete with someone like her?
+- [ ] adv_05_13#0056 - 「さっそく前祝いよ！！」 calls for celebrating her presumed victory immediately - "Victory party in advance" weakens Yukiji's exuberance - Hahahaha! That settles it! Let's start celebrating my victory NOW!!
+- [ ] adv_05_14#0072 - 「悪霊の甘い声を......」 - The unfinished English noun phrase obscures Saki's suspicion that Yukiji is being tempted. - Y-you don't suppose... an evil spirit's been whispering in your ear...?
+- [ ] adv_05_15#0002 - 「記念すべき大講堂でのコンテスト」 - "Of all places" loses Nagi's sense that this is a momentous occasion. - My big contest in the Grand Hall, and I have to face Saki-san...?
+- [ ] adv_05_15#0024 - 「ファイナルの舞台に立てただけで満足です」 - "This Final stage" sounds unnatural. - Yes. Just making it to the Final is enough for me.
+- [ ] adv_05_15#0040 - 「私はまだです」 - The misplaced comma spoils Isumi's deadpan timing. - ...I am not ready yet.
+- [ ] adv_05_15#0048 - 「他の相手と違って緊張とかもしませんし」 - "Unlike other opponents, I" compares Saki herself with her opponents. - No, that's not it... I get nervous facing other people, but with you I don't.
+- [ ] adv_05_15#0068 - 「みんなで記念撮影しよ！」 - "Commemorative photo" sounds unusually formal for Izumi. - Same here~! Hey, let's all get a picture together after this!
+- [ ] adv_05_15#0070 - 「お嬢様らしくなったわね」 - "Ojousama-like" is an awkward construction. - My, Saki-san! You've really grown into an ojousama since I last saw you.
+- [ ] adv_05_17#0002 - 「勝っちゃいましたね」 - The plain victory declaration loses Saki's slightly incredulous surprise. - I really did beat Nagi-ojousama, didn't I?
+- [ ] adv_05_17#0006 - 「私の心の中に慢心があったのか」 - "Arrogance hiding in my heart" reads like a calque. - Grrr... Was I too sure of myself...?!
+- [ ] adv_05_17#0022 - 「勝者の余裕ですね」 - "The composure of a winner" obscures Saki's wounded little dig at Maria. - Ugh... It's easy to be gracious when you've won...
+- [ ] adv_05_17#0062 - 「サキのことはよく知ってるはずだったがっ」 - Third-person reference sounds detached when Wataru is addressing Saki directly. - D-dammit... I thought I knew you inside and out, Saki...
+- [ ] adv_05_17#0070 - 「天然ボケなサキにオレが負けるわけがねえ」 - Addressing Saki directly makes Wataru's taunt more natural. - Heh. Like I'd ever lose to an airhead like you, Saki!
+- [ ] adv_05_17#0090 - 「グレてやる～！」 - "Turn delinquent" is awkward English for Izumi's childish threat. - I lost~! I-I'm gonna be a delinquent~!
+- [ ] adv_05_17#0134 - 「今ちょっと嬉しかったです。そんなこと言ってくれて」 - "That you'd say that" is a stiff fragment in Saki's tender admission. - ...B-but it did make me a little happy... hearing you say that...
+- [ ] adv_05_17#0170 - 「勝ったことは何よりですが」 - Saki expresses relief at winning. "Winning is what matters most" sounds overly competitive. - I'm glad I won, but I still have a lot to think about.
+- [ ] adv_05_17#0172 - 「改善点については、あとであなたからもアドバイスをいただければ」 - The English word order makes Saki's polite request sound mechanical. - Could you give me some advice later on how I can improve?
+- [ ] adv_05_17#0184 - 「ふう...、終わりましたね～」 expresses relief - The trailing tilde and period look awkward together - Phew... It's finally over.
+- [ ] adv_05_17#0192 - 「疲れちゃったのは本当ですよっ！」 insists she really is exhausted - "The being tired part" is awkward - ...B-but I really am tired!
+- [ ] adv_05_17#0218 - 「戦いを見守っていて下さいね」 asks for his continued supportive presence - "Watching over my battles from now on, too" is a calque - ...So please keep watching over me when I compete, won't you?
+- [ ] adv_05_18#0014 - 「心にゆとりを持つ」 means maintaining composure - "Keeping your heart at ease" sounds unnatural - So the important thing is to stay calm, just like Nagi-ojousama...
+- [ ] adv_05_18#0046 - 「そんな下克上は許さへん！」 protests the reversal of social rank - Four dialect markers exceed Sakuya's two-marker limit - I ain't letting a maid overthrow me! I'll get ya next time!!
+- [ ] adv_05_18#0050 - 「もっと勝負に集中せんとあかんで」 advises greater concentration - Three dialect markers crowd a short line - Ya gotta focus more on the match.
+- [ ] adv_05_18#0060 - 「......にっこり。」 is Isumi's deadpan smile - Excessive ellipsis and asterisks conflict with house style - ...Smile.
+- [ ] adv_05_18#0064 - 「これみよがしに喜びやがって」 complains that Saki is rubbing her victory in - "Showin' off how happy you are right in my face" is cumbersome - Ngh... You just had to rub it in, didn't you...?!
+- [ ] adv_05_18#0112 - 「勝った立場でなんですけど」 acknowledges the awkwardness of consoling someone she defeated - "I shouldn't say this" implies the reassurance itself is inappropriate - It's easy for me to say since I won, but I'm sure you'll change back someday.
+- [ ] adv_05_18#0160 - 「考えることも一心同体」 means their thoughts are in sync - "Of one mind, even in their thoughts" is redundant - A butler and an ojousama really do think alike, don't they?
+- [ ] adv_05_19#0014 - 「くすっ」 is a soft chuckle - Asterisks conflict with the glossary's plain sound-effect convention - Hehe. Thank you very much.
+- [ ] adv_05_19#0022 - 「.........うう、叩きのめされました」 conveys a dejected pause - Nine periods violate the single-ellipsis rule - ...Ugh, I was completely crushed...
+- [ ] adv_05_19#0056 - 「...負けてしまいました。.........しょっく。」 delivers Isumi's deliberately flat reaction - Nine periods violate the single-ellipsis rule - ...I have lost... Shock.
+- [ ] adv_05_19#0068 - 「そんな当然な結論いまさらもちだされても」 gently mocks Wataru for realizing the obvious so late - The literal fragment weakens the punchline - Besides... isn't it a little late to be stating the obvious...?
+- [ ] adv_05_19#0090 - 「私、特徴がないから、染まりやすいのかな？」 - "Special traits" sounds clinical for Ayumu's self-deprecating joke. - Maybe I'm so plain that any color will take?
+- [ ] adv_05_19#0096 - 「ボク色にそまれっ！ですね」 - The passive imperative and stray comma make the title callback sound stiff. - So it's "Take on my colors!" then.
+- [ ] adv_05_19#0102 - 「どっかのお嬢様なんじゃないのかな～？」 - "Aren't you secretly some ojousama instead of a maid, maybe" is cumbersome for Izumi. - Maybe you're really an ojousama pretending to be a maid~?
+- [ ] adv_05_19#0116 - 「...くすん、私のお金が！！祝勝会が...打ち上げがああ...」 - Remove the asterisks around the sound effect and retain Yukiji's drawn-out despair. - ...Sniff. My money!! My victory party... my after-partyyyy...!
+- [ ] adv_05_19#0140 - 「あなたは見ているだけだから...私は体力も使うんです」 - "I use up my stamina too" reads like a mechanical explanation instead of an exhausted complaint. - But all you have to do is watch. It's quite a workout for me, you know...
+- [ ] adv_05_19#0142 - 「そんな気持ちで...」 - "You were thinking that" sounds vague and misses Saki's dawning appreciation. - ...Huh? I-I'm so sorry! You were doing that for me...
+- [ ] adv_05_19#0164 - 「これからもずっと仲良くして下さい」 - "Stay close with me from now on, always" is a calque. - I hope we'll always be close.
+- [ ] adv_05_19#0172 - 「...なんだか、寂しいです」 - "Somehow, that's lonely" is unnatural English. - there's no need for that anymore, is there? ...I'll miss it.
+- [ ] adv_05_19#0174 - 「メイドの他に何かやることが...役に立つんですね」 - Repeating "maid work" makes Saki's reflection cumbersome. - I never knew trying something new could make me a better maid.
+- [ ] adv_05_19#0184 - 「私にとって一生の宝ですっ！」 - "A lifelong treasure to me" is stiff for her heartfelt declaration. - I'll treasure these ten contests for the rest of my life!
+- [ ] adv_05_22#0021 - 「執事服にひよこはまずかったですよね！！」 - "Chicks ... was" reads as a subject-verb disagreement. - Huh? Oh! Putting chicks on a butler's suit was a bad idea, wasn't it?!
+- [ ] adv_05_22#0037 - 「あなたの喜ぶ顔がもっと見たいです！」 - "See your happy face even more" sounds translated. - But I want to keep mending things for you and see you smile more often!
+- [ ] adv_05_22#0039 - 「誰かに喜んでもらえるのが！」 - The English fragment lacks the predicate supplied by 好き in the preceding exchange. - I just love making someone happy like this!
+- [ ] adv_05_22#0047 - 「............せっせ！............せっせ！」 - Each uninterrupted ellipsis run should become three dots. - ...Stitch, stitch! ...Stitch, stitch!
+- [ ] adv_05_22#0053 - 「.........ふふっ。喜んでいただけたようですね」 - Excessive ellipsis. - ...Hehe. It looks like you're pleased.
+- [ ] adv_05_23#0033 - 「少し待っていてくださ......い！！？」 - Splitting "moment" before its final consonants makes the interruption difficult to voice. - Please wait just a mo...ment?!!
+- [ ] adv_05_23#0041 - 「............メガネ、メガネ」 - Excessive ellipsis. - ...My glasses, my glasses.
+- [ ] adv_05_24#0017 - 「食事の時にはあなたにア～ンをしてもらうんですか！？」 - The quotation is awkwardly attached to "feed me." - ...Wh-what?! You'll feed me at mealtimes and tell me to say "Aah~"?!
+- [ ] adv_05_24#0023 - 「それぐらいの心持ちで、ということですね」 - "Have about that attitude" is a calque. - ...Y-yes. You mean that's the spirit I should aim for, right?
+- [ ] adv_05_24#0025 - 「試しにひとつ言ってみろ？」 - The player wants her to make a selfish demand, not merely say something selfish. - S-selfish?! Huh? You want me to try making a selfish demand?
+- [ ] adv_05_24#0037 - 「.........すみません」 - Excessive ellipsis. - ...I'm sorry.
+- [ ] adv_05_24#0051 - 「.........って、こんな感じでどうでしょう？」 - Excessive ellipsis. - ...So, how was that?
+- [ ] adv_05_24#0057 - 「............。おいしいです」 pauses before praising the food - Excessive periods violate the single-ellipsis rule - ...It's delicious.
+- [ ] adv_05_24#0059 - 「自分で用意したものも」 refers to food she prepares herself - "Things I prepare myself" sounds mechanical - My own cooking tastes good too, but
+- [ ] adv_05_24#0061 - 「人に用意してもらったものは」 continues the comparison - Repeated "things someone else prepares" is cumbersome - food tastes even better when someone else makes it for you.
+- [ ] adv_05_25#0016 - 「............なんだかあまり好きになれないタイプの樹」 dryly judges the Tree's personality - Excessive periods and wordy phrasing dull the joke - ...I don't think I'm terribly fond of this sort of tree...
+- [ ] adv_05_25#0018 - 「気を取り直して」 Saki regains her composure - "Well, pulling myself together" is an unnatural spoken transition - Well, let me start over... My wish is...
+- [ ] adv_05_25#0028 - 「.........わかった」 the Tree pauses before agreeing - Excessive periods - ...Very well.
+- [ ] adv_05_25#0048 - 「私のお嬢様キャラは」 refers to her performance as an ojousama - "My ojousama character" sounds like a fictional character she created - Um... compared to three months ago, my ojousama act
+- [ ] adv_05_25b#0008 - 「どこかのご主人のために」 refers to whichever master she ends up serving - "Some master" sounds dismissive for Saki - and tomorrow I'll be a maid again and do my best for whoever I serve.
+- [ ] adv_05_26#0006 - 「............あ、あの。............私」 nervous hesitation - Both pauses need single ellipses - ...U-um. ...I...
+- [ ] adv_05_26#0008 - 「ヒッ！！ひ、日々が......ヒェ！！」 hiccups interrupt her confession - Asterisks violate the plain sound-effect ruling - Th-the days up until yesterday... Hic!! W-were... Hic!!
+- [ ] adv_05_26#0010 - 「ひ、ヒェック！！ヒェック！！」 stammering hiccups - Remove asterisks and restore the stammer - ...H-hic!! Hic!!
+- [ ] adv_05_26#0012 - 「緊張してしゃっくりがっ！！」 nervous hiccups - Remove sound-effect asterisks - ...I-I-I'm so nervous I've got the hiccups!! ...Hic!!
+- [ ] adv_05_26#0024 - 「で、では、今度こそ落ち着いて」 Saki coaches herself to stay calm - Excessive periods and an unnatural fragment - ...W-well then. I'll stay calm this time.
+- [ ] adv_05_28#0004 - 「今さら慣れ親しんだメガネを外すことなんて」 cannot give up her familiar glasses now - Awkward article omission and word order - I'm already 20, you know? I'm far too used to my glasses to give them up now...
+- [ ] adv_05_28#0028 - 「指をくわえておねだりポーズ」 describes a deliberately pleading pose - "Do a begging pose" is a calque - ...E-even if you suck your finger and make that pleading face, the answer's no!
+- [ ] adv_05_28#0038 - 「.........はい。ただコーヒーを飲むだけで」 sheepishly admits what the move involves - Excessive periods and a clumsy trailing conjunction - ...Yes. All I do is drink coffee... and burn my tongue, too...
+- [ ] adv_05_28#0052 - 「いつも元気な笑顔を見せているので」 echoes the player's observation - "Show a cheerful smile" is unnatural - ...Huh? Since I'm always smiling so cheerfully,
+- [ ] adv_05_28#0072 - 「メガネをかけているのだから、もっとクールに」 echoes the player's suggestion - The trailing "you say?" sounds translated - You think I should act cooler just because I wear glasses...?
+- [ ] adv_05_28#0082 - 「.........いえ、ＴＶはあまり見ませんが？」 puzzled denial - Excessive periods and awkward question ending - ...No, I don't watch much TV. Why do you ask?
+- [ ] adv_05_28#0088 - 「呆れる前に、少しは心配してほしいです！」 wants concern before exasperation - "Before you get exasperated" sounds stiff even for Saki - C-could you at least ask if I'm all right before you roll your eyes?!
+- [ ] adv_05_29#0002 - 「普段はメガネではなくてコンタクトを」 asks about switching to contacts for everyday wear - "Instead of glasses normally" has awkward modifier placement - You'd like me to wear contacts instead of my glasses every day... is that it?
+- [ ] adv_05_29#0030 - 「メガネＢｅａｍのトレーニング」 means practicing the move - "Train the Glasses Beam" is unidiomatic - Now! Let's pull ourselves together and practice "Glasses Beam"!
+- [ ] adv_05_29#0042 - 「おばあちゃんが大好きな私がおせんべいを食べる」 deliberately silly explanation - "I, who love my grandma" is a conspicuous calque - I love my grandma, you see. So for this move, I eat rice crackers!
+- [ ] adv_05_29#0046 - 「おせんべいは醤油味」 specifies the flavor - "Are soy sauce flavor" is awkward - ...Oh, they're soy sauce-flavored rice crackers.
+- [ ] adv_05_29#0048 - 「本業はあくまでメイドです」 insists being a maid is her real profession - "My real job is a maid" is unidiomatic - I'm a maid by profession, after all.
+- [ ] adv_05_29#0058 - 「.........えっと、これは趣味です、趣味！」 flustered excuse - Excessive periods - ...Um, it's a hobby, a hobby! Even an ojousama needs hobbies!
+- [ ] adv_05_29#0084 - 「メガネキャラはクール」 refers to the glasses-wearing character archetype - "Glasses characters" is a calque - Where did you get the idea that characters who wear glasses are cool?
+- [ ] adv_05_30#0006 - 「.........あ、それほどでもないですか」 is a hesitant response to the player's modesty - Nine periods violate the single-ellipsis rule - ...Oh, you don't think so?
+- [ ] adv_05_30#0012 - 「挑戦してみてもいいかも...ですね」 expresses hesitation - "Maybe" and "perhaps" redundantly bracket the sentence - I suppose I could give contacts a try...
+- [ ] adv_05_30#0030 - 「２００％って、人の２倍ですよ」 means twice as clumsy as other people - "Twice as much as a normal person" leaves the comparison awkwardly incomplete - ...Do I really seem that clumsy? 200% means twice as clumsy as everyone else...
+- [ ] adv_05_30#0036 - 「ゲームを教えてプリーズ！」 is a playful plea for gaming instruction - "Teach Me Games" sounds translated - How about a move called "Teach Me How to Play, Pretty Please!"?
+- [ ] adv_05_30#0076 - 「メガネキャラだから」 invokes the glasses-wearing character archetype - "Glasses character" is stiff in spoken English - You think I should act a little cooler just because I'm the girl with glasses...?
+- [ ] adv_05_30#0088 - 「家事の指示をする」 means directing the player through the chores - "Give you housework instructions" is a calque - it's all right if I tell you how to do the chores, isn't it?
+- [ ] adv_05_30#0096 - 「.........ひ、人に指示するって」 is Saki's embarrassed realization - Nine periods violate the ellipsis rule, and "doesn't seem to suit me" is stiff - ...I-I don't think I'm cut out for giving orders.
+- [ ] adv_05_30#0100 - 「ぱちぱちぱちぱち！」 is applause - The glossary requires plain English sound effects without asterisks - Clap clap clap clap!
+- [ ] adv_05_31#0008 - 「その前に、作戦失敗してるじゃないですか」 points out that needing consolation would mean the plan had failed - "Before that" awkwardly reproduces the Japanese transition - ...Wait, wouldn't that mean the plan had failed in the first place?
+- [ ] adv_05_31#0070 - 「メガネをキラーンとさせて」 asks her to make her glasses glint dramatically - Asterisks violate the sound-effect ruling - Huh? You want me to make my glasses glint?
+- [ ] adv_05_31#0078 - 「『ドジっ執事』」 coins a matching klutzy-butler persona - Use the prescribed single quotes for 『』 and a natural adjective - Since you're my butler, why don't you become a 'klutzy butler' too?
+- [ ] adv_05_31#0080 - 「ドジをされる私の立場は、微妙」 expresses reservations about suffering his blunders - "An iffy spot" sounds awkwardly casual for Saki - ...Though I'm not sure I'd like being on the receiving end of your mishaps...
+- [ ] adv_05_31#0084 - 「ドジっ娘メイドと、ドジっ執事」 pairs their matching personas - Keep the wording consistent with #0078 - why not pair up a klutzy maid and a klutzy butler?
+- [ ] adv_05_31#0092 - 「女の子はときめく」 describes romantic fluttering - "Get more excited" is comparatively generic - I think a little mystery makes a girl's heart flutter.
+- [ ] adv_05_32#0026 - 「足が速くなる」 means being able to run faster - "Your feet get fast" is a literal calque - apparently you can run as fast as if you were on roller skates.
+- [ ] adv_05_32#0030 - 「どんな理屈で足が速くなるのか」 questions how the trick increases running speed - "The logic behind how it makes your feet faster" is cumbersome - ...I have no idea how that would make you run faster, either...
+- [ ] adv_05_32#0048 - 「コンテストに出るのは私一人」 means she must compete without her partner - "I'm the only one competing" can imply there are no other contestants - That's true... I have to enter the contest on my own, after all.
+- [ ] adv_05_32#0070 - 「とびっきりのつくろい物」 promises something especially impressive involving mending - "A spectacular piece of mending" is stilted even for this deliberately odd promise - Once the contests are over, I'll have a very special bit of mending for you!
+- [ ] adv_05_32#0082 - 「メガネを生かすクールなキャラ作り」 means cultivating a cool persona around her glasses - "Build a cool character" sounds like character creation in a game - Huh? You want me to play up my glasses and go for a cool new image?

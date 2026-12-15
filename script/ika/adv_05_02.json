@@ -16,7 +16,7 @@
    "off": 346,
    "bytes": 44,
    "jp": "えーっと、@nどの飲みものに@nしましょうか……",
-   "en": ""
+   "en": "Umm, which drink should I get..."
   },
   {
    "id": "adv_05_02#0003",
@@ -32,7 +32,7 @@
    "off": 430,
    "bytes": 56,
    "jp": "他人の飲みものを買う場合は、@nすぐに決まるんですが……。",
-   "en": ""
+   "en": "When I'm buying drinks for other people, I decide right away..."
   },
   {
    "id": "adv_05_02#0005",
@@ -48,7 +48,7 @@
    "off": 526,
    "bytes": 38,
    "jp": "…………まあ@n所詮、他人のですからね。",
-   "en": ""
+   "en": "...Well, they're only for other people, after all."
   },
   {
    "id": "adv_05_02#0007",
@@ -64,7 +64,7 @@
    "off": 634,
    "bytes": 50,
    "jp": "…あ！　ごめんなさい！@n並んでいらしたのですね！？",
-   "en": ""
+   "en": "...Ah! I'm so sorry! Were you waiting in line?!"
   },
   {
    "id": "adv_05_02#0009",
@@ -80,7 +80,7 @@
    "off": 736,
    "bytes": 38,
    "jp": "どうぞ、@nお先にお買いになって下さい。",
-   "en": ""
+   "en": "Please, go ahead and buy yours first."
   },
   {
    "id": "adv_05_02#0011",
@@ -112,7 +112,7 @@
    "off": 864,
    "bytes": 48,
    "jp": "…………って@n今の一人ごと@n聞いちゃいました！？",
-   "en": ""
+   "en": "...W-wait, did you just hear me talking to myself?!"
   },
   {
    "id": "adv_05_02#0015",
@@ -128,7 +128,7 @@
    "off": 956,
    "bytes": 78,
    "jp": "いや！　あの！@n別に黒いわけじゃなくてですね！@nちょっと疲れてたといいますか！",
-   "en": ""
+   "en": "No! Um! It's not like I've got a dark side! I was just a little tired, is all!"
   },
   {
    "id": "adv_05_02#0017",
@@ -144,7 +144,7 @@
    "off": 1094,
    "bytes": 36,
    "jp": "……は、はい？@n誰にも言わないから…",
-   "en": ""
+   "en": "...Y-yes? You won't tell anyone, so..."
   },
   {
    "id": "adv_05_02#0019",
@@ -160,7 +160,7 @@
    "off": 1176,
    "bytes": 40,
    "jp": "一緒にお嬢様コンテストに@n出て欲しい…？",
-   "en": ""
+   "en": "...you want me to enter an Ojousama Contest with you...?"
   },
   {
    "id": "adv_05_02#0021",
@@ -176,7 +176,7 @@
    "off": 1268,
    "bytes": 80,
    "jp": "そ…それは脅迫ですよ脅迫！@nそれに、なんなんですか！@nそのお嬢様コンテストって！",
-   "en": ""
+   "en": "Th-that's blackmail! Blackmail! Besides, what even is this \"Ojousama Contest\"?!"
   },
   {
    "id": "adv_05_02#0023",
@@ -192,7 +192,7 @@
    "off": 1392,
    "bytes": 48,
    "jp": "な…なんだか@n教育上よろしくない@n響きがします！",
-   "en": ""
+   "en": "S-somehow it sounds like something that would be a bad influence!"
   },
   {
    "id": "adv_05_02#0025",
@@ -208,7 +208,7 @@
    "off": 1492,
    "bytes": 68,
    "jp": "それに私はメイドなんで、@nお嬢様なんて似合いません！@nお断りします！",
-   "en": ""
+   "en": "Besides, I'm a maid! Being an ojousama doesn't suit me at all! I refuse!"
   },
   {
    "id": "adv_05_02#0027",
@@ -224,7 +224,7 @@
    "off": 1764,
    "bytes": 62,
    "jp": "また、あなたですか！@nストーキング行為は@nは、犯罪なんですよ！",
-   "en": ""
+   "en": "You again?! St-stalking someone is a crime, you know!"
   },
   {
    "id": "adv_05_02#0029",
@@ -240,7 +240,7 @@
    "off": 1870,
    "bytes": 64,
    "jp": "まあ、でも…@n私もお嬢様コンテストについて@n調べてみたのですが…",
-   "en": ""
+   "en": "Well, but... I did look into this Ojousama Contest myself..."
   },
   {
    "id": "adv_05_02#0031",
@@ -256,7 +256,7 @@
    "off": 1974,
    "bytes": 52,
    "jp": "その…別に@nいかがわしいものじゃ@nなかったみたいで…",
-   "en": ""
+   "en": "And, um... it doesn't seem to be anything indecent after all..."
   },
   {
    "id": "adv_05_02#0033",
@@ -272,7 +272,7 @@
    "off": 2066,
    "bytes": 72,
    "jp": "なんだか、執事の方にとっては@n憧れの舞台だというのは@n理解いたしました。",
-   "en": ""
+   "en": "I understand that it's a stage butlers dream of, more or less."
   },
   {
    "id": "adv_05_02#0035",
@@ -288,7 +288,7 @@
    "off": 2170,
    "bytes": 54,
    "jp": "私もあなたと同じ立ち位置の@nメイドという職業ですから…",
-   "en": ""
+   "en": "After all, as a maid, I'm in the same position as you..."
   },
   {
    "id": "adv_05_02#0037",
@@ -304,7 +304,7 @@
    "off": 2276,
    "bytes": 44,
    "jp": "へ！　いや！@nそんな土下座なんてされても！！",
-   "en": ""
+   "en": "Eep! N-no! You don't have to get down on your knees like that!!"
   },
   {
    "id": "adv_05_02#0039",
@@ -320,7 +320,7 @@
    "off": 2368,
    "bytes": 30,
    "jp": "へ？　じゃあ奥の手だ…って！？",
-   "en": ""
+   "en": "Huh? Then it's time for your trump card?!"
   },
   {
    "id": "adv_05_02#0041",
@@ -336,7 +336,7 @@
    "off": 2564,
    "bytes": 30,
    "jp": "ちょ！！@nなんですかこれ～！！",
-   "en": ""
+   "en": "W-wait!! What is thiiis?!"
   },
   {
    "id": "adv_05_02#0043",
@@ -368,7 +368,7 @@
    "off": 2680,
    "bytes": 46,
    "jp": "………なんかもう@n逃げられない感じですね……。",
-   "en": ""
+   "en": "...I get the feeling there's no escaping this anymore..."
   },
   {
    "id": "adv_05_02#0047",
@@ -384,7 +384,7 @@
    "off": 2758,
    "bytes": 50,
    "jp": "私、お嬢様としては、@nまったくの素人なんですから！",
-   "en": ""
+   "en": "I'm a complete amateur when it comes to being an ojousama, you know!"
   },
   {
    "id": "adv_05_02#0049",
@@ -400,7 +400,7 @@
    "off": 2848,
    "bytes": 32,
    "jp": "あまり期待は@nしないでください！",
-   "en": ""
+   "en": "So please don't expect too much!"
   }
  ]
 }

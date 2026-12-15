@@ -16,7 +16,7 @@
    "off": 480,
    "bytes": 70,
    "jp": "普段はメガネではなくて@nコンタクトをしてほしい…@nというお願いですか？",
-   "en": ""
+   "en": "You'd like me to wear contacts instead of glasses normally... is that your request?"
   },
   {
    "id": "adv_05_29#0003",
@@ -32,7 +32,7 @@
    "off": 602,
    "bytes": 26,
    "jp": "無理です！　絶対無理です！",
-   "en": ""
+   "en": "Impossible! Absolutely impossible!"
   },
   {
    "id": "adv_05_29#0005",
@@ -48,7 +48,7 @@
    "off": 680,
    "bytes": 58,
    "jp": "…だって自分で目に@n入れるなんて、@nとてもできませんっ！！",
-   "en": ""
+   "en": "...I could never put something in my own eye!!"
   },
   {
    "id": "adv_05_29#0007",
@@ -64,7 +64,7 @@
    "off": 782,
    "bytes": 52,
    "jp": "……はい？@nコンタクトつけた経験が@nあるか、ですか？",
-   "en": ""
+   "en": "...Pardon? Have I ever worn contacts before?"
   },
   {
    "id": "adv_05_29#0009",
@@ -80,7 +80,7 @@
    "off": 886,
    "bytes": 72,
    "jp": "いや、ありませんけど…。@nでも絶対無理です！@nメガネのままで過ごします！",
-   "en": ""
+   "en": "Well, no, I haven't... But it's absolutely impossible! I'm sticking with glasses!"
   },
   {
    "id": "adv_05_29#0011",
@@ -96,7 +96,7 @@
    "off": 1068,
    "bytes": 62,
    "jp": "ごめんなさい。@n今はあなたの相手を@nしている暇がないんです……",
-   "en": ""
+   "en": "I'm sorry. I don't have time to keep you company right now..."
   },
   {
    "id": "adv_05_29#0013",
@@ -128,7 +128,7 @@
    "off": 1226,
    "bytes": 46,
    "jp": "考えているんですよ。@n次のコンテストの作戦を。",
-   "en": ""
+   "en": "I'm thinking. About our strategy for the next contest."
   },
   {
    "id": "adv_05_29#0017",
@@ -144,7 +144,7 @@
    "off": 1304,
    "bytes": 36,
    "jp": "…あなたも@n協力してくれるんですか？",
-   "en": ""
+   "en": "...You'll help me?"
   },
   {
    "id": "adv_05_29#0019",
@@ -160,7 +160,7 @@
    "off": 1380,
    "bytes": 38,
    "jp": "……いいえ。@n今日は私一人で考えます。",
-   "en": ""
+   "en": "...No. Today I'll think it over on my own."
   },
   {
    "id": "adv_05_29#0021",
@@ -176,7 +176,7 @@
    "off": 1535,
    "bytes": 60,
    "jp": "め、メガネ～？@n私のメガネはどこですか？@nメガネ、メガネ～…",
-   "en": ""
+   "en": "M-my glasses~? Where are my glasses? Glasses, glasses~..."
   },
   {
    "id": "adv_05_29#0023",
@@ -192,7 +192,7 @@
    "off": 1627,
    "bytes": 22,
    "jp": "……えっ！？　頭の上？",
-   "en": ""
+   "en": "...What?! On top of my head?"
   },
   {
    "id": "adv_05_29#0025",
@@ -224,7 +224,7 @@
    "off": 1769,
    "bytes": 64,
    "jp": "……まあ、古典的ギャグを@nリスペクトするのも@n必要な事ですよね。",
-   "en": ""
+   "en": "...Well, paying respect to the classic gags is important too, isn't it?"
   },
   {
    "id": "adv_05_29#0029",
@@ -240,7 +240,7 @@
    "off": 1885,
    "bytes": 74,
    "jp": "さあ！　気を取り直して@n「メガネＢｅａｍ」の@nトレーニングをしましょうか！",
-   "en": ""
+   "en": "Now! Let's pull ourselves together and train the \"Glasses Beam\"!"
   },
   {
    "id": "adv_05_29#0031",
@@ -256,7 +256,7 @@
    "off": 2011,
    "bytes": 86,
    "jp": "あ…念のため説明すると@n「メガネＢｅａｍ」はギャグでは@nなく、私の必殺技なんですが…。",
-   "en": ""
+   "en": "Ah... just to be clear, \"Glasses Beam\" isn't a gag. It's my special move..."
   },
   {
    "id": "adv_05_29#0033",
@@ -272,7 +272,7 @@
    "off": 2185,
    "bytes": 16,
    "jp": "新必殺技ですか？",
-   "en": ""
+   "en": "A new special move?"
   },
   {
    "id": "adv_05_29#0035",
@@ -288,7 +288,7 @@
    "off": 2241,
    "bytes": 14,
    "jp": "そうですね……",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "adv_05_29#0037",
@@ -304,7 +304,7 @@
    "off": 2323,
    "bytes": 22,
    "jp": "おばあちゃんっ娘サキ！",
-   "en": ""
+   "en": "Grandma's Girl Saki!"
   },
   {
    "id": "adv_05_29#0039",
@@ -320,7 +320,7 @@
    "off": 2391,
    "bytes": 26,
    "jp": "…という技はどうでしょう？",
-   "en": ""
+   "en": "...How about a move like that?"
   },
   {
    "id": "adv_05_29#0041",
@@ -336,7 +336,7 @@
    "off": 2469,
    "bytes": 64,
    "jp": "おばあちゃんが大好きな私が、@nおせんべいを@n食べるという技です。",
-   "en": ""
+   "en": "It's a move where I, who love my grandma, eat rice crackers."
   },
   {
    "id": "adv_05_29#0043",
@@ -368,7 +368,7 @@
    "off": 2637,
    "bytes": 38,
    "jp": "…あ、おせんべいは@n醤油味なんですよ。",
-   "en": ""
+   "en": "...Oh, the rice crackers are soy sauce flavor."
   },
   {
    "id": "adv_05_29#0047",
@@ -384,7 +384,7 @@
    "off": 2913,
    "bytes": 26,
    "jp": "本業はあくまでメイドです。",
-   "en": ""
+   "en": "My real job is a maid, after all."
   },
   {
    "id": "adv_05_29#0049",
@@ -400,7 +400,7 @@
    "off": 2971,
    "bytes": 50,
    "jp": "あなたに頼まれて、@nお嬢様を演じているんですから…",
-   "en": ""
+   "en": "I'm only playing an ojousama because you asked me to..."
   },
   {
    "id": "adv_05_29#0051",
@@ -416,7 +416,7 @@
    "off": 3073,
    "bytes": 24,
    "jp": "忘れてしまったんですか？",
-   "en": ""
+   "en": "Did you forget?"
   },
   {
    "id": "adv_05_29#0053",
@@ -432,7 +432,7 @@
    "off": 3129,
    "bytes": 54,
    "jp": "……うん。@nそうですよね。@n忘れるはずありませんよね。",
-   "en": ""
+   "en": "...Right. Of course. There's no way you'd forget."
   },
   {
    "id": "adv_05_29#0055",
@@ -448,7 +448,7 @@
    "off": 3235,
    "bytes": 44,
    "jp": "へ？　なら、なんで@n洗濯をしているのかって？",
-   "en": ""
+   "en": "Huh? Then why am I doing the laundry, you ask?"
   },
   {
    "id": "adv_05_29#0057",
@@ -464,7 +464,7 @@
    "off": 3331,
    "bytes": 68,
    "jp": "………えっと、@nこれは趣味です、趣味！@nお嬢様にも趣味は必要ですよ！",
-   "en": ""
+   "en": ".........Um, this is a hobby, a hobby! Even an ojousama needs hobbies!"
   },
   {
    "id": "adv_05_29#0059",
@@ -480,7 +480,7 @@
    "off": 3474,
    "bytes": 24,
    "jp": "私の笑顔の秘密ですか！？",
-   "en": ""
+   "en": "The secret behind my smile?!"
   },
   {
    "id": "adv_05_29#0061",
@@ -496,7 +496,7 @@
    "off": 3550,
    "bytes": 38,
    "jp": "うーん…@n秘密なんてないんですけどね。",
-   "en": ""
+   "en": "Hmm... There isn't really a secret, though."
   },
   {
    "id": "adv_05_29#0063",
@@ -512,7 +512,7 @@
    "off": 3640,
    "bytes": 72,
    "jp": "え？　そうですか…。@nつまらないですか…。@nじゃあ、秘密作っちゃいます！",
-   "en": ""
+   "en": "Huh? Really...? You think that's boring...? Then I'll make up a secret!"
   },
   {
    "id": "adv_05_29#0065",
@@ -528,7 +528,7 @@
    "off": 3764,
    "bytes": 28,
    "jp": "…実は心は笑ってないんです！",
-   "en": ""
+   "en": "...Actually, I'm not smiling on the inside!"
   },
   {
    "id": "adv_05_29#0067",
@@ -544,7 +544,7 @@
    "off": 3844,
    "bytes": 52,
    "jp": "キレるとモンスターのような@n超人になってしまいます！",
-   "en": ""
+   "en": "When I snap, I turn into a monstrous superhuman!"
   },
   {
    "id": "adv_05_29#0069",
@@ -560,7 +560,7 @@
    "off": 3948,
    "bytes": 72,
    "jp": "……どうでしょう？@n我ながら、かなり秘密っぽいと@n思っているのですが…。",
-   "en": ""
+   "en": "...How's that? I think it sounds pretty secret, if I do say so myself..."
   },
   {
    "id": "adv_05_29#0071",
@@ -576,7 +576,7 @@
    "off": 4091,
    "bytes": 46,
    "jp": "……はい？@n小物作りを@n教えてほしいんですか？",
-   "en": ""
+   "en": "...Pardon? You want me to teach you how to make crafts?"
   },
   {
    "id": "adv_05_29#0073",
@@ -592,7 +592,7 @@
    "off": 4169,
    "bytes": 22,
    "jp": "私はかまいませんけど…",
-   "en": ""
+   "en": "I don't mind, but..."
   },
   {
    "id": "adv_05_29#0075",
@@ -608,7 +608,7 @@
    "off": 4243,
    "bytes": 64,
    "jp": "おばあちゃんから@n教えてもらった縫い方しか@n教えられませんけど。",
-   "en": ""
+   "en": "I can only teach you the stitches my grandma taught me."
   },
   {
    "id": "adv_05_29#0077",
@@ -624,7 +624,7 @@
    "off": 4359,
    "bytes": 68,
    "jp": "では、“フェルトで作る@nクマさんと秘密の花園”から@nいきましょうか！",
-   "en": ""
+   "en": "Then let's start with \"Felt Teddy Bears and the Secret Garden\"!"
   },
   {
    "id": "adv_05_29#0079",
@@ -640,7 +640,7 @@
    "off": 4471,
    "bytes": 28,
    "jp": "え？　やっぱりいいんですか？",
-   "en": ""
+   "en": "Huh? You've changed your mind?"
   },
   {
    "id": "adv_05_29#0081",
@@ -656,7 +656,7 @@
    "off": 4551,
    "bytes": 38,
    "jp": "とても簡単で@n優しいデザインですのに…",
-   "en": ""
+   "en": "And it's such an easy, gentle design..."
   },
   {
    "id": "adv_05_29#0083",
@@ -672,7 +672,7 @@
    "off": 4660,
    "bytes": 62,
    "jp": "メガネキャラはクール…@nという理論は、@nどこから来たんですか？",
-   "en": ""
+   "en": "Where does this theory that glasses characters are cool come from?"
   },
   {
    "id": "adv_05_29#0085",
@@ -688,7 +688,7 @@
    "off": 4774,
    "bytes": 58,
    "jp": "でも、あなたが@nクールな私の一面も@n望んでいるのでしたら、",
-   "en": ""
+   "en": "But if you're hoping to see a cool side of me,"
   },
   {
    "id": "adv_05_29#0087",
@@ -704,7 +704,7 @@
    "off": 4884,
    "bytes": 48,
    "jp": "お嬢様として@n期待に答えなければ@nいけませんね。",
-   "en": ""
+   "en": "then as an ojousama, I have to live up to your expectations."
   },
   {
    "id": "adv_05_29#0089",
@@ -736,7 +736,7 @@
    "off": 5056,
    "bytes": 40,
    "jp": "……で、なにをすれば@nいいのでしょうか？",
-   "en": ""
+   "en": "...So, what should I do?"
   },
   {
    "id": "adv_05_29#0093",
@@ -752,7 +752,7 @@
    "off": 5159,
    "bytes": 12,
    "jp": "運動ですか？",
-   "en": ""
+   "en": "Exercise?"
   },
   {
    "id": "adv_05_29#0095",
@@ -768,7 +768,7 @@
    "off": 5211,
    "bytes": 28,
    "jp": "あまり得意ではないのですが…",
-   "en": ""
+   "en": "I'm not very good at it..."
   },
   {
    "id": "adv_05_29#0097",
@@ -784,7 +784,7 @@
    "off": 5279,
    "bytes": 46,
    "jp": "ソフトボール投げは@n後ろに投げてしまいますし、",
-   "en": ""
+   "en": "When I throw a softball, it goes backward,"
   },
   {
    "id": "adv_05_29#0099",
@@ -800,7 +800,7 @@
    "off": 5365,
    "bytes": 56,
    "jp": "反復横跳びは、@nずっと同じ方向に@n跳んでしまいましたし、",
-   "en": ""
+   "en": "in the side-step test, I kept jumping in the same direction,"
   },
   {
    "id": "adv_05_29#0101",
@@ -816,7 +816,7 @@
    "off": 5461,
    "bytes": 54,
    "jp": "５０メートル走では、@n３つ隣のコースを@n走ってました…",
-   "en": ""
+   "en": "and in the 50-meter dash, I ran three lanes over..."
   },
   {
    "id": "adv_05_29#0103",
@@ -832,7 +832,7 @@
    "off": 5567,
    "bytes": 36,
    "jp": "…もう、勘弁して@nいただけませんか？",
-   "en": ""
+   "en": "...Could you please give me a break already?"
   },
   {
    "id": "adv_05_29#0105",
@@ -848,7 +848,7 @@
    "off": 5674,
    "bytes": 42,
    "jp": "ミステリアスって、@n人の名前っぽいですね。",
-   "en": ""
+   "en": "\"Mysterious\" sounds kind of like a person's name, doesn't it?"
   },
   {
    "id": "adv_05_29#0107",
@@ -864,7 +864,7 @@
    "off": 5748,
    "bytes": 44,
    "jp": "…はい、無茶振りなのは@nわかっていますから…",
-   "en": ""
+   "en": "...Yes, I know it's an impossible request..."
   },
   {
    "id": "adv_05_29#0109",
@@ -880,7 +880,7 @@
    "off": 5832,
    "bytes": 54,
    "jp": "ヨーロッパの方とか、@nそういう名前が@n多くないですか？",
-   "en": ""
+   "en": "Aren't there lots of names like that in Europe and places?"
   },
   {
    "id": "adv_05_29#0111",
@@ -896,7 +896,7 @@
    "off": 5930,
    "bytes": 60,
    "jp": "サキテリアスとか、@nサキストテレスとか、@nサキレオンとか……",
-   "en": ""
+   "en": "Like Sakiterious, or Sakistotle, or Sakipoleon..."
   },
   {
    "id": "adv_05_29#0113",
@@ -928,7 +928,7 @@
    "off": 6086,
    "bytes": 46,
    "jp": "…はい、無茶振りなのは@nわかっていましたから…",
-   "en": ""
+   "en": "...Yes, I knew it was an impossible request..."
   },
   {
    "id": "adv_05_29#0117",
@@ -944,7 +944,7 @@
    "off": 6184,
    "bytes": 44,
    "jp": "もうこのお題、@n勘弁していただけませんか…。",
-   "en": ""
+   "en": "Could you please let me off this topic already..."
   }
  ]
 }

@@ -16,7 +16,7 @@
    "off": 329,
    "bytes": 22,
    "jp": "やっと、終わりました。",
-   "en": ""
+   "en": "At last, it is over."
   },
   {
    "id": "adv_04_25b#0003",
@@ -32,7 +32,7 @@
    "off": 391,
    "bytes": 36,
    "jp": "めでたしめでたし…@nなのでしょうか。",
-   "en": ""
+   "en": "And they lived happily ever after... I wonder."
   },
   {
    "id": "adv_04_25b#0005",
@@ -48,7 +48,7 @@
    "off": 495,
    "bytes": 38,
    "jp": "まあ、今日のところは@n帰りましょうか。",
-   "en": ""
+   "en": "Well, shall we go home for today?"
   },
   {
    "id": "adv_04_25b#0007",
@@ -80,7 +80,7 @@
    "off": 629,
    "bytes": 14,
    "jp": "……ところで。",
-   "en": ""
+   "en": "...By the way."
   },
   {
    "id": "adv_04_25b#0011",
@@ -96,7 +96,7 @@
    "off": 711,
    "bytes": 24,
    "jp": "お屋敷はどちらでしょう？",
-   "en": ""
+   "en": "Which way is the mansion?"
   }
  ]
 }

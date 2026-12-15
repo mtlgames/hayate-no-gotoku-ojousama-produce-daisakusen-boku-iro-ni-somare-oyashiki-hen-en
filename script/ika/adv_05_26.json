@@ -16,7 +16,7 @@
    "off": 385,
    "bytes": 56,
    "jp": "おはようございます！@n今日はあなたに@n報告があるんです！",
-   "en": ""
+   "en": "Good morning! I have something to tell you today!"
   },
   {
    "id": "adv_05_26#0003",
@@ -32,7 +32,7 @@
    "off": 473,
    "bytes": 48,
    "jp": "わ、私が、@nあ、あなたに@nご報告したかったのは…",
-   "en": ""
+   "en": "Wh-what I wanted t-to tell you is..."
   },
   {
    "id": "adv_05_26#0005",
@@ -48,7 +48,7 @@
    "off": 573,
    "bytes": 32,
    "jp": "…………あ、あの。@n…………私。",
-   "en": ""
+   "en": "............U-um. ............I..."
   },
   {
    "id": "adv_05_26#0007",
@@ -64,7 +64,7 @@
    "off": 649,
    "bytes": 50,
    "jp": "き、昨日までの……ヒッ！！@nひ、日々が……ヒェ！！",
-   "en": ""
+   "en": "Th-the days up until yesterday... *hic*!! W-were... *hic*!!"
   },
   {
    "id": "adv_05_26#0009",
@@ -80,7 +80,7 @@
    "off": 773,
    "bytes": 32,
    "jp": "…ひ、ヒェック！！@nヒェック！！",
-   "en": ""
+   "en": "...*Hic*!! *Hic*!!"
   },
   {
    "id": "adv_05_26#0011",
@@ -96,7 +96,7 @@
    "off": 867,
    "bytes": 54,
    "jp": "…き、き、緊張して@nしゃっくりがっ！！@n…ヒェック！！",
-   "en": ""
+   "en": "...I-I-I'm so nervous I got the hiccups!! ...*Hic*!!"
   },
   {
    "id": "adv_05_26#0013",
@@ -112,7 +112,7 @@
    "off": 1019,
    "bytes": 64,
    "jp": "……は、はい！？@n湯飲みの向こう側から水を@n飲むといいんですか？",
-   "en": ""
+   "en": "...Wh-what?! I should drink water from the far side of the cup?"
   },
   {
    "id": "adv_05_26#0015",
@@ -144,7 +144,7 @@
    "off": 1163,
    "bytes": 42,
    "jp": "な、なんだか無事に@nとまったみたいです…。",
-   "en": ""
+   "en": "Th-they seem to have stopped, thankfully..."
   },
   {
    "id": "adv_05_26#0019",
@@ -160,7 +160,7 @@
    "off": 1261,
    "bytes": 58,
    "jp": "なんだか最後まで、@nあなたのお世話に@nなりっぱなしですね。",
-   "en": ""
+   "en": "It seems I've relied on you right up to the very end."
   },
   {
    "id": "adv_05_26#0021",
@@ -176,7 +176,7 @@
    "off": 1383,
    "bytes": 30,
    "jp": "それで、報告…@nなんですが…。",
-   "en": ""
+   "en": "So, about what I wanted to tell you..."
   },
   {
    "id": "adv_05_26#0023",
@@ -192,7 +192,7 @@
    "off": 1453,
    "bytes": 40,
    "jp": "…………で、では、@n今度こそ落ち着いて。",
-   "en": ""
+   "en": "............W-well then, calmly this time."
   },
   {
    "id": "adv_05_26#0025",
@@ -224,7 +224,7 @@
    "off": 1633,
    "bytes": 56,
    "jp": "あの、@n早速願いが叶いましたよ？@n昨日、夢を見たんです。",
-   "en": ""
+   "en": "Um, my wish came true right away, you know? I had a dream last night."
   },
   {
    "id": "adv_05_26#0029",
@@ -240,7 +240,7 @@
    "off": 1731,
    "bytes": 46,
    "jp": "夢を現実にするために、@n協力してもらえますか？",
-   "en": ""
+   "en": "Will you help me make that dream come true?"
   },
   {
    "id": "adv_05_26#0031",
@@ -256,7 +256,7 @@
    "off": 1819,
    "bytes": 44,
    "jp": "あなたと一緒にいる毎日が@n楽しかったって……",
-   "en": ""
+   "en": "Every day I spent with you was so much fun..."
   },
   {
    "id": "adv_05_26#0033",
@@ -272,7 +272,7 @@
    "off": 1905,
    "bytes": 28,
    "jp": "そんなふうに@n思えたから……",
-   "en": ""
+   "en": "Because I came to feel that way..."
   },
   {
    "id": "adv_05_26#0035",
@@ -288,7 +288,7 @@
    "off": 1975,
    "bytes": 40,
    "jp": "……今度は@n私にお世話……させてください",
-   "en": ""
+   "en": "...this time, please... let me take care of you."
   }
  ]
 }

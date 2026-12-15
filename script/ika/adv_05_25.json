@@ -16,7 +16,7 @@
    "off": 375,
    "bytes": 24,
    "jp": "これが…伝説の樹ですか。",
-   "en": ""
+   "en": "So this is... the Legendary Tree."
   },
   {
    "id": "adv_05_25#0003",
@@ -32,7 +32,7 @@
    "off": 427,
    "bytes": 26,
    "jp": "では…願い事を言うがいい。",
-   "en": ""
+   "en": "Now... speak thy wish."
   },
   {
    "id": "adv_05_25#0005",
@@ -48,7 +48,7 @@
    "off": 505,
    "bytes": 24,
    "jp": "へ？　@nまだ心の準備が！",
-   "en": ""
+   "en": "Huh? I'm not ready yet!"
   },
   {
    "id": "adv_05_25#0007",
@@ -64,7 +64,7 @@
    "off": 573,
    "bytes": 34,
    "jp": "ちょ…！@nちょっと待ってください！",
-   "en": ""
+   "en": "Wai...! Please wait a moment!"
   },
   {
    "id": "adv_05_25#0009",
@@ -80,7 +80,7 @@
    "off": 635,
    "bytes": 36,
    "jp": "わかった…@nそなたの願いを叶えよう！",
-   "en": ""
+   "en": "Very well... I shall grant thy wish!"
   },
   {
    "id": "adv_05_25#0011",
@@ -96,7 +96,7 @@
    "off": 739,
    "bytes": 56,
    "jp": "へ？　いや！！@n今のはお願いじゃなくてですね！@nちょ！！",
-   "en": ""
+   "en": "Huh? No!! That wasn't a wish, you see! Hey!!"
   },
   {
    "id": "adv_05_25#0013",
@@ -112,7 +112,7 @@
    "off": 829,
    "bytes": 46,
    "jp": "……安心しろ。@nちょっとからかってみただけだ。",
-   "en": ""
+   "en": "...Relax. I was just messing with you."
   },
   {
    "id": "adv_05_25#0015",
@@ -128,7 +128,7 @@
    "off": 919,
    "bytes": 64,
    "jp": "…………なんだか@nあまり好きになれない@nタイプの樹っぽいですね…",
-   "en": ""
+   "en": "............This seems like the kind of tree I can't really bring myself to like..."
   },
   {
    "id": "adv_05_25#0017",
@@ -144,7 +144,7 @@
    "off": 1035,
    "bytes": 38,
    "jp": "まあ、気を取り直して…@n私の願いとは…",
-   "en": ""
+   "en": "Well, pulling myself together... My wish is..."
   },
   {
    "id": "adv_05_25#0019",
@@ -160,7 +160,7 @@
    "off": 1139,
    "bytes": 18,
    "jp": "夢でも、いいので…",
-   "en": ""
+   "en": "Even if it's only in a dream..."
   },
   {
    "id": "adv_05_25#0021",
@@ -176,7 +176,7 @@
    "off": 1189,
    "bytes": 12,
    "jp": "今度は私が…",
-   "en": ""
+   "en": "this time, I'd like..."
   },
   {
    "id": "adv_05_25#0023",
@@ -192,7 +192,7 @@
    "off": 1255,
    "bytes": 14,
    "jp": "メイドとして…",
-   "en": ""
+   "en": "as a maid..."
   },
   {
    "id": "adv_05_25#0025",
@@ -208,7 +208,7 @@
    "off": 1309,
    "bytes": 48,
    "jp": "ここにいる、@nこの方のお世話を@nしてみたいです。",
-   "en": ""
+   "en": "to take care of this person right here."
   },
   {
    "id": "adv_05_25#0027",
@@ -224,7 +224,7 @@
    "off": 1385,
    "bytes": 16,
    "jp": "………わかった。",
-   "en": ""
+   "en": ".........Very well."
   },
   {
    "id": "adv_05_25#0029",
@@ -256,7 +256,7 @@
    "off": 1463,
    "bytes": 24,
    "jp": "じゃ、今晩の夢はそれで。",
-   "en": ""
+   "en": "So, that'll be tonight's dream, then."
   },
   {
    "id": "adv_05_25#0033",
@@ -272,7 +272,7 @@
    "off": 1555,
    "bytes": 52,
    "jp": "…ええっ！？@nいや、ちょ！！@nまた私、余計な事を！！",
-   "en": ""
+   "en": "...Whaaat?! No, wait!! Why did I have to mention dreams?!"
   },
   {
    "id": "adv_05_25#0035",
@@ -288,7 +288,7 @@
    "off": 1641,
    "bytes": 20,
    "jp": "では、さらばだ……。",
-   "en": ""
+   "en": "Then... farewell..."
   },
   {
    "id": "adv_05_25#0037",
@@ -304,7 +304,7 @@
    "off": 1743,
    "bytes": 52,
    "jp": "……ちょ！@nちょっと待ってください！@n……そんなぁ。",
-   "en": ""
+   "en": "...Wai-! Please wait a moment! ...That's not fair."
   },
   {
    "id": "adv_05_25#0039",
@@ -336,7 +336,7 @@
    "off": 1885,
    "bytes": 36,
    "jp": "……でも、いつも@n思ってたんですよ。",
-   "en": ""
+   "en": "...But there's something I've always wanted to do."
   },
   {
    "id": "adv_05_25#0043",
@@ -352,7 +352,7 @@
    "off": 1973,
    "bytes": 60,
    "jp": "やっぱり私はメイドですから、@nあなたにお仕えしてみたいって。",
-   "en": ""
+   "en": "I'm a maid at heart, after all. I've always wanted to serve you."
   },
   {
    "id": "adv_05_25#0045",
@@ -368,7 +368,7 @@
    "off": 2133,
    "bytes": 70,
    "jp": "本当ですよ！@n……でも、お嬢様としてでも@nご一緒できて楽しかったです。",
-   "en": ""
+   "en": "It's true! ...But being with you as an ojousama was fun too."
   },
   {
    "id": "adv_05_25#0047",
@@ -384,7 +384,7 @@
    "off": 2227,
    "bytes": 46,
    "jp": "あの…@n３ヶ月前と比べて、@n私のお嬢様キャラは",
-   "en": ""
+   "en": "Um... compared to three months ago, my ojousama character"
   },
   {
    "id": "adv_05_25#0049",
@@ -400,7 +400,7 @@
    "off": 2297,
    "bytes": 34,
    "jp": "けっこう様に@nなってきましたよね？",
-   "en": ""
+   "en": "has gotten pretty convincing, hasn't it?"
   },
   {
    "id": "adv_05_25#0051",
@@ -416,7 +416,7 @@
    "off": 2355,
    "bytes": 40,
    "jp": "……そうですか！@nありがとうございます。",
-   "en": ""
+   "en": "...Really?! Thank you very much."
   },
   {
    "id": "adv_05_25#0053",
@@ -432,7 +432,7 @@
    "off": 2419,
    "bytes": 62,
    "jp": "これからはお嬢様でも、@nメイドでも、@nどちらでも大丈夫ですよ。",
-   "en": ""
+   "en": "From now on, I'll be fine either way, as an ojousama or as a maid."
   },
   {
    "id": "adv_05_25#0055",
@@ -448,7 +448,7 @@
    "off": 2505,
    "bytes": 46,
    "jp": "それに、@nあなたの執事も@nとても素敵でしたよ！",
-   "en": ""
+   "en": "And you made a wonderful butler, too!"
   },
   {
    "id": "adv_05_25#0057",
@@ -464,7 +464,7 @@
    "off": 2575,
    "bytes": 24,
    "jp": "じゃあ、帰りましょうか！",
-   "en": ""
+   "en": "Well then, shall we head home?"
   }
  ]
 }

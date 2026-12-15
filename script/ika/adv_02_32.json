@@ -16,7 +16,7 @@
    "off": 468,
    "bytes": 40,
    "jp": "あなたと話すのって、@nとっても楽しいわ。",
-   "en": ""
+   "en": "Talking with you is so much fun."
   },
   {
    "id": "adv_02_32#0003",
@@ -32,7 +32,7 @@
    "off": 564,
    "bytes": 50,
    "jp": "どうしてかしら？@nまだ会って、@n間もないのに……。",
-   "en": ""
+   "en": "I wonder why? We've only just met..."
   },
   {
    "id": "adv_02_32#0005",
@@ -48,7 +48,7 @@
    "off": 678,
    "bytes": 16,
    "jp": "え？@n……魔法？",
-   "en": ""
+   "en": "Huh? ...Magic?"
   },
   {
    "id": "adv_02_32#0007",
@@ -64,7 +64,7 @@
    "off": 748,
    "bytes": 18,
    "jp": "あら、@n言うわね。",
-   "en": ""
+   "en": "My, aren't you smooth."
   },
   {
    "id": "adv_02_32#0009",
@@ -80,7 +80,7 @@
    "off": 822,
    "bytes": 32,
    "jp": "でも、本当にそうかも、@n私……。",
-   "en": ""
+   "en": "But maybe you really did cast a spell on me. I..."
   },
   {
    "id": "adv_02_32#0011",
@@ -96,7 +96,7 @@
    "off": 918,
    "bytes": 32,
    "jp": "って…！！@nな、何でもないわよ！",
-   "en": ""
+   "en": "W-wait...!! N-never mind!"
   },
   {
    "id": "adv_02_32#0013",
@@ -112,7 +112,7 @@
    "off": 1012,
    "bytes": 78,
    "jp": "とにかくコンテストが終わる@nまで、こうやってずっと、一緒に笑っていましょうね。",
-   "en": ""
+   "en": "Anyway, until the contest is over, let's keep laughing together like this, okay?"
   },
   {
    "id": "adv_02_32#0015",
@@ -144,7 +144,7 @@
    "off": 1202,
    "bytes": 10,
    "jp": "……ねえ。",
-   "en": ""
+   "en": "...Hey."
   },
   {
    "id": "adv_02_32#0019",
@@ -160,7 +160,7 @@
    "off": 1256,
    "bytes": 64,
    "jp": "あなた、どうせ、@nコンテストが終わったら、@nいなくなるんでしょ？",
-   "en": ""
+   "en": "You're going to leave once the contest is over anyway, aren't you?"
   },
   {
    "id": "adv_02_32#0021",
@@ -176,7 +176,7 @@
    "off": 1364,
    "bytes": 50,
    "jp": "だったら、@n半端に声をかけて、@n仲良くしないでよ。",
-   "en": ""
+   "en": "Then don't go getting close to me if you're just going to leave."
   },
   {
    "id": "adv_02_32#0023",
@@ -192,7 +192,7 @@
    "off": 1462,
    "bytes": 26,
    "jp": "それって……@n何だか……。",
-   "en": ""
+   "en": "That's just... kind of..."
   },
   {
    "id": "adv_02_32#0025",
@@ -224,7 +224,7 @@
    "off": 1604,
    "bytes": 40,
    "jp": "ちょっと情緒不安定かも。@nごめんなさい。",
-   "en": ""
+   "en": "Maybe I'm a little emotionally unstable. I'm sorry."
   },
   {
    "id": "adv_02_32#0029",
@@ -240,7 +240,7 @@
    "off": 1696,
    "bytes": 30,
    "jp": "少しだけ、@nひとりにして……。",
-   "en": ""
+   "en": "Leave me alone... just for a little while..."
   },
   {
    "id": "adv_02_32#0031",
@@ -256,7 +256,7 @@
    "off": 1808,
    "bytes": 38,
    "jp": "もっと強力な@n新必殺技はないかしらね。",
-   "en": ""
+   "en": "I wonder if there's an even stronger new special move."
   },
   {
    "id": "adv_02_32#0033",
@@ -272,7 +272,7 @@
    "off": 1912,
    "bytes": 46,
    "jp": "お嬢様と執事が@n力を合わせて…@nラブラブ……。",
-   "en": ""
+   "en": "The ojousama and butler join forces... all lovey-dovey..."
   },
   {
    "id": "adv_02_32#0035",
@@ -304,7 +304,7 @@
    "off": 2084,
    "bytes": 76,
    "jp": "え？　執事はコンテストに@n直接参加できませんって？@nそっ……それはそうよね！",
-   "en": ""
+   "en": "Huh? Butlers can't take part in the contest directly? R-right, of course!"
   },
   {
    "id": "adv_02_32#0039",
@@ -320,7 +320,7 @@
    "off": 2232,
    "bytes": 36,
    "jp": "私ったら……@n何を考えてたのかしら？",
-   "en": ""
+   "en": "What on earth was I thinking...?"
   },
   {
    "id": "adv_02_32#0041",
@@ -336,7 +336,7 @@
    "off": 2371,
    "bytes": 58,
    "jp": "「面・胴・小手・@n突きーーーー！！」@nって必殺技を使うと、",
-   "en": ""
+   "en": "When I use my special move, \"Men! Do! Kote! Tsukiiii!!\","
   },
   {
    "id": "adv_02_32#0043",
@@ -352,7 +352,7 @@
    "off": 2485,
    "bytes": 50,
    "jp": "剣道の基本動作を@nすべて見せた形に、@nなるのよね。",
-   "en": ""
+   "en": "it ends up showing off all the basic moves of kendo."
   },
   {
    "id": "adv_02_32#0045",
@@ -368,7 +368,7 @@
    "off": 2609,
    "bytes": 32,
    "jp": "それで、@n最近わかったんだけど。",
-   "en": ""
+   "en": "And I recently found something out."
   },
   {
    "id": "adv_02_32#0047",
@@ -384,7 +384,7 @@
    "off": 2713,
    "bytes": 66,
    "jp": "面と胴と突きはいいとして、@n小手は意外とわかりづらい@n技みたいね。",
-   "en": ""
+   "en": "Men, do and tsuki are fine, but kote seems to be surprisingly hard to follow."
   },
   {
    "id": "adv_02_32#0049",
@@ -400,7 +400,7 @@
    "off": 2827,
    "bytes": 42,
    "jp": "初めて見たって人が、@nけっこういるとかで。",
-   "en": ""
+   "en": "Apparently quite a few people said they'd never seen it before."
   },
   {
    "id": "adv_02_32#0051",
@@ -416,7 +416,7 @@
    "off": 2913,
    "bytes": 46,
    "jp": "コンテストが部活の@nいい宣伝になってるみたい。",
-   "en": ""
+   "en": "It seems the contest is turning into good publicity for the club."
   },
   {
    "id": "adv_02_32#0053",
@@ -432,7 +432,7 @@
    "off": 3033,
    "bytes": 48,
    "jp": "意外な展開だったけど、@nこれで部員も増えるかも。",
-   "en": ""
+   "en": "It was unexpected, but this might get us more members."
   },
   {
    "id": "adv_02_32#0055",
@@ -448,7 +448,7 @@
    "off": 3133,
    "bytes": 32,
    "jp": "あなたのおかげね。@nありがとう。",
-   "en": ""
+   "en": "It's all thanks to you. Thank you."
   },
   {
    "id": "adv_02_32#0057",
@@ -464,7 +464,7 @@
    "off": 3375,
    "bytes": 68,
    "jp": "まあ……まあたまには@n素直じゃなかったことも@nあったかもだけど……。",
-   "en": ""
+   "en": "W-well... maybe there were times when I wasn't being honest..."
   },
   {
    "id": "adv_02_32#0059",
@@ -480,7 +480,7 @@
    "off": 3499,
    "bytes": 56,
    "jp": "でもたまによ！@nごくたまに！@nあくまでレアケースとして！",
-   "en": ""
+   "en": "But only sometimes! Very rarely! Strictly as a rare case!"
   },
   {
    "id": "adv_02_32#0061",
@@ -496,7 +496,7 @@
    "off": 3627,
    "bytes": 72,
    "jp": "だっ……だから、@nそういうとき、もう少し、@n素直になれればって思うけど、",
-   "en": ""
+   "en": "S-so at times like that, I do wish I could be a little more honest,"
   },
   {
    "id": "adv_02_32#0063",
@@ -512,7 +512,7 @@
    "off": 3741,
    "bytes": 58,
    "jp": "……いつだって、@nもう少しだけ、@n素直になりたいんだけど、",
-   "en": ""
+   "en": "...I always want to be just a little more honest, but"
   },
   {
    "id": "adv_02_32#0065",
@@ -528,7 +528,7 @@
    "off": 3853,
    "bytes": 46,
    "jp": "なぜだか@nなかなかうまく@nいかないのよね……。",
-   "en": ""
+   "en": "for some reason, it never quite works out..."
   },
   {
    "id": "adv_02_32#0067",
@@ -544,7 +544,7 @@
    "off": 3954,
    "bytes": 58,
    "jp": "剣道部って言えば、@n以前はナギも@n剣道部に入っていたのよ。",
-   "en": ""
+   "en": "Speaking of the kendo club, Nagi used to be in it too."
   },
   {
    "id": "adv_02_32#0069",
@@ -560,7 +560,7 @@
    "off": 4068,
    "bytes": 64,
    "jp": "防具や竹刀が重くて、@nうまく動けないとかで、@n来なくなったけど。",
-   "en": ""
+   "en": "She stopped coming, though, saying the armor and shinai were too heavy to move in."
   },
   {
    "id": "adv_02_32#0071",
@@ -576,7 +576,7 @@
    "off": 4194,
    "bytes": 44,
    "jp": "子供用を使えばいいって、@n薦めたんだけどね。",
-   "en": ""
+   "en": "I did suggest she use the kids' size..."
   },
   {
    "id": "adv_02_32#0073",
@@ -592,7 +592,7 @@
    "off": 4302,
    "bytes": 48,
    "jp": "ねえ、やっぱりあなたも@n剣道、興味あるんでしょ？",
-   "en": ""
+   "en": "Hey, you're interested in kendo too, aren't you?"
   },
   {
    "id": "adv_02_32#0075",
@@ -608,7 +608,7 @@
    "off": 4394,
    "bytes": 28,
    "jp": "大丈夫、@n教えてあげるわよ。",
-   "en": ""
+   "en": "Don't worry, I'll teach you."
   },
   {
    "id": "adv_02_32#0077",
@@ -624,7 +624,7 @@
    "off": 4484,
    "bytes": 34,
    "jp": "私がちゃんと、@n手取り足取り……。",
-   "en": ""
+   "en": "I'll be right there to hold your hand every step of the way..."
   },
   {
    "id": "adv_02_32#0079",
@@ -656,7 +656,7 @@
    "off": 4666,
    "bytes": 64,
    "jp": "とっ……とにかく、@nケガのないようにしっかり@n教えてあげるから！",
-   "en": ""
+   "en": "A-anyway, I'll teach you properly so you don't get hurt!"
   },
   {
    "id": "adv_02_32#0083",
@@ -672,7 +672,7 @@
    "off": 4792,
    "bytes": 34,
    "jp": "まずは竹刀の持ち方から、@n……ね？",
-   "en": ""
+   "en": "First, how to hold the shinai... okay?"
   },
   {
    "id": "adv_02_32#0085",
@@ -688,7 +688,7 @@
    "off": 4893,
    "bytes": 18,
    "jp": "正義感が強いって？",
-   "en": ""
+   "en": "I have a strong sense of justice?"
   },
   {
    "id": "adv_02_32#0087",
@@ -720,7 +720,7 @@
    "off": 5017,
    "bytes": 12,
    "jp": "どうかしら？",
-   "en": ""
+   "en": "I wonder."
   },
   {
    "id": "adv_02_32#0091",
@@ -736,7 +736,7 @@
    "off": 5083,
    "bytes": 54,
    "jp": "私生徒会長だから、@n困っている生徒は@n放置できないし。",
-   "en": ""
+   "en": "I'm the student council president, so I can't leave a student in trouble alone."
   },
   {
    "id": "adv_02_32#0093",
@@ -752,7 +752,7 @@
    "off": 5199,
    "bytes": 70,
    "jp": "そうでなくても、@n困っている人を見ると、@n放ってはおけない性質だけど。",
-   "en": ""
+   "en": "Even if I weren't, I'm the type who can't ignore someone in trouble."
   },
   {
    "id": "adv_02_32#0095",
@@ -768,7 +768,7 @@
    "off": 5319,
    "bytes": 36,
    "jp": "別に正義の味方って@nつもりもないし…",
-   "en": ""
+   "en": "It's not like I think I'm some champion of justice..."
   },
   {
    "id": "adv_02_32#0097",
@@ -784,7 +784,7 @@
    "off": 5413,
    "bytes": 22,
    "jp": "……ううん、違うわね。",
-   "en": ""
+   "en": "...No, that's not it."
   },
   {
    "id": "adv_02_32#0099",
@@ -800,7 +800,7 @@
    "off": 5489,
    "bytes": 70,
    "jp": "正義の味方なんて@nいなくてもいいくらい、@n問題が起きないのが一番よね。",
-   "en": ""
+   "en": "Best of all is no trouble happening, so there's no need for a champion of justice."
   },
   {
    "id": "adv_02_32#0101",
@@ -816,7 +816,7 @@
    "off": 5607,
    "bytes": 68,
    "jp": "へ？　カッコいい？@nそ…そんな、当然のことを@n言ってるだけで、私…！",
-   "en": ""
+   "en": "Huh? Cool? Wh-what, I'm just saying the obvious...!"
   },
   {
    "id": "adv_02_32#0103",
@@ -832,7 +832,7 @@
    "off": 5747,
    "bytes": 20,
    "jp": "でも……ありがとう。",
-   "en": ""
+   "en": "But... thank you."
   },
   {
    "id": "adv_02_32#0105",
@@ -848,7 +848,7 @@
    "off": 5840,
    "bytes": 36,
    "jp": "１年生で生徒会長なんて@nすごいって？",
-   "en": ""
+   "en": "It's amazing to be student council president as a first-year?"
   },
   {
    "id": "adv_02_32#0107",
@@ -864,7 +864,7 @@
    "off": 5920,
    "bytes": 52,
    "jp": "そうね。@nでも、私が初めてって、@nわけじゃないから。",
-   "en": ""
+   "en": "I suppose. But I'm not the first one."
   },
   {
    "id": "adv_02_32#0109",
@@ -880,7 +880,7 @@
    "off": 6008,
    "bytes": 80,
    "jp": "もうひとりいたんですって。@nすごい飛び級の天才少女が、@n２期連続で務めたそうよ。",
-   "en": ""
+   "en": "Apparently there was another: a grade-skipping genius girl who served two terms in a row."
   },
   {
    "id": "adv_02_32#0111",
@@ -896,7 +896,7 @@
    "off": 6162,
    "bytes": 72,
    "jp": "でも、生徒のことを@n大切に思う気持ちでは@nその人に負けていないつもりよ。",
-   "en": ""
+   "en": "But when it comes to caring about the students, I don't think I lose to her."
   },
   {
    "id": "adv_02_32#0113",
@@ -912,7 +912,7 @@
    "off": 6298,
    "bytes": 38,
    "jp": "私、いい生徒会長に@nなれてるのかしら？",
-   "en": ""
+   "en": "I wonder if I'm being a good student council president."
   },
   {
    "id": "adv_02_32#0115",
@@ -928,7 +928,7 @@
    "off": 6392,
    "bytes": 32,
    "jp": "応援してくれるの？@nありがとう。",
-   "en": ""
+   "en": "You're rooting for me? Thank you."
   },
   {
    "id": "adv_02_32#0117",
@@ -944,7 +944,7 @@
    "off": 6491,
    "bytes": 66,
    "jp": "そ、そんなに着て欲しいの？@nどうしても、@n着て欲しいっていうの…？",
-   "en": ""
+   "en": "Y-you want me to wear it that much? You really, truly want me to wear it...?"
   },
   {
    "id": "adv_02_32#0119",
@@ -960,7 +960,7 @@
    "off": 6601,
    "bytes": 38,
    "jp": "泣くほど、@n着て欲しいっていうのね…。",
-   "en": ""
+   "en": "You want me to wear it so badly you're crying..."
   },
   {
    "id": "adv_02_32#0121",
@@ -992,7 +992,7 @@
    "off": 6761,
    "bytes": 54,
    "jp": "仕方ないわね。@nちょっと合わせるだけ、@nだからね……。",
-   "en": ""
+   "en": "Fine, then. I'm only holding it up against me, okay..."
   },
   {
    "id": "adv_02_32#0125",
@@ -1008,7 +1008,7 @@
    "off": 6915,
    "bytes": 52,
    "jp": "ほら！@nだから言ったじゃない！@nやっぱり私には……。",
-   "en": ""
+   "en": "See! I told you so! It just doesn't suit me..."
   },
   {
    "id": "adv_02_32#0127",
@@ -1024,7 +1024,7 @@
    "off": 7031,
    "bytes": 56,
    "jp": "え？　そんなことないって…？@n可愛い服も似合ってたって？",
-   "en": ""
+   "en": "Huh? That's not true...? The cute clothes looked good on me?"
   },
   {
    "id": "adv_02_32#0129",
@@ -1040,7 +1040,7 @@
    "off": 7165,
    "bytes": 56,
    "jp": "……もお、@nからかわないでよ…。@n……でも、ありがと…。",
-   "en": ""
+   "en": "...Geez, don't tease me... ...But, thanks..."
   },
   {
    "id": "adv_02_32#0131",
@@ -1056,7 +1056,7 @@
    "off": 7302,
    "bytes": 36,
    "jp": "ついに気だるさの@n正体が判明したわ。",
-   "en": ""
+   "en": "I've finally figured out what this languid feeling is."
   },
   {
    "id": "adv_02_32#0133",
@@ -1072,7 +1072,7 @@
    "off": 7384,
    "bytes": 32,
    "jp": "要は気合いの問題よ！@n気合いの！",
-   "en": ""
+   "en": "The point is, it's a matter of fighting spirit! Fighting spirit!"
   },
   {
    "id": "adv_02_32#0135",
@@ -1088,7 +1088,7 @@
    "off": 7482,
    "bytes": 38,
    "jp": "なぜだか、気合いが@n抜けちゃうのよね…",
-   "en": ""
+   "en": "For some reason, my fighting spirit just drains away..."
   },
   {
    "id": "adv_02_32#0137",
@@ -1104,7 +1104,7 @@
    "off": 7568,
    "bytes": 52,
    "jp": "な、なんかこう、@nぽわっとしちゃうというか…@nその…",
-   "en": ""
+   "en": "L-like, I go all fuzzy and floaty... or, um..."
   },
   {
    "id": "adv_02_32#0139",
@@ -1120,7 +1120,7 @@
    "off": 7682,
    "bytes": 24,
    "jp": "…あ、あなたと一緒だと。",
-   "en": ""
+   "en": "...wh-when I'm with you."
   },
   {
    "id": "adv_02_32#0141",
@@ -1152,7 +1152,7 @@
    "off": 7816,
    "bytes": 40,
    "jp": "き、きっと@nその締まりのない顔のせいよ！",
-   "en": ""
+   "en": "I-it must be because of that slack face of yours!"
   },
   {
    "id": "adv_02_32#0145",
@@ -1168,7 +1168,7 @@
    "off": 7920,
    "bytes": 64,
    "jp": "私の執事なんだから、@nもっとシャキッとしなさい！@nシャキッと！！",
-   "en": ""
+   "en": "You're my butler, so straighten up! Shape up, I said!!"
   }
  ]
 }

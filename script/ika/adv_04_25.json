@@ -16,7 +16,7 @@
    "off": 363,
    "bytes": 26,
    "jp": "さぁ…願い事を言うがいい。",
-   "en": ""
+   "en": "Now... speak thy wish."
   },
   {
    "id": "adv_04_25#0003",
@@ -32,7 +32,7 @@
    "off": 429,
    "bytes": 6,
    "jp": "では…",
-   "en": ""
+   "en": "Then..."
   },
   {
    "id": "adv_04_25#0005",
@@ -48,7 +48,7 @@
    "off": 475,
    "bytes": 10,
    "jp": "願い事は…",
-   "en": ""
+   "en": "My wish is..."
   },
   {
    "id": "adv_04_25#0007",
@@ -64,7 +64,7 @@
    "off": 525,
    "bytes": 14,
    "jp": "家内安全…で。",
-   "en": ""
+   "en": "Peace and safety for my household... please."
   },
   {
    "id": "adv_04_25#0009",
@@ -80,7 +80,7 @@
    "off": 567,
    "bytes": 20,
    "jp": "……それでいいのか？",
-   "en": ""
+   "en": "...That's really all?"
   },
   {
    "id": "adv_04_25#0011",
@@ -96,7 +96,7 @@
    "off": 643,
    "bytes": 6,
    "jp": "はい。",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "adv_04_25#0013",
@@ -112,7 +112,7 @@
    "off": 699,
    "bytes": 12,
    "jp": "これからも…",
-   "en": ""
+   "en": "Because from now on..."
   },
   {
    "id": "adv_04_25#0015",
@@ -128,7 +128,7 @@
    "off": 767,
    "bytes": 34,
    "jp": "怪我などを@nしてほしくないから…。",
-   "en": ""
+   "en": "I do not want you... to get hurt again..."
   },
   {
    "id": "adv_04_25#0017",
@@ -144,7 +144,7 @@
    "off": 829,
    "bytes": 30,
    "jp": "よかろう、@n願いは聞き入れた。",
-   "en": ""
+   "en": "Very well. Thy wish is granted."
   },
   {
    "id": "adv_04_25#0019",
@@ -160,7 +160,7 @@
    "off": 945,
    "bytes": 28,
    "jp": "消えて…@nしまいましたね……",
-   "en": ""
+   "en": "It has... vanished..."
   },
   {
    "id": "adv_04_25#0021",
@@ -176,7 +176,7 @@
    "off": 1053,
    "bytes": 48,
    "jp": "でもこれで…@nまた一緒に@n悪霊退治へいけますね。",
-   "en": ""
+   "en": "But now... we can go fight evil spirits... together again."
   },
   {
    "id": "adv_04_25#0023",
@@ -192,7 +192,7 @@
    "off": 1147,
    "bytes": 30,
    "jp": "では、帰りましょ……@nきゃっ！",
-   "en": ""
+   "en": "Well then, shall we head home... Eek!"
   },
   {
    "id": "adv_04_25#0025",
@@ -208,7 +208,7 @@
    "off": 1307,
    "bytes": 8,
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "adv_04_25#0027",
@@ -224,7 +224,7 @@
    "off": 1339,
    "bytes": 38,
    "jp": "お手伝い……@nありがとうございました。",
-   "en": ""
+   "en": "Thank you... for all your help."
   },
   {
    "id": "adv_04_25#0029",
@@ -240,7 +240,7 @@
    "off": 1401,
    "bytes": 42,
    "jp": "そしてこれからも…@nよろしくお願いします…",
-   "en": ""
+   "en": "And from now on as well... I am in your care..."
   }
  ]
 }

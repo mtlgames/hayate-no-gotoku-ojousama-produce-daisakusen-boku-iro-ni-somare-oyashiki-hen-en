@@ -16,7 +16,7 @@
    "off": 415,
    "bytes": 54,
    "jp": "お～さがしとったで。@n自分に渡したいものが@nあるんや。",
-   "en": ""
+   "en": "Oh~ there ya are. I got somethin' I wanna give ya."
   },
   {
    "id": "adv_03_23#0003",
@@ -32,7 +32,7 @@
    "off": 515,
    "bytes": 78,
    "jp": "今日はバレンタインやろ？@n自分には世話になってるし@nたまにはご褒美やらんとな。",
-   "en": ""
+   "en": "It's Valentine's, right? You've done so much for me, ya deserve a reward now and then."
   },
   {
    "id": "adv_03_23#0005",
@@ -64,7 +64,7 @@
    "off": 693,
    "bytes": 82,
    "jp": "あ、あほ！　義理や義理！@n深い意味とかボケとかあらへん！妙な誤解をするんやないで！",
-   "en": ""
+   "en": "I-idiot! It's just courtesy chocolate! No secret message, no gag! Get that straight!"
   },
   {
    "id": "adv_03_23#0009",
@@ -80,7 +80,7 @@
    "off": 909,
    "bytes": 58,
    "jp": "コホン……。@n一応、手作りやから、@nありがたく頂戴しいや。",
-   "en": ""
+   "en": "Ahem... It's homemade, so accept it gratefully."
   },
   {
    "id": "adv_03_23#0011",
@@ -96,7 +96,7 @@
    "off": 991,
    "bytes": 30,
    "jp": "ん？@n何でチョコが三つかやと？",
-   "en": ""
+   "en": "Hm? Why are there three chocolates, ya ask?"
   },
   {
    "id": "adv_03_23#0013",
@@ -112,7 +112,7 @@
    "off": 1045,
    "bytes": 44,
    "jp": "それはやな！@nうちが考案した@nチョコ占いや！",
-   "en": ""
+   "en": "Well! It's a chocolate fortune I came up with!"
   },
   {
    "id": "adv_03_23#0015",
@@ -128,7 +128,7 @@
    "off": 1121,
    "bytes": 52,
    "jp": "どのチョコにするんや？@nリアクション、期待しとるで。",
-   "en": ""
+   "en": "Which chocolate do ya pick? I'm expectin' a good reaction."
   },
   {
    "id": "adv_03_23#0017",
@@ -136,7 +136,7 @@
    "off": 1199,
    "bytes": 38,
    "jp": "ピンクのラッピング　　　（激甘チョコ）",
-   "en": ""
+   "en": "Pink wrapping (super-sweet chocolate)"
   },
   {
    "id": "adv_03_23#0018",
@@ -144,7 +144,7 @@
    "off": 1247,
    "bytes": 38,
    "jp": "ブルーのラッピング　　　（激苦チョコ）",
-   "en": ""
+   "en": "Blue wrapping (super-bitter chocolate)"
   },
   {
    "id": "adv_03_23#0019",
@@ -152,7 +152,7 @@
    "off": 1295,
    "bytes": 38,
    "jp": "イエローのラッピング　　（激辛チョコ）",
-   "en": ""
+   "en": "Yellow wrapping (super-spicy chocolate)"
   },
   {
    "id": "adv_03_23#0020",
@@ -168,7 +168,7 @@
    "off": 1523,
    "bytes": 62,
    "jp": "ピンクを選びよったか。@nふふっ…ほな、@n有り難～く味わってや。",
-   "en": ""
+   "en": "Ya picked pink, huh? Heh... Then savor it grate~fully."
   },
   {
    "id": "adv_03_23#0022",
@@ -184,7 +184,7 @@
    "off": 1617,
    "bytes": 28,
    "jp": "ちなみに「～」がポイントや！",
-   "en": ""
+   "en": "By the way, the \"~\" is the key part!"
   },
   {
    "id": "adv_03_23#0024",
@@ -200,7 +200,7 @@
    "off": 1721,
    "bytes": 8,
    "jp": "どうや？",
-   "en": ""
+   "en": "Well?"
   },
   {
    "id": "adv_03_23#0026",
@@ -216,7 +216,7 @@
    "off": 1761,
    "bytes": 16,
    "jp": "ん？@n甘いやて？",
-   "en": ""
+   "en": "Hm? It's sweet, ya say?"
   },
   {
    "id": "adv_03_23#0028",
@@ -232,7 +232,7 @@
    "off": 1821,
    "bytes": 68,
    "jp": "なんやその普通の@nリアクションは！！@nチョコが甘いのは当たり前や～！",
-   "en": ""
+   "en": "What kinda ordinary reaction is that?! Of course chocolate's sweet~!"
   },
   {
    "id": "adv_03_23#0030",
@@ -248,7 +248,7 @@
    "off": 2004,
    "bytes": 60,
    "jp": "ブルーを選びよったか。@nふふっ…ほな、@n有り難く味わってや。",
-   "en": ""
+   "en": "Ya picked blue, huh? Heh... Then savor it gratefully."
   },
   {
    "id": "adv_03_23#0032",
@@ -264,7 +264,7 @@
    "off": 2140,
    "bytes": 8,
    "jp": "どうや？",
-   "en": ""
+   "en": "Well?"
   },
   {
    "id": "adv_03_23#0034",
@@ -280,7 +280,7 @@
    "off": 2180,
    "bytes": 16,
    "jp": "ん？@n苦いやと？",
-   "en": ""
+   "en": "Hm? It's bitter, ya say?"
   },
   {
    "id": "adv_03_23#0036",
@@ -296,7 +296,7 @@
    "off": 2240,
    "bytes": 84,
    "jp": "良薬は口に苦しと言いますが、@n苦いだけで薬にならないものも@n世の中にある……やと！？",
-   "en": ""
+   "en": "\"Good medicine tastes bitter, but some things are bitter and still ain't medicine\"...?!"
   },
   {
    "id": "adv_03_23#0038",
@@ -312,7 +312,7 @@
    "off": 2368,
    "bytes": 36,
    "jp": "わけわからんわ！@nつーか、長いわ！！",
-   "en": ""
+   "en": "That makes no sense! And it's way too long!!"
   },
   {
    "id": "adv_03_23#0040",
@@ -328,7 +328,7 @@
    "off": 2436,
    "bytes": 68,
    "jp": "まったく……このビターな味に@nうちがこめた気持ちが@nわからんとは……",
-   "en": ""
+   "en": "Honestly... Ya can't tell what feelings I put into this bitter flavor..."
   },
   {
    "id": "adv_03_23#0042",
@@ -344,7 +344,7 @@
    "off": 2548,
    "bytes": 30,
    "jp": "早く大人に@nならんとあかんで！",
-   "en": ""
+   "en": "Ya gotta grow up faster!"
   },
   {
    "id": "adv_03_23#0044",
@@ -360,7 +360,7 @@
    "off": 2693,
    "bytes": 62,
    "jp": "イエローを選びよったか。@nふふっ…ほな、@n有り難く味わってや。",
-   "en": ""
+   "en": "Ya picked yellow, huh? Heh... Then savor it gratefully."
   },
   {
    "id": "adv_03_23#0046",
@@ -376,7 +376,7 @@
    "off": 2831,
    "bytes": 8,
    "jp": "どうや？",
-   "en": ""
+   "en": "Well?"
   },
   {
    "id": "adv_03_23#0048",
@@ -392,7 +392,7 @@
    "off": 2871,
    "bytes": 32,
    "jp": "辛いやと？@nどれぐらい辛いんや？",
-   "en": ""
+   "en": "Spicy, ya say? How spicy?"
   },
   {
    "id": "adv_03_23#0050",
@@ -424,7 +424,7 @@
    "off": 2977,
    "bytes": 40,
    "jp": "そか。声もでえへんくらい@n辛いわけやな。",
-   "en": ""
+   "en": "I see. So spicy ya can't even talk."
   },
   {
    "id": "adv_03_23#0054",
@@ -456,7 +456,7 @@
    "off": 3091,
    "bytes": 42,
    "jp": "そか、のたうちまわるくらい@n辛いわけやな。",
-   "en": ""
+   "en": "I see. So spicy you're rollin' on the floor."
   },
   {
    "id": "adv_03_23#0058",
@@ -488,7 +488,7 @@
    "off": 3219,
    "bytes": 48,
    "jp": "その、ホンマ、すまんかった。@n………水、飲むか？",
-   "en": ""
+   "en": "Um, I'm real sorry. .........Want some water?"
   },
   {
    "id": "adv_03_23#0062",
@@ -504,7 +504,7 @@
    "off": 3407,
    "bytes": 36,
    "jp": "ん？　@nで占いはどうだったのかやて？",
-   "en": ""
+   "en": "Hm? So how'd the fortune turn out, ya ask?"
   },
   {
    "id": "adv_03_23#0064",
@@ -520,7 +520,7 @@
    "off": 3489,
    "bytes": 58,
    "jp": "ああ。あれは@nうちの未来を占うもんや。@n自分のとちゃうで。",
-   "en": ""
+   "en": "Oh, that. It tells my future. Not yours."
   },
   {
    "id": "adv_03_23#0066",
@@ -536,7 +536,7 @@
    "off": 3591,
    "bytes": 56,
    "jp": "…まあ、全然自分と@n関係あらへんわけでも@nないけど、な。",
-   "en": ""
+   "en": "...Well, it ain't like it's got nothin' to do with you, though."
   },
   {
    "id": "adv_03_23#0068",
@@ -552,7 +552,7 @@
    "off": 3709,
    "bytes": 52,
    "jp": "まあ、ええやないか。@nうちの未来は@n結構バラードや！",
-   "en": ""
+   "en": "Ah, never mind that. My future's comin' up noses!"
   },
   {
    "id": "adv_03_23#0070",
@@ -584,7 +584,7 @@
    "off": 3873,
    "bytes": 54,
    "jp": "つっこめや！@nそこはバラードやなくて@nバラ色やあ！！！",
-   "en": ""
+   "en": "Retort, will ya?! It ain't comin' up noses, it's comin' up ROSES!!!"
   },
   {
    "id": "adv_03_23#0074",
@@ -592,7 +592,7 @@
    "off": 4033,
    "bytes": 49,
    "jp": "@jお嬢様は@n{3姐さんのやさしさ}@nをマスターした！",
-   "en": ""
+   "en": "@jOjousama mastered {3Big Sis's Kindness}!"
   }
  ]
 }

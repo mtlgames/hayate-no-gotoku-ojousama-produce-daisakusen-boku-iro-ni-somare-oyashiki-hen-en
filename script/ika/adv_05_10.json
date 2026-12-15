@@ -16,7 +16,7 @@
    "off": 335,
    "bytes": 20,
    "jp": "なにしてるんですか？",
-   "en": ""
+   "en": "What are you doing?"
   },
   {
    "id": "adv_05_10#0003",
@@ -32,7 +32,7 @@
    "off": 399,
    "bytes": 40,
    "jp": "え？@n神様に私の勝利を@nお祈りしている？",
-   "en": ""
+   "en": "Huh? You're praying to God for my victory?"
   },
   {
    "id": "adv_05_10#0005",
@@ -48,7 +48,7 @@
    "off": 483,
    "bytes": 62,
    "jp": "気持ちは嬉しいですけど、@n今は、@nそれどころじゃなくてですね…",
-   "en": ""
+   "en": "I appreciate the thought, but right now, there are bigger problems..."
   },
   {
    "id": "adv_05_10#0007",
@@ -64,7 +64,7 @@
    "off": 597,
    "bytes": 46,
    "jp": "なんだかこの教会には@n変なウワサがあるんです…",
-   "en": ""
+   "en": "There's a strange rumor about this church..."
   },
   {
    "id": "adv_05_10#0009",
@@ -80,7 +80,7 @@
    "off": 687,
    "bytes": 44,
    "jp": "この教会の地下に、@n恐ろしいことに@nせ、せ…",
-   "en": ""
+   "en": "There's something horrifying in the church basement... Th-the gh..."
   },
   {
    "id": "adv_05_10#0011",
@@ -96,7 +96,7 @@
    "off": 809,
    "bytes": 22,
    "jp": "セクハラ神父の幽霊が！",
-   "en": ""
+   "en": "...the ghost of a perverted priest!"
   },
   {
    "id": "adv_05_10#0013",
@@ -112,7 +112,7 @@
    "off": 1031,
    "bytes": 32,
    "jp": "……そのウワサは、@n…本当です。",
-   "en": ""
+   "en": "...That rumor... is true."
   },
   {
    "id": "adv_05_10#0015",
@@ -128,7 +128,7 @@
    "off": 1087,
    "bytes": 10,
    "jp": "伊澄さん！",
-   "en": ""
+   "en": "Isumi-san!"
   },
   {
    "id": "adv_05_10#0017",
@@ -144,7 +144,7 @@
    "off": 1121,
    "bytes": 44,
    "jp": "や、やっぱりウワサは@n本当だったんですね！！",
-   "en": ""
+   "en": "S-so the rumor really was true!!"
   },
   {
    "id": "adv_05_10#0019",
@@ -160,7 +160,7 @@
    "off": 1189,
    "bytes": 78,
    "jp": "そ、そんなセクハラ親父のいる@nところで試合なんてできません！わ、私帰ります！！",
-   "en": ""
+   "en": "I-I can't have a match in a place with a pervy old geezer! I-I'm going home!!"
   },
   {
    "id": "adv_05_10#0021",
@@ -176,7 +176,7 @@
    "off": 1337,
    "bytes": 16,
    "jp": "……神父、です。",
-   "en": ""
+   "en": "...A priest, not a geezer."
   },
   {
    "id": "adv_05_10#0023",
@@ -192,7 +192,7 @@
    "off": 1421,
    "bytes": 34,
    "jp": "それに、@nサキさんなら@n大丈夫…。",
-   "en": ""
+   "en": "Besides... you will be fine... Saki-san."
   },
   {
    "id": "adv_05_10#0025",
@@ -208,7 +208,7 @@
    "off": 1479,
    "bytes": 12,
    "jp": "…………へ？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "adv_05_10#0027",
@@ -224,7 +224,7 @@
    "off": 1543,
    "bytes": 34,
    "jp": "その神父に@nメガネ趣味はないから。",
-   "en": ""
+   "en": "That priest... has no interest in girls who wear glasses."
   },
   {
    "id": "adv_05_10#0029",
@@ -240,7 +240,7 @@
    "off": 1601,
    "bytes": 52,
    "jp": "…そ、そんなんで@nほ、本当に大丈夫@nなんですかっ！？",
-   "en": ""
+   "en": "...A-am I r-really going to be fine with just that?!"
   },
   {
    "id": "adv_05_10#0031",
@@ -256,7 +256,7 @@
    "off": 1709,
    "bytes": 44,
    "jp": "まあ、悪霊が出たら、@n私が何とかしますから。",
-   "en": ""
+   "en": "Well, if an evil spirit appears, I will take care of it."
   },
   {
    "id": "adv_05_10#0033",
@@ -272,7 +272,7 @@
    "off": 1783,
    "bytes": 64,
    "jp": "…本当ですか！！@n……は、はぁぁ。@nとても気が楽になりました…。",
-   "en": ""
+   "en": "...Really?! ...Phewww. That's a huge weight off my mind..."
   },
   {
    "id": "adv_05_10#0035",
@@ -288,7 +288,7 @@
    "off": 1899,
    "bytes": 36,
    "jp": "恐ろしいのは、@n悪霊ではありません。",
-   "en": ""
+   "en": "What is frightening... is not the evil spirit."
   },
   {
    "id": "adv_05_10#0037",
@@ -304,7 +304,7 @@
    "off": 1989,
    "bytes": 52,
    "jp": "サキさんは@n安心してコンテストに@n集中してください。",
-   "en": ""
+   "en": "Saki-san, please rest easy and focus on the contest."
   },
   {
    "id": "adv_05_10#0039",
@@ -320,7 +320,7 @@
    "off": 2095,
    "bytes": 22,
    "jp": "…だけどくれぐれも……",
-   "en": ""
+   "en": "...But whatever you do..."
   },
   {
    "id": "adv_05_10#0041",
@@ -336,7 +336,7 @@
    "off": 2169,
    "bytes": 34,
    "jp": "メガネを外しては@nいけませんよ…。",
-   "en": ""
+   "en": "...do not take off your glasses..."
   },
   {
    "id": "adv_05_10#0043",
@@ -352,7 +352,7 @@
    "off": 2227,
    "bytes": 18,
    "jp": "…………ひ、ひぃ！",
-   "en": ""
+   "en": "...Eeeek!"
   }
  ]
 }
