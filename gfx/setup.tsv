@@ -1,0 +1,58 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	dy	track	mode
+menu_appeal_c01	Appeal	Bg/setup_obj_s:c01	0,0,128,35	under:3	23,3,81,22	LilitaOne-Regular.ttf@21	0.95	3:a		3:1,3:1,3:e	3:f	0,2				アピール				
+menu_appeal_c02	Appeal	Bg/setup_obj_s:c02	0,0,128,35	under:3	23,3,81,22	LilitaOne-Regular.ttf@21	0.95	3:a		3:1,3:1,3:e	3:f	0,2				アピール				
+menu_appeal_c03	Appeal	Bg/setup_obj_s:c03	0,0,128,32	under:8	23,2,81,20	LilitaOne-Regular.ttf@18	1.0	3:a		3:1,3:1,3:e	3:f	0,2				アピール				
+menu_appeal_c04	Appeal	Bg/setup_obj_s:c04	0,0,128,35	under:3	23,3,81,22	LilitaOne-Regular.ttf@21	0.95	4:a		4:1,4:1,4:e	4:f	0,2				アピール				
+menu_outfit_c05	Outfit	Bg/setup_obj_s:c05	0,0,128,35	under:4	4,3,120,27	LilitaOne-Regular.ttf@22	1.0	5:d		5:1,5:1,5:e	5:f	0,2				コーディネイト				
+menu_outfit_c06	Outfit	Bg/setup_obj_s:c06	0,0,128,35	under:4	4,3,120,27	LilitaOne-Regular.ttf@22	1.0	5:d		5:1,5:1,5:e	5:f	0,2				コーディネイト				
+menu_outfit_c07	Outfit	Bg/setup_obj_s:c07	0,0,128,34	under:15	4,3,120,26	LilitaOne-Regular.ttf@22	1.0	5:d		5:1,5:1,5:e	5:f	0,2				コーディネイト				
+menu_outfit_c08	Outfit	Bg/setup_obj_s:c08	0,0,128,35	under:4	4,3,120,27	LilitaOne-Regular.ttf@22	1.0	6:d		6:1,6:1,6:e	6:f	0,2				コーディネイト				
+menu_item_c09	Item	Bg/setup_obj_s:c09	0,0,128,34	under:2	23,3,80,26	LilitaOne-Regular.ttf@22	1.0	5:8		5:1,5:1,5:e	5:f	0,2				アイテム				
+menu_item_c10	Item	Bg/setup_obj_s:c10	0,0,128,34	under:2	23,3,80,26	LilitaOne-Regular.ttf@22	1.0	5:8		5:1,5:1,5:e	5:f	0,2				アイテム				
+menu_item_c11	Item	Bg/setup_obj_s:c11	0,0,128,32	under:6	23,3,80,24	LilitaOne-Regular.ttf@22	1.0	5:8		5:1,5:1,5:e	5:f	0,2				アイテム				
+menu_item_c12	Item	Bg/setup_obj_s:c12	0,0,128,34	under:2	23,3,80,26	LilitaOne-Regular.ttf@22	1.0	6:8		6:1,6:1,6:e	6:f	0,2				アイテム				
+back_c13	Back	Bg/setup_obj_s:c13	0,0,48,28	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
+back_c14	Back	Bg/setup_obj_s:c14	0,0,48,26	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				戻る				
+back_c15	Back	Bg/setup_obj_s:c15	0,0,48,28	under:4	5,3,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				戻る				
+ok_c16	OK	Bg/setup_obj_s:c16	0,0,48,28	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				決定				
+ok_c17	OK	Bg/setup_obj_s:c17	0,0,48,26	under:4	5,3,40,16	button	0.85	0:8	0:4	0:1,0:c	0:d	0,2				決定				
+ok_c18	OK	Bg/setup_obj_s:c18	0,0,48,28	under:4	5,3,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				決定				
+back_c01	Back	Bg/appeal_setup_obj_s:c01	0,0,48,28	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				戻る				
+back_c02	Back	Bg/appeal_setup_obj_s:c02	0,0,48,26	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				戻る				
+back_c03	Back	Bg/appeal_setup_obj_s:c03	0,0,48,28	under:4	5,3,40,16	button	0.85	1:b	1:4	1:1,1:e	1:9	0,2				戻る				
+ok_c04	OK	Bg/appeal_setup_obj_s:c04	0,0,48,27	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				決定				
+ok_c05	OK	Bg/appeal_setup_obj_s:c05	0,0,48,26	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				決定				
+ok_c06	OK	Bg/appeal_setup_obj_s:c06	0,0,48,27	under:4	5,3,40,16	button	0.85	1:b	1:4	1:1,1:e	1:9	0,2				決定				
+no_c07	No	Bg/appeal_setup_obj_s:c07	0,0,48,26	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				いいえ				
+no_c08	No	Bg/appeal_setup_obj_s:c08	0,0,48,26	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				いいえ				
+no_c09	No	Bg/appeal_setup_obj_s:c09	0,0,48,26	under:4	5,3,40,16	button	0.85	1:b	1:4	1:1,1:e	1:9	0,2				いいえ				
+yes_c10	Yes	Bg/appeal_setup_obj_s:c10	0,0,48,26	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				はい				
+yes_c11	Yes	Bg/appeal_setup_obj_s:c11	0,0,48,26	under:4	5,3,40,16	button	0.85	0:b	0:4	0:1,0:e	0:9	0,2				はい				
+yes_c12	Yes	Bg/appeal_setup_obj_s:c12	0,0,48,26	under:4	5,3,40,16	button	0.85	1:b	1:4	1:1,1:e	1:9	0,2				はい				
+change_c42	Change	Bg/appeal_setup_obj_s:c42	0,0,48,28	under:4	4,3,40,16	button-s	0.62	0:b	0:4	0:1,0:e	0:9	0,2				変更				
+change_c43	Change	Bg/appeal_setup_obj_s:c43	0,0,48,27	under:4	4,3,40,16	button-s	0.62	0:b	0:4	0:1,0:e	0:9	0,2				変更				
+change_c44	Change	Bg/appeal_setup_obj_s:c44	0,0,48,28	under:4	4,3,40,16	button-s	0.62	1:b	1:4	1:1,1:e	1:9	0,2				変更				
+remove_c47	Remove	Bg/appeal_setup_obj_s:c47	0,0,48,29	under:4	4,3,40,16	button-s	0.62	0:b	0:4	0:1,0:e	0:9	0,2				外す				
+remove_c48	Remove	Bg/appeal_setup_obj_s:c48	0,0,48,27	under:6	4,3,40,16	button-s	0.62	0:b	0:4	0:1,0:e	0:9	0,2				外す				
+remove_c49	Remove	Bg/appeal_setup_obj_s:c49	0,0,48,29	under:4	4,3,40,16	button-s	0.62	1:b	1:4	1:1,1:e	1:9	0,2				外す				
+type_tsundere_0		Bg/appeal_setup_obj_s:c36	0,0,48,16	0												ツンデレ				
+type_tsundere_1		Bg/appeal_setup_obj_s:c36	1,3,46,13	2:f												ツンデレ				
+type_tsundere	Tsundere	Bg/appeal_setup_obj_s:c36	0,1,47,13	2:6	1,2,45,11	LiberationSans-Bold.ttf@9	1.0	2:1								ツンデレ				
+type_peppy_0		Bg/appeal_setup_obj_s:c37	0,0,24,16	0												元気				
+type_peppy_1		Bg/appeal_setup_obj_s:c37	1,3,22,13	2:f												元気				
+type_peppy	Peppy	Bg/appeal_setup_obj_s:c37	0,1,23,13	2:d	1,2,21,11	LiberationSans-Bold.ttf@8	0.9	2:1								元気				
+type_graceful_0		Bg/appeal_setup_obj_s:c38	0,0,32,16	0												可憐				
+type_graceful_1		Bg/appeal_setup_obj_s:c38	1,3,30,13	3:f												可憐				
+type_graceful	Graceful	Bg/appeal_setup_obj_s:c38	0,1,31,13	3:8	1,2,29,11	LiberationSans-Bold.ttf@8	0.9	3:1								可憐				
+type_cool_0		Bg/appeal_setup_obj_s:c39	0,0,40,16	0												クール				
+type_cool_1		Bg/appeal_setup_obj_s:c39	1,3,38,13	3:f												クール				
+type_cool	Cool	Bg/appeal_setup_obj_s:c39	0,1,39,13	3:e	1,2,37,11	LiberationSans-Bold.ttf@9	1.0	3:1								クール				
+type_moe_0		Bg/appeal_setup_obj_s:c40	0,0,24,16	0												萌え				
+type_moe_1		Bg/appeal_setup_obj_s:c40	1,3,22,13	4:f												萌え				
+type_moe	Moe	Bg/appeal_setup_obj_s:c40	0,1,23,13	4:7	1,2,21,11	LiberationSans-Bold.ttf@9	1.0	4:1								萌え				
+type_mystic_0		Bg/appeal_setup_obj_s:c41	0,0,40,16	0												不思議				
+type_mystic_1		Bg/appeal_setup_obj_s:c41	1,3,38,13	4:f												不思議				
+type_mystic	Mystic	Bg/appeal_setup_obj_s:c41	0,1,39,13	4:d	1,2,37,11	LiberationSans-Bold.ttf@9	1.0	4:1								不思議				
+bg_ruby_setup		Bg/setup_bg_s:m=Bg/setup_s	62,24,130,14	95												セットアップメニュー				
+bg_ruby_appeal		Bg/appeal_setup_bg_s:m=Bg/appeal_setup_bg_s1	76,22,116,16	207												アピールセットアップ				
+bg_equipped	Equipped Appeal Videos	Bg/appeal_setup_bg_s:m=Bg/appeal_setup_bg_s2	8,50,152,19	mode	10,51,146,17	LilitaOne-Regular.ttf@13	0.95	207		80,56	2	0,2				装備中のアピールビデオ				near
