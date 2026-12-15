@@ -50,6 +50,19 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   `@1` or `{...}` are filled in at run time and are expected in viewer crops; judge only the glyphs, line breaks,
   overflow past the box and collisions with the TOUCH icon. A crop with `#2`-style suffixes in its label is a
   second view of the same id. Viewer sheets have no Japanese twin.
+- `view/viewx_NNNN` sheets hold choices and executable (menu, item, appeal, voice, music) strings, whose real
+  boxes are narrower or wider than the speech box. A string that does not fit the 30x3 speech box as stored
+  (a 32-cell line, a 4-line prompt) is shown re-wrapped at word boundaries, with ` / ` where its own box
+  breaks the line; a 2-line choice is shown as its two panel lines. So line breaks and ` / ` on these sheets
+  are not the real layout, which is checked on their own screens (`scenes/`, `choices/`). Judge viewx sheets
+  for Japanese, wrong or garbled glyphs, spelling, glossary names, and any word still split across lines.
+- Viewer crops are in script order, one page per crop: a sentence that continues in the next crop is the
+  script's own page break (the original breaks its pages at the same place), not a page ending mid-sentence.
+- A last line holding one long word or name ("household...", "Saginomiya-san.", "Congratulations.") is the
+  balanced wrap of a line just over the 30-cell width. Flag a break only when it splits a word, leaves a
+  one- or two-letter orphan, or a line runs past the box or into the TOUCH icon.
+- `@j` draws the selected character's given name, so `Nagi-ojousama` is correct and `NagiOjousama`
+  (no hyphen) is a bug. `{3...}` text is drawn in red on purpose.
 - Romanized Japanese the glossary keeps (Ojousama, Ojou-sama, Hayate-kun, OJOUSAMA in captions, attack names in
   capital romaji such as MEIREI SASERO) is intended.
 - The kana input keys of the name and password keyboards stay Japanese (they type Japanese names).

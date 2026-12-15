@@ -59,11 +59,24 @@ def stable_fields(script=None, lang="en"):
                     yield eid, (box, table.encode(entry["jp"]))
                     continue
                 stored, _ = insert_text.format_arm9(entry["en"], box, boxes)
-                yield eid, (box, stored.encode("cp932").replace(b"\n", b"@n"))
+                yield eid, (box, "@n".join(fit_dialogue(stored.split("\n"), " / ")).encode("cp932"))
             else:
                 box = "narration" if eid == "sys_map_02b#0001" else entry["role"]
-                stored, _ = insert_text.format_ika(entry["en"], box, boxes)
+                stored, lines = insert_text.format_ika(entry["en"], box, boxes)
+                if box == "choice":  # stored padded to the 24-cell panel; one sentence in the dialogue box
+                    stored = "@n".join(fit_dialogue(lines, " "))
                 yield eid, (entry["role"], stored.encode("cp932"))
+
+
+def fit_dialogue(lines, sep):
+    """The viewer draws every string in the 30x3 dialogue box, which has no page break. Keep a string's own
+    lines when they fit; otherwise (a 32-cell ARM9 line, a 4-line prompt, a padded choice) join them with
+    sep and word-wrap at 30, so the sheet shows the wording without the box's own wrap splitting words.
+    Real layout of those boxes is checked by insert_text/textfit (phase 7) and the scene and choice tours."""
+    import textfit
+    if len(lines) <= 3 and all(textfit.cells(line) <= 30 for line in lines):
+        return lines
+    return textfit.wrap(sep.join(line for line in lines if line), 30)
 
 
 def main():

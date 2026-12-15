@@ -37,9 +37,30 @@ def scenes():
     return rows
 
 
+def pages(out, name):
+    """<name>.png and <name>_2.png.. only: `title_*` must not catch title_menu."""
+    return [p for p in out.glob(f"{name}*.png")
+            if p.stem == name or (p.stem.startswith(name + "_") and p.stem[len(name) + 1:].isdigit())]
+
+
+def make_sheet(name, run, out, first):
+    """One frame per row at zoom 2 (readable beside its JP twin), 3 per page, no frame dropped, so the
+    EN and JP tours give the same pages."""
+    for old in pages(out, name):
+        old.unlink(missing_ok=True)
+    return subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "sheet.py"), str(run),
+                           "--from", str(first), "--rotate", "270", "--zoom", "2", "--cols", "1",
+                           "--max", "3", "--changed", "0", "--out", str(out / f"{name}.png")],
+                          cwd=ROOT, capture_output=True, text=True)
+
+
 def tour_one(name, frames, menu, rom, sha, out, runs, args):
     run = runs / name
     done = run / "done"
+    if args.sheets_only:
+        shots = sorted(int(p.stem[1:]) for p in run.glob("f*.png") if p.stem[1:].isdigit())
+        sheet = make_sheet(name, run, out, shots[0])
+        return name, "ok" if not sheet.returncode else f"FAIL sheet {sheet.stderr.strip()[-200:]}"
     if done.exists() and done.read_text().strip() == sha and any(out.glob(f"{name}.png")):
         return name, "skip"
     if run.exists():
@@ -56,7 +77,7 @@ def tour_one(name, frames, menu, rom, sha, out, runs, args):
     total = shots[-1] + 10
     cmd = [sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(rom), "--out", str(run),
            "--script", "tools/debug/warp.lua", "--var", f"SCENE='{name}'", "--frames", str(total),
-           "--shots", ",".join(map(str, shots))]
+           "--shots", ",".join(map(str, shots)), "--timeout", "1800"]
     if story:
         cmd += ["--route-str", f"{frames} -", "--mash", str(args.tap), "--mash-key", "t100,90"]
     log = runs / f"{name}.log"
@@ -64,9 +85,7 @@ def tour_one(name, frames, menu, rom, sha, out, runs, args):
         code = subprocess.run(cmd, cwd=ROOT, stdout=f, stderr=subprocess.STDOUT).returncode
     if code:
         return name, f"FAIL emu {code} ({log.relative_to(ROOT)})"
-    sheet = subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "sheet.py"), str(run),
-                            "--from", str(shots[0]), "--rotate", "270", "--div", "1", "--cols", "2",
-                            "--max", "12", "--out", str(out / f"{name}.png")], cwd=ROOT, capture_output=True, text=True)
+    sheet = make_sheet(name, run, out, shots[0])
     if sheet.returncode:
         return name, f"FAIL sheet {sheet.stderr.strip()[-200:]}"
     done.write_text(sha)
@@ -83,6 +102,7 @@ def main():
     parser.add_argument("--tap", type=int, default=150, help="frames between speech-box taps (story scenes)")
     parser.add_argument("--pages", type=int, default=12, help="shots (one per tap) per story scene")
     parser.add_argument("--hold", type=int, default=600, help="frames held after a menu warp")
+    parser.add_argument("--sheets-only", action="store_true", help="rebuild the sheets from the kept runs")
     args = parser.parse_args()
     rom = (JP_ROM if args.jp else args.rom).resolve()
     out = (args.out or ROOT / ("work/qa/tour_jp/scenes" if args.jp else "work/qa/tour/scenes")).resolve()

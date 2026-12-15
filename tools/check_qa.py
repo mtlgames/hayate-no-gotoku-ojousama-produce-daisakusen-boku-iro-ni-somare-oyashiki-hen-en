@@ -3,8 +3,9 @@
 1. the build boots (emu.py --smoke on the boot route);
 2. qa_gate.py check: every sheet in work/qa/manifest.tsv (scene tour, string-viewer crops, choice panels,
    stress cases) has a current ok/fixed verdict, and every sheet ran on this exact build;
-3. every string-viewer block (tools/qa_view.py run) ran on this build, and textcover.py finds every
-   stable ID shown (tools/qa_view.py cover);
+3. every string-viewer block (tools/qa_view.py run) is current: it ran with this build's engine (the ROM
+   minus scra/ scripts) and its ids' present payloads; and textcover.py finds every stable ID shown
+   (tools/qa_view.py cover);
 4. tools/check_choices.py passed every choice set on this build (work/qa/choices/results.tsv).
 
 It re-runs nothing heavy: rebuild, re-tour (`qa_gate.py scope`), re-review, then run this again.
@@ -36,11 +37,15 @@ def main():
                    "--route", "tools/routes/boot.txt", "--smoke"])
     step("visual QA verdicts", [*PY, str(Path(SCRIPTS) / "qa_gate.py"), "check", "work/qa/manifest.tsv",
                                 "work/qa/verdicts"])
-    blocks = [p for p in (ROOT / "work/qa/cover/view").iterdir() if p.is_dir()]
-    stale = [p.name for p in blocks if not (p / "done").exists() or (p / "done").read_text().strip() != sha]
-    if not blocks or stale:
-        sys.exit(f"FAIL viewer: {len(stale)} of {len(blocks)} blocks not run on this build: {' '.join(stale[:10])}")
-    print(f"== viewer: {len(blocks)} blocks on this build")
+    import qa_view
+    keys = qa_view.current_keys()
+    stale = [name for name, key in keys.items()
+             if not (qa_view.OUT / name / "done").exists()
+             or (qa_view.OUT / name / "done").read_text().strip() != key]
+    if stale:
+        sys.exit(f"FAIL viewer: {len(stale)} of {len(keys)} blocks not current (engine or payload changed): "
+                 f"{' '.join(stale[:10])}; run tools/qa_view.py run, then sheets")
+    print(f"== viewer: {len(keys)} blocks current for this build's engine and payloads")
     step("text coverage", [*PY, "tools/qa_view.py", "cover"])
     results = (ROOT / "work/qa/choices/results.tsv").read_text(encoding="utf8").splitlines()
     if results[0] != f"#build\t{sha}":

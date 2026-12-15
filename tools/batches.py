@@ -58,6 +58,9 @@ for _line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines():
     if _line and not _line.startswith("#"):
         _g, _wrap, _max, _shot, _lines, *_ = _line.split("\t")
         BOXES[_g] = (int(_max), int(_lines), _wrap != "none")
+# Gallery rows are 32 cells wide (docs/boxes.tsv), but the hand cursor covers cells 30-32 of the selected row.
+for _g in ("voice", "music", "cg"):
+    BOXES[_g] = (29,) + BOXES[_g][1:]
 ARM9_BOX = dict(line.split("\t") for line in (ROOT / "tbl/arm9_boxes.tsv").read_text(encoding="utf-8").splitlines()
                 if line and not line.startswith("#"))
 

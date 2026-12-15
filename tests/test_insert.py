@@ -67,7 +67,7 @@ def test_full_rom_verification_and_counts(built):
     )
     assert ok, "\n".join(errs)
     assert stats["scra"] == 176
-    assert stats["gfx"] == 420
+    assert stats["gfx"] == 421  # +Bg/status_bg_s.NSCR: the phase 8 stat labels needed 7 new tiles
     assert stats["tex"] == 14
     assert stats["arm9_verified"] > 0
 

@@ -613,6 +613,9 @@ def verify(files, out, key, views, edited):
         for name in family(new, key):
             got = norm(nv.render(Char(name, new[name])), bpp)
             if got != want:
+                if (len(got), len(got[0])) != (len(want), len(want[0])):
+                    raise GfxError(f"{v.id}: re-import check in {name}: size {len(got[0])}x{len(got)} "
+                                   f"vs PNG {len(want[0])}x{len(want)}")
                 bad = next((x, y) for y in range(len(want)) for x in range(len(want[0])) if got[y][x] != want[y][x])
                 raise GfxError(f"{v.id}: re-import check failed in {name} at stored pixel {bad} "
                                f"(got {got[bad[1]][bad[0]]}, want {want[bad[1]][bad[0]]})")

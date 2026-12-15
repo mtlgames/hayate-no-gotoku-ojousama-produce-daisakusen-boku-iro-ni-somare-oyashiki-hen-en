@@ -60,7 +60,9 @@ Read @ only at a character boundary (40 can be a Shift-JIS trail byte).
 Each observed @ token consumes the following selector and **no trailing argument bytes**.
 Preserve case and order. Counts across fields are @n 14,840 (newline), @p 3 (player),
 @t 1 (greeting), @j 16, @l 2, @N 1 and @1 through @6 respectively 51, 44, 7, 4, 2, 1.
-**Guesses** are @j announcement alignment, @l selected character, digits contest
+Phase 8 viewer shots settled two: @j draws the selected character's given name ("Nagi"; English
+`@j-ojousama`) and @l a per-character phrase ("At last,"). `{3...}` draws its text in red.
+**Guesses** are digits contest
 substitutions and @N an alternate or mistyped newline. Fourteen announcements have
 `{3...}`, likely a style span with one selector and a closing brace. It is four literal
 CP932 characters (`7B 33 ... 7D`), not a table control; keep it verbatim until those

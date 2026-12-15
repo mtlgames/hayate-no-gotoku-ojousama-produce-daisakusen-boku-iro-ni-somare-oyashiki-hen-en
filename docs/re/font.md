@@ -81,7 +81,9 @@ selected list entry, so proofs also use lower rows or the purchase confirmation.
   the left title bar and contest `&v`/`&w`.
   In rental, reserve 8 of 22 cells on line two for the appended chapter. The
   chapter starts at (272,117) on row two of the list and (280,117) on confirm.
-* Voice, BGM and CG rows start at x=202 with room for 32. The separate current
+* Voice, BGM and CG rows start at x=202 with room for 32, but the hand cursor sits over cells 30-32
+  of the selected row (phase 8 QA), so the script lint (`tools/batches.py` BOXES) caps them at 29;
+  [boxes.tsv](../boxes.tsv) keeps the physical 32. The separate current
   BGM field starts at (202,66). Network help starts at (197,212).
 
 **Scope.** The launcher banner is external to the game. The test reads the

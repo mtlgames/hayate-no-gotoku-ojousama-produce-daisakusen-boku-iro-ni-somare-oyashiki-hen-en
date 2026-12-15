@@ -39,7 +39,7 @@ appear in the English. Words with several natural renderings are under "Preferre
 | シラヌイ | Shiranui | | Nagi's kitten | |
 | ハムスター | Hamster | | Ayumu's nickname, capitalised | |
 | 伝説の樹 | Legendary Tree | | talking wish tree | |
-| 天の声 | Voice of Heaven / Narrator | | the narrator / contest announcer; "Narrator" only where a 32-cell gallery label can't hold "Voice of Heaven" | |
+| 天の声 | Voice of Heaven / Narrator | | the narrator / contest announcer; "Narrator" only where a 29-cell gallery label can't hold "Voice of Heaven" | |
 | セバスチャン | Sebastian | | | |
 
 ## Places
@@ -105,9 +105,9 @@ appear in the English. Words with several natural renderings are under "Preferre
 | マヤンビー | Mayanbee | | minigame | |
 | ロードファイターハヤテ | Road Fighter Hayate | | minigame | |
 | イー・アル・バトラー | Yie Ar Butler | | minigame | |
-| けっきょく難局庭冒険 | Antarctic Garden Quest | | minigame (Antarctic Adventure parody) | Antarctic Garden Adventure |
+| けっきょく難局庭冒険 | Antarctic Garden Quest / Antarctic Quest | | minigame (Antarctic Adventure parody); "Antarctic Quest" only in the 29-cell voice/BGM gallery rows | Antarctic Garden Adventure |
 | 漢の浪漫 | A Man's Dream | | voice-gallery series; a man's cherished dream, not "romance"; keeps ？ and the number | Manly Romance |
-| 覇王・秒殺幽霊波 | Overlord: Instakill Ghost Wave | | move; same as the redrawn caption (gfx/moves.tsv) | Supreme, One-Hit |
+| 覇王・秒殺幽霊波 | Overlord: Instakill Ghost Wave / Overlord Instakill Ghost Wave | | move; same as the redrawn caption (gfx/moves.tsv); "Overlord Instakill Ghost Wave" (no colon) in the 29-cell voice gallery row | Supreme, One-Hit |
 | 中華天津炸裂拳 | Tianjin Burst Fist | | move; same as the redrawn caption | Chinese Tenshin |
 | めいれいさせろ | Let Me Give Orders | | move; same as the redrawn caption | Lemme |
 | きらめき高校 | Kirameki High | | | |

@@ -14,6 +14,7 @@ PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")
 # Auditorium" = 24), %m/%n outfit (20), &0-&6/&a-&k appeal types ("Tsundere"/"Graceful" = 8), &v/&w appeal name (30).
 EXPAND = {
     "@p": 16, "@l": 16, "@t": 16,
+    "@j": 8,  # the selected character's given name (Hinagiku, Hermione); seen in phase 8 viewer QA
     **{f"@{d}": 17 for d in "123456789"},
     "%1": 12, "%2": 12, "%a": 24, "%m": 20, "%n": 20,
     "&v": 30, "&w": 30,

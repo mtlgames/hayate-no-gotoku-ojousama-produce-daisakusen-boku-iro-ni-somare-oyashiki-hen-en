@@ -9712,7 +9712,7 @@
    "off": 72812,
    "bytes": 14,
    "jp": "……オロオロ。",
-   "en": "......*fluster fluster*"
+   "en": "......Fluster, fluster..."
   },
   {
    "id": "slg_test#1215",
@@ -9744,7 +9744,7 @@
    "off": 72962,
    "bytes": 14,
    "jp": "……しくしく。",
-   "en": "......*sniffle*"
+   "en": "......Sniffle..."
   },
   {
    "id": "slg_test#1219",
@@ -9792,7 +9792,7 @@
    "off": 73183,
    "bytes": 34,
    "jp": "気持ちをパチンッ…@n切り替えます。",
-   "en": "I shall flip my mood... *snap*... like a switch."
+   "en": "I shall flip my mood... snap... like a switch."
   },
   {
    "id": "slg_test#1225",
@@ -11232,7 +11232,7 @@
    "off": 82863,
    "bytes": 16,
    "jp": "………にっこり。",
-   "en": ".........*smile*"
+   "en": ".........Smile."
   },
   {
    "id": "slg_test#1405",
@@ -22160,7 +22160,7 @@
    "off": 162439,
    "bytes": 50,
    "jp": "はぁはぁ…調子いいから。@nもう少し続けなきゃね…。",
-   "en": "*pant pant*... I'm on a roll. I have to keep going a bit more..."
+   "en": "Pant, pant... I'm on a roll. I have to keep going a bit more..."
   },
   {
    "id": "slg_test#2771",
@@ -22528,7 +22528,7 @@
    "off": 165513,
    "bytes": 48,
    "jp": "はぁっ…はぁっ…！@nだ、誰が頑張ってるってのよ！",
-   "en": "*huff*... *huff*...! Wh-who says I'm trying hard?!"
+   "en": "Huff... huff...! Wh-who says I'm trying hard?!"
   },
   {
    "id": "slg_test#2817",
@@ -23488,7 +23488,7 @@
    "off": 173280,
    "bytes": 62,
    "jp": "グスン……。@nどうしてこんなに@nうまく行かないんでしょうか…？",
-   "en": "*sniff*... Why won't anything go right...?"
+   "en": "Sniff... Why won't anything go right...?"
   },
   {
    "id": "slg_test#2937",

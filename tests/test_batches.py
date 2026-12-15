@@ -14,7 +14,7 @@ def test_cells_count_ascii_fullwidth_and_placeholders():
     assert textfit.cells("♪") == 2
     assert textfit.cells("@p-san") == 16 + 4
     assert textfit.cells("%2d days") == 2 + 5
-    assert textfit.cells("@j{3}") == 0
+    assert textfit.cells("@j{3}") == 8  # @j draws the selected character's given name (Hermione = 8)
 
 
 def test_wrap_keeps_hard_breaks_and_words():

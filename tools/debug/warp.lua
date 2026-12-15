@@ -120,7 +120,9 @@ local function reached(p, child, n)
   end
   if CHOICE or STRESS then
     pause = pause or n
-    if n-pause < 420 then return false end
+    -- The tap must land after the first line finishes typing (English types ~6 frames a character), or
+    -- it only completes the text and the jump waits for a second tap: CHOICE_WAIT for long first lines.
+    if n-pause < (CHOICE_WAIT or 420) then return false end
     if STRESS then
       local dst = base+0x300
       assert(dst+#STRESS < base+rd(vm+16))

@@ -32,6 +32,9 @@ OPEN, OPTION, CLOSE = bytes((38, 153, 36, 0)), bytes((38, 154, 36, 2)), bytes((3
 BOXES = [(214, 48 + 48 * i, 148, 28) for i in range(4)]  # option interiors in the upright 384x256 frame
 PANEL = "128,192,128,192"  # the touch-screen half holding the panel, raw coordinates
 PY = [sys.executable, "-X", "utf8"]
+# Frames the scene's first line gets before the jump's tap (warp.lua CHOICE_WAIT): English types ~6 frames a
+# character, and the 84-character first line of adv_02_23 needs ~550; a tap during typing only completes it.
+CHOICE_WAIT = 900
 
 
 def scene_frames():
@@ -78,7 +81,8 @@ def shoot(rom, stem, offset, frames, out):
         shutil.rmtree(out)
     code = subprocess.run([*PY, str(Path(SCRIPTS) / "emu.py"), str(rom), "--out", str(out),
                            "--script", "tools/debug/warp.lua", "--var", f"SCENE='{stem}'",
-                           "--var", f"CHOICE={offset}", "--frames", str(frames)],
+                           "--var", f"CHOICE={offset}", "--var", f"CHOICE_WAIT={CHOICE_WAIT}",
+                           "--frames", str(frames), "--timeout", "1800"],
                           cwd=ROOT, capture_output=True, text=True).returncode
     assert code == 0, f"emu {code} {out}"
     subprocess.run([*PY, str(Path(SCRIPTS) / "sheet.py"), str(out / "final.png"), "--rotate", "270",
@@ -90,7 +94,7 @@ def shoot(rom, stem, offset, frames, out):
 
 def check(item, frames):
     name, stem, en_off, jp_off, options = item
-    budget = frames.get(stem, 900) + 900
+    budget = frames.get(stem, 900) + CHOICE_WAIT + 480
     try:
         en = shoot(EN, stem, en_off, budget, OUT / name / "en")
         jp = shoot(JP, stem, jp_off, budget, OUT / name / "jp")
@@ -102,7 +106,8 @@ def check(item, frames):
             if e is None:
                 problems.append(f"option {i+1}: no ink")
                 continue
-            if j and e[0] != j[0]:
+            # First glyphs differ in side bearing (kana, quotes): the text origin is the same within 4 px.
+            if j and abs(e[0] - j[0]) > 4:
                 problems.append(f"option {i+1}: left margin {e[0]} vs original {j[0]}")
             if e[1] < 2:
                 problems.append(f"option {i+1}: right margin {e[1]}")

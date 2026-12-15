@@ -46,13 +46,41 @@ def blocks(size, only=None):
     return out
 
 
-def build_sha():
-    return hashlib.sha1(ROM.read_bytes()).hexdigest()
+ENGINE_FILES = ("Font/", "Bg/adv_bg_", "Bg/adv_obj", "Bg/adv_m.", "Bg/adv_s.")  # the speech box and its font
+
+
+def engine_key():
+    """SHA-1 of everything a viewer crop depends on: ARM9/ARM7 code and overlays, the fonts and the speech
+    box's own art (ENGINE_FILES). The viewer injects its own payloads into the box, so a rebuild that
+    changes script text or other screens' graphics leaves every other block's crops valid; a change to the
+    code, the font or the box redraws them all.
+    """
+    import ndspy.rom
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(ROM))
+    h = hashlib.sha1(bytes(rom.arm9) + bytes(rom.arm7))
+    for ov in (rom.arm9OverlayTable, rom.arm7OverlayTable):
+        h.update(ov)
+    for i, data in enumerate(rom.files):
+        name = rom.filenames.filenameOf(i)
+        if name is None or name.startswith(ENGINE_FILES):  # no name: an overlay's code
+            h.update(f"{name}#{i}".encode() + b"\0" + hashlib.sha1(data).digest())
+    return h.hexdigest()
+
+
+def block_key(engine, items):
+    payload = hashlib.sha1("".join(f"{k}\t{raw.hex()}\n" for k, raw in items).encode()).hexdigest()
+    return f"{engine}:{payload}"
+
+
+def current_keys(size=150):
+    engine = engine_key()
+    return {name: block_key(engine, items) for name, items in blocks(size)}
 
 
 def run_block(name, items, sha):
     out = OUT / name
     done = out / "done"
+    sha = block_key(sha, items)
     if done.exists() and done.read_text().strip() == sha:
         return name, "skip"
     if out.exists():
@@ -69,10 +97,10 @@ def run_block(name, items, sha):
 
 
 def cmd_run(args):
-    sha = build_sha()
+    sha = engine_key()
     OUT.mkdir(parents=True, exist_ok=True)
     work = blocks(args.size, set(args.only or ()))
-    print(f"{len(work)} blocks, {sum(len(i) for _, i in work)} ids, build {sha[:12]}", flush=True)
+    print(f"{len(work)} blocks, {sum(len(i) for _, i in work)} ids, engine {sha[:12]}", flush=True)
     failed = []
     with ThreadPoolExecutor(args.jobs) as pool:
         for name, status in pool.map(lambda b: run_block(*b, sha), work):
@@ -96,12 +124,19 @@ def shots():
                 yield key, pages[key], block / f"f{int(frame):06d}.png"
 
 
+SPEECH = {"dialogue", "speaker", "contest"}  # IKA roles whose real box is the speech box (or narrower)
+
+
 def cmd_sheets(args):
-    seen, picked = set(), []
+    kinds = {key: kind for key, (kind, _raw) in stable_fields(lang="en")}
+    seen, picked = set(), {"view": [], "viewx": []}
     for key, payload, png in shots():
         if payload not in seen:
             seen.add(payload)
-            picked.append((key, png))
+            # Choices (24-cell panel, padded) and ARM9 strings (menus of other widths) wrap at the speech
+            # box's 30 cells here: their sheets are judged for glyphs only (docs/visual-qa-brief.md).
+            group = "view" if not key.startswith("arm9#") and kinds[key] in SPEECH else "viewx"
+            picked[group].append((key, png))
     if SHEETS.exists():
         shutil.rmtree(SHEETS)
     SHEETS.mkdir(parents=True)
@@ -109,21 +144,23 @@ def cmd_sheets(args):
     if tmp.exists():
         shutil.rmtree(tmp)
     jobs = []
-    for n, i in enumerate(range(0, len(picked), args.per), 1):
-        part = picked[i:i + args.per]
-        src = tmp / f"view_{n:04d}"
-        src.mkdir(parents=True)
-        files = []
-        for j, (key, png) in enumerate(part):
-            dst = src / f"{j:02d}_{key.replace('#', '-')}.png"
-            shutil.copyfile(png, dst)
-            files.append(str(dst))
-        sheet = SHEETS / f"view_{n:04d}.png"
-        (SHEETS / f"view_{n:04d}.ids.tsv").write_text(
-            "".join(f"{j:02d}\t{key}\n" for j, (key, _) in enumerate(part)), encoding="utf8")
-        jobs.append([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "sheet.py"), *files,
-                     "--crop", CROP, "--rotate", "270", "--zoom", "2", "--cols", str(args.cols),
-                     "--max", str(args.per), "--changed", "0", "--out", str(sheet)])
+    for group, items in picked.items():
+        for n, i in enumerate(range(0, len(items), args.per), 1):
+            part = items[i:i + args.per]
+            stem = f"{group}_{n:04d}"
+            src = tmp / stem
+            src.mkdir(parents=True)
+            files = []
+            for j, (key, png) in enumerate(part):
+                dst = src / f"{j:02d}_{key.replace('#', '-')}.png"
+                shutil.copyfile(png, dst)
+                files.append(str(dst))
+            (SHEETS / f"{stem}.ids.tsv").write_text(
+                "".join(f"{j:02d}\t{key}\n" for j, (key, _) in enumerate(part)), encoding="utf8")
+            jobs.append([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "sheet.py"), *files,
+                         "--crop", CROP, "--rotate", "270", "--zoom", "2", "--cols", str(args.cols),
+                         "--max", str(args.per), "--changed", "0", "--out", str(SHEETS / f"{stem}.png")])
+    picked = picked["view"] + picked["viewx"]
 
     def make(cmd):
         return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True).returncode
