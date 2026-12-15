@@ -16,7 +16,7 @@
    "off": 370,
    "bytes": 24,
    "jp": "う～…。@nさみぃなー…。",
-   "en": ""
+   "en": "Ugh... It's freezin'..."
   },
   {
    "id": "adv_06_02#0003",
@@ -32,7 +32,7 @@
    "off": 464,
    "bytes": 58,
    "jp": "こんなところで@nうろうろしてても@n見つかるわけねーけど…。",
-   "en": ""
+   "en": "Not like I'm gonna find one just wandering around a place like this, but..."
   },
   {
    "id": "adv_06_02#0005",
@@ -48,7 +48,7 @@
    "off": 564,
    "bytes": 10,
    "jp": "あーあ…。",
-   "en": ""
+   "en": "Aw, man..."
   },
   {
    "id": "adv_06_02#0007",
@@ -64,7 +64,7 @@
    "off": 634,
    "bytes": 30,
    "jp": "どっかに執事落ちてねーかなー。",
-   "en": ""
+   "en": "Ain't there a butler lying around somewhere?"
   },
   {
    "id": "adv_06_02#0009",
@@ -80,7 +80,7 @@
    "off": 776,
    "bytes": 28,
    "jp": "ん？　お、おい。@n大丈夫か？",
-   "en": ""
+   "en": "Hm? H-hey. You okay?"
   },
   {
    "id": "adv_06_02#0011",
@@ -96,7 +96,7 @@
    "off": 858,
    "bytes": 18,
    "jp": "ほら、つかまれよ。",
-   "en": ""
+   "en": "Here, grab on."
   },
   {
    "id": "adv_06_02#0013",
@@ -112,7 +112,7 @@
    "off": 940,
    "bytes": 10,
    "jp": "オマエ…。",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "adv_06_02#0015",
@@ -128,7 +128,7 @@
    "off": 992,
    "bytes": 22,
    "jp": "ひょっとして執事か！？",
-   "en": ""
+   "en": "Are you a butler, by any chance?!"
   },
   {
    "id": "adv_06_02#0017",
@@ -144,7 +144,7 @@
    "off": 1048,
    "bytes": 26,
    "jp": "そんなに悪くなさそうだし…",
-   "en": ""
+   "en": "And you don't look half bad..."
   },
   {
    "id": "adv_06_02#0019",
@@ -160,7 +160,7 @@
    "off": 1116,
    "bytes": 32,
    "jp": "オマエ、@nオレの執事やらねーか？",
-   "en": ""
+   "en": "Hey, you wanna be my butler?"
   },
   {
    "id": "adv_06_02#0021",
@@ -176,7 +176,7 @@
    "off": 1328,
    "bytes": 24,
    "jp": "伝説の樹って知ってるか？",
-   "en": ""
+   "en": "You ever heard of the Legendary Tree?"
   },
   {
    "id": "adv_06_02#0023",
@@ -192,7 +192,7 @@
    "off": 1386,
    "bytes": 58,
    "jp": "どんな願いでも叶う@n伝説の樹っつーのが@nあるんだけどよ…。",
-   "en": ""
+   "en": "There's this Legendary Tree that grants any wish, see..."
   },
   {
    "id": "adv_06_02#0025",
@@ -208,7 +208,7 @@
    "off": 1490,
    "bytes": 54,
    "jp": "オレは、その樹に@n橘グループの再興を@n願うことにした！",
-   "en": ""
+   "en": "And I've decided to wish on that tree for the revival of the Tachibana Group!"
   },
   {
    "id": "adv_06_02#0027",
@@ -224,7 +224,7 @@
    "off": 1602,
    "bytes": 72,
    "jp": "で、そのためには、@nお嬢様コンテストっつーのに@n出なくちゃいけねーんだ。",
-   "en": ""
+   "en": "So to do that, I gotta enter this thing called the Ojousama Contest."
   },
   {
    "id": "adv_06_02#0029",
@@ -240,7 +240,7 @@
    "off": 1736,
    "bytes": 14,
    "jp": "…は？　オレ？",
-   "en": ""
+   "en": "...Huh? Me?"
   },
   {
    "id": "adv_06_02#0031",
@@ -256,7 +256,7 @@
    "off": 1826,
    "bytes": 40,
    "jp": "バ、バカヤロウ！@nオレは正真正銘の男だ！",
-   "en": ""
+   "en": "Y-you idiot! I'm a guy, one hundred percent!"
   },
   {
    "id": "adv_06_02#0033",
@@ -272,7 +272,7 @@
    "off": 1936,
    "bytes": 56,
    "jp": "お嬢様コンテストって名前だが@n最近は男も出てるって話だ。",
-   "en": ""
+   "en": "It's called the Ojousama Contest, but word is guys have been entering lately."
   },
   {
    "id": "adv_06_02#0035",
@@ -288,7 +288,7 @@
    "off": 2068,
    "bytes": 36,
    "jp": "しらねーよ。@nそういう設定なんだろ？",
-   "en": ""
+   "en": "How should I know? Guess that's just the setup, yeah?"
   },
   {
    "id": "adv_06_02#0037",
@@ -304,7 +304,7 @@
    "off": 2174,
    "bytes": 30,
    "jp": "そんなことより@n問題なのが…。",
-   "en": ""
+   "en": "More importantly, the problem is..."
   },
   {
    "id": "adv_06_02#0039",
@@ -320,7 +320,7 @@
    "off": 2256,
    "bytes": 40,
    "jp": "参加するには@n執事がいないと駄目なんだ。",
-   "en": ""
+   "en": "You can't enter without a butler."
   },
   {
    "id": "adv_06_02#0041",
@@ -336,7 +336,7 @@
    "off": 2376,
    "bytes": 46,
    "jp": "ってなわけで@n今日からオマエが@nオレの執事だ！",
-   "en": ""
+   "en": "So that's why, starting today, you're my butler!"
   },
   {
    "id": "adv_06_02#0043",
@@ -352,7 +352,7 @@
    "off": 2482,
    "bytes": 22,
    "jp": "ま、よろしくって事で！",
-   "en": ""
+   "en": "Anyway, nice to have ya!"
   }
  ]
 }

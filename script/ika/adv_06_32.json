@@ -16,7 +16,7 @@
    "off": 474,
    "bytes": 24,
    "jp": "ん？@nなんだ、どうした？",
-   "en": ""
+   "en": "Hm? What's up?"
   },
   {
    "id": "adv_06_32#0003",
@@ -32,7 +32,7 @@
    "off": 560,
    "bytes": 22,
    "jp": "新しい技を身につけた？",
-   "en": ""
+   "en": "You learned a new trick?"
   },
   {
    "id": "adv_06_32#0005",
@@ -48,7 +48,7 @@
    "off": 642,
    "bytes": 44,
    "jp": "へー…。@n今度はちゃんと@n出来るんだろうな？",
-   "en": ""
+   "en": "Heh... This time you can actually pull it off, right?"
   },
   {
    "id": "adv_06_32#0007",
@@ -64,7 +64,7 @@
    "off": 732,
    "bytes": 52,
    "jp": "え…。@nコーラを一気飲みして@n山手線一周を言い切る？",
-   "en": ""
+   "en": "Huh... Chug a whole cola, then recite every station on the Yamanote Line?"
   },
   {
    "id": "adv_06_32#0009",
@@ -80,7 +80,7 @@
    "off": 846,
    "bytes": 34,
    "jp": "どっかで聞いたような@nネタだな…。",
-   "en": ""
+   "en": "Feels like I've heard that bit somewhere before..."
   },
   {
    "id": "adv_06_32#0011",
@@ -96,7 +96,7 @@
    "off": 940,
    "bytes": 28,
    "jp": "ま、いいや。@nやってみろよ。",
-   "en": ""
+   "en": "Eh, whatever. Go on, try it."
   },
   {
    "id": "adv_06_32#0013",
@@ -128,7 +128,7 @@
    "off": 1140,
    "bytes": 32,
    "jp": "お！　おいっ！！@n大丈夫かよ！！",
-   "en": ""
+   "en": "Wh-! Hey!! You okay?!"
   },
   {
    "id": "adv_06_32#0017",
@@ -144,7 +144,7 @@
    "off": 1224,
    "bytes": 34,
    "jp": "まったく…全然@n出来てねーじゃん！",
-   "en": ""
+   "en": "Geez... You totally couldn't do it!"
   },
   {
    "id": "adv_06_32#0019",
@@ -160,7 +160,7 @@
    "off": 1330,
    "bytes": 28,
    "jp": "本当、@nバカだなぁオマエー！",
-   "en": ""
+   "en": "You really are an idiot, y'know!"
   },
   {
    "id": "adv_06_32#0021",
@@ -176,7 +176,7 @@
    "off": 1436,
    "bytes": 10,
    "jp": "あー……。",
-   "en": ""
+   "en": "Ahh..."
   },
   {
    "id": "adv_06_32#0023",
@@ -192,7 +192,7 @@
    "off": 1496,
    "bytes": 54,
    "jp": "悪い、ちょっと今、@nオマエの相手@nしてるヒマねーんだ。",
-   "en": ""
+   "en": "Sorry, I ain't got time to deal with you right now."
   },
   {
    "id": "adv_06_32#0025",
@@ -208,7 +208,7 @@
    "off": 1620,
    "bytes": 40,
    "jp": "別に、オマエが@n嫌なワケじゃねーからな。",
-   "en": ""
+   "en": "It's not like I don't like you or anything, got it?"
   },
   {
    "id": "adv_06_32#0027",
@@ -224,7 +224,7 @@
    "off": 1716,
    "bytes": 36,
    "jp": "後でちゃんと@n話、聞いてやるからさ。",
-   "en": ""
+   "en": "I'll hear you out properly later, promise."
   },
   {
    "id": "adv_06_32#0029",
@@ -240,7 +240,7 @@
    "off": 1844,
    "bytes": 28,
    "jp": "先輩、お弁当作ってきました！",
-   "en": ""
+   "en": "Senpai, I made you a boxed lunch!"
   },
   {
    "id": "adv_06_32#0031",
@@ -256,7 +256,7 @@
    "off": 1958,
    "bytes": 38,
    "jp": "僕、先輩みたいな@n男になりたいんです！",
-   "en": ""
+   "en": "I wanna be a man like you, Senpai!"
   },
   {
    "id": "adv_06_32#0033",
@@ -272,7 +272,7 @@
    "off": 2072,
    "bytes": 36,
    "jp": "先輩、兄貴って@n呼んでもいいですか？",
-   "en": ""
+   "en": "Senpai, can I call you \"big bro\"?"
   },
   {
    "id": "adv_06_32#0035",
@@ -304,7 +304,7 @@
    "off": 2244,
    "bytes": 32,
    "jp": "オレ自身の@n限界を超えたな……。",
-   "en": ""
+   "en": "I've surpassed my own limits..."
   },
   {
    "id": "adv_06_32#0039",
@@ -320,7 +320,7 @@
    "off": 2362,
    "bytes": 16,
    "jp": "って、うわ！！！",
-   "en": ""
+   "en": "Wait, WHOA!!!"
   },
   {
    "id": "adv_06_32#0041",
@@ -336,7 +336,7 @@
    "off": 2430,
    "bytes": 44,
    "jp": "お、オマエ！！！@nまた、覗いてたのかよ！！！",
-   "en": ""
+   "en": "Y-you!!! Were you peekin' AGAIN?!!!"
   },
   {
    "id": "adv_06_32#0043",
@@ -352,7 +352,7 @@
    "off": 2538,
    "bytes": 34,
    "jp": "そ、そうだよ。@n新しい必殺技だよ。",
-   "en": ""
+   "en": "Y-yeah, so what. It's a new special move."
   },
   {
    "id": "adv_06_32#0045",
@@ -368,7 +368,7 @@
    "off": 2634,
    "bytes": 64,
    "jp": "カッコイイ系が駄目だったから@nショタ系でも@nやってみようかと…。",
-   "en": ""
+   "en": "The cool approach flopped, so I figured I'd try the shota approach..."
   },
   {
    "id": "adv_06_32#0047",
@@ -384,7 +384,7 @@
    "off": 2768,
    "bytes": 38,
    "jp": "う、うるせぇな！！@nほっといてくれよ！",
-   "en": ""
+   "en": "Sh-shut up!! Leave me alone!"
   },
   {
    "id": "adv_06_32#0049",
@@ -400,7 +400,7 @@
    "off": 2840,
    "bytes": 46,
    "jp": "もういい、新しい技を@n考えるのは止めにする！！",
-   "en": ""
+   "en": "Forget it, I'm done thinkin' up new moves!!"
   },
   {
    "id": "adv_06_32#0051",
@@ -416,7 +416,7 @@
    "off": 2946,
    "bytes": 36,
    "jp": "い、今見たことは…@n誰にも言うなよ！",
-   "en": ""
+   "en": "D-don't tell anybody what you just saw!"
   },
   {
    "id": "adv_06_32#0053",
@@ -432,7 +432,7 @@
    "off": 3091,
    "bytes": 60,
    "jp": "オレの必殺技のさ@n「ツンデレカッコ良いぜ！」@nなんだけど…。",
-   "en": ""
+   "en": "So, about my special move, \"Tsundere Is Cool!\"..."
   },
   {
    "id": "adv_06_32#0055",
@@ -448,7 +448,7 @@
    "off": 3185,
    "bytes": 22,
    "jp": "オマエ、あれどう思う？",
-   "en": ""
+   "en": "What do you think of it?"
   },
   {
    "id": "adv_06_32#0057",
@@ -464,7 +464,7 @@
    "off": 3267,
    "bytes": 40,
    "jp": "ツンデレは可愛いと@n思われがちだけど…。",
-   "en": ""
+   "en": "People tend to think tsunderes are cute, but..."
   },
   {
    "id": "adv_06_32#0059",
@@ -480,7 +480,7 @@
    "off": 3355,
    "bytes": 58,
    "jp": "実は、ツンデレと@nカッコ良いは@n隣り合わせなんじゃねーか？",
-   "en": ""
+   "en": "Maybe tsundere and cool are actually right next door to each other, y'know?"
   },
   {
    "id": "adv_06_32#0061",
@@ -496,7 +496,7 @@
    "off": 3469,
    "bytes": 60,
    "jp": "最近のヒーローも@n王子タイプより@nツンデレが増えてるしな…。",
-   "en": ""
+   "en": "Lately there's more tsundere heroes than prince types, too..."
   },
   {
    "id": "adv_06_32#0063",
@@ -512,7 +512,7 @@
    "off": 3585,
    "bytes": 36,
    "jp": "まぁ…。@n何が言いたいかっつーと…。",
-   "en": ""
+   "en": "Well... what I'm tryin' to say is..."
   },
   {
    "id": "adv_06_32#0065",
@@ -528,7 +528,7 @@
    "off": 3685,
    "bytes": 38,
    "jp": "はっきり言って@nツンデレはカッコ良い！",
-   "en": ""
+   "en": "Flat out, tsunderes are cool!"
   },
   {
    "id": "adv_06_32#0067",
@@ -544,7 +544,7 @@
    "off": 3757,
    "bytes": 18,
    "jp": "そういうことだな！",
-   "en": ""
+   "en": "That's what it comes down to!"
   },
   {
    "id": "adv_06_32#0069",
@@ -560,7 +560,7 @@
    "off": 3817,
    "bytes": 30,
    "jp": "オマエも、@n肝に銘じておけよ！",
-   "en": ""
+   "en": "You better burn that into your brain too!"
   },
   {
    "id": "adv_06_32#0071",
@@ -576,7 +576,7 @@
    "off": 4055,
    "bytes": 50,
    "jp": "あのさー…。@nオレ、ちょっと@n考えたんだけどよ…。",
-   "en": ""
+   "en": "Y'know... I was thinkin' a bit..."
   },
   {
    "id": "adv_06_32#0073",
@@ -592,7 +592,7 @@
    "off": 4147,
    "bytes": 36,
    "jp": "世の中、どうでも良い事@nばっかりで…",
-   "en": ""
+   "en": "The world's full of stuff that doesn't matter..."
   },
   {
    "id": "adv_06_32#0075",
@@ -608,7 +608,7 @@
    "off": 4233,
    "bytes": 48,
    "jp": "正直、滅びりゃいーのにとか@n思ってたけどさー…。",
-   "en": ""
+   "en": "Honestly, I used to think it'd be better if it all got wiped out, but..."
   },
   {
    "id": "adv_06_32#0077",
@@ -624,7 +624,7 @@
    "off": 4351,
    "bytes": 44,
    "jp": "まぁ、何だかんだで@n毎日、結構楽しいしな…。",
-   "en": ""
+   "en": "Well, one way or another, every day's actually pretty fun..."
   },
   {
    "id": "adv_06_32#0079",
@@ -640,7 +640,7 @@
    "off": 4451,
    "bytes": 36,
    "jp": "こんな世の中でも@n良いのかもなー…。",
-   "en": ""
+   "en": "Maybe a world like this ain't so bad..."
   },
   {
    "id": "adv_06_32#0081",
@@ -656,7 +656,7 @@
    "off": 4549,
    "bytes": 26,
    "jp": "あ。@nい、いっとくけどな！",
-   "en": ""
+   "en": "Ah. B-but just so you know!"
   },
   {
    "id": "adv_06_32#0083",
@@ -672,7 +672,7 @@
    "off": 4635,
    "bytes": 54,
    "jp": "別にオマエに@n会えたから、そう思った@nワケじゃねーぞ！",
-   "en": ""
+   "en": "It's not like I think that 'cause I got to meet you or anything!"
   },
   {
    "id": "adv_06_32#0085",
@@ -688,7 +688,7 @@
    "off": 4749,
    "bytes": 52,
    "jp": "ま、まぁ…。@n少しは関係してるかも@nしんねーけど…。",
-   "en": ""
+   "en": "W-well... it might have a little to do with it, but..."
   },
   {
    "id": "adv_06_32#0087",
@@ -704,7 +704,7 @@
    "off": 4872,
    "bytes": 16,
    "jp": "ん？@nなんだよ。",
-   "en": ""
+   "en": "Hm? What?"
   },
   {
    "id": "adv_06_32#0089",
@@ -720,7 +720,7 @@
    "off": 4930,
    "bytes": 36,
    "jp": "あぁ…この前の@nスポーツの話しか…。",
-   "en": ""
+   "en": "Oh... that sports thing from before..."
   },
   {
    "id": "adv_06_32#0091",
@@ -736,7 +736,7 @@
    "off": 5020,
    "bytes": 38,
    "jp": "オマエも、本当に@nしつけえ奴だよなー。",
-   "en": ""
+   "en": "You really are one stubborn guy."
   },
   {
    "id": "adv_06_32#0093",
@@ -752,7 +752,7 @@
    "off": 5092,
    "bytes": 42,
    "jp": "自分から進んでやろうとは@n思わねーけど…。",
-   "en": ""
+   "en": "I ain't gonna go out of my way to do it, but..."
   },
   {
    "id": "adv_06_32#0095",
@@ -768,7 +768,7 @@
    "off": 5206,
    "bytes": 72,
    "jp": "まぁ…。オマエがそこまで@nオレとやりたいって言うんなら@nやってもいいぞ。",
-   "en": ""
+   "en": "Well... if you wanna play with me THAT bad, I guess I could."
   },
   {
    "id": "adv_06_32#0097",
@@ -784,7 +784,7 @@
    "off": 5348,
    "bytes": 24,
    "jp": "た、たまにだぞ、たまに！",
-   "en": ""
+   "en": "J-just once in a while, okay? Once in a while!"
   },
   {
    "id": "adv_06_32#0099",
@@ -800,7 +800,7 @@
    "off": 5434,
    "bytes": 32,
    "jp": "熱くなるのは@n柄じゃねーんだ…。",
-   "en": ""
+   "en": "Gettin' all fired up just ain't my style..."
   },
   {
    "id": "adv_06_32#0101",
@@ -816,7 +816,7 @@
    "off": 5526,
    "bytes": 30,
    "jp": "な、なんだよ。@n笑うなよ！！！",
-   "en": ""
+   "en": "Wh-what? Don't laugh!!!"
   },
   {
    "id": "adv_06_32#0103",
@@ -832,7 +832,7 @@
    "off": 5616,
    "bytes": 36,
    "jp": "ビ、ビデオとスポーツは@n別なんだよ！",
-   "en": ""
+   "en": "V-videos and sports are two different things!"
   },
   {
    "id": "adv_06_32#0105",
@@ -848,7 +848,7 @@
    "off": 5731,
    "bytes": 34,
    "jp": "え？　何？@n悪い、聞いてなかった。",
-   "en": ""
+   "en": "Huh? What? Sorry, wasn't listening."
   },
   {
    "id": "adv_06_32#0107",
@@ -864,7 +864,7 @@
    "off": 5811,
    "bytes": 50,
    "jp": "ああ、今日中に@n確認しときたい書類が@nあるからな。",
-   "en": ""
+   "en": "Yeah, there's some paperwork I wanna check before the day's out."
   },
   {
    "id": "adv_06_32#0109",
@@ -880,7 +880,7 @@
    "off": 5907,
    "bytes": 38,
    "jp": "ん？@n最近、@n部屋にこもりすぎだって？",
-   "en": ""
+   "en": "Hm? I've been holed up in my room too much lately?"
   },
   {
    "id": "adv_06_32#0111",
@@ -896,7 +896,7 @@
    "off": 6009,
    "bytes": 34,
    "jp": "あのな…。@n誰のためだと思って…。",
-   "en": ""
+   "en": "Look... who do you think I'm doin' this for..."
   },
   {
    "id": "adv_06_32#0113",
@@ -912,7 +912,7 @@
    "off": 6107,
    "bytes": 30,
    "jp": "あ…。@nいけね、口が滑った…。",
-   "en": ""
+   "en": "Ah... Crap, that slipped out..."
   },
   {
    "id": "adv_06_32#0115",
@@ -928,7 +928,7 @@
    "off": 6183,
    "bytes": 40,
    "jp": "オマエが、あんまりにも@nしつこいから…。",
-   "en": ""
+   "en": "You were just so darn persistent..."
   },
   {
    "id": "adv_06_32#0117",
@@ -944,7 +944,7 @@
    "off": 6275,
    "bytes": 36,
    "jp": "時間作ってやろーと@n思ったんだよ…。",
-   "en": ""
+   "en": "I figured I'd make some time for you..."
   },
   {
    "id": "adv_06_32#0119",
@@ -960,7 +960,7 @@
    "off": 6361,
    "bytes": 44,
    "jp": "たまには、外に出るのも@n悪くねーかなって…。",
-   "en": ""
+   "en": "Thought maybe gettin' outside once in a while wouldn't be so bad..."
   },
   {
    "id": "adv_06_32#0121",
@@ -976,7 +976,7 @@
    "off": 6475,
    "bytes": 34,
    "jp": "わ、分かったら@nオマエも手伝えよ！",
-   "en": ""
+   "en": "G-got it? Then help out too!"
   },
   {
    "id": "adv_06_32#0123",
@@ -992,7 +992,7 @@
    "off": 6574,
    "bytes": 18,
    "jp": "え、この前の話し？",
-   "en": ""
+   "en": "Huh, what we talked about before?"
   },
   {
    "id": "adv_06_32#0125",
@@ -1008,7 +1008,7 @@
    "off": 6646,
    "bytes": 52,
    "jp": "ああ…。@nオレがクールだとか@nなんとかって話しか…。",
-   "en": ""
+   "en": "Oh... that whole thing about me bein' cool or whatever..."
   },
   {
    "id": "adv_06_32#0127",
@@ -1024,7 +1024,7 @@
    "off": 6748,
    "bytes": 22,
    "jp": "あの話ならもう飽きた。",
-   "en": ""
+   "en": "I'm sick of that topic."
   },
   {
    "id": "adv_06_32#0129",
@@ -1040,7 +1040,7 @@
    "off": 6820,
    "bytes": 46,
    "jp": "オレのことは@nオレが一番よく@n分かってるんだ。",
-   "en": ""
+   "en": "Nobody knows me better than me."
   },
   {
    "id": "adv_06_32#0131",
@@ -1056,7 +1056,7 @@
    "off": 6918,
    "bytes": 26,
    "jp": "他人に色々言われたくねぇ。",
-   "en": ""
+   "en": "I don't want other people tellin' me what I am."
   },
   {
    "id": "adv_06_32#0133",
@@ -1072,7 +1072,7 @@
    "off": 6990,
    "bytes": 34,
    "jp": "え…？@nあの後、自分なりに考えた？",
-   "en": ""
+   "en": "Huh...? You thought it over yourself after that?"
   },
   {
    "id": "adv_06_32#0135",
@@ -1088,7 +1088,7 @@
    "off": 7070,
    "bytes": 58,
    "jp": "どんな人であっても@n自分が仕えたいと思うのは@nオレだけ…？",
-   "en": ""
+   "en": "Whatever kind of person I am, the only one you wanna serve is me...?"
   },
   {
    "id": "adv_06_32#0137",
@@ -1104,7 +1104,7 @@
    "off": 7172,
    "bytes": 38,
    "jp": "キャラ属性なんて@n気にしない……って。",
-   "en": ""
+   "en": "And you don't care about character types... you say."
   },
   {
    "id": "adv_06_32#0139",
@@ -1120,7 +1120,7 @@
    "off": 7274,
    "bytes": 40,
    "jp": "そ、そんなこと@n今さら改まって言うなよ！",
-   "en": ""
+   "en": "D-don't go sayin' stuff like that all formal now!"
   },
   {
    "id": "adv_06_32#0141",
@@ -1136,7 +1136,7 @@
    "off": 7376,
    "bytes": 60,
    "jp": "ま、まぁ……。@nオマエにやる気があるのは@nよく分かった……。",
-   "en": ""
+   "en": "W-well... I can tell you're real motivated..."
   },
   {
    "id": "adv_06_32#0143",
@@ -1152,7 +1152,7 @@
    "off": 7514,
    "bytes": 46,
    "jp": "…オレも、@nオマエの事、@n結構気に入ってるぜ？",
-   "en": ""
+   "en": "...I'm pretty fond of you too, y'know?"
   },
   {
    "id": "adv_06_32#0145",
@@ -1168,7 +1168,7 @@
    "off": 7639,
    "bytes": 26,
    "jp": "あ、その話しならもういい。",
-   "en": ""
+   "en": "Oh, if it's about that, forget it."
   },
   {
    "id": "adv_06_32#0147",
@@ -1184,7 +1184,7 @@
    "off": 7709,
    "bytes": 34,
    "jp": "あんまり深く@n考えないことにした。",
-   "en": ""
+   "en": "I decided not to think about it too hard."
   },
   {
    "id": "adv_06_32#0149",
@@ -1200,7 +1200,7 @@
    "off": 7799,
    "bytes": 44,
    "jp": "似合うとか@n似合わないとか@nどうでもいいよ。",
-   "en": ""
+   "en": "Whether it suits me or not, who cares."
   },
   {
    "id": "adv_06_32#0151",
@@ -1216,7 +1216,7 @@
    "off": 7889,
    "bytes": 14,
    "jp": "なんつーか…。",
-   "en": ""
+   "en": "How do I put it..."
   },
   {
    "id": "adv_06_32#0153",
@@ -1232,7 +1232,7 @@
    "off": 7967,
    "bytes": 38,
    "jp": "オマエが似合うって@n言ってくれたしな。",
-   "en": ""
+   "en": "You did say it suits me, after all."
   },
   {
    "id": "adv_06_32#0155",
@@ -1248,7 +1248,7 @@
    "off": 8077,
    "bytes": 36,
    "jp": "なんかもう、@nアレでいいかなって…。",
-   "en": ""
+   "en": "I kinda figured that's good enough..."
   },
   {
    "id": "adv_06_32#0157",
@@ -1264,7 +1264,7 @@
    "off": 8173,
    "bytes": 38,
    "jp": "後は、@nオレはオレらしく@nやるだけだ。",
-   "en": ""
+   "en": "After that, I just gotta do things my own way."
   },
   {
    "id": "adv_06_32#0159",
@@ -1280,7 +1280,7 @@
    "off": 8283,
    "bytes": 48,
    "jp": "見てろよ！@nオレの魂の熱さを@n見せつけてやるぜ！",
-   "en": ""
+   "en": "Just watch! I'll show you how hot my soul burns!"
   },
   {
    "id": "adv_06_32#0161",
@@ -1296,7 +1296,7 @@
    "off": 8410,
    "bytes": 32,
    "jp": "おまえってさー、@n血液型、何型？",
-   "en": ""
+   "en": "Hey, what's your blood type?"
   },
   {
    "id": "adv_06_32#0163",
@@ -1312,7 +1312,7 @@
    "off": 8476,
    "bytes": 20,
    "jp": "あー、なるほどねー。",
-   "en": ""
+   "en": "Ahh, I see."
   },
   {
    "id": "adv_06_32#0165",
@@ -1328,7 +1328,7 @@
    "off": 8540,
    "bytes": 36,
    "jp": "えーとな、@nオマエの今日の運勢は…。",
-   "en": ""
+   "en": "Lemme see, your fortune for today is..."
   },
   {
    "id": "adv_06_32#0167",
@@ -1344,7 +1344,7 @@
    "off": 8636,
    "bytes": 30,
    "jp": "何もやっても@n駄目な１日です…",
-   "en": ""
+   "en": "\"A day when nothing you do goes right...\""
   },
   {
    "id": "adv_06_32#0169",
@@ -1360,7 +1360,7 @@
    "off": 8706,
    "bytes": 38,
    "jp": "おとなしく@n家でじっとしていましょう…",
-   "en": ""
+   "en": "\"Stay home and keep quiet...\""
   },
   {
    "id": "adv_06_32#0171",
@@ -1376,7 +1376,7 @@
    "off": 8808,
    "bytes": 24,
    "jp": "…だってよ。@n散々だな。",
-   "en": ""
+   "en": "...it says. Rough."
   },
   {
    "id": "adv_06_32#0173",
@@ -1392,7 +1392,7 @@
    "off": 8896,
    "bytes": 12,
    "jp": "あ、でも…。",
-   "en": ""
+   "en": "Oh, but..."
   },
   {
    "id": "adv_06_32#0175",
@@ -1408,7 +1408,7 @@
    "off": 8954,
    "bytes": 38,
    "jp": "ＡＢ型の人と一緒にいれば@n運勢アップ☆",
-   "en": ""
+   "en": "\"Stick with someone who's type AB to boost your luck!\""
   },
   {
    "id": "adv_06_32#0177",
@@ -1424,7 +1424,7 @@
    "off": 9026,
    "bytes": 12,
    "jp": "…だそうだ。",
-   "en": ""
+   "en": "...it says."
   },
   {
    "id": "adv_06_32#0179",
@@ -1440,7 +1440,7 @@
    "off": 9100,
    "bytes": 18,
    "jp": "なら、問題ねーな。",
-   "en": ""
+   "en": "Then no problem."
   },
   {
    "id": "adv_06_32#0181",
@@ -1456,7 +1456,7 @@
    "off": 9176,
    "bytes": 46,
    "jp": "だって、オレＡＢ型だし。@n良かったじゃねーか。",
-   "en": ""
+   "en": "'Cause I'm type AB. Lucky you, huh?"
   }
  ]
 }

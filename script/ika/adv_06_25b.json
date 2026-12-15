@@ -16,7 +16,7 @@
    "off": 353,
    "bytes": 30,
    "jp": "はー……。@nやっと終わったぜ。",
-   "en": ""
+   "en": "Phew... It's finally over."
   },
   {
    "id": "adv_06_25b#0003",
@@ -32,7 +32,7 @@
    "off": 431,
    "bytes": 28,
    "jp": "結構あっという間だったよな。",
-   "en": ""
+   "en": "That went by pretty fast, huh?"
   },
   {
    "id": "adv_06_25b#0005",
@@ -48,7 +48,7 @@
    "off": 513,
    "bytes": 50,
    "jp": "ん？　なんだよ。@n言いたいことあるなら@n言えって。",
-   "en": ""
+   "en": "Hm? What? If you've got somethin' to say, say it."
   },
   {
    "id": "adv_06_25b#0007",
@@ -64,7 +64,7 @@
    "off": 633,
    "bytes": 32,
    "jp": "あぁ…。@n優勝出来なかったな…。",
-   "en": ""
+   "en": "Yeah... We didn't win, huh..."
   },
   {
    "id": "adv_06_25b#0009",
@@ -96,7 +96,7 @@
    "off": 793,
    "bytes": 40,
    "jp": "な、なんだよ！@n別に泣いてなんかねーよ！",
-   "en": ""
+   "en": "Wh-what?! I ain't crying or anything!"
   },
   {
    "id": "adv_06_25b#0013",
@@ -112,7 +112,7 @@
    "off": 893,
    "bytes": 46,
    "jp": "やるだけのことは@nやったんだ！@n後悔してねぇ。",
-   "en": ""
+   "en": "I did everything I could! I've got no regrets."
   },
   {
    "id": "adv_06_25b#0015",
@@ -128,7 +128,7 @@
    "off": 985,
    "bytes": 10,
    "jp": "でも……。",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "adv_06_25b#0017",
@@ -144,7 +144,7 @@
    "off": 1049,
    "bytes": 54,
    "jp": "おまえ、いろいろ@nがんばってくれたのに@n…悪かったな。",
-   "en": ""
+   "en": "You worked real hard for me and all... Sorry."
   },
   {
    "id": "adv_06_25b#0019",
@@ -160,7 +160,7 @@
    "off": 1157,
    "bytes": 50,
    "jp": "やっぱ…@n人に頼るな夢と金@nって、事なんだろーな。",
-   "en": ""
+   "en": "Guess it's like they say... \"Never rely on others for dreams and money.\""
   },
   {
    "id": "adv_06_25b#0021",
@@ -192,7 +192,7 @@
    "off": 1297,
    "bytes": 14,
    "jp": "……よしッ！！",
-   "en": ""
+   "en": "...All right!!"
   },
   {
    "id": "adv_06_25b#0025",
@@ -208,7 +208,7 @@
    "off": 1345,
    "bytes": 16,
    "jp": "おい、帰るぞ！！",
-   "en": ""
+   "en": "Hey, we're goin' home!!"
   },
   {
    "id": "adv_06_25b#0027",
@@ -224,7 +224,7 @@
    "off": 1419,
    "bytes": 50,
    "jp": "やっぱり男は@n自分で自分の道を@nひらかねぇとな！！",
-   "en": ""
+   "en": "A man's gotta carve out his own path himself, after all!!"
   }
  ]
 }

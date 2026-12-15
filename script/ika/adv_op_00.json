@@ -16,7 +16,7 @@
    "off": 296,
    "bytes": 14,
    "jp": "@t、@n@pさん。",
-   "en": ""
+   "en": "@t, @p-san."
   },
   {
    "id": "adv_op_00#0003",
@@ -32,7 +32,7 @@
    "off": 336,
    "bytes": 22,
    "jp": "僕は綾崎ハヤテ１６歳。",
-   "en": ""
+   "en": "I'm Hayate Ayasaki, 16 years old."
   },
   {
    "id": "adv_op_00#0005",
@@ -48,7 +48,7 @@
    "off": 384,
    "bytes": 86,
    "jp": "ハヤテのごとく！　の原作で、@n借金を背負いながらもなんとか@n執事になった元主人公です。",
-   "en": ""
+   "en": "The former hero of the Hayate the Combat Butler! manga. In debt, but somehow a butler."
   },
   {
    "id": "adv_op_00#0007",
@@ -64,7 +64,7 @@
    "off": 496,
    "bytes": 70,
    "jp": "ナギお嬢様に拾って頂いて、今も三千院家で執事をしています。@n幸せです。",
-   "en": ""
+   "en": "Nagi-ojousama took me in, and I'm still the Sanzenin family's butler. I'm happy."
   },
   {
    "id": "adv_op_00#0009",
@@ -80,7 +80,7 @@
    "off": 592,
    "bytes": 36,
    "jp": "……もちろん、@n借金もそのままです。",
-   "en": ""
+   "en": "...Of course, the debt is still there too."
   },
   {
    "id": "adv_op_00#0011",
@@ -96,7 +96,7 @@
    "off": 654,
    "bytes": 4,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "adv_op_00#0013",
@@ -112,7 +112,7 @@
    "off": 684,
    "bytes": 22,
    "jp": "なんで元主人公かって？",
-   "en": ""
+   "en": "Why the \"former\" hero, you ask?"
   },
   {
    "id": "adv_op_00#0015",
@@ -128,7 +128,7 @@
    "off": 732,
    "bytes": 74,
    "jp": "それはあなたが、この@n「お嬢様プロデュース大作戦@n　ボク色にそまれっ！」の",
-   "en": ""
+   "en": "That's because in \"Operation Ojousama: Take On My Colors!\"..."
   },
   {
    "id": "adv_op_00#0017",
@@ -144,7 +144,7 @@
    "off": 832,
    "bytes": 20,
    "jp": "主人公だからですよ。",
-   "en": ""
+   "en": "...YOU are the hero!"
   },
   {
    "id": "adv_op_00#0019",
@@ -160,7 +160,7 @@
    "off": 878,
    "bytes": 66,
    "jp": "なんといっても、@n僕と違って１億５千万の借金は@nありませんからね！",
-   "en": ""
+   "en": "After all, unlike me, you don't have a 150-million-yen debt hanging over you!"
   },
   {
    "id": "adv_op_00#0021",
@@ -176,7 +176,7 @@
    "off": 970,
    "bytes": 40,
    "jp": "心置きなく執事の仕事に@n励んでください。",
-   "en": ""
+   "en": "So please throw yourself into your butler duties without a care!"
   },
   {
    "id": "adv_op_00#0023",
@@ -192,7 +192,7 @@
    "off": 1036,
    "bytes": 42,
    "jp": "さあさあ！@nどなたの執事になりたいですか？",
-   "en": ""
+   "en": "Come, come! Whose butler would you like to be?"
   }
  ]
 }

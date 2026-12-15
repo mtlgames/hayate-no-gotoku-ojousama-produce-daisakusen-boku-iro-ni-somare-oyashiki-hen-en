@@ -16,7 +16,7 @@
    "off": 474,
    "bytes": 22,
    "jp": "そういや、オマエさ…。",
-   "en": ""
+   "en": "Oh yeah, hey, you..."
   },
   {
    "id": "adv_06_30#0003",
@@ -32,7 +32,7 @@
    "off": 530,
    "bytes": 36,
    "jp": "隠し芸の練習するとか@n言ってたよな？",
-   "en": ""
+   "en": "You said you were gonna practice a party trick, right?"
   },
   {
    "id": "adv_06_30#0005",
@@ -48,7 +48,7 @@
    "off": 620,
    "bytes": 22,
    "jp": "出来るようになったか？",
-   "en": ""
+   "en": "Can you do it yet?"
   },
   {
    "id": "adv_06_30#0007",
@@ -64,7 +64,7 @@
    "off": 704,
    "bytes": 26,
    "jp": "え？@nテーブルクロス引き？",
-   "en": ""
+   "en": "Huh? The tablecloth pull?"
   },
   {
    "id": "adv_06_30#0009",
@@ -80,7 +80,7 @@
    "off": 790,
    "bytes": 24,
    "jp": "へー…。@nやってみろよ。",
-   "en": ""
+   "en": "Heh... Go on, try it."
   },
   {
    "id": "adv_06_30#0011",
@@ -112,7 +112,7 @@
    "off": 960,
    "bytes": 34,
    "jp": "まぁ…。@nそんな気はしてたけどな。",
-   "en": ""
+   "en": "Well... I kinda figured that'd happen."
   },
   {
    "id": "adv_06_30#0015",
@@ -128,7 +128,7 @@
    "off": 1056,
    "bytes": 50,
    "jp": "ばか、怒ってねーって！@nやらせたのはオレの方だし。",
-   "en": ""
+   "en": "Idiot, I'm not mad! I'm the one who made you do it."
   },
   {
    "id": "adv_06_30#0017",
@@ -144,7 +144,7 @@
    "off": 1186,
    "bytes": 22,
    "jp": "次は期待してっからよ！",
-   "en": ""
+   "en": "I'm countin' on you next time!"
   },
   {
    "id": "adv_06_30#0019",
@@ -160,7 +160,7 @@
    "off": 1286,
    "bytes": 10,
    "jp": "なんだよ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "adv_06_30#0021",
@@ -176,7 +176,7 @@
    "off": 1348,
    "bytes": 32,
    "jp": "特に用もないのに@n声かけんなよ。",
-   "en": ""
+   "en": "Don't call me over when you don't even want anything."
   },
   {
    "id": "adv_06_30#0023",
@@ -192,7 +192,7 @@
    "off": 1436,
    "bytes": 16,
    "jp": "あ…。@nいや…。",
-   "en": ""
+   "en": "Ah... No..."
   },
   {
    "id": "adv_06_30#0025",
@@ -208,7 +208,7 @@
    "off": 1522,
    "bytes": 36,
    "jp": "…わりぃ。@n一人にしてくれねぇかな？",
-   "en": ""
+   "en": "...Sorry. Could you leave me alone for a bit?"
   },
   {
    "id": "adv_06_30#0027",
@@ -224,7 +224,7 @@
    "off": 1630,
    "bytes": 22,
    "jp": "なぁ、ちょっと良いか。",
-   "en": ""
+   "en": "Hey, got a sec?"
   },
   {
    "id": "adv_06_30#0029",
@@ -240,7 +240,7 @@
    "off": 1694,
    "bytes": 46,
    "jp": "オレなりに新しい技を@n考えてみたんだケドよ…。",
-   "en": ""
+   "en": "I tried comin' up with a new move of my own..."
   },
   {
    "id": "adv_06_30#0031",
@@ -256,7 +256,7 @@
    "off": 1802,
    "bytes": 36,
    "jp": "オマエに見てもらおうかと@n思ってさ。",
-   "en": ""
+   "en": "And I figured I'd have you take a look."
   },
   {
    "id": "adv_06_30#0033",
@@ -272,7 +272,7 @@
    "off": 1890,
    "bytes": 18,
    "jp": "よ、よし…やるぞ！",
-   "en": ""
+   "en": "O-okay... here goes!"
   },
   {
    "id": "adv_06_30#0035",
@@ -304,7 +304,7 @@
    "off": 2018,
    "bytes": 34,
    "jp": "わ、わり…。@nやっぱ…また今度な。",
-   "en": ""
+   "en": "S-sorry... Maybe... some other time."
   },
   {
    "id": "adv_06_30#0039",
@@ -320,7 +320,7 @@
    "off": 2114,
    "bytes": 42,
    "jp": "う、うるせぇな！@nそんな真剣に見つめんな！",
-   "en": ""
+   "en": "Sh-shut up! Don't stare at me so seriously!"
   },
   {
    "id": "adv_06_30#0041",
@@ -336,7 +336,7 @@
    "off": 2229,
    "bytes": 22,
    "jp": "なぁ、ちょっと良いか。",
-   "en": ""
+   "en": "Hey, got a sec?"
   },
   {
    "id": "adv_06_30#0043",
@@ -352,7 +352,7 @@
    "off": 2293,
    "bytes": 62,
    "jp": "オレの使ってる@n日本のアニメは最高だー！！@n……なんだけどさ。",
-   "en": ""
+   "en": "You know that move I use, \"Japanese Anime Is the Greatest!!\"? Well..."
   },
   {
    "id": "adv_06_30#0045",
@@ -368,7 +368,7 @@
    "off": 2417,
    "bytes": 50,
    "jp": "あれって、日本人なら@n誰もが知ってる常識だけど…。",
-   "en": ""
+   "en": "Every Japanese person knows that's just common sense, but..."
   },
   {
    "id": "adv_06_30#0047",
@@ -384,7 +384,7 @@
    "off": 2519,
    "bytes": 58,
    "jp": "当たり前になった@n世の中だからこそ@n声を大にして叫びたい！",
-   "en": ""
+   "en": "Since everyone takes it for granted now, I wanna shout it all the louder!"
   },
   {
    "id": "adv_06_30#0049",
@@ -400,7 +400,7 @@
    "off": 2619,
    "bytes": 48,
    "jp": "オレの熱いパトスを@nみんなにも感じて欲しいんだ！",
-   "en": ""
+   "en": "I want everybody to feel my burning Pathos too!"
   },
   {
    "id": "adv_06_30#0051",
@@ -416,7 +416,7 @@
    "off": 2721,
    "bytes": 26,
    "jp": "オマエにも@n分かるだろ！？",
-   "en": ""
+   "en": "You get it too, right?!"
   },
   {
    "id": "adv_06_30#0053",
@@ -432,7 +432,7 @@
    "off": 2819,
    "bytes": 60,
    "jp": "そうだろー！？@nやっぱり、日本のアニメは@n最高だよな～～！！",
-   "en": ""
+   "en": "Right?! Japanese anime really IS the greatest~!!"
   },
   {
    "id": "adv_06_30#0055",
@@ -448,7 +448,7 @@
    "off": 3101,
    "bytes": 62,
    "jp": "なぁ、オマエってさ@n今の時代に生まれて@n良かったと思ってるか？",
-   "en": ""
+   "en": "Hey, are you glad you were born in this day and age?"
   },
   {
    "id": "adv_06_30#0057",
@@ -464,7 +464,7 @@
    "off": 3209,
    "bytes": 20,
    "jp": "オレは思わねぇーな。",
-   "en": ""
+   "en": "'Cause I ain't."
   },
   {
    "id": "adv_06_30#0059",
@@ -480,7 +480,7 @@
    "off": 3293,
    "bytes": 40,
    "jp": "バブルだの何だので@nいい迷惑だっつーの。",
-   "en": ""
+   "en": "The bubble economy and all that junk... What a pain in the butt."
   },
   {
    "id": "adv_06_30#0061",
@@ -496,7 +496,7 @@
    "off": 3405,
    "bytes": 72,
    "jp": "もっと別の時代に@n生まれてたら、橘グループも@n変わってたかもしんねぇな。",
-   "en": ""
+   "en": "If I'd been born in another era, maybe the Tachibana Group would've turned out different."
   },
   {
    "id": "adv_06_30#0063",
@@ -512,7 +512,7 @@
    "off": 3535,
    "bytes": 60,
    "jp": "あー…。@n何でオレ、こんな世の中に@n生まれてきたんだろー…。",
-   "en": ""
+   "en": "Ahh... Why'd I have to be born into a world like this..."
   },
   {
    "id": "adv_06_30#0065",
@@ -528,7 +528,7 @@
    "off": 3668,
    "bytes": 22,
    "jp": "オマエ、@nしつこいぞ！",
-   "en": ""
+   "en": "You're really pushy, y'know!"
   },
   {
    "id": "adv_06_30#0067",
@@ -544,7 +544,7 @@
    "off": 3750,
    "bytes": 52,
    "jp": "だから、別に@nスポーツが嫌なワケじゃ@nねーんだって。",
-   "en": ""
+   "en": "Like I said, it's not like I hate sports."
   },
   {
    "id": "adv_06_30#0069",
@@ -560,7 +560,7 @@
    "off": 3864,
    "bytes": 26,
    "jp": "学校じゃ体育もやってるし。",
-   "en": ""
+   "en": "I do P.E. at school and stuff."
   },
   {
    "id": "adv_06_30#0071",
@@ -576,7 +576,7 @@
    "off": 3944,
    "bytes": 38,
    "jp": "それ以上の必要性を@n感じてねーだけだ。",
-   "en": ""
+   "en": "I just don't see the need for more than that."
   },
   {
    "id": "adv_06_30#0073",
@@ -592,7 +592,7 @@
    "off": 4044,
    "bytes": 44,
    "jp": "な、なんでそんなに@n淋しそうな顔すんだよ…。",
-   "en": ""
+   "en": "Wh-why're you makin' such a lonely face..."
   },
   {
    "id": "adv_06_30#0075",
@@ -624,7 +624,7 @@
    "off": 4194,
    "bytes": 48,
    "jp": "……わ、分かったよ。@nちょっと…考えてやるから。",
-   "en": ""
+   "en": "...F-fine. I'll... think about it."
   },
   {
    "id": "adv_06_30#0079",
@@ -640,7 +640,7 @@
    "off": 4315,
    "bytes": 24,
    "jp": "はいはい、どいたどいた！",
-   "en": ""
+   "en": "Comin' through, comin' through!"
   },
   {
    "id": "adv_06_30#0081",
@@ -656,7 +656,7 @@
    "off": 4385,
    "bytes": 44,
    "jp": "え？@n何をそんなにドタバタ@nしてるのかって？",
-   "en": ""
+   "en": "Huh? What am I rushin' around for?"
   },
   {
    "id": "adv_06_30#0083",
@@ -672,7 +672,7 @@
    "off": 4483,
    "bytes": 44,
    "jp": "もうすぐ新作ＤＶＤの@nレンタル始まるんだよ。",
-   "en": ""
+   "en": "The new DVD releases are gonna start renting soon."
   },
   {
    "id": "adv_06_30#0085",
@@ -688,7 +688,7 @@
    "off": 4589,
    "bytes": 56,
    "jp": "それに合わせた@nポスターとかポップとか@n準備しねーとな。",
-   "en": ""
+   "en": "I gotta get the posters and display cards and stuff ready for 'em."
   },
   {
    "id": "adv_06_30#0087",
@@ -704,7 +704,7 @@
    "off": 4707,
    "bytes": 48,
    "jp": "分かるだろ？@n見ての通り、オレは@n忙しいんだよ。",
-   "en": ""
+   "en": "You get it, right? As you can see, I'm busy."
   },
   {
    "id": "adv_06_30#0089",
@@ -720,7 +720,7 @@
    "off": 4819,
    "bytes": 58,
    "jp": "これでも店長だからなー。@nやることがいっぱい@nあるんだよ。",
-   "en": ""
+   "en": "I AM the store manager, y'know. I've got a ton of stuff to do."
   },
   {
    "id": "adv_06_30#0091",
@@ -736,7 +736,7 @@
    "off": 4949,
    "bytes": 42,
    "jp": "丁度いいから@nちょっと手伝ってくれねえか。",
-   "en": ""
+   "en": "Perfect timing. Gimme a hand, will ya?"
   },
   {
    "id": "adv_06_30#0093",
@@ -752,7 +752,7 @@
    "off": 5062,
    "bytes": 32,
    "jp": "オレ、@n考えてみたんだけどさ…。",
-   "en": ""
+   "en": "So, I've been thinkin'..."
   },
   {
    "id": "adv_06_30#0095",
@@ -768,7 +768,7 @@
    "off": 5136,
    "bytes": 50,
    "jp": "確かにオレのキャラ属性って@nクールキャラかもな…。",
-   "en": ""
+   "en": "Maybe my character type really is the cool type..."
   },
   {
    "id": "adv_06_30#0097",
@@ -784,7 +784,7 @@
    "off": 5220,
    "bytes": 38,
    "jp": "ほら、オレの周りって@n変な奴多いだろ？",
-   "en": ""
+   "en": "I mean, there's a lotta weirdos around me, right?"
   },
   {
    "id": "adv_06_30#0099",
@@ -800,7 +800,7 @@
    "off": 5320,
    "bytes": 54,
    "jp": "だから、オレが@nアイツらの暴走を@n止める役っつーか…。",
-   "en": ""
+   "en": "So I'm kinda the one who has to stop 'em when they go off the rails..."
   },
   {
    "id": "adv_06_30#0101",
@@ -816,7 +816,7 @@
    "off": 5434,
    "bytes": 56,
    "jp": "まぁ…。@nそんなに言うほど@nクールじゃねーと思うけど…。",
-   "en": ""
+   "en": "Well... I don't think I'm THAT cool, but..."
   },
   {
    "id": "adv_06_30#0103",
@@ -832,7 +832,7 @@
    "off": 5536,
    "bytes": 26,
    "jp": "……。@n何だよその顔……。",
-   "en": ""
+   "en": "... What's with that face..."
   },
   {
    "id": "adv_06_30#0105",
@@ -848,7 +848,7 @@
    "off": 5616,
    "bytes": 34,
    "jp": "オマエが先に@n言いだしたんだぞ！！",
-   "en": ""
+   "en": "You're the one who brought it up first!!"
   },
   {
    "id": "adv_06_30#0107",
@@ -864,7 +864,7 @@
    "off": 5710,
    "bytes": 14,
    "jp": "ふ、ふんッ…！",
-   "en": ""
+   "en": "H-hmph...!"
   },
   {
    "id": "adv_06_30#0109",
@@ -880,7 +880,7 @@
    "off": 5795,
    "bytes": 52,
    "jp": "この前さー…@nコンテストのビデオ@n見たんだけどさ…。",
-   "en": ""
+   "en": "So the other day... I watched a video of the contest..."
   },
   {
    "id": "adv_06_30#0111",
@@ -896,7 +896,7 @@
    "off": 5889,
    "bytes": 46,
    "jp": "女装とか…@nオレには正直@n似合ってないよな…。",
-   "en": ""
+   "en": "Honestly... dressin' up as a girl doesn't suit me, huh..."
   },
   {
    "id": "adv_06_30#0113",
@@ -912,7 +912,7 @@
    "off": 5995,
    "bytes": 36,
    "jp": "借金執事みたいに@n女顔じゃねーし…。",
-   "en": ""
+   "en": "I don't have a girly face like that debt butler..."
   },
   {
    "id": "adv_06_30#0115",
@@ -928,7 +928,7 @@
    "off": 6101,
    "bytes": 60,
    "jp": "そもそも、@nこんなツンツン頭で@n女装っつーのが間違いなんだ。",
-   "en": ""
+   "en": "Cross-dressin' with spiky hair like this was a mistake to begin with."
   },
   {
    "id": "adv_06_30#0117",
@@ -944,7 +944,7 @@
    "off": 6207,
    "bytes": 34,
    "jp": "女装が似合うのは@nイヤだけど……。",
-   "en": ""
+   "en": "I don't WANT to look good in a dress, but..."
   },
   {
    "id": "adv_06_30#0119",
@@ -960,7 +960,7 @@
    "off": 6283,
    "bytes": 20,
    "jp": "今回ばかりはなぁ…。",
-   "en": ""
+   "en": "This time, though..."
   },
   {
    "id": "adv_06_30#0121",
@@ -976,7 +976,7 @@
    "off": 6375,
    "bytes": 38,
    "jp": "何かいい手はないか@n考えてみるか……。",
-   "en": ""
+   "en": "Maybe I'll try thinkin' up some good way to pull it off..."
   },
   {
    "id": "adv_06_30#0123",
@@ -992,7 +992,7 @@
    "off": 6484,
    "bytes": 24,
    "jp": "あ、オイ！@n今ヒマだろ？",
-   "en": ""
+   "en": "Oh, hey! You're free right now, right?"
   },
   {
    "id": "adv_06_30#0125",
@@ -1008,7 +1008,7 @@
    "off": 6586,
    "bytes": 36,
    "jp": "ちょっとさ、@n背中、掻いてくんねぇ？",
-   "en": ""
+   "en": "Can you scratch my back for a sec?"
   },
   {
    "id": "adv_06_30#0127",
@@ -1024,7 +1024,7 @@
    "off": 6674,
    "bytes": 42,
    "jp": "さっきから痒くてさ…@n手が届かねぇんだよ。",
-   "en": ""
+   "en": "It's been itchin' for a while... and I can't reach."
   },
   {
    "id": "adv_06_30#0129",
@@ -1040,7 +1040,7 @@
    "off": 6818,
    "bytes": 24,
    "jp": "……あー…。@nそこそこ。",
-   "en": ""
+   "en": "...Ahh... Right there, right there."
   },
   {
    "id": "adv_06_30#0131",
@@ -1056,7 +1056,7 @@
    "off": 6904,
    "bytes": 20,
    "jp": "おー、スッキリした！",
-   "en": ""
+   "en": "Ohh, that's the stuff!"
   },
   {
    "id": "adv_06_30#0133",
@@ -1072,7 +1072,7 @@
    "off": 6984,
    "bytes": 24,
    "jp": "助かったぜ、サンキュー！",
-   "en": ""
+   "en": "That helped a ton. Thanks!"
   }
  ]
 }

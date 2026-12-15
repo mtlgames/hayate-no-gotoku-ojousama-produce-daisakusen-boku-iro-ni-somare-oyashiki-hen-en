@@ -16,7 +16,7 @@
    "off": 1148,
    "bytes": 30,
    "jp": "お前も、@n結構しぶとい奴だな。",
-   "en": ""
+   "en": "You're a pretty stubborn one too, aren't you?"
   },
   {
    "id": "adv_06_14#0003",
@@ -32,7 +32,7 @@
    "off": 1204,
    "bytes": 18,
    "jp": "どういう意味だよ。",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "adv_06_14#0005",
@@ -48,7 +48,7 @@
    "off": 1274,
    "bytes": 56,
    "jp": "白鳥の中に、鳩が紛れ込んだ@nようなものだと言ってるのだ。",
-   "en": ""
+   "en": "I'm saying you're like a pigeon that's wandered in among the swans."
   },
   {
    "id": "adv_06_14#0007",
@@ -64,7 +64,7 @@
    "off": 1356,
    "bytes": 54,
    "jp": "ふん！　オレが鳩なら@nお前はスズメぐらいじゃ@nねーか！",
-   "en": ""
+   "en": "Hmph! If I'm a pigeon, then you're a sparrow at best!"
   },
   {
    "id": "adv_06_14#0009",
@@ -112,7 +112,7 @@
    "off": 1578,
    "bytes": 16,
    "jp": "あら、ワタル君。",
-   "en": ""
+   "en": "Oh my, Wataru-kun."
   },
   {
    "id": "adv_06_14#0015",
@@ -128,7 +128,7 @@
    "off": 1620,
    "bytes": 48,
    "jp": "マリアさん？@n…なんか、@nヤケに落ち着いてるな？",
-   "en": ""
+   "en": "Maria-san? ...You seem awfully calm, huh?"
   },
   {
    "id": "adv_06_14#0017",
@@ -144,7 +144,7 @@
    "off": 1722,
    "bytes": 52,
    "jp": "そうですか？@n大会になれてきたのかも@nしれませんね。",
-   "en": ""
+   "en": "Do I? Perhaps I've gotten used to the contests."
   },
   {
    "id": "adv_06_14#0019",
@@ -160,7 +160,7 @@
    "off": 1800,
    "bytes": 46,
    "jp": "ふん、余裕だな！@nでも、オレも負けねーからな！",
-   "en": ""
+   "en": "Hmph, real confident! But I ain't losing either!"
   },
   {
    "id": "adv_06_14#0021",
@@ -176,7 +176,7 @@
    "off": 1900,
    "bytes": 12,
    "jp": "あら、橘君。",
-   "en": ""
+   "en": "Oh, Tachibana-kun."
   },
   {
    "id": "adv_06_14#0023",
@@ -192,7 +192,7 @@
    "off": 1938,
    "bytes": 70,
    "jp": "明日はバレンタインだけど@n会長さんも、誰かに@nチョコやったりすんのか？",
-   "en": ""
+   "en": "Tomorrow's Valentine's, but are you gonna give chocolate to anybody, President-san?"
   },
   {
    "id": "adv_06_14#0025",
@@ -208,7 +208,7 @@
    "off": 2064,
    "bytes": 70,
    "jp": "ちょ…！！　なによ？@nか、からかわないでよ！@nもお、手加減しないわよ！",
-   "en": ""
+   "en": "Wha...!! What?! D-don't tease me! Honestly, I won't go easy on you now!"
   },
   {
    "id": "adv_06_14#0027",
@@ -224,7 +224,7 @@
    "off": 2160,
    "bytes": 16,
    "jp": "望むところだぜ！",
-   "en": ""
+   "en": "Bring it on!"
   },
   {
    "id": "adv_06_14#0029",
@@ -240,7 +240,7 @@
    "off": 2220,
    "bytes": 48,
    "jp": "そういや、お前は@nバレンタインとか@n興味ねーの？",
-   "en": ""
+   "en": "Come to think of it, ain't you interested in Valentine's or whatever?"
   },
   {
    "id": "adv_06_14#0031",
@@ -256,7 +256,7 @@
    "off": 2320,
    "bytes": 44,
    "jp": "なんや、ワタル。@nウチのチョコが欲しいんか？",
-   "en": ""
+   "en": "What's this, Wataru? Ya want my chocolate?"
   },
   {
    "id": "adv_06_14#0033",
@@ -272,7 +272,7 @@
    "off": 2390,
    "bytes": 70,
    "jp": "いらねーよ！　ってか、@n食ったら実はカレーの元@nとかっぽいじゃねーか！",
-   "en": ""
+   "en": "No way! I bet it'd turn out to be curry roux when I bit into it!"
   },
   {
    "id": "adv_06_14#0035",
@@ -288,7 +288,7 @@
    "off": 2528,
    "bytes": 36,
    "jp": "それええな。@n今度使わせてもらうわ。",
-   "en": ""
+   "en": "Ooh, that's a good one. I'll use it next time."
   },
   {
    "id": "adv_06_14#0037",
@@ -304,7 +304,7 @@
    "off": 2596,
    "bytes": 36,
    "jp": "…う！　余計な事を@nいっちまったぜ。",
-   "en": ""
+   "en": "...Ugh! Shouldn't have opened my big mouth."
   },
   {
    "id": "adv_06_14#0039",
@@ -320,7 +320,7 @@
    "off": 2694,
    "bytes": 22,
    "jp": "こんにちは、ワタル君。",
-   "en": ""
+   "en": "Hello, Wataru-kun."
   },
   {
    "id": "adv_06_14#0041",
@@ -336,7 +336,7 @@
    "off": 2742,
    "bytes": 40,
    "jp": "伊澄！？@nまさか、オレの対戦相手って…。",
-   "en": ""
+   "en": "Isumi?! Don't tell me my opponent is..."
   },
   {
    "id": "adv_06_14#0043",
@@ -352,7 +352,7 @@
    "off": 2834,
    "bytes": 60,
    "jp": "はい。@n至らぬ点もあるかと思いますが@nよろしくお願いします。",
-   "en": ""
+   "en": "Yes. I may have my shortcomings... but I look forward to our match."
   },
   {
    "id": "adv_06_14#0045",
@@ -368,7 +368,7 @@
    "off": 2920,
    "bytes": 50,
    "jp": "あ…あの…@n僕のほうこそ@nよろしくお願いします…。",
-   "en": ""
+   "en": "Uh... um... The pleasure is all mine, I assure you..."
   },
   {
    "id": "adv_06_14#0047",
@@ -384,7 +384,7 @@
    "off": 3040,
    "bytes": 18,
    "jp": "素敵な教会ですね。",
-   "en": ""
+   "en": "What a lovely church."
   },
   {
    "id": "adv_06_14#0049",
@@ -400,7 +400,7 @@
    "off": 3084,
    "bytes": 36,
    "jp": "オレとの勝負の前に@n余裕だな、サキ。",
-   "en": ""
+   "en": "Pretty relaxed for someone about to face me, Saki."
   },
   {
    "id": "adv_06_14#0051",
@@ -416,7 +416,7 @@
    "off": 3188,
    "bytes": 44,
    "jp": "い、いえ！@nそんなことは全く！！@n……あっ！",
-   "en": ""
+   "en": "N-no! Not at all!! ......Ah!"
   },
   {
    "id": "adv_06_14#0053",
@@ -432,7 +432,7 @@
    "off": 3280,
    "bytes": 20,
    "jp": "……下も見て歩けよ。",
-   "en": ""
+   "en": "......Watch where you're walking."
   },
   {
    "id": "adv_06_14#0055",
@@ -448,7 +448,7 @@
    "off": 3378,
    "bytes": 26,
    "jp": "やっほー！　ワタルくーん！",
-   "en": ""
+   "en": "Yoo-hoo! Wataru-kuuun!"
   },
   {
    "id": "adv_06_14#0057",
@@ -464,7 +464,7 @@
    "off": 3430,
    "bytes": 54,
    "jp": "ああ、オマエか。@n大会初日から@nなにもかわってねーな。",
-   "en": ""
+   "en": "Oh, it's you. You ain't changed one bit since the first day of the tournament."
   },
   {
    "id": "adv_06_14#0059",
@@ -480,7 +480,7 @@
    "off": 3534,
    "bytes": 62,
    "jp": "ひ、ひどーい！@nそう言うワタル君こそ@n全然変わってないじゃん…",
-   "en": ""
+   "en": "Th-that's so mean! You haven't changed at all either, Wataru-kun..."
   },
   {
    "id": "adv_06_14#0061",
@@ -496,7 +496,7 @@
    "off": 3646,
    "bytes": 18,
    "jp": "ずばり！　身長が！",
-   "en": ""
+   "en": "To be precise! In height!"
   },
   {
    "id": "adv_06_14#0063",
@@ -512,7 +512,7 @@
    "off": 3690,
    "bytes": 44,
    "jp": "そのセリフ…。@n宣戦布告とみなしたからな！！",
-   "en": ""
+   "en": "That line... I'm taking it as a declaration of war!!"
   },
   {
    "id": "adv_06_14#0065",
@@ -528,7 +528,7 @@
    "off": 3818,
    "bytes": 34,
    "jp": "あ、橘君だー！@n今日はよろしくー♪",
-   "en": ""
+   "en": "Oh, it's Tachibana-kun! Let's have fun today~♪"
   },
   {
    "id": "adv_06_14#0067",
@@ -544,7 +544,7 @@
    "off": 3884,
    "bytes": 66,
    "jp": "前から思ってたんだけどさ…@nあんた、いつも@nテンションたけーよな。",
-   "en": ""
+   "en": "I've been wondering for a while... You're always so hyper, huh?"
   },
   {
    "id": "adv_06_14#0069",
@@ -560,7 +560,7 @@
    "off": 4000,
    "bytes": 62,
    "jp": "ほぇ？　そうかなー？@nこれでもちょっと@n落ち込んでるんだよ～♪",
-   "en": ""
+   "en": "Huh? You think so~? I'm actually feeling a little down right now~♪"
   },
   {
    "id": "adv_06_14#0071",
@@ -576,7 +576,7 @@
    "off": 4088,
    "bytes": 16,
    "jp": "……どこがだよ！",
-   "en": ""
+   "en": "...You call that feeling down?!"
   },
   {
    "id": "adv_06_14#0073",
@@ -592,7 +592,7 @@
    "off": 4174,
    "bytes": 54,
    "jp": "橘君が相手じゃ@n大人の魅力を出すまでも@nなさそうねー。",
-   "en": ""
+   "en": "Against Tachibana-kun, I won't even need to bring out my grown-up charm."
   },
   {
    "id": "adv_06_14#0075",
@@ -608,7 +608,7 @@
    "off": 4254,
    "bytes": 46,
    "jp": "……いや、@n出さねーでいいから…@n大人の魅力。",
-   "en": ""
+   "en": "......Yeah, no, you can keep it to yourself... the grown-up charm."
   },
   {
    "id": "adv_06_14#0077",
@@ -624,7 +624,7 @@
    "off": 4380,
    "bytes": 40,
    "jp": "あ、ワタル君が僕の@n対戦相手なんですね！",
-   "en": ""
+   "en": "Oh, so you're my opponent, Wataru-kun!"
   },
   {
    "id": "adv_06_14#0079",
@@ -640,7 +640,7 @@
    "off": 4446,
    "bytes": 46,
    "jp": "…なんかおまえを見てると@n戦意を喪失するよ…。",
-   "en": ""
+   "en": "...Just looking at you kills my will to fight..."
   },
   {
    "id": "adv_06_14#0081",
@@ -656,7 +656,7 @@
    "off": 4570,
    "bytes": 48,
    "jp": "……そ、そんなこと@n言わないで@nくださいよーっ！",
-   "en": ""
+   "en": "......P-please don't say thaaat!"
   }
  ]
 }

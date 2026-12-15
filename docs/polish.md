@@ -769,3 +769,420 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] adv_05_32#0048 - 「コンテストに出るのは私一人」 means she must compete without her partner - "I'm the only one competing" can imply there are no other contestants - That's true... I have to enter the contest on my own, after all.
 - [ ] adv_05_32#0070 - 「とびっきりのつくろい物」 promises something especially impressive involving mending - "A spectacular piece of mending" is stilted even for this deliberately odd promise - Once the contests are over, I'll have a very special bit of mending for you!
 - [ ] adv_05_32#0082 - 「メガネを生かすクールなキャラ作り」 means cultivating a cool persona around her glasses - "Build a cool character" sounds like character creation in a game - Huh? You want me to play up my glasses and go for a cool new image?
+- [ ] adv_05_32#0090 - 「私がドジっ娘でも...やっていけているのは」 introduces Saki's gratitude - "The reason ... is all thanks to" is redundant across the two boxes - Even a klutz like me can somehow manage as an ojousama...
+- [ ] adv_05_32#0092 - 「あなたのおかげですね」 credits the player - Complete the revised preceding thought naturally - And it's all thanks to you. Thank you very much.
+- [ ] adv_05_32#0102 - 「......関係ないなら」 opens with one pause - Six dots violate the house ellipsis rule - ...If it doesn't matter, then I'd still rather be capable...
+- [ ] adv_05_32#0112 - 「あくまでお嬢様と執事という関係の中の話ですっ！」 is a flustered denial of romantic implications - "Strictly within our relationship" sounds bureaucratic - I-I only meant as ojousama and butler! That's all!
+- [ ] adv_06_02#0026 - 「橘グループの再興」 means restoring the family business - "Wish on that tree for the revival" sounds stiff for Wataru - I'm gonna ask that tree to put the Tachibana Group back on top!
+- [ ] adv_06_09#0002 - 「規模がでけーなー」 expresses rough amazement - "On a huge scale" sounds overly formal - Man, this contest is huge...
+- [ ] adv_06_09#0010 - 「......酔った？」 is Wataru catching on to the player's nausea - Six dots and "Motion sick?" sound awkward - Hm? ...Feeling sick? Space sickness, huh...
+- [ ] adv_06_09#0014 - 「ニュースだよ、ニュース！」 excitedly announces news - "News, news!" sounds like a literal translation - Wataru-kun! Big news! Big news!
+- [ ] adv_06_09#0016 - 「......。なんだよ、騒々しいな」 is an irritated response after a pause - Normalize the ellipsis - ...What? Quit making such a racket.
+- [ ] adv_06_09#0022 - 「むむむ！...感動が薄いんじゃないかな！？」 expresses Ayumu's indignation at his lack of enthusiasm - "Mmm!" and "reaction kind of flat" sound unnatural - Hmph! Wataru-kun! Couldn't you sound a little more impressed?!
+- [ ] adv_06_09#0024 - 「......つーか」 introduces a dismissive aside - Normalize the ellipsis - ...I mean, this whole situation ain't normal to begin with.
+- [ ] adv_06_09#0038 - 「......う。」 is Wataru conceding a point - Normalize the ellipsis - ...Ugh.
+- [ ] adv_06_09#0042 - 「......う。」 mirrors Wataru's earlier reaction - Normalize the ellipsis - ...Ugh.
+- [ ] adv_06_09#0048 - 「.........まったく...」 is an exasperated pause - Nine dots violate the house rule - ...Geez... Dealing with idiots wears me out...
+- [ ] adv_06_10#0006 - 「......にしても。」 shifts the subject - Normalize the ellipsis - ...Anyway.
+- [ ] adv_06_10#0012 - 「......だ誰だ！！」 is a startled stammer - Normalize the ellipsis and punctuation - ...Wh-who's there?!
+- [ ] adv_06_10#0048 - 「バレンタインより気になる事がある」 means something else occupies her attention more - "On her mind more than Valentine's" is awkward - Seems she's got somethin' bigger than Valentine's on her mind.
+- [ ] adv_06_11#0012 - 「結局...チョコより気になってる事ってなんだったんだ」 recalls the unresolved mystery - The English front-loads too many qualifiers - Come to think of it... What mattered more to Isumi than chocolate...?
+- [ ] adv_06_11#0014 - 「......き、気になる」 is Wataru admitting his curiosity - "Bugging me" leans toward irritation and uses six dots - ...N-now I gotta know.
+- [ ] adv_06_11#0032 - 「くっ............。」 is a pained reaction - Normalize the twelve-dot ellipsis - Ngh...
+- [ ] adv_06_11#0036 - 「............も、もうやめよう」 is Ayumu's melodramatic plea - Normalize the ellipsis and smooth the fragment - ...L-let's stop hurting each other like this, Wataru-kun...
+- [ ] adv_06_11#0040 - 「.........すまねえ」 is a subdued apology - Normalize the ellipsis - ...Sorry. I went too far.
+- [ ] adv_06_11#0042 - 「もういいって」 reassures Wataru - "It's fine already" sounds impatient - It's okay, Wataru-kun. Really.
+- [ ] adv_06_11#0044 - 「今まで積み上げてきたものを全部ぶつける」 means putting everything she's worked for into the Final - "In this Final ... into it" is redundant - I'm gonna give this Final everything I've worked for!
+- [ ] adv_06_11#0046 - 「......そうだな。」 is quiet agreement - Normalize the ellipsis - ...Yeah.
+- [ ] adv_06_11#0050 - 「......ああ。」 is another hesitant agreement - Normalize the ellipsis - ...Yeah.
+- [ ] adv_06_11#0052 - 「......って思ってた時期が私にもありました」 abruptly switches to a mock-reflective stock phrase - Tighten the punchline and normalize the ellipsis - ...I, too, once thought that way.
+- [ ] adv_06_11#0054 - 「......な、なにぃい！？」 is Wataru's shocked double take - Normalize the ellipsis - ...Wh-WHAAAT?!
+- [ ] adv_06_11#0064 - 「......しょ、勝負の前だってのに」 means the match hasn't even started - Restore the stammer on the thought itself and normalize the ellipsis - ...Th-the match hasn't even started and I already feel like I lost...
+- [ ] adv_06_13#0010 - 「今の世の中、男女平等なんだよ！」 invokes gender equality - "These days it's gender equality" is unidiomatic - ...I kinda think so too, but guys and girls are equal now! No way I'm losing!
+- [ ] adv_06_13#0030 - 「......なんや、自分、やる気やないか」 expresses Sakuya's amused surprise - Normalize the ellipsis and use "you're" for the contraction - ...Whoa, you're actually fired up! Brace yerself!
+- [ ] adv_06_13#0032 - 「私の相手はワタル君だったんですね」 expresses discovery of her current opponent - Past tense sounds as though the match has ended - ...Oh my. So my opponent is... Wataru-kun.
+- [ ] adv_06_13#0056 - 「......はぁ？」 is an incredulous pause - Normalize the ellipsis - ...Huh?
+- [ ] adv_06_13#0070 - 「僕の対戦相手ってワタル君なんですか？」 has awkward English word order - `Oh, am I up against you, Wataru-kun?`
+- [ ] adv_06_13#0074 - 「僕の趣味とかではなくてですね」 is a flustered but polite explanation. The filler "like" sounds uncharacteristically casual - `...Um, you see, this isn't a hobby of mine or anything...`
+- [ ] adv_06_14#0024 - 「明日はバレンタインだけど」 introduces the topic without a contrast. "But" sounds unnatural - `Tomorrow's Valentine's Day. Gonna give anyone chocolate, President-san?`
+- [ ] adv_06_14#0036 - 「それええな。今度使わせてもらうわ」 could use a little more of Sakuya's mischievous comic voice - `Ooh, good one! I'm borrowin' that for next time.`
+- [ ] adv_06_14#0052 - 「......あっ！」 uses one pause under the house punctuation rule - `N-no! Not at all!! ...Ah!`
+- [ ] adv_06_14#0054 - 「......下も見て歩けよ」 uses one pause - `...Watch where you're walking.`
+- [ ] adv_06_14#0062 - 「ずばり！ 身長が！」 delivers the height jab. "To be precise! In height!" sounds stiff for Ayumu - `You haven't grown an inch!`
+- [ ] adv_06_14#0076 - 「......いや、出さねーでいいから」 uses one pause and could flow more naturally - `...Yeah, no, you can keep that grown-up charm to yourself.`
+- [ ] adv_06_14#0082 - 「......そ、そんなこと」 uses one pause - `...P-please don't say thaaat!`
+- [ ] adv_06_15#0008 - 「そのセリフ、そっくりそのまま返してやる！」 has a more idiomatic English comeback - `Shut up! That's my line!`
+- [ ] adv_06_15#0034 - 「......あんまりや」 uses single ellipses. Present tense makes the feigned hurt more immediate - `...That's harsh. So that's what ya think of me, huh...`
+- [ ] adv_06_15#0036 - 「そ、そうじゃねーけど......えっと......ごめん」 has excessive consecutive ellipses that obscure Wataru's embarrassed hesitation - `...Huh? No... Th-that's not what I meant... Um... Sorry.`
+- [ ] adv_06_15#0038 - 「計画通り！」 lands more naturally as a triumphant punchline - `Heh heh heh... Get this rattled before a match and ya can't win! Just as planned!`
+- [ ] adv_06_15#0058 - 「早く言ってください！ 若」 leaves the address awkwardly detached in English - `...P-please warn me a little sooner, Young Master!`
+- [ ] adv_06_15#0062 - 「なら、良かったじゃねーか」 is gruff reassurance. "Good for you" risks sounding dismissive - `Well, that's good, then. Let's both give it our all.`
+- [ ] adv_06_15#0066 - 「なんだよ！！ その言葉遣い！！！」 is a single incredulous reaction split awkwardly in English - `Huh?! Wh-what's with that fancy talk?!!`
+- [ ] adv_06_15#0070 - 「変っつーか...」 introduces a qualification. "Weird, or..." feels unfinished - `Weird? More like... you're tripping over your own tongue.`
+- [ ] adv_06_15#0090 - 「......なんですか。気持ち悪い声だして」 has an unnatural sentence fragment and doubled ellipsis - `...What is it? What's with that creepy voice?`
+- [ ] adv_06_15#0096 - 「やっと終わるんですね～」 expresses Hermione's relief. The trailing `~.` is awkward for his voice - `So this contest is finally coming to an end, isn't it?`
+- [ ] adv_06_17#0010 - 「......ま、負けた......」 uses single ellipses - `...I l-lost... To someone like Nagi... I lost...`
+- [ ] adv_06_17#0012 - 「ビデオ屋の店長が、お嬢様コンテストで」 starts a boast continued in #0014. The parenthetical placement of "in an Ojousama Contest" interrupts the English sentence - `Heh. A mere video store manager could never win an Ojousama Contest...`
+- [ ] adv_06_17#0014 - 「この私に勝てるわけがない」 completes Nagi's boast. Give her emphatic self-reference the punchline - `with ME as his opponent!`
+- [ ] adv_06_17#0020 - 「......勝った？」 uses one pause - `...I won? I actually won...?`
+- [ ] adv_06_17#0028 - 「くっ......。オレの負けだ......。」 uses single ellipses - `Ngh... I lost...`
+- [ ] adv_06_17#0032 - 「大人の余裕見せやがって」 conveys resentment at Maria's effortless composure. "Grown-up cool" sounds unnatural - `Acting all calm and grown-up...! Next time I'm winning for sure!`
+- [ ] adv_06_17#0038 - 「......私の負けみたいね」 uses one pause - `...Looks like I lost.`
+- [ ] adv_06_17#0054 - 「勝った気になるんやないで」 exceeds the suggested two dialect markers with "thinkin'", "ya" and "'cause" - `Ngh...! D-don't go thinkin' you've won just 'cause of this!`
+- [ ] adv_06_17#0056 - 「......いやいや」 uses one pause. Tightening the retort helps the gag - `...Uh, it's over. I did win.`
+- [ ] adv_06_17#0060 - 「身長が後１０㎝はたらんなぁ」 is a playful height jab. "Another 10 centimeters of height" is unnecessarily wordy - `You're a good 10 centimeters too short to beat me, ya know.`
+- [ ] adv_06_17#0066 - 「......勝っちまったぞ」 uses one pause - `...I went and won. ...Is this really okay...?`
+- [ ] adv_06_17#0068 - 「......。私の負けですね」 uses one pause - `...I have lost, it seems.`
+- [ ] adv_06_17#0076 - 「オレの負けだ......」 uses one pause - `I lost...`
+- [ ] adv_06_17#0088 - 「......ま、オマエも頑張ったけどな」 uses one pause - `...Well, you did your best too.`
+- [ ] adv_06_17#0092 - 「嘘だろ......。サキに負けた......」 uses single ellipses - `Ugh... No way... I lost to Saki...`
+- [ ] adv_06_17#0104 - 「......な、なんで？」 uses one pause - `...Wh-why? Why did I lose?`
+- [ ] adv_06_17#0106 - 「私の勝ちみたいね！！ ワタル君！」 leaves Ayumu's address awkwardly detached - `Heh heh heh! Looks like I win, Wataru-kun!!`
+- [ ] adv_06_17#0108 - 「負けた......」 uses one pause - `I lost to a plain, ordinary character with no redeeming features...`
+- [ ] adv_06_17#0112 - 「......勝てない方が不思議だよな」 uses one pause - `...It'd be weirder if I couldn't win.`
+- [ ] adv_06_17#0120 - 「あんなノー天気な奴に負けるなんて」 expresses humiliation at losing to an airhead - Awkward fragment and doubled ellipses - ...I l-lost. I can't believe I lost to that airhead...
+- [ ] adv_06_17#0130 - 「むなしい勝利だぜ」 is a rueful remark - Doubled ellipsis and slightly stiff phrasing - ...Talk about a hollow victory.
+- [ ] adv_06_17#0132 - 「オレとしたことが」 expresses wounded pride - Unfinished English construction and doubled ellipsis - Ngh... How could I let that happen...?
+- [ ] adv_06_17#0136 - 「くそ～～...！」 is an angry drawn-out curse - The tilde makes Wataru sound sing-song - Dammit...! Next time I'm winning for sure!!
+- [ ] adv_06_17#0142 - 「借金執事に負けるなんて」 expresses disbelief at losing to Hayate - "Debt Butler" sounds like a formal job title - ...No way... I lost to that debt-ridden butler...?
+- [ ] adv_06_17#0154 - 「ま、まぁ......」 is a reluctant concession - Doubled ellipsis - W-well... It's not like I mind getting it, though...
+- [ ] adv_06_17#0168 - 「悪くない応援だったけどよ」 grudgingly acknowledges the player's support - "It wasn't bad cheering" is awkward English - ...Well, you did a pretty good job cheering me on, I guess.
+- [ ] adv_06_17#0176 - 「本当に勝てるとはな......」 expresses disbelief - Doubled ellipsis - Can't believe I actually won...
+- [ ] adv_06_17#0192 - 「今日の記念」 means something to remember the day by - "A souvenir of today" sounds translated - Guess I'll keep it to remember today by.
+- [ ] adv_06_17#0208 - 「今日の記念」 means something to remember the day by - Same awkward souvenir phrasing - At least it's something to remember today by.
+- [ ] adv_06_17#0210 - 「うーん......」 is hesitation - Doubled ellipsis - Hmm... I won and all, but...
+- [ ] adv_06_17#0212 - 「自分で納得できねぇ」 means he isn't happy with his own performance - "Somehow, I ain't satisfied with myself" sounds stilted - I dunno... I'm still not happy with how I did...
+- [ ] adv_06_17#0218 - 「今までで一番輝いてた」 echoes the player's extravagant compliment - Doubled ellipses - Huh? ...I shone brighter than ever before...?
+- [ ] adv_06_17#0222 - 「ま、いっか」 is a resigned concession - Doubled ellipsis - ...Well, whatever...
+- [ ] adv_06_17#0236 - 「オレではない誰かが頭の中で」 describes someone else inside his head - "Someone who wasn't me" is cumbersome - Someone else was in my head, giving me orders!
+- [ ] adv_06_17#0238 - 「不思議だよなぁ～～...」 is puzzled reflection - Sing-song tilde feels out of character - Pretty weird, huh...?
+- [ ] adv_06_18#0008 - 「このオレが...こんなオタクに...」 emphasizes his wounded pride - Doubled ellipsis - ...No way. Me... losing to an otaku like her...
+- [ ] adv_06_18#0010 - 「当然の結果だな！私は三千院家の令嬢だからな！」 is Nagi's aristocratic boast - Both clauses sound overly literal - Naturally! I'm the Sanzenin heiress, after all!
+- [ ] adv_06_18#0036 - 「オレの負けだ」 concedes defeat - Doubled ellipsis - ...I lost. That's the student council president for you...
+- [ ] adv_06_18#0038 - 「レベルアップしたオレ」 is a gaming reference - "A leveled-up me" is awkward - But next time we meet, I'll show you how much I've leveled up!
+- [ ] adv_06_18#0058 - 「負けてしまいました...。......うるうる。」 is Isumi quietly tearing up - Consecutive ellipses clutter the emotional beat - ...I have lost... Sniffle...
+- [ ] adv_06_18#0068 - 「......う。」 is Wataru's deflated reaction - Doubled ellipsis - ...Urk.
+- [ ] adv_06_18#0072 - 「さすがは若...。私の完敗ですね。」 praises Wataru and acknowledges a decisive loss - "A total defeat for me" sounds stiff - That's my Young Master... You beat me fair and square.
+- [ ] adv_06_18#0078 - 「サキに...負けた。」 repeats the loss in disbelief - Inverted English syntax sounds unnatural - I lost... I actually lost... to Saki.
+- [ ] adv_06_18#0094 - 「２泊３日でお願いします」 requests the two-night rental option - The literal rental duration is clearer and keeps the shop-counter gag - Ugh...! Two nights and three days, please.
+- [ ] adv_06_18#0096 - 「負けた理由がわからねぇ」 repeats his bewilderment - Doubled ellipsis - ...I don't get it... I don't get why I lost...
+- [ ] adv_06_18#0114 - 「く、くそぉ～～...！」 is a frustrated curse that Izumi immediately repeats - Drop the sing-song tilde while preserving "crap" for the joke - Cr-crap...!
+- [ ] adv_06_18#0122 - 「負けた？嘘だろ...？」 is disbelief - Doubled ellipsis - ...I lost? No way...?
+- [ ] adv_06_18#0128 - 「あんな酔っ払いに...！」 expresses humiliation at losing to a drunk - The dangling prepositional phrase and tilde weaken the outburst - D-dammit!! I lost to a drunk like her...!
+- [ ] adv_06_18#0130 - 「借金執事に勝ったぜ！」 repeats Wataru's nickname for Hayate - Keep the insult consistent with adv_06_17#0142 - I won...! I beat that debt-ridden butler!
+- [ ] adv_06_18#0150 - 「ま、まぁ」 introduces a reluctant concession - Doubled ellipsis - ...W-well. If they're giving it out, I'll take it.
+- [ ] adv_06_18#0162 - 「良かったな！」 shares his excitement with the player - "Good for us!" sounds stiff - Pretty great, huh? You're happy too, right?
+- [ ] adv_06_18#0180 - 「騒がしい大会だったぜ」 - "What a noisy tournament" sounds overly literal for Wataru. - It's finally over... Man, what a racket that tournament was...
+- [ ] adv_06_18#0188 - 「調子を整えるのもオレの責任」 - "Keeping myself in shape" suggests physical fitness more than managing his form for the contest. - It's my job to make sure I'm in good form, too.
+- [ ] adv_06_18#0200 - 「それ死語じゃねーの？」 - "Ain't that word kinda dead?" sounds translated. The choice of "groovy" works well. - "You were groovy"...? Who even says "groovy" anymore?
+- [ ] adv_06_18#0206 - 「全部が最高ですよって...」 - "Everything about me was the best, you say" sounds stiff for a flustered boy. - You're saying everything about me was awesome...?
+- [ ] adv_06_18#0210 - 「こんな所で、そう言うことをサラリと言うな！」 - The literal phrasing dilutes his embarrassed outburst. - Don't say stuff like that like it's nothing! Not here!
+- [ ] adv_06_18#0212 - 「......ま、まぁ...」 - Six dots violate the single-ellipsis rule. - ...W-well... If you say so, I'll go with that.
+- [ ] adv_06_18#0226 - 「そうか、痛いか。......じゃあ」 - Stiff acknowledgment and doubled ellipsis. - Hurts, huh? ...Then this really ain't a dream.
+- [ ] adv_06_19#0014 - 「当然の結果だな！」 - "The natural result!" is a calque. Give Nagi a more imperious declaration. - As expected! There's no way you could ever beat me.
+- [ ] adv_06_19#0016 - 「俺の夢が......」 - Doubled ellipsis. - My dream... My dream...
+- [ ] adv_06_19#0032 - 「くっ......」 - Doubled ellipsis. - Ngh... After coming this far... I lost...
+- [ ] adv_06_19#0038 - 「オレの...完敗だ...」 - "A total loss for me" sounds like a financial assessment. - I got... completely crushed...
+- [ ] adv_06_19#0046 - 「......オレの負けだ」 - Doubled ellipsis. - Dammit...! ...I lost.
+- [ ] adv_06_19#0048 - 「良い勝負をさせてもらったわ」 - "I got to have a good match" is cumbersome for Hinagiku's brisk delivery. - You gave me a good match. Thanks.
+- [ ] adv_06_19#0052 - 「......ああ、そうだな」 - Doubled ellipsis. - ...Yeah, me too.
+- [ ] adv_06_19#0058 - 「くっ......くううう！！！」 - Doubled ellipsis. - Ngh... Nnngh!!! The judges... the judges...
+- [ ] adv_06_19#0062 - 「......オイ」 - Doubled ellipsis. - ...Hey.
+- [ ] adv_06_19#0074 - 「伊澄に、勝った......」 - Doubled ellipsis. - I beat... Isumi...
+- [ ] adv_06_19#0090 - 「......ありがとな」 - Doubled ellipsis. - ...Isumi. ...Thanks.
+- [ ] adv_06_19#0104 - 「.........お...お...」 - Nine opening dots violate the single-ellipsis rule. - ...Y... Y-you...
+- [ ] adv_06_19#0118 - 「くやしいけど、言い返せない！」 - "It's frustrating" sounds unusually detached for Ayumu's wounded protest. - Ugh...! I hate to admit it, but I can't argue with that!
+- [ ] adv_06_19#0130 - 「夢のでかさが違うんだよ」 - The comparison sounds abstract and loses some of Wataru's swagger. - My dreams are way bigger than yours!
+- [ ] adv_06_19#0132 - 「うぅー」 - "Uuu" reads like untranslated Japanese vocalization. - Awww... And I tried so hard~
+- [ ] adv_06_19#0148 - 「......くっ！」 - Doubled ellipsis. - ...Ngh! Came this far and still fell short... huh.
+- [ ] adv_06_19#0176 - 「オマエもご苦労だったな！」 - "Good work to you too" is an awkward stock phrase. - You did great too, y'know!
+- [ ] adv_06_19#0182 - 「......ほら！」 - Doubled ellipsis. - ...Here! Take this.
+- [ ] adv_06_19#0190 - 「恥ずかしいから、離れて歩けっ！」 - The literal causal construction makes Wataru's embarrassed demand sound measured. - Aw, geez! You're embarrassing me! Don't walk so close!
+- [ ] adv_06_19#0212 - 「ビシッと決められなくて悪かったな」 - "Nail it cleanly" is an awkward combination of idioms. - Sorry I couldn't pull off a more convincing win in the last tournament.
+- [ ] adv_06_19#0234 - 「自分の力がどんなものなのか分かった」 - "What my own strength is like" is a calque. - But I think this tournament showed me what I'm really capable of.
+- [ ] adv_06_19#0238 - 「ほら、今回の賞品だよ」 - "Here, this time's prize" is unnecessarily stiff. - Here. This is the prize we got this time.
+- [ ] adv_06_19#0250 - 「顔が勝手に笑っちまう」 means he can't help grinning - "my face just keeps grinning on its own" sounds mechanical - I mean... I just can't wipe this grin off my face.
+- [ ] adv_06_19#0256 - 「勝てて当然です...って」 echoes the player's reassurance - The trailing "you say?" sounds stiff for Wataru - What do you mean, "Then of course you won"?
+- [ ] adv_06_22#0002 - 「く～っ！...泣けるよな～」 expresses being moved to tears - The two tildes give Wataru an uncharacteristically sing-song delivery - Ngh! Man, this gets me every time, no matter how often I watch it.
+- [ ] adv_06_22#0075 - 「結構、卓球好きなんじゃねーか」 anticipates the player's teasing - "actually really" clutters the punchline - Don't you dare go "You sure love ping-pong, huh?"!!
+- [ ] adv_06_23#0008 - 「どんだけ、ポリフェノール摂らせようとしてんだ」 jokes about excessive polyphenol intake - English normally uses the plural here - Man, how many polyphenols are they tryin' to cram down my throat?
+- [ ] adv_06_23#0027 - 「へぇー...」 expresses intrigued surprise - "Hehh..." reads like a chuckle - Oh, really...?
+- [ ] adv_06_23#0053 - 「こっ...、これはぁぁぁぁ！！！！！」 is an excited recognition - Stretching "is" sounds awkward in English - Th-this is it!!!!!
+- [ ] adv_06_24#0002 - 「はぁ～～...」 is a prolonged sigh - The tilde suggests a sing-song delivery - Haaah...
+- [ ] adv_06_24#0020 - 「自分の力で成し遂げないと」 means accomplishing it independently - "with my own strength" is a calque - Maybe it doesn't mean anything unless I pull it off on my own...
+- [ ] adv_06_24#0025 - 「小さいのは背だけですよ」 teases Wataru about his height - "The only small thing is your height" sounds translated - Only if we're talking about your height.
+- [ ] adv_06_24#0051 - 「再興のための足掛かり」 describes the shop as a means of rebuilding the group - "the revival" is unnecessarily abstract - The video shop's just a stepping stone to rebuilding the group, see...
+- [ ] adv_06_24#0069 - 「背が低い事、気にしてたんですね...って」 echoes the player's teasing discovery - The trailing "you say?" sounds stiff again - ...What do you mean, "So being short DOES bother you"?!
+- [ ] adv_06_24#0073 - 「～ッ！」 is a frustrated grunt - The tilde softens his anger - Ngh! You just...!
+- [ ] adv_06_24#0081 - 「小さいとか大きいとか関係なくオレは頑張ってるって...？」 echoes the player's encouragement - The comma splice obscures the tender change of mood - You're sayin' I'm givin' it my all, no matter how big or small it is...?
+- [ ] adv_06_25#0026 - 「オレの力で再興してみせる！」expresses determination to rebuild the company himself - "With my own strength" sounds literal - So I'm gonna get the Tachibana Group back on its feet all by myself!
+- [ ] adv_06_25#0030 - 「私をわざわざ呼び出しておいて」uses the Tree's grand register - "Thou summoned" needs the corresponding archaic verb form - Thou hast summoned me all this way... and hast not a single wish...
+- [ ] adv_06_25#0040 - 「用もないのに人を呼び出すなよ」means summoning someone unnecessarily - "Callin' people out" can suggest confronting them - And quit summoning me when you don't even need anything, shorty.
+- [ ] adv_06_25b#0020 - 「人に頼るな夢と金」is a punchy maxim pairing dreams and money - The literal rendering loses its rhythm - Guess it's like they say... "Dream your own dreams, earn your own cash."
+- [ ] adv_06_25b#0028 - 「自分で自分の道をひらかねぇとな！！」emphasizes self-reliance - "His own path himself" is redundant - A man's gotta carve out his own path in life!!
+- [ ] adv_06_26#0020 - 「オレなりに考えてみた」means he's given it some thought himself - "Thinkin' in my own way" sounds translated - I've been givin' some thought to why we won the Ojousama Contest.
+- [ ] adv_06_26#0022 - 「案外良いコンビだからなんじゃね？」suggests they make a surprisingly good team - The tilde and "good combo" weaken his hesitant compliment - And, y'know... maybe it's 'cause you and me make a pretty good team?
+- [ ] adv_06_26#0024 - 「案外役に立つからな～......」is a grudging compliment - The tilde makes Wataru sound unnecessarily coy - You're more useful than you look...
+- [ ] adv_06_28#0046 - 「スポーツはやらないのかって？」echoes the player's question - "I don't do sports?" sounds like Wataru questioning his own habits - Hm? You're askin' if I ever play sports?
+- [ ] adv_06_28#0064 - 「遠回しにバカにしてるんだったら」means taking an indirect jab at him - "In a roundabout way" is stiff for Wataru - If that's your sneaky way of makin' fun of me, I'm gonna punch you.
+- [ ] adv_06_28#0072 - 「借金執事」is Wataru's nickname for debt-ridden Hayate - "Debt butler" is an awkward calque - That debt-ridden butler... He actually looks pretty good in a dress...
+- [ ] adv_06_29#0036 - 「オレのすべてが詰まってると言っても過言じゃねぇ！」boasts that his move embodies everything he is - The literal construction sounds overly formal - I'm tellin' you, I put everything I've got into that move!
+- [ ] adv_06_29#0111 - 「聞いたところで」 means there's little point asking - "even if I asked" sounds hypothetical after he's already asked - Well, why even ask? I can't afford a new design, so I'm stickin' with this one.
+- [ ] adv_06_30#0040 - 「そんな真剣に見つめんな」 means quit watching him so intently - "stare at me so seriously" is stiff - Sh-shut up! Quit starin' at me like that!
+- [ ] adv_06_30#0054 - 「最高だよな～～！！」 is an enthusiastic shout - The sing-song tilde feels out of character for Wataru - Right?! Japanese anime really IS the greatest!!
+- [ ] adv_06_30#0074 - 「淋しそうな顔」 means looking lonely or sad - "makin' such a lonely face" reads like a calque - Wh-why're you lookin' so sad all of a sudden...?
+- [ ] adv_06_30#0084 - 「新作ＤＶＤのレンタル始まる」 means the new DVDs will be available to rent - "DVD releases are gonna start renting" sounds awkward - We're gonna start renting out the new DVDs soon.
+- [ ] adv_06_30#0096 - 「キャラ属性ってクールキャラ」 refers to his character type - Repeating "type" is clunky and misses the established Cool capitalization - Maybe I really am the Cool type...
+- [ ] adv_06_30#0114 - 「借金執事」 is Hayate's recurring nickname - Match the established capitalization of Debt Butler - I don't have a girly face like the Debt Butler's...
+- [ ] adv_06_31#0048 - 「くそ～っ！嫌なトコ見られたぜ」 is frustrated embarrassment at being caught - The tilde and "worst possible thing" make the reaction oddly theatrical - Dammit! Of all the things to catch me doin'...!
+- [ ] adv_06_31#0060 - 「そんな俺の想いを込めたのが、オレの必殺技」 introduces his special move dramatically - The doubled "move" blunts the buildup - ...And I poured all those feelings into my special move...
+- [ ] adv_06_31#0068 - 「どうでも良いと思ってるぜ」 expresses indifference toward the world - "go jump in a lake" shifts his weary cynicism toward active hostility - Hm? Yeah, I think this lousy world's hardly worth carin' about.
+- [ ] adv_06_31#0086 - 「不意打ちだろ...今の」 means the unexpected compliment caught him off guard - "just now" is an awkward literal tail - Talk about a sneak attack...
+- [ ] adv_06_31#0100 - 「嫌なワケじゃねーけど」 trails off in embarrassed denial - Ending on "but." reads like an unfinished edit - N-no... It's not like I don't wanna play catch with you or anything...
+- [ ] adv_06_31#0144 - 「美的センス平気か？」 questions the player's taste incredulously - "Is your sense of style okay?" sounds unnatural - You... What's wrong with your taste?
+- [ ] adv_06_31#0156 - 「お約束ネタでしりとり」 proposes playing with familiar clichés - "usual stock cliches" is redundant - Okay, let's play shiritori with classic anime cliches.
+- [ ] adv_06_31#0168 - 「『る』で、はじまる言葉」 A word beginning with the required sound - Clarify that the player needs another stock cliché, which helps the English word-chain joke - ...Huh? You can't think of a cliche that starts with "R"...?
+- [ ] adv_06_32#0018 - 「全然出来てねーじゃん！」 He failed completely - "You totally couldn't do it" sounds wooden for Wataru - Geez... You didn't even come close!
+- [ ] adv_06_32#0060 - 「ツンデレとカッコ良いは隣り合わせ」 Being tsundere and being cool go hand in hand - "Right next door to each other" translates the metaphor too literally - Maybe bein' tsundere and bein' cool go hand in hand, y'know?
+- [ ] adv_06_32#0116 - 「オマエが、あんまりにもしつこいから」 The player kept pestering him - "So darn persistent" sounds unusually mild and stiff for Wataru - You just wouldn't get off my back, so...
+- [ ] adv_06_32#0138 - 「キャラ属性なんて気にしない......って」 Echoing the player's reassurance - The trailing "you say" reads like a calque - And you don't care what character type I am...?
+- [ ] adv_06_32#0140 - 「今さら改まって言うなよ！」 Embarrassed at the sudden solemn declaration - "All formal now" is awkward - D-don't get all serious on me outta nowhere!
+- [ ] adv_op_00#0006 - 「借金を背負いながらもなんとか執事になった元主人公」 Former protagonist who somehow became a butler despite his debt - The two fragments weaken Hayate's courteous introduction - I'm the former hero of the manga Hayate the Combat Butler! A butler, debt and all!
+- [ ] adv_op_01#0006 - 「勘弁して欲しかったなぁ～...なんて」 Hayate sheepishly wishes he had been spared - The sing-song tilde is out of character under the punctuation rules - I'd kind of hoped you'd spare me this one... Just kidding.
+- [ ] adv_op_01#0010 - 「お嬢様が喜んでくださった時の喜び」 The joy of making one's ojousama happy - "The joy of a happy ojousama" obscures whose joy Hayate means - A butler's work is hard, but nothing beats making your ojousama happy, right?
+- [ ] adv_op_01#0016 - 「これぞ執事のステイタス」 The ultimate distinction for a butler - "A butler's true status symbol" sounds materialistic and stilted - That's the mark of a first-rate butler...!!
+- [ ] cont_mesage#0007 - 「説明は最後まで聞いてください！」 Pleading with the player to finish listening - "Hear the explanation to the end" is stiff for the increasingly desperate announcer - N-no, wait! Please let me finish explaining!
+- [ ] cont_mesage#0028 - 「放置しても隠し要素はないようだ」 jokes about trying to unlock secrets by waiting - "Leaving it idle unlocks no hidden extras" sounds like technical documentation - Whoa! No secrets to unlock by just sitting here!
+- [ ] cont_mesage#0044 - 「転ぶと危険だぞ！？」 warns the stampeding crowd about falling - "Falling down is dangerous?!" sounds unintentionally puzzled - The crowd storms in! Watch your step out there!
+- [ ] cont_mesage#0045 - 「始まるなりこの盛り上がりか！？」 expresses amazement at the immediate excitement - The English question has awkward word order - The contest just started and it's already this wild?!
+- [ ] cont_mesage#0047 - 「観客の熱気を感じます！しょっぱなから大暴走！」 conveys infectious enthusiasm and immediate mayhem - "I feel their heat!" sounds overly physical - I feel it! This crowd's on fire from the word go!
+- [ ] cont_mesage#0051 - 「待ちくたびれた様子もなく」 means showing no fatigue from waiting - "Impatience" shifts the emphasis away from their undimmed energy - The wait hasn't worn them out! Here they come at a run!
+- [ ] cont_mesage#0052 - 「熱い観客たちが魂の...入場」 gives the entrance exaggerated fighting spirit - "A soulful entrance" suggests musical sensitivity - Here come more fans! What an entrance! What spirit!
+- [ ] cont_mesage#0062 - 「逃げ切ってしまうのか」 asks whether the leader can retain the lead and win - "Hold on to the end" leaves the lead implicit - Final round! Can @5 hold that lead?!
+- [ ] cont_mesage#0065 - 「&aファンが優勢でしょうか」 asks whether these fans have the advantage - "Dominant group in the hall" sounds analytical for live commentary - Do &a fans have the edge here?
+- [ ] cont_mesage#0072 - 「狙いどころは...&aファンじゃないでしょうか？」 suggests a promising target - The tentative English question is awkwardly constructed - Could the &a fans be the ones to go for?
+- [ ] cont_mesage#0074 - 「多数を占めています」 means the two groups constitute most of the audience - Fans make up the crowd rather than the hall itself - &a fans and &b fans make up most of the crowd!
+- [ ] cont_mesage#0075 - 「互いに熱い！」 means both groups are equally enthusiastic - "Both burning hot" sounds like a temperature reading - &a fans! &b fans! Both sides are fired up!
+- [ ] cont_mesage#0076 - 「&aファンか、それともここは&bファンか？」 weighs two targets - "Or is it the &b fans here?" is unnecessarily cumbersome - Go for the &a fans? Or the &b fans?
+- [ ] cont_mesage#0093 - 「圧倒的、ひたすら圧倒的な&aファンが会場を蹂躙！」 dramatizes overwhelming dominance - "Overwhelming fans trample the venue" reads literally and awkwardly - It's a rout! A total rout! &a fans take over the hall!
+- [ ] cont_mesage#0097 - 「残った観客では&aファンが優勢でしょうか」 asks which group has the advantage among remaining spectators - Same analytical register as #0065 - Do &a fans have the edge among those left?
+- [ ] cont_mesage#0101 - 「両者ともどう動いてくるのか楽しみです」 anticipates both contestants' next actions - "How will both of them move next?" sounds mechanical - What will these two do next? I can't wait!
+- [ ] cont_mesage#0113 - 「この場内、@1はどうもっていくのか」 asks how the contestant will handle the current audience - "In this hall" is an unnatural scene-setting calque - How will @1 handle this crowd?
+- [ ] cont_mesage#0117 - 「観客たちのこの興奮！この盛り上がり！！」 calls attention to the crowd going wild - "Look at this crowd's excitement!" sounds detached - Look at this crowd! They're going wild!!
+- [ ] cont_mesage#0124 - 「吹き上げる烈風！」 evokes a rising gale - "A gale blasts upward" sounds mechanically translated - A fierce wind rises! Their appeals heat up the hall!
+- [ ] cont_mesage#0133 - 「この場内、@1はどうもっていくのか」 repeats #0113 - Same unnatural scene-setting calque - How will @1 handle this crowd?
+- [ ] cont_mesage#0138 - 「観客たちのこの興奮！この盛り上がり！！」 repeats #0117 - Same detached delivery - Look at this crowd! They're going wild!!
+- [ ] cont_mesage#0142 - 「吹き上げる烈風！」 repeats #0124 - Same awkward wind imagery - A fierce wind rises! Their appeals heat up the hall!
+- [ ] cont_mesage#0147 - 「この終盤戦、どんな展開が待っているのでしょうか」 anticipates developments near the finish - "What sort of turn awaits us in this late stage?" is stiff - What twists await us in the closing stretch?
+- [ ] cont_mesage#0156 - 「直接&hへ向けてアピール」 directs the appeal specifically to those fans - "Appeals straight at" is unidiomatic - @1 appeals directly to the &h fans!
+- [ ] cont_mesage#0185 - 「アピールが交差する」 competing appeals converge on the same fans - "cross paths at the fans" is awkward spatial phrasing - Two appeals collide in a bid for the &h fans!
+- [ ] cont_mesage#0192 - 「アピールは空を切った」 the appeal misses completely - "cuts only air" reads literally - What's this?! @1's appeal misses completely!
+- [ ] cont_mesage#0194 - 「アピールは空を切った」 the appeal misses completely - Same literal phrasing - What's this?! @2's appeal misses completely!
+- [ ] cont_mesage#0201 - 「これは熱い！」 the competition is heating up - "How heated!" sounds stilted - Things are heating up! Neither gives an inch!
+- [ ] cont_mesage#0203 - 「良い勝負です！」 an exciting, evenly matched contest - "A good match!" is flat for the announcer - Their appeal power is almost even!! What a match!
+- [ ] cont_mesage#0204 - 「まだ手の内は明かさないのか」 neither contestant has revealed their strategy - "hiding their hands" sounds physical - Still playing it close to the vest?! Neck and neck!
+- [ ] cont_mesage#0206 - 「効いているかぁ～！？」 drawn-out sports commentary - The tilde gives the announcer a sing-song delivery - Is @3's appeal paying off?!
+- [ ] cont_mesage#0212 - 「狙いを読み間違えた」 misjudged the intended play - "misread the target" is awkward English - Did @4 misjudge things a little this time?!
+- [ ] cont_mesage#0220 - 「場内をリフレッシュします」 change the atmosphere with fresh spectators - "refresh the hall" sounds mechanical - Let's freshen things up with a new crowd!
+- [ ] cont_mesage#0221 - 「今までのお客さん」 the current audience - "the guests so far" is unnatural - Time to say goodbye to our current audience!
+- [ ] cont_mesage#0222 - 「空気の読めないお客さん」 spectators who cannot read the room - The English misses the idiom and softens the dismissive joke - If you can't read the room, out you go!
+- [ ] cont_mesage#0225 - 「白熱した好勝負」 a thrilling, hard-fought match - "a heated, great match" is clumsy - Wasn't that a thrilling match?!
+- [ ] cont_mesage#0243 - 「謎の空間」 a mysterious void - "mystery space" sounds unnatural - @2's fans are sucked into a strange void?!
+- [ ] cont_mesage#0245 - 「謎の空間」 a mysterious void - Same unnatural wording - @1's fans are sucked into a strange void?!
+- [ ] cont_mesage#0248 - 「いつもより鋭いアピール」 especially sharp appeal - "keener appeal" is an awkward collocation - @1's appeal is razor-sharp today!
+- [ ] cont_mesage#0252 - 「いつもより鋭いアピール」 especially sharp appeal - Same awkward collocation - @2's appeal is razor-sharp today!
+- [ ] slg_test#0012 - 「私にこんなことをさせる方が間違っているのだ！」 Nagi indignantly blames whoever assigned the task - The English is unnecessarily roundabout - You're the one at fault for making me do this!
+- [ ] slg_test#0018 - 「次だ、次！」 impatiently moving on - Repeating "next time" sounds like a promise instead of an imperious demand - Oh well... Can't be helped. Next! Come on!
+- [ ] slg_test#0050 - 「ううっ...。そんなぁ～。」 a distressed, disbelieving whimper - "Ugh... No way~." sounds irritated and sing-song - Ugh... It can't be...
+- [ ] slg_test#0068 - 「弘法も筆の誤りというか、河童の川流れというか」 pairs two proverbs about experts slipping up - The unexplained Kobo reference obscures the first proverb's point - Even a master calligrapher slips up. Even a kappa gets swept downstream.
+- [ ] slg_test#0072 - 「執事に問題があるんじゃないのか？」 blames the butler - "The real problem behind this result" is cumbersome and weakens Nagi's accusation - Isn't my butler to blame for this result?
+- [ ] slg_test#0100 - 「期待にそえるよう」 means meeting someone's expectations - "Live up to your hopes" is an awkward collocation - I'll try harder next time to live up to your expectations.
+- [ ] slg_test#0128 - 「これくらいの出来栄えなら...いいよな？」 seeks reassurance - "If it turned out about this well" is unnecessarily convoluted - Well, this is good enough... right?
+- [ ] slg_test#0148 - 「今日は腕試しだったのだ」 means Nagi was testing her abilities - "Today was just testing my skills" makes today the apparent agent - I was just testing my skills today.
+- [ ] slg_test#0182 - 「これくらいは出来て当たり前だな」 takes her ability for granted - "Doing this much is only natural" sounds translated - Well, of course I can manage this much.
+- [ ] slg_test#0194 - 「余裕、余裕♪」 is a breezy boast - "Easy, easy" can sound like an instruction to calm down - Too easy, too easy♪
+- [ ] slg_test#0210 - 「おまえの見ていないところで練習していた」 reveals secret practice - "Practicing where you couldn't see" sounds overly literal - How's that? I've been practicing when you weren't looking.
+- [ ] slg_test#0218 - 「当然の結果」 means the expected outcome - "This much is the obvious result" is a calque - Naturally, I'd expect at least this much.
+- [ ] slg_test#0220 - 「私のこと、見直したか？」 asks whether the player is impressed now - "Has your opinion of me gone up?" sounds clinical for Nagi - Think more highly of me now?
+- [ ] slg_test#0240 - 「満足、満足♪」 expresses cheerful satisfaction - Repeating the bare adjective sounds mechanical - Quite happy, quite happy♪ You're happy too, right?
+- [ ] slg_test#0262 - 「ちゃんと見ていたか？」 asks whether the player paid attention - "Properly watching me shine" is unnatural English - Were you paying attention when I showed off my skills?
+- [ ] slg_test#0266 - 「驚いたかー？」 is a smug, drawn-out question - The sing-song tilde makes Nagi unnecessarily cutesy under the voice guide - Heh heh. Surprised?
+- [ ] slg_test#0272 - 「どうだ、参ったか？」 challenges the listener to concede her superiority - "Do you give up?" suggests an actual contest against the player - How's that? Impressed yet?
+- [ ] slg_test#0286 - 「生まれも育ちもいい」 boasts of her pedigree and upbringing - "I come from good breeding and a good upbringing" is repetitive and unnatural - I'm well-born and well-bred. I suppose it shows in the results.
+- [ ] slg_test#0292 - 「少し頼りなさすぎではありませんか？」 politely questions dependability - "Isn't that a little too unreliable?" has an unclear referent and reads stiffly - Couldn't I count on a little more support?
+- [ ] slg_test#0306 - 「超えられない壁なんて...きっとないですよね？」 seeks reassurance - "There's surely no wall that can't be overcome" is overly literal - There's no obstacle we can't overcome... right?
+- [ ] slg_test#0348 - 「ちょっと泣きそうです」 indicates being close to tears - "About to cry a little" awkwardly qualifies the amount of crying - I'm afraid I might cry.
+- [ ] slg_test#0380 - 「次は本気でいきますよ？」 is a playful warning that she'll give it her all - "I'll be serious" sounds like a promise to behave - Next time, I'll give it my all, all right?
+- [ ] slg_test#0394 - 「落ち込むほどではないですよ」 offers gentle reassurance - "Depressed over" sounds unnecessarily heavy - It's nothing to feel down about.
+- [ ] slg_test#0396 - 「ちょっとだけ複雑です」 expresses mild ambivalence - "Slightly mixed feelings" is awkward - I'm a little torn about it.
+- [ ] slg_test#0410 - 「今回は、これくらいで許してあげます」 is mock magnanimity - "With this much" is an unnecessary literal carryover - I'll let you off easy this time.
+- [ ] slg_test#0430 - 「面白味にかけますか？」 asks whether the result lacks interest - "Lacking a bit of fun" sounds unnatural - Was that a little dull?
+- [ ] slg_test#0444 - 「結果ばかり気にしない方が」 cautions against focusing exclusively on results - The stacked negatives make the advice cumbersome - Perhaps we should look beyond the results, don't you think?
+- [ ] slg_test#0486 - 「これからもお任せください」 offers continued dependable service - "From now on, too" is a calque - You can keep counting on me.
+- [ ] slg_test#0544 - 「本領発揮です」 means she's showing what she can really do - "True ability at work" sounds mechanical - Now that's me at my best.
+- [ ] slg_test#0568 - 「最高のコンビネーションですね」 praises their teamwork - "What a perfect combination we make" is stiff - We make a wonderful team, don't we?
+- [ ] slg_test#0572 - 「これからもよろしくお願いしますね」 expresses continued reliance on the player - "From here on, too" is awkward - I'll be counting on you as always.
+- [ ] slg_test#0574 - 「恥ずかしい人ですね～」 gently teases the player's excitement - "You're embarrassing" sounds more cutting than Maria's amused delivery - My, my, look how excited you are! Aren't you embarrassed~?
+- [ ] slg_test#0592 - 「さ！ 特訓特訓！」 is an energetic return to special training - "Training, training!" sounds mechanically translated and drops the preferred term - ...I can't stay down forever. Come on! Back to special training!
+- [ ] slg_test#0606 - 「もっと、必死にやらなくちゃ」 conveys desperate determination - "Put in even more effort" feels too measured for Hinagiku - I've got to give it everything I've got...
+- [ ] slg_test#0624 - 「慰めてほしいな...なんて冗談を言うと」 opens with a wistful request before retreating behind a joke - The quoted imperative sounds abrupt and removes some vulnerability - I could use a little comfort... Would a guy take that seriously if I were joking?
+- [ ] slg_test#0630 - 「くやしいくやしい、くやしいっ！」 is an explosive expression of frustration at losing - Repeating "so frustrating" sounds unnatural aloud - Ngh... I hate losing! I hate it, I hate it!
+- [ ] slg_test#0652 - 「落ち込んでなんか、いないわよっ！」 is a defensive denial of feeling down - "Depressed" is heavier than the immediate disappointment warrants - ...What? It's not like I'm upset or anything!
+- [ ] slg_test#0684 - 「あなたも一緒に、頑張ってくれるんでしょ？」 asks the player to join her effort - Repeated "try hard" sounds mechanical - I'll work harder next time. You'll give it your all too, won't you?
+- [ ] slg_test#0688 - 「普通でよかったなんて...思えないのよ」 rejects complacency - "I just can't think" sounds translated - I just can't tell myself that average is good enough...
+- [ ] slg_test#0724 - 「この程度で喜んじゃうんだ？」 teases the player for being easily pleased - "Happy with this little" is awkward - Huh... That's all it takes to make you happy?
+- [ ] slg_test#0742 - 「もっと特訓しましょうよ！」 invites more special training - The preferred gameplay term is lost - Hey, let's do some more special training!
+- [ ] slg_test#0768 - 「ここで満足する気はないわよ」 refuses to settle for the current result - "Settling here" sounds geographical - Just so you know, I'm not about to settle for this.
+- [ ] slg_test#0772 - 「このぐらいでほめられても」 downplays the achievement - "Getting praised for this little" is awkward - ...It's not like being praised for so little makes me that happy, you know.
+- [ ] slg_test#0780 - 「もっともっと、かっこよく決めてあげる！」 promises a more impressive performance - "Even more coolly" sounds unnatural - I can do better. Next time, I'll pull it off with twice the style!
+- [ ] slg_test#0792 - 「ホームラン予告」 is a confident baseball boast - "Call my home run" is unnatural English - I'm calling it now. Next time, I'm hitting a home run!
+- [ ] slg_test#0806 - 「やったわ、大成功ね！」 celebrates success - The comma joins two exclamations awkwardly - I did it! What a success!
+- [ ] slg_test#0816 - 「さすが私」 is smug self-congratulation - "As expected of me" sounds stiff - Just what I'd expect from myself. Perfect!
+- [ ] slg_test#0836 - 「これで目標達成ね」 celebrates reaching her goal - "That's my goal achieved" sounds like a status message - There! I've reached my goal.
+- [ ] slg_test#0838 - 「満足していただけたかしら？」 uses playfully elevated politeness - "Are you satisfied now?" can sound irritated - Well? Was that to your liking?
+- [ ] slg_test#0852 - 「なあんてパーフェクト！」 stretches an enthusiastic exclamation - "Wha~t perfection!" sounds unnatural and gives Hinagiku a sing-song delivery - Now THAT'S what I call perfect!
+- [ ] slg_test#0862 - 「努力・根性・勝利！ま、基本よね？」 lists three fundamentals - "That's the basics" has awkward agreement - Effort, guts, victory! Just the basics, right?
+- [ ] slg_test#0864 - 「一緒に喜んでくれる人がいる」 expresses happiness at sharing a joyful moment - "Shares your joy when you're happy" is redundant - It's wonderful having someone to celebrate with, isn't it?
+- [ ] slg_test#0882 - 「今のは練習とちゃんうか？先に言わんかい！！」 protests that she thought it was practice - "Said so" leaves the intended correction ambiguous - That wasn't practice?! Ya could've told me BEFORE we started!!
+- [ ] slg_test#0906 - 「素直に認めるで」 readily admits defeat - "Admit it fair and square" misplaces the idiom - I lost fair and square. I'll admit it.
+- [ ] slg_test#0930 - 「一発ギャグでお詫びせい！」 demands a quick gag as an apology - "One-liner gag" is redundant - This is yer fault! Make it up to me with a one-liner!
+- [ ] slg_test#0966 - 「笑いなら負けへんのに」 means nobody can beat her at getting laughs - "If it was comedy" sounds awkward and undersells her comedian's pride - If it came down to gettin' laughs, nobody could beat me!
+- [ ] slg_test#0982 - 「どっと疲れた」 means suddenly feeling exhausted - "Somehow" misses the sudden onset - Man, I'm wiped out all of a sudden.
+- [ ] slg_test#0992 - 「許容範囲っちゅーことで」 means she'll call it acceptable - "Within acceptable range" sounds unusually bureaucratic for Sakuya - Wasn't half bad. Let's call it good enough, eh?
+- [ ] slg_test#0996 - 「とりあえずの結果やな」 means this is what she managed for now - "It's a result, for now" is a calque - That's what I managed this time. Cut me some slack, will ya?
+- [ ] slg_test#1054 - 「手放しでは喜ばれへん」 expresses reservations about celebrating - "Just yet" implies a time delay instead - Can't say I'm entirely happy about it.
+- [ ] slg_test#1078 - 「師匠を見直したか？」 asks whether the player has newfound respect for her - "Think better of" is awkward here - Well? Got a little more respect for yer master now?
+- [ ] slg_test#1088 - 「随分嬉しそうな顔してるやん」 teases the player's obvious delight - Four dialect markers exceed Sakuya's two-marker limit - What's that big grin for? That happy yer master won?
+- [ ] slg_test#1118 - 「完璧と書いて愛沢咲夜と読むんや」 equates perfection with her name - "Ya'll" is an awkward contraction that distracts from the punchline - How do ya spell "perfection"? Sakuya Aizawa!
+- [ ] slg_test#1144 - 「一発ギャグ」 means a quick comedy bit - "One-liner gag" is redundant - How 'bout a reward? Let's hear yer best one-liner for starters.
+- [ ] slg_test#1148 - 「はよ、言えや！」 complains that the player should have told her sooner - "Say so sooner!" is unnatural English - What?! I won? When?! Ya could've told me sooner!
+- [ ] slg_test#1152 - 「負けるが勝ち...勝ちが勝ちや！」 twists a proverb - Five dropped g's overwhelm the punchline and exceed the dialect limit - That old saying about winning by losing? Big fat lie! Ya win by winnin'!
+- [ ] slg_test#1156 - 「...時のせい...」 blames the timing - "The timing's fault" is an awkward calque, and the consecutive ellipses are excessive - ...Th-this is... all because of bad timing...
+- [ ] slg_test#1190 - 「ダメ、でしたね。」 invites agreement - The English tag question needs a question mark - That was... no good, was it?
+- [ ] slg_test#1202 - 「.........え？」 is one prolonged pause before surprise - House style collapses consecutive ellipsis characters - ...Huh?
+- [ ] slg_test#1214 - 「......オロオロ。」 conveys flustered distress - Double ellipsis and asterisks violate house style, and "fluster fluster" reads awkwardly - ...Oh dear, oh dear.
+- [ ] slg_test#1218 - 「......しくしく。」 conveys quiet sobbing - Use a single ellipsis and plain sound effects without asterisks - ...Sniff, sniff.
+- [ ] slg_test#1224 - 「気持ちをパチンッ...切り替えます」 mimics switching her mood with a snap - The starred sound effect violates house style, and "flip my mood" is unnatural - Snap... There. I shall switch gears.
+- [ ] slg_test#1226 - 「なるほど、としか言いようのない結果です」 is a deadpan verdict - "A result about which one can only say" is unnecessarily cumbersome even for formal Isumi - ...All I can say about that result is... "I see."
+- [ ] slg_test#1258 - 「次もお願い、します...」 politely requests continued help - Awkward fronted time expression - Please... help me next time, too...
+- [ ] slg_test#1264 - 「満足してはいけない結果だと思います...」 says she should not settle for this result - Stiff English construction - I do not think... I should be satisfied with this...
+- [ ] slg_test#1272 - 「こんなものでは終わりません...」 expresses determination to do better - Impersonal wording weakens her resolve - I will not let it end... like this...
+- [ ] slg_test#1280 - 「.........まあまあ？」 hesitant assessment - Nine dots violate the single-ellipsis rule - ...So-so?
+- [ ] slg_test#1282 - 「.........ぼちぼち？」 hesitant assessment - Nine dots violate the single-ellipsis rule - ...Middling?
+- [ ] slg_test#1286 - 「......ふつーが一番。」 deadpan preference for ordinary results - Six dots violate the single-ellipsis rule - ...Normal is best.
+- [ ] slg_test#1290 - 「考えすぎはよくありません。」 cautions against overthinking - Literal and wooden - It is best not to overthink things.
+- [ ] slg_test#1296 - 「来るべき次回...また頑張ります...」 promises another earnest effort - "When next time comes" is unnatural - When the time comes... I will do my best again...
+- [ ] slg_test#1312 - 「......ぴーす。」 deadpan peace sign - Six dots violate the single-ellipsis rule - ...Peace.
+- [ ] slg_test#1314 - 「とてもいい流れですね。」 describes good momentum - "Things are flowing" is a calque - Things are going very well, are they not?
+- [ ] slg_test#1346 - 「なんだか......上手くいきました。」 expresses mild surprise - Adjacent ellipses should collapse - Somehow... it went well.
+- [ ] slg_test#1348 - 「とても......楽しくできました。」 expresses enjoyment - Adjacent ellipses and awkward phrasing - I had... a wonderful time.
+- [ ] slg_test#1356 - 「.........やりました。」 quietly celebrates - Nine dots violate the single-ellipsis rule - ...I did it.
+- [ ] slg_test#1358 - 「.........グーでした。」 understated approval - Nine dots violate the single-ellipsis rule - ...Thumbs up.
+- [ ] slg_test#1364 - 「.........いけてましたね。」 quietly acknowledges a good performance - Nine dots violate the single-ellipsis rule - ...That was rather cool.
+- [ ] slg_test#1368 - 「......あ...お祝いは何にしましょう...。」 wonders how to celebrate - Six opening dots violate the single-ellipsis rule - ...Ah... How shall we celebrate...?
+- [ ] slg_test#1370 - 「いかがでしょう？この、結果は。」 asks the player's opinion of her result - "How is it? This result." sounds translated - What do you think... of this result?
+- [ ] slg_test#1372 - 「......当然です。」 quiet confidence - Six dots violate the single-ellipsis rule - ...Naturally.
+- [ ] slg_test#1374 - 「......予想通りです。」 quiet confidence - Six dots violate the single-ellipsis rule - ...As expected.
+- [ ] slg_test#1382 - 「で、できました～。」 stammering relief - The sing-song tilde clashes with Isumi's prescribed register - I-I did it...
+- [ ] slg_test#1400 - 「いつも...その...ありがとうございます...。」 thanks the player for their ongoing support - "Always... um... thank you" leaves the opening adverb dangling - Thank you... um... for everything you do...
+- [ ] slg_test#1404 - 「.........にっこり。」 deadpan smile - Nine dots and asterisk formatting conflict with house style - ...Smile.
+- [ ] slg_test#1418 - 「や、やりました～！」 excited stammer - Drop the sing-song tilde for Isumi - I-I did it!
+- [ ] slg_test#1430 - 「最高峰到達、ですね。」 announces reaching the pinnacle - The inverted fragment sounds like a system message - We have reached... the very summit.
+- [ ] slg_test#1436 - 「......めでたしめでたし。」 fairy-tale closing formula - Six dots violate the single-ellipsis rule - ...And they lived happily ever after.
+- [ ] slg_test#1448 - 「落ち込んではいません！」 defensively denies feeling down - "Depressed" is unnecessarily heavy for Saki's comic protest - I'm not feeling down at all!
+- [ ] slg_test#1450 - 「今回は本気じゃなかったんですっ！」 protests that she wasn't giving her all - "Trying for real" sounds awkward - I wasn't giving it my all this time!
+- [ ] slg_test#1496 - 「こんなこと...私には無理です...」 despairing admission - Literal construction sounds stiff even for Saki - I just can't... do something like this...
+- [ ] slg_test#1500 - 「頑張ったつもりですのに...こんな結果です...」 laments the outcome despite her efforts - The dangling noun phrase reads like a calque - I thought I did my best... and this is how it turned out...
+- [ ] slg_test#1510 - 「私に落ち度がないとなると、あなたが問題ですか？」 politely shifts blame - Unnatural question inversion dulls the jab - If I'm not at fault, does that mean you're the problem?
+- [ ] slg_test#1512 - 「私に落ち度がないとなると、あなたが問題ですか？」 repeats the same jab - Keep identical wording with #1510 - If I'm not at fault, does that mean you're the problem?
+- [ ] slg_test#1516 - 「どうも、納得いきません。」 expresses dissatisfaction with the result - "Not convinced" suggests an argument - I simply can't accept this.
+- [ ] slg_test#1536 - 「おばあちゃんが中庸の美と言ってました！」 recalls Grandma's praise of moderation - "The beauty of the golden mean" sounds overly academic - Grandma always said there's beauty in moderation!
+- [ ] slg_test#1546 - 「次に期待して下さい。」 asks the player to expect better next time - Stock literal phrasing - Please expect great things from me next time!
+- [ ] slg_test#1552 - 「継続は力なりです。」 proverb about persistence - "Persistence is power" sounds like a translated slogan - Perseverance pays off.
+- [ ] slg_test#1596 - 「メイドの仕事に比べれば」 compares this with her duties - "Maid work" is awkward - It's easy compared to my duties as a maid.
+- [ ] slg_test#1598 - 「うまくできました！」 celebrates doing well - "I did it well!" sounds translated - I did well!
+- [ ] slg_test#1602 - 「前進あるのみです！」 means there's only one way forward - "Onward and forward" is redundant - Onward and upward!
+- [ ] slg_test#1610 - 「あなたも嬉しいですか？」 asks whether the player shares her happiness - The placement of "too" is ambiguous - I'm happy with the result. Are you pleased too?
+- [ ] slg_test#1622 - 「これぐらいはできて当たり前です」 expresses modest confidence - "Being able to do this much is a given" is stiff - Of course I can manage this much.
+- [ ] slg_test#1636 - 「もっと楽しみたかったです！」 expresses reluctance to stop - "Enjoy it more" can imply insufficient enjoyment - Is it over already? I was having so much fun!
+- [ ] slg_test#1658 - 「当然の結果ですわ」 expresses prim self-assurance - "A natural result" is a calque - Just as I expected, of course.
+- [ ] slg_test#1708 - 「自分のこと、ちょっと尊敬しています」 expresses amused self-admiration - "I respect myself a little" sounds like a self-esteem assessment - I'm a little impressed with myself.
+- [ ] slg_test#1714 - 「これなら、明日も頑張れそうです！」 expresses renewed motivation - "With this" is an awkward literal opening - Now I feel ready to give it my all tomorrow too!
+- [ ] slg_test#1748 - 「駄目なモンは駄目なんだ」 expresses blunt resignation - "No good is no good" reads like a calque - If I stink at it, I stink at it.
+- [ ] slg_test#1754 - 「次に期待してくれ」 asks the player to expect better next time - The English sounds like an episode preview - Just wait till next time.
+- [ ] slg_test#1778 - 「わ、悪かった......。」 is a hesitant apology - Six periods violate the single-ellipsis rule - S-sorry...
+- [ ] slg_test#1798 - 「人は失敗をして前に進む生き物なんだ！」 is a grandiose justification for failure - "People are creatures who move forward" is overly literal - That's how people get ahead in life! By messin' up!
+- [ ] slg_test#1810 - 「こんなんじゃ、満足できねー」 expresses rough dissatisfaction - The English is unusually formal for Wataru - I'm not settling for this.
+- [ ] slg_test#1834 - 「期待に答えられなくて悪かったな」 is a grudging apology - "Yer expectations" leans toward Sakuya's dialect - Sorry I let you down.
+- [ ] slg_test#1874 - 「当然の結果だよな！」 means the result was only to be expected - "That's the obvious result" sounds stiff for Wataru's nervous bravado - W-well... Of course I pulled it off!
+- [ ] slg_test#1902 - 「やればやっただけの結果が出る」 means you get out what you put in - "Results as big as the effort" is an unnatural comparison - Of course you get out what you put in, right?
+- [ ] slg_test#1914 - 「誉められるようなことはしてねーと思うけど？」 downplays his achievement - The trailing "though?" reads awkwardly - I didn't do anything worth praising, did I?
+- [ ] slg_test#1920 - 「器のちっちぇ男じゃねーよ」 boasts that his ambitions are bigger than that - "Some small-time guy who's satisfied" is cumbersome - C'mon, you think I'd settle for this? I dream bigger than that!
+- [ ] slg_test#1926 - 「楽勝、楽勝！」 is a breezy boast about how easy it was - Repeating "Easy win" sounds mechanical - Too easy! Way too easy!
+- [ ] slg_test#1950 - 「普通にやっただけだったんだけどな。」 means he simply did what he usually does - "Doing it normally" reads like a calque - And I was just doing what I always do, too.
+- [ ] slg_test#1986 - 「出来ねぇ奴」 means someone incompetent - "Some guy who couldn't do anything" dilutes his cocky challenge - What, you thought I was useless?
+- [ ] slg_test#2014 - 「誰かに自慢してぇなー。」 expresses a drawn-out desire to brag - The sing-song tilde is out of character for Wataru - Man, I wanna brag to somebody!
+- [ ] slg_test#2032 - 「まだまだ次があるわよっ。」 reassures herself there's another opportunity - The indefinite article makes the stock expression less idiomatic - There's always next time!
+- [ ] slg_test#2056 - 「素直に負けを認めるわ。」 means she'll admit her loss without making excuses - "Admit defeat gracefully" sounds unusually formal and self-conscious for Ayumu - ...Okay, I admit it. I lost.
+- [ ] slg_test#2062 - 「帰って反省会しなくちゃ。」 means she needs to go home and review what went wrong - "Hold a review session" sounds corporate - I'll have to go over what went wrong when I get home.
+- [ ] slg_test#2090 - 「なんで中途半端なのかなーっ！？」 expresses frustration at being stuck somewhere in the middle - "Middling" sounds literary for Ayumu's outburst - Why am I always so average?!
+- [ ] slg_test#2094 - 「もう少しだったのに～っ！」 is an anguished near-miss complaint - The tilde makes it sound playful - But I was sooo close!
+- [ ] slg_test#2130 - 「気を緩めたのが致命的だったかな」 means relaxing at the end probably cost her the win - "Was fatal" is overly literal in this context - I guess letting my guard down at the end cost me the win...
+- [ ] slg_test#2150 - 「これがハムスターの限界かな？」 is self-deprecating speculation about her limits - "The limit of the Hamster" is stiff - Is that all this Hamster can do?
+- [ ] slg_test#2170 - 「お金持ちなんて目じゃないわよ！」 means rich girls are no match for her - "Nothing to me" sounds dismissive rather than competitive - Rich girls are no match for me!
+- [ ] slg_test#2178 - 「かなりいい線いってたかな？」 means she thinks she did pretty well - "On target, maybe?" sounds translated - I did pretty well, don't you think?
+- [ ] slg_test#2194 - 「これで君にも誉めてもらえるかな？」 asks hopefully for recognition - "Will you praise me now, maybe?" sounds stiff - Maybe now you'll tell me I did a good job?
+- [ ] slg_test#2200 - 「日頃の努力が実ったかな」 refers to sustained effort - "My everyday effort" is unnatural - I guess all that hard work finally paid off.
+- [ ] slg_test#2210 - 「君のおかげで頑張れたわよ」 credits the player's support - "Could try so hard" is a calque - Thanks to you, I could give it my all!
+- [ ] slg_test#2242 - 「ふふんっ、こんなものかなっ」 is a smug little chuckle - "Hmhm" obscures the playful self-satisfaction - Hehe! That's about right, I'd say!
+- [ ] slg_test#2262 - 「顔が緩みきっちゃってるかなっ？」 asks whether she is grinning uncontrollably - "All goofy and grinning" is awkward - A-am I... grinning from ear to ear?
+- [ ] slg_test#2284 - 「君がいてくれたから頑張れたのかなっ？」 wonders whether his presence helped her - "I could try so hard" repeats the unnatural phrasing - Maybe... having you there helped me give it my all?
+- [ ] slg_test#2288 - 「結果が出せたのかな」 means she managed to do well - "Get results" sounds businesslike for Ayumu - Maybe I did so well because you cheered me on...?
+- [ ] slg_test#2322 - 「今はダメでも明日がある♪」 is a cheerful consolation - "Bad today" sounds clipped and unnatural - Today was a bust, but there's always tomorrow♪
+- [ ] slg_test#2326 - 「今のダメなんだ～」 expresses surprise that her attempt wasn't good enough - "Didn't count" suggests an invalid attempt - No way~ That wasn't good enough~?
+- [ ] slg_test#2342 - 「ダメならダメでしかたない、っと」 is a breezy shrug of resignation - "Oh well, there we go" adds an awkward second ending - If it didn't work, it didn't work. Oh well~
+- [ ] slg_test#2380 - 「うわぁ、中途半端～」 expresses disappointment at a mediocre outcome - "So middling" sounds unusually bookish for Izumi - Aww, that was so blah~
+- [ ] slg_test#2408 - 「期待に応えて、次はもっと頑張るよ～♪」 promises to meet expectations - "Live up to your hopes" is stiff for Izumi - I'll try even harder next time! I won't let you down~♪
+- [ ] slg_test#2410 - 「何だか半端だね～」 describes an underwhelming result - "That was kinda halfway" is an unnatural literal rendering - That was kinda so-so, huh~
+- [ ] slg_test#2418 - 「煮え切らない感じだねー」 conveys a lingering sense of dissatisfaction or uncertainty - "Wishy-washy" sounds like a judgment of someone's indecisiveness - I dunno how to feel about that one~
+- [ ] slg_test#2454 - 「褒められると恥ずかしいってば！」 is an embarrassed protest - "Getting praised" sounds impersonal - I get embarrassed when you praise me, okay?!
+- [ ] slg_test#2458 - うで試し means testing one's abilities - A warm-up serves a slightly different purpose - Let's call that a little test of my skills.
+- [ ] slg_test#2492 - 褒められるのはうれしいんだけどねー expresses qualified pleasure at receiving praise - The passive construction sounds stiff for Izumi - I love getting compliments, but still~
+- [ ] slg_test#2516 - なんだか物足りない expresses dissatisfaction - "Something feels kinda lacking" sounds translated - I kinda wanted more than that~
+- [ ] slg_test#2552 - 期待には応えられたかな asks whether she met expectations - "Live up to your hopes" is an awkward collocation - Did I live up to your expectations~? ...Perfect? Nyahaha, thanks~♪
+- [ ] slg_test#2564 - そんなはずはないって echoes the player's objection - "You say" sounds overly formal for Izumi - It's gotten easier~ ...You mean there's no way it has? ...?
+- [ ] slg_test#2590 - 感動の名場面 evokes a memorable, moving scene worth filming - "Touching big moment" sounds unnatural - That was a real tearjerker, right~? Oh, I should've filmed it!
+- [ ] slg_test#2620 - ぶっ倒れる覚悟でやる means pushing herself even if she collapses - "Go at it ready to collapse" is a calque - Next time I'll go till I drop...
+- [ ] slg_test#2622 - かなり寝不足 means she was seriously sleep-deprived - "Badly short on sleep" is awkward - Truth is... I barely got any sleep. How pathetic...
+- [ ] slg_test#2658 - 金運がドロドロ describes financial good fortune oozing away - "Money luck" is an unnatural literal rendering - No sighing! See? That's your good fortune oozing right out of your mouth!
+- [ ] slg_test#2688 - トントン means breaking even - The adjectival construction sounds awkward in dialogue - Guess we just about broke even!
+- [ ] slg_test#2690 - 悪くはなかった...けど trails off before she retracts her thought - The full stop immediately after "but" interrupts the hesitation - It wasn't bad, but... Never mind.
+- [ ] slg_test#2712 - 予想の範囲内の結果 means the outcome was within expectations - The English reads like a report heading - Pretty much what I expected.
+- [ ] slg_test#2720 - その顔は満足？ asks whether the player's expression indicates satisfaction - "Is that face satisfied?" is a calque - Is that a happy face? ...An unhappy one? I can't tell...
+- [ ] slg_test#2726 - 上中下の中くらい means the middle of three grades - "Middle of high, mid and low" is awkward - High, middle or low? Right in the middle! On a traffic light, I'd be yellow!
+- [ ] slg_test#2732 - ソースせんべぇ refers to sauce-flavored rice crackers - "Sauce crackers" is unclear in English - About thirty sauce-flavored rice crackers' worth?
+- [ ] slg_test#2752 - 久々の達成感 expresses satisfaction after a long dry spell - "First sense of accomplishment" sounds overly formal for Yukiji - Whew! Haven't felt this accomplished in ages!
+- [ ] slg_test#2770 - 「はぁはぁ...調子いいから」 breathless determination - Asterisks violate the plain sound-effect ruling, and the ending is stiff - Pant, pant... I'm on a roll. Gotta keep going a little longer...
+- [ ] slg_test#2772 - 「今日の努力は必ず、明日につながるはず」 means today's efforts will pay off tomorrow - "Lead to tomorrow" is a calque - Today's hard work is bound to pay off tomorrow...
+- [ ] slg_test#2796 - 「アンタもほめてよぉ！」 demands praise - "You praise me too" sounds translated - Nice job, me! C'mon, how about a little praise from you, too?!
+- [ ] slg_test#2800 - 「枝豆一気飲みくらい頑張った」 absurdly compares her effort to chugging edamame - The English comparison is grammatically awkward and weakens the punchline - I worked my butt off! Ever tried chugging a whole bowl of edamame?!
+- [ ] slg_test#2808 - 「結果と汗臭さは比例する！」 links better results to worse body odor - The literal phrasing is cumbersome - The more I stink, the better I do! Blegh!
+- [ ] slg_test#2816 - 「はぁっ...はぁっ...！」 panting - Remove sound-effect asterisks - Huff... Huff...! Wh-who says I'm trying hard?!
+- [ ] slg_test#2818 - 「最初から余裕だけどね！」 hastily claims she always had victory assured - The double negative muffles Yukiji's embarrassed backpedaling - I might actually win this...? Oh! I mean, I had it in the bag all along!
+- [ ] slg_test#2822 - 「神　降　臨！！」 ecstatic proclamation - "The GOD" suggests a previously established deity - I-IT'S HEEEERE! A GOD HAS DESCENDED!!
+- [ ] slg_test#2844 - 「この私が証になる！」 declares herself proof that the training works - "I'll be the proof" is stiff - Your training works. I'm living proof!
+- [ ] slg_test#2848 - 「アンタって理解不可能だわ」 expresses bafflement at the player's success motivating her - The English sounds overly formal for Yukiji - You actually got me to work this hard... I can't figure you out.
+- [ ] slg_test#2852 - 「すべて、計算通り」 smugly claims she planned everything - "According to calculation" is a calque - Pretty good, huh? All according to plan.
+- [ ] slg_test#2860 - 「すっごく上手にできちゃったー！」 exuberant delight - "Super duper well" sounds excessively childish for Yukiji - I did it! I absolutely nailed it!
+- [ ] slg_test#2920 - 「もっと、コツをつかまないと」 needs to master the technique - "Get the hang of it more" is awkward - I still need to get the hang of this.
+- [ ] slg_test#2936 - 「グスン......」 sniffling - Remove sound-effect asterisks - Sniff... Why won't anything go right...?
+- [ ] slg_test#2944 - 「何が悪いんでしょうか...？......そうか！僕が悪いんですね......。」 self-blaming realization - "It's me who's wrong" weakens the repeated setup and punchline - What's the problem...? ...Oh! I'm the problem, aren't I...
+- [ ] slg_test#2962 - 「ここで満足するような僕ではありませんよ！」 refuses to settle for this result - "Satisfied here" sounds spatial - I'm not one to settle for a result like this!
+- [ ] slg_test#2966 - 「何とも煮え切らない結果」 an inconclusive result - "Wishy-washy" usually describes indecisive people - It's not bad, but I don't quite know what to make of it.
+- [ ] slg_test#2982 - 「普通の事が、普通にできるようになる」 stresses making everyday tasks come naturally - "Ordinary things ordinarily" reads awkwardly - Getting the basics down until they come naturally matters, too!
+- [ ] slg_test#2992 - 「上達の糸口」 a way forward - "A clue to improving" is a calque - I think I've figured out how I can improve!
+- [ ] slg_test#2996 - 「高い望みを持てば、絶対にそこへ近づいて行ける」 aiming high brings his goal closer - "It" lacks an explicit antecedent - If I aim high, I'm sure to get closer to my goal...!
+- [ ] slg_test#3008 - 「これ以上の力、僕に出せるのかな」 wonders whether he has any more strength to give - "Put out any more" has an unintended double meaning - I wonder if I've got any more in me...
+- [ ] slg_test#3016 - 「普通に、普通の結果」 deliberately repeats "ordinary" - The English repetition feels mechanical - Well... that was about as average as average gets.
+- [ ] slg_test#3036 - 「僕、成長して来たみたいです！」 celebrates improvement - "I've been growing" suggests physical growth - I think I'm getting better at this!
+- [ ] slg_test#3050 - 「あなたの顔も立ちましたか？」 asks whether his performance reflects well on the player - "Saved face for you" implies prior embarrassment - How was that? Did I make you look good, too?

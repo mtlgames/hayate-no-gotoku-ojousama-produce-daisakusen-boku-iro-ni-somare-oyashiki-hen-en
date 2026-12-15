@@ -32,7 +32,7 @@
    "off": 321,
    "bytes": 12,
    "jp": "えーっと…。",
-   "en": ""
+   "en": "Ummm..."
   },
   {
    "id": "adv_op_01#0005",
@@ -48,7 +48,7 @@
    "off": 359,
    "bytes": 46,
    "jp": "できれば@n勘弁して欲しかったなぁ～…@nなんて。",
-   "en": ""
+   "en": "I'd kind of hoped you'd spare me this one~... Just kidding."
   },
   {
    "id": "adv_op_01#0007",
@@ -64,7 +64,7 @@
    "off": 431,
    "bytes": 38,
    "jp": "コホン！@n失礼しました。@n……えっと。",
-   "en": ""
+   "en": "Ahem! Excuse me. ...So."
   },
   {
    "id": "adv_op_01#0009",
@@ -80,7 +80,7 @@
    "off": 505,
    "bytes": 86,
    "jp": "執事の仕事は大変ですが、@nお嬢様が喜んでくださった時の@n喜びは何ものにも勝りますよね！",
-   "en": ""
+   "en": "A butler's work is hard, but nothing beats the joy of a happy ojousama, right?"
   },
   {
    "id": "adv_op_01#0011",
@@ -96,7 +96,7 @@
    "off": 617,
    "bytes": 64,
    "jp": "まずは手始めに、@nお嬢様コンテストに出てみるのはいかがでしょう？",
-   "en": ""
+   "en": "To start with, how about entering the Ojousama Contest?"
   },
   {
    "id": "adv_op_01#0013",
@@ -112,7 +112,7 @@
    "off": 707,
    "bytes": 44,
    "jp": "お嬢様コンテストで、@nお嬢様を優勝させる……",
-   "en": ""
+   "en": "Leading your ojousama to victory in the Ojousama Contest..."
   },
   {
    "id": "adv_op_01#0015",
@@ -128,7 +128,7 @@
    "off": 777,
    "bytes": 28,
    "jp": "これぞ執事のステイタス…！！",
-   "en": ""
+   "en": "That is a butler's true status symbol...!!"
   },
   {
    "id": "adv_op_01#0017",
@@ -144,7 +144,7 @@
    "off": 831,
    "bytes": 30,
    "jp": "困ったら思い出してくださいね。",
-   "en": ""
+   "en": "Please remember this whenever you're stuck."
   },
   {
    "id": "adv_op_01#0019",
@@ -160,7 +160,7 @@
    "off": 918,
    "bytes": 38,
    "jp": "お嬢様をお育てするのは@nあなただって…",
-   "en": ""
+   "en": "You're the one who raises your ojousama..."
   },
   {
    "id": "adv_op_01#0021",
@@ -176,7 +176,7 @@
    "off": 982,
    "bytes": 36,
    "jp": "あと、前回から@n衣装とＰａｔｈｏｓ、",
-   "en": ""
+   "en": "Also, it looks like your outfits and Pathos from last time,"
   },
   {
    "id": "adv_op_01#0023",
@@ -192,7 +192,7 @@
    "off": 1044,
    "bytes": 56,
    "jp": "さらに、お嬢様のファンが@n引き継がれているみたいですよ。",
-   "en": ""
+   "en": "and even your ojousama's fans have carried over."
   },
   {
    "id": "adv_op_01#0025",
@@ -208,7 +208,7 @@
    "off": 1142,
    "bytes": 40,
    "jp": "お嬢様をお育てするのは@nあなただって…！",
-   "en": ""
+   "en": "You're the one who raises your ojousama...!"
   },
   {
    "id": "adv_op_01#0027",
@@ -224,7 +224,7 @@
    "off": 1217,
    "bytes": 78,
    "jp": "それでは、ハヤテのごとく！@n「お嬢様プロデュース大作戦@n　ボク色にそまれっ！」",
-   "en": ""
+   "en": "Now, Hayate the Combat Butler!@n\"Operation Ojousama:@nTake On My Colors!\""
   },
   {
    "id": "adv_op_01#0029",
@@ -240,7 +240,7 @@
    "off": 1352,
    "bytes": 40,
    "jp": "@jお嬢様@n@l@nプロデューススタートです！",
-   "en": ""
+   "en": "@jOjousama@n@l@nLet's make you a star!"
   },
   {
    "id": "adv_op_01#0031",
@@ -256,7 +256,7 @@
    "off": 1438,
    "bytes": 42,
    "jp": "@jお嬢様？@n@l@nプロデューススタートです！",
-   "en": ""
+   "en": "@jOjousama?@n@l@nLet's make you a star!"
   },
   {
    "id": "adv_op_01#0033",
@@ -264,7 +264,7 @@
    "off": 1583,
    "bytes": 20,
    "jp": "「お嬢様コンテスト」",
-   "en": ""
+   "en": "\"The Ojousama Contest\""
   },
   {
    "id": "adv_op_01#0034",
@@ -272,7 +272,7 @@
    "off": 1615,
    "bytes": 46,
    "jp": "…それは白皇学院の数ある@n伝統行事の中の一つ。",
-   "en": ""
+   "en": "...One of Hakuo Academy's many traditional events."
   },
   {
    "id": "adv_op_01#0035",
@@ -280,7 +280,7 @@
    "off": 1673,
    "bytes": 36,
    "jp": "優勝者のお嬢様には、@n特典として……",
-   "en": ""
+   "en": "As a special prize, the winning ojousama..."
   },
   {
    "id": "adv_op_01#0036",
@@ -288,7 +288,7 @@
    "off": 1721,
    "bytes": 66,
    "jp": "どんな願いも叶う「伝説の樹」に願いをかける権利が与えられるという。",
-   "en": ""
+   "en": "...is said to win the right to make a wish on the \"Legendary Tree,\" which grants any wish."
   },
   {
    "id": "adv_op_01#0037",
@@ -296,7 +296,7 @@
    "off": 1799,
    "bytes": 78,
    "jp": "執事はお嬢様を優勝させるため、そして輝かせるために、@n主人を正しき方向へ導く。",
-   "en": ""
+   "en": "A butler guides his ojousama down the right path to shine and claim victory."
   },
   {
    "id": "adv_op_01#0038",
@@ -304,7 +304,7 @@
    "off": 1889,
    "bytes": 46,
    "jp": "己の全てを捧げ奉仕する、@nそれが執事の務め―。",
-   "en": ""
+   "en": "To give all of oneself in service: that is a butler's duty--"
   },
   {
    "id": "adv_op_01#0039",
@@ -312,7 +312,7 @@
    "off": 1947,
    "bytes": 50,
    "jp": "キミは栄えある使命を果たすため苦難の道を行くのだ！",
-   "en": ""
+   "en": "You must walk the path of hardship to fulfill your glorious mission!"
   }
  ]
 }

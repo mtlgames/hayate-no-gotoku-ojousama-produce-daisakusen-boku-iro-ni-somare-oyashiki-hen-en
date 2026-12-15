@@ -16,7 +16,7 @@
    "off": 474,
    "bytes": 16,
    "jp": "なぁ、今ヒマか？",
-   "en": ""
+   "en": "Hey, you free right now?"
   },
   {
    "id": "adv_06_29#0003",
@@ -32,7 +32,7 @@
    "off": 524,
    "bytes": 44,
    "jp": "俺のコレクション棚の@n整理手伝ってくんねぇ？",
-   "en": ""
+   "en": "Wanna help me sort out my collection shelves?"
   },
   {
    "id": "adv_06_29#0005",
@@ -48,7 +48,7 @@
    "off": 640,
    "bytes": 40,
    "jp": "お礼に、スゲービデオ@n見せてやるからさ。",
-   "en": ""
+   "en": "I'll show you an awesome video as thanks."
   },
   {
    "id": "adv_06_29#0007",
@@ -64,7 +64,7 @@
    "off": 738,
    "bytes": 32,
    "jp": "お、そっかそっか。@n嬉しいか！！",
-   "en": ""
+   "en": "Oh, I see, I see. You're happy, huh?!"
   },
   {
    "id": "adv_06_29#0009",
@@ -80,7 +80,7 @@
    "off": 820,
    "bytes": 48,
    "jp": "オマエも、@nレアビデオの良さが@n分かってきたな！",
-   "en": ""
+   "en": "You're finally startin' to get how great rare videos are!"
   },
   {
    "id": "adv_06_29#0011",
@@ -96,7 +96,7 @@
    "off": 946,
    "bytes": 12,
    "jp": "……何か用？",
-   "en": ""
+   "en": "...Need somethin'?"
   },
   {
    "id": "adv_06_29#0013",
@@ -112,7 +112,7 @@
    "off": 1012,
    "bytes": 34,
    "jp": "ちょっと今、@n考え事してるんだよ。",
-   "en": ""
+   "en": "I'm kinda thinkin' about stuff right now."
   },
   {
    "id": "adv_06_29#0015",
@@ -128,7 +128,7 @@
    "off": 1106,
    "bytes": 32,
    "jp": "向こうで大人しく@nしててくれ…。",
-   "en": ""
+   "en": "Go sit quietly over there..."
   },
   {
    "id": "adv_06_29#0017",
@@ -144,7 +144,7 @@
    "off": 1218,
    "bytes": 10,
    "jp": "うーん…。",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "adv_06_29#0019",
@@ -160,7 +160,7 @@
    "off": 1274,
    "bytes": 18,
    "jp": "え？　あ、あぁ…。",
-   "en": ""
+   "en": "Huh? Oh, yeah..."
   },
   {
    "id": "adv_06_29#0021",
@@ -176,7 +176,7 @@
    "off": 1346,
    "bytes": 44,
    "jp": "この前、話しただろ？@n新しい必殺技のこと…。",
-   "en": ""
+   "en": "I told you the other day, right? About my new special move..."
   },
   {
    "id": "adv_06_29#0023",
@@ -192,7 +192,7 @@
    "off": 1440,
    "bytes": 52,
    "jp": "色々試してるんだけど@nどうも上手くいかねーんだよな。",
-   "en": ""
+   "en": "I've been tryin' all kinds of stuff, but it just ain't workin'."
   },
   {
    "id": "adv_06_29#0025",
@@ -208,7 +208,7 @@
    "off": 1562,
    "bytes": 68,
    "jp": "やっぱり、アニメが元ネタじゃ@nオレの身体能力にも@n限界があるか……。",
-   "en": ""
+   "en": "Guess if it's based on an anime, there's a limit to what my body can pull off..."
   },
   {
    "id": "adv_06_29#0027",
@@ -224,7 +224,7 @@
    "off": 1694,
    "bytes": 50,
    "jp": "よし！@nもっかい、ビデオ見て@n研究してくらぁ！！！",
-   "en": ""
+   "en": "All right! I'm gonna go study the videos again!!!"
   },
   {
    "id": "adv_06_29#0029",
@@ -240,7 +240,7 @@
    "off": 1839,
    "bytes": 34,
    "jp": "ん？@nオレの必殺技が@n気に入った？",
-   "en": ""
+   "en": "Hm? You like my special move?"
   },
   {
    "id": "adv_06_29#0031",
@@ -256,7 +256,7 @@
    "off": 1927,
    "bytes": 36,
    "jp": "へー…。@nオマエ結構@n見る目あるな。",
-   "en": ""
+   "en": "Heh... You've got a pretty good eye."
   },
   {
    "id": "adv_06_29#0033",
@@ -272,7 +272,7 @@
    "off": 2035,
    "bytes": 48,
    "jp": "ま、オレの執事なんだし？@n当然と言えば当然か…。",
-   "en": ""
+   "en": "Well, you ARE my butler. I guess that's only natural..."
   },
   {
    "id": "adv_06_29#0035",
@@ -288,7 +288,7 @@
    "off": 2145,
    "bytes": 66,
    "jp": "オレの技には、オレのすべてが@n詰まってると言っても@n過言じゃねぇ！",
-   "en": ""
+   "en": "It ain't an exaggeration to say everything I am is packed into my move!"
   },
   {
    "id": "adv_06_29#0037",
@@ -304,7 +304,7 @@
    "off": 2281,
    "bytes": 50,
    "jp": "そうだな…。@n近いうちに、@n詳しい話ししてやるよ。",
-   "en": ""
+   "en": "Let's see... I'll tell you all about it sometime soon."
   },
   {
    "id": "adv_06_29#0039",
@@ -320,7 +320,7 @@
    "off": 2545,
    "bytes": 40,
    "jp": "最近の世の中ってさー@nすさんでるよなー。",
-   "en": ""
+   "en": "The world's gotten real rotten lately, y'know?"
   },
   {
    "id": "adv_06_29#0041",
@@ -336,7 +336,7 @@
    "off": 2643,
    "bytes": 34,
    "jp": "どいつもこいつも@n金・金・金……。",
-   "en": ""
+   "en": "Every last one of 'em, it's money, money, money..."
   },
   {
    "id": "adv_06_29#0043",
@@ -352,7 +352,7 @@
    "off": 2737,
    "bytes": 48,
    "jp": "世の中には@n金より大事な物も@nあるっつーの！！！",
-   "en": ""
+   "en": "There's stuff in this world that's more important than money, dammit!!!"
   },
   {
    "id": "adv_06_29#0045",
@@ -368,7 +368,7 @@
    "off": 2831,
    "bytes": 30,
    "jp": "まぁ…。@n愛で地球は救えても…",
-   "en": ""
+   "en": "Well... love might save the Earth, but..."
   },
   {
    "id": "adv_06_29#0047",
@@ -384,7 +384,7 @@
    "off": 2921,
    "bytes": 36,
    "jp": "愛で腹はいっぱいに@nならねーけどな。",
-   "en": ""
+   "en": "Love sure won't fill your stomach."
   },
   {
    "id": "adv_06_29#0049",
@@ -400,7 +400,7 @@
    "off": 3036,
    "bytes": 42,
    "jp": "あー？@nなんだよ、@nその手に持ってるヤツ。",
-   "en": ""
+   "en": "Huh? What's that thing you're holdin'?"
   },
   {
    "id": "adv_06_29#0051",
@@ -416,7 +416,7 @@
    "off": 3112,
    "bytes": 40,
    "jp": "グローブと野球の球@nなのは見れば分かる。",
-   "en": ""
+   "en": "I can see it's a glove and a baseball."
   },
   {
    "id": "adv_06_29#0053",
@@ -432,7 +432,7 @@
    "off": 3214,
    "bytes": 32,
    "jp": "…まさか、@nオレを誘ってんのか？",
-   "en": ""
+   "en": "...Don't tell me you're askin' me to play?"
   },
   {
    "id": "adv_06_29#0055",
@@ -448,7 +448,7 @@
    "off": 3306,
    "bytes": 64,
    "jp": "よせよせ！@nこんな空き地もないような@n時代に、何処でやるんだよ。",
-   "en": ""
+   "en": "Forget it! There ain't even any empty lots these days. Where would we play?"
   },
   {
    "id": "adv_06_29#0057",
@@ -464,7 +464,7 @@
    "off": 3414,
    "bytes": 66,
    "jp": "スポーツなんてものはなぁ@n自分から進んでやるような@nもんじゃねぇ。",
-   "en": ""
+   "en": "Sports ain't somethin' you go out of your way to do."
   },
   {
    "id": "adv_06_29#0059",
@@ -480,7 +480,7 @@
    "off": 3532,
    "bytes": 54,
    "jp": "やりたきゃ、一人で@nその辺の壁でも@n相手にして来いよ。",
-   "en": ""
+   "en": "If you wanna play, go throw it against some wall by yourself."
   },
   {
    "id": "adv_06_29#0061",
@@ -496,7 +496,7 @@
    "off": 3651,
    "bytes": 26,
    "jp": "ん？@nあぁ、良い天気だな。",
-   "en": ""
+   "en": "Hm? Yeah, nice weather."
   },
   {
    "id": "adv_06_29#0063",
@@ -512,7 +512,7 @@
    "off": 3731,
    "bytes": 40,
    "jp": "そうだな。@n外に出たら気持ちいいかもな。",
-   "en": ""
+   "en": "Yeah. Might feel good to go outside."
   },
   {
    "id": "adv_06_29#0065",
@@ -544,7 +544,7 @@
    "off": 3883,
    "bytes": 32,
    "jp": "いっとくけど@n誘っても無駄だぞ。",
-   "en": ""
+   "en": "Just so you know, there's no use tryin' to get me outside."
   },
   {
    "id": "adv_06_29#0069",
@@ -560,7 +560,7 @@
    "off": 3971,
    "bytes": 34,
    "jp": "今日中にやりたい事が@nあるからな。",
-   "en": ""
+   "en": "I've got stuff I wanna get done today."
   },
   {
    "id": "adv_06_29#0071",
@@ -576,7 +576,7 @@
    "off": 4059,
    "bytes": 48,
    "jp": "外に出るより@n部屋でやることが@n山積みなんだよ。",
-   "en": ""
+   "en": "I've got way more to do in my room than outside."
   },
   {
    "id": "adv_06_29#0073",
@@ -584,7 +584,7 @@
    "off": 4155,
    "bytes": 38,
    "jp": "分かったら、@nオマエも少しは手伝えよ。",
-   "en": ""
+   "en": "Got it? Then you can help out a little too."
   },
   {
    "id": "adv_06_29#0074",
@@ -600,7 +600,7 @@
    "off": 4264,
    "bytes": 40,
    "jp": "なんだよ、@nまたそんなこと言ってんのか？",
-   "en": ""
+   "en": "What, you're on about that again?"
   },
   {
    "id": "adv_06_29#0076",
@@ -616,7 +616,7 @@
    "off": 4346,
    "bytes": 34,
    "jp": "クールとか@nクールじゃないとか…。",
-   "en": ""
+   "en": "Cool or not cool..."
   },
   {
    "id": "adv_06_29#0078",
@@ -632,7 +632,7 @@
    "off": 4452,
    "bytes": 32,
    "jp": "そんなこと、@nどうでも良いだろ？",
-   "en": ""
+   "en": "Who cares about stuff like that?"
   },
   {
    "id": "adv_06_29#0080",
@@ -648,7 +648,7 @@
    "off": 4546,
    "bytes": 62,
    "jp": "え？@nツンデレって言われるのと@nクールだったらどっちが良いか？",
-   "en": ""
+   "en": "Huh? Would I rather be called a tsundere or cool?"
   },
   {
    "id": "adv_06_29#0082",
@@ -664,7 +664,7 @@
    "off": 4662,
    "bytes": 16,
    "jp": "そ、それは……。",
-   "en": ""
+   "en": "Th-that's..."
   },
   {
    "id": "adv_06_29#0084",
@@ -680,7 +680,7 @@
    "off": 4740,
    "bytes": 38,
    "jp": "と、とにかく！@nこの話はもう終わりだ！",
-   "en": ""
+   "en": "A-anyway! This conversation is over!"
   },
   {
    "id": "adv_06_29#0086",
@@ -696,7 +696,7 @@
    "off": 4828,
    "bytes": 14,
    "jp": "分かったな！？",
-   "en": ""
+   "en": "Got it?!"
   },
   {
    "id": "adv_06_29#0088",
@@ -712,7 +712,7 @@
    "off": 4907,
    "bytes": 14,
    "jp": "オマエさー…。",
-   "en": ""
+   "en": "Hey, you..."
   },
   {
    "id": "adv_06_29#0090",
@@ -728,7 +728,7 @@
    "off": 4963,
    "bytes": 44,
    "jp": "メイド服と@nセーラー服って@nどっちが好きだ？",
-   "en": ""
+   "en": "Which do you like better, maid uniforms or sailor uniforms?"
   },
   {
    "id": "adv_06_29#0092",
@@ -744,7 +744,7 @@
    "off": 5053,
    "bytes": 48,
    "jp": "お、おい大丈夫か！？@n今、もの凄い咳き込んだぞ？",
-   "en": ""
+   "en": "H-hey, you okay?! You just had one heck of a coughing fit!"
   },
   {
    "id": "adv_06_29#0094",
@@ -760,7 +760,7 @@
    "off": 5163,
    "bytes": 52,
    "jp": "…い、いや。@nちょっと聞いてみたかった@nだけだよ…。",
-   "en": ""
+   "en": "...N-no, I just kinda wanted to ask, that's all..."
   },
   {
    "id": "adv_06_29#0096",
@@ -776,7 +776,7 @@
    "off": 5265,
    "bytes": 42,
    "jp": "どっちだったら@nオレに似合うかなーとか…。",
-   "en": ""
+   "en": "Like, which one would look better on me or whatever..."
   },
   {
    "id": "adv_06_29#0098",
@@ -808,7 +808,7 @@
    "off": 5419,
    "bytes": 24,
    "jp": "やっぱ、何でもねぇ！！！",
-   "en": ""
+   "en": "Forget it, it's nothin'!!!"
   },
   {
    "id": "adv_06_29#0102",
@@ -824,7 +824,7 @@
    "off": 5508,
    "bytes": 16,
    "jp": "そういやさー…。",
-   "en": ""
+   "en": "Oh yeah, by the way..."
   },
   {
    "id": "adv_06_29#0104",
@@ -840,7 +840,7 @@
    "off": 5566,
    "bytes": 38,
    "jp": "オマエ、ウチの店の@n会員カードどう思う",
-   "en": ""
+   "en": "What do you think of our shop's membership card?"
   },
   {
    "id": "adv_06_29#0106",
@@ -856,7 +856,7 @@
    "off": 5638,
    "bytes": 36,
    "jp": "今、結構デザイン重視の店@n多いだろ？",
-   "en": ""
+   "en": "Lotsa shops are really into design these days, right?"
   },
   {
    "id": "adv_06_29#0108",
@@ -872,7 +872,7 @@
    "off": 5716,
    "bytes": 46,
    "jp": "ちょっと地味かもなー@nとか、思うんだけどさ…。",
-   "en": ""
+   "en": "I kinda think ours might be a little plain..."
   },
   {
    "id": "adv_06_29#0110",
@@ -888,7 +888,7 @@
    "off": 5834,
    "bytes": 60,
    "jp": "ま、聞いたところで@nそんな金ねーし、@n変えるつもりないけど。",
-   "en": ""
+   "en": "Not that I've got the money to change it even if I asked, so I ain't gonna."
   }
  ]
 }
