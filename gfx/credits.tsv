@@ -1,0 +1,24 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align
+title1	Hayate the Combat Butler!	Bg/end_bg3a_l:m	4,169,184,9	14:f	4,169,184,9	pixel	1	14:2								ハヤテのごとく！	c
+title2	Ojousama Produce Operation	Bg/end_bg3a_l:m	4,180,184,9	14:f	4,180,184,9	pixel	1	14:2								お嬢様プロデュース大作戦	c
+title3	Be Dyed in My Colors!	Bg/end_bg3a_l:m	4,191,184,9	14:f	4,191,184,9	pixel	1	14:2								ボク色にそまれっ！	c
+title4	Mansion Edition	Bg/end_bg3a_l:m	52,200,88,16	14:1	52,200,88,16	pixel	1	14:2								お屋敷編	c
+title1_b	Hayate the Combat Butler!	Bg/end_bg3a_l:m=Bg/end_bg3a2_l	4,169,184,9	14:f	4,169,184,9	pixel	1	14:2								ハヤテのごとく！	c
+title2_b	Ojousama Produce Operation	Bg/end_bg3a_l:m=Bg/end_bg3a2_l	4,180,184,9	14:f	4,180,184,9	pixel	1	14:2								お嬢様プロデュース大作戦	c
+title3_b	Be Dyed in My Colors!	Bg/end_bg3a_l:m=Bg/end_bg3a2_l	4,191,184,9	14:f	4,191,184,9	pixel	1	14:2								ボク色にそまれっ！	c
+title4_b	School Edition	Bg/end_bg3a_l:m=Bg/end_bg3a2_l	60,208,88,8	14:f	60,208,88,8	pixel	1	14:2								学校編	c
+orig1	Original Work: Kenjiro Hata	Bg/end_bg3b2_l:m	4,169,184,9	14:f	4,169,184,9	pixel	1	14:2								原作　畑　健二郎	c
+orig2	(Weekly Shonen Sunday:	Bg/end_bg3b2_l:m	4,180,184,9	14:f	4,180,184,9	pixel	1	14:2								（週刊少年サンデー連載	c
+orig3	'Hayate the Combat Butler!')	Bg/end_bg3b2_l:m	4,191,184,9	14:f	4,191,184,9	pixel	1	14:2								『ハヤテのごとく！』）	c
+cast_c1	Isumi Saginomiya	Bg/end_bg3e2_l:m	2,148,91,9	14:f	2,148,91,9	pixel	1	14:2								鷺ノ宮伊澄	l
+cast_v1	Miyu Matsuki	Bg/end_bg3e2_l:m	115,148,76,9	14:f	115,148,76,9	pixel	1	14:2								松来 未祐	l
+cast_c2	Sakuya Aizawa	Bg/end_bg3e2_l:m	2,164,91,9	14:f	2,164,91,9	pixel	1	14:2								愛沢咲夜	l
+cast_v2	Kana Ueda	Bg/end_bg3e2_l:m	115,164,76,9	14:f	115,164,76,9	pixel	1	14:2								植田 佳奈	l
+cast_c3	Wataru Tachibana	Bg/end_bg3e2_l:m	2,180,91,9	14:f	2,180,91,9	pixel	1	14:2								橘ワタル	l
+cast_v3	Marina Inoue	Bg/end_bg3e2_l:m	115,180,76,9	14:f	115,180,76,9	pixel	1	14:2								井上 麻里奈	l
+cast_c4	Saki Kijima	Bg/end_bg3e2_l:m	2,196,91,9	14:f	2,196,91,9	pixel	1	14:2								貴嶋サキ	l
+cast_v4	Saki Nakajima	Bg/end_bg3e2_l:m	115,196,76,9	14:f	115,196,76,9	pixel	1	14:2								中島 沙樹	l
+cast_c5	Miki Hanabishi	Bg/end_bg3e2_l:m	2,212,91,9	14:f	2,212,91,9	pixel	1	14:2								花菱美希	l
+cast_v5	Eri Nakao	Bg/end_bg3e2_l:m	115,212,76,9	14:f	115,212,76,9	pixel	1	14:2								中尾 衣里	l
+cast_c6	Risa Asakaze	Bg/end_bg3e2_l:m	2,228,91,9	14:f	2,228,91,9	pixel	1	14:2								朝風理沙	l
+cast_v6	Masumi Asano	Bg/end_bg3e2_l:m	115,228,76,9	14:f	115,228,76,9	pixel	1	14:2								浅野 真澄	l

@@ -25,6 +25,8 @@ def build(orig: bytes, *, identity: bool = False, marker: bool = False) -> bytes
     if not marker and not identity:
         import gfx  # redrawn graphics text from gfx/out/*/ (English build only), after the other edits
         gfx.apply(rom)
+        import gfx_textures  # redrawn 3D textures from gfx/out/textures/tex/
+        gfx_textures.apply(rom)
     return ndsrom.save(rom, orig)
 
 
