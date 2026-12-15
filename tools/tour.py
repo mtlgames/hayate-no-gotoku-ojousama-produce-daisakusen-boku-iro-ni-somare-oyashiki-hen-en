@@ -65,10 +65,8 @@ def tour_one(name, frames, menu, rom, sha, out, runs, args):
         return name, "skip"
     if run.exists():
         shutil.rmtree(run)
-    for old in out.glob(f"{name}.png"):
-        old.unlink()
-    for old in out.glob(f"{name}_*.png"):
-        old.unlink()
+    for old in pages(out, name):  # not name_* globs: `name` must not delete name_confirm's pages
+        old.unlink(missing_ok=True)
     story = not menu and not name.startswith("cont_appeal")
     if story:
         shots = [frames + 40 + k * args.tap for k in range(args.pages)]
