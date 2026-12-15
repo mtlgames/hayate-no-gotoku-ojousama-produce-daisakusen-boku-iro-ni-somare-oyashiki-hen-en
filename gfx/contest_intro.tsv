@@ -1,0 +1,228 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	dy
+name_00	Hakuo Academy Auditorium	Bg/contest_exp_bg00:m	200,84,85,15	0xd6	201,84,155,16	LilitaOne-Regular.ttf@12	1	0xef		0xb2						会場名	0
+desc_00_clr		Bg/contest_exp_bg00:m	200,186,176,38	0xed												説明	0
+desc_00_0	Today the Ojousama legend begins!	Bg/contest_exp_bg00:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_00_1	With appeals only you can use,	Bg/contest_exp_bg00:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_00_2	keep making new history!	Bg/contest_exp_bg00:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_00	Info	Bg/contest_exp_bg00:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_01	Event Stage	Bg/contest_exp_bg01:m	200,84,173,15	0xd6	201,84,73,16	LilitaOne-Regular.ttf@13	1	0xef		0xb2						会場名	0
+desc_01_clr		Bg/contest_exp_bg01:m	200,186,176,38	0xed												説明	0
+desc_01_0	Well, we're girls, after all!	Bg/contest_exp_bg01:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_01_1	Dress up and transform like crazy!	Bg/contest_exp_bg01:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_01_2	An ojousama of seventy changes!	Bg/contest_exp_bg01:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_01	Info	Bg/contest_exp_bg01:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_02	Event Stage	Bg/contest_exp_bg02:m	200,84,148,15	0xd6	201,84,73,16	LilitaOne-Regular.ttf@13	1	0xef		0xb2						会場名	0
+desc_02_clr		Bg/contest_exp_bg02:m	200,186,176,38	0xed												説明	0
+desc_02_0	Let's try it together, ojousama!	Bg/contest_exp_bg02:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_02_1	The miracle of White Magic!	Bg/contest_exp_bg02:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_02_2	So fun you can't help joining in?	Bg/contest_exp_bg02:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_02	Info	Bg/contest_exp_bg02:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_03	Maya's Spaceship	Bg/contest_exp_bg03:m	200,84,80,15	0xd6	201,84,112,16	LilitaOne-Regular.ttf@13	1	0xef		0xb2						会場名	0
+desc_03_clr		Bg/contest_exp_bg03:m	200,186,176,38	0xed												説明	0
+desc_03_0	Go forth to the far, shining stars,	Bg/contest_exp_bg03:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_03_1	and stir up a cosmic fantasy!	Bg/contest_exp_bg03:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_03_2	Every girl is tomorrow's ojousama!?	Bg/contest_exp_bg03:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_03	Info	Bg/contest_exp_bg03:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_04	Hakuo Academy Auditorium	Bg/contest_exp_bg04:m	200,84,85,15	0xd6	201,84,155,16	LilitaOne-Regular.ttf@12	1	0xef		0xb2						会場名	0
+desc_04_clr		Bg/contest_exp_bg04:m	200,186,176,38	0xed												説明	0
+desc_04_0	“Idols are the peak of Japanese	Bg/contest_exp_bg04:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_04_1	culture,” he said. And so, Feb. 6:	Bg/contest_exp_bg04:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_04_2	the Washington Naval Treaty signed.	Bg/contest_exp_bg04:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_04	Info	Bg/contest_exp_bg04:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_05	Alexan Marco Church	Bg/contest_exp_bg05:m	200,84,151,15	0xd6	201,84,131,16	LilitaOne-Regular.ttf@13	1	0xef		0xb2						会場名	0
+desc_05_clr		Bg/contest_exp_bg05:m	200,186,176,38	0xed												説明	0
+desc_05_0	Shalan-la shalan-la, a lovely kiss!	Bg/contest_exp_bg05:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_05_1	It's a once-a-year chance, so	Bg/contest_exp_bg05:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_05_2	hand over sweets in the chapel (lol)	Bg/contest_exp_bg05:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_05	Info	Bg/contest_exp_bg05:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_06	Hakuo Academy Auditorium	Bg/contest_exp_bg06:m	200,84,85,15	0xd6	201,84,155,16	LilitaOne-Regular.ttf@12	1	0xef		0xb2						会場名	0
+desc_06_clr		Bg/contest_exp_bg06:m	200,186,176,38	0xed												説明	0
+desc_06_0	MS, PS, GK... there are plenty,	Bg/contest_exp_bg06:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_06_1	but the thing I won't admit is	Bg/contest_exp_bg06:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_06_2	the generation gap.	Bg/contest_exp_bg06:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_06	Info	Bg/contest_exp_bg06:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_07	NagiNagi Land	Bg/contest_exp_bg07:m	200,84,140,15	0xd6	201,84,90,16	LilitaOne-Regular.ttf@13	1	0xef		0xb2						会場名	0
+desc_07_clr		Bg/contest_exp_bg07:m	200,186,176,38	0xed												説明	0
+desc_07_0	Come to the Sanzenin NagiNagi Land!	Bg/contest_exp_bg07:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_07_1	At this park, you may just meet	Bg/contest_exp_bg07:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_07_2	a lovely ojousama!	Bg/contest_exp_bg07:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_07	Info	Bg/contest_exp_bg07:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_08	Hakuo Academy Auditorium	Bg/contest_exp_bg08:m	200,84,85,15	0xd6	201,84,155,16	LilitaOne-Regular.ttf@12	1	0xef		0xb2						会場名	0
+desc_08_clr		Bg/contest_exp_bg08:m	200,186,176,38	0xed												説明	0
+desc_08_0	When winter ends and trees bud,	Bg/contest_exp_bg08:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_08_1	ditch the doujinshi, go out to town!	Bg/contest_exp_bg08:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_08_2	It won't be easy, but so what?	Bg/contest_exp_bg08:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_08	Info	Bg/contest_exp_bg08:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+name_09	Hakuo Academy Grand Hall	Bg/contest_exp_bg09:m	200,84,98,15	0xd6	201,84,150,16	LilitaOne-Regular.ttf@12	1	0xef		0xb2						会場名	0
+desc_09_clr		Bg/contest_exp_bg09:m	200,186,176,38	0xed												説明	0
+desc_09_0	This is truly the final contest!	Bg/contest_exp_bg09:m			204,187,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_09_1	Little friends and big friends,	Bg/contest_exp_bg09:m			204,198,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+desc_09_2	gather under the legendary tree!	Bg/contest_exp_bg09:m			204,209,170,11	LiberationSans-Regular.ttf@9	1	0x01								説明	0
+info_09	Info	Bg/contest_exp_bg09:m	206,169,20,10	0xd9	205,169,22,10	LilitaOne-Regular.ttf@10	1	0xef								詳細	0
+pick_title	Choose an Opponent	Bg/contest_exp_bg10:m	205,72,170,18	0	207,74,166,16	LilitaOne-Regular.ttf@14	1	0xef		0xb2	0x58	0,1				対戦相手を選択してください	0
+c_title_a		Bg/contest_exp_bg11:m	201,76,68,12	0xb2												コンテスト	0
+c_title_b	Contest	Bg/contest_exp_bg11:m	201,88,68,7	0xd6	203,76,62,16	LilitaOne-Regular.ttf@13	1	0xef		0xcc						コンテスト	0
+c_ask_clr		Bg/contest_exp_bg11:m	202,96,168,44	0xd6												この対戦相手と対戦します	0
+c_ask_1	Battle this opponent.	Bg/contest_exp_bg11:m			204,99,164,17	LilitaOne-Regular.ttf@16	1	0x63		0xef						この対戦相手と対戦します	0
+c_ask_2	Is that OK?	Bg/contest_exp_bg11:m			204,119,164,17	LilitaOne-Regular.ttf@16	1	0x63		0xef						よろしいですか？	0
+c_btn_no_a		Bg/contest_exp_bg11:m	224,183,50,7	0xb2											0x72	いいえ	0
+c_btn_no_b	NO	Bg/contest_exp_bg11:m	224,190,50,16	0xde	227,188,44,17	LilitaOne-Regular.ttf@16	1	0xef		0xb6					0x72,0xb2	いいえ	0
+c_btn_yes_a		Bg/contest_exp_bg11:m	308,183,47,7	0xb2											0x72	はい	0
+c_btn_yes_b	YES	Bg/contest_exp_bg11:m	308,190,47,16	0xde	311,188,41,17	LilitaOne-Regular.ttf@16	1	0xef		0xb6					0x72,0xb2	はい	0
+m_name_a9		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	9,108,10,12	6:0												名前	0
+m_name_a19		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	19,108,10,14	6:0												名前	0
+m_name_a29		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	29,108,12,16	6:0												名前	0
+m_name_b9		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	9,120,10,8	6:8												名前	0
+m_name_b19		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	19,122,10,7	6:8												名前	0
+m_name_b29		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	29,124,12,6	6:8												名前	0
+m_name	Name	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2			8,109,36,16	LilitaOne-Regular.ttf@13	1	6:f		6:5	6:d	0,2				名前	0
+m_fans_clr145		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,145,88,14	6:0												現在ファン数	0
+m_fans_clr159		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,159,88,1	6:7												現在ファン数	0
+m_fans_clr160		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,160,88,1	6:2												現在ファン数	0
+m_fans_clr161		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,161,88,1	6:4												現在ファン数	0
+m_fans_clr162		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,162,88,1	6:6												現在ファン数	0
+m_fans_clr164		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,164,88,1	6:8												現在ファン数	0
+m_fans_clr165		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,165,88,4	6:9												現在ファン数	0
+m_fans_clr163		Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	104,163,88,1	6:6												現在ファン数	0
+m_fans	Current Fans	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2			105,147,84,17	LilitaOne-Regular.ttf@13	1	6:f		6:5	6:d	0,2				現在ファン数	0
+m_bar_tsundere	Tsundere	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	12,177,64,14;7,179,6,10	7:a	11,177,64,14	LilitaOne-Regular.ttf@12	1	7:1								ツンデレ	0
+m_bar_peppy	Peppy	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	12,194,64,14;7,196,6,10	8:9	11,194,64,14	LilitaOne-Regular.ttf@12	1	8:1								元気	0
+m_bar_graceful	Graceful	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	12,213,64,14;7,215,6,10	9:8	11,213,64,14	LilitaOne-Regular.ttf@12	1	9:1								可憐	0
+m_bar_cool	Cool	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	106,177,64,14;100,179,6,10	10:8	105,177,64,14	LilitaOne-Regular.ttf@12	1	10:1								クール	0
+m_bar_moe	Moe	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	106,194,64,14;100,196,6,10	11:9	105,194,64,14	LilitaOne-Regular.ttf@12	1	11:1								萌え	0
+m_bar_mystic	Mystic	Bg/contest_exp_bg_m:m=Bg/contest_exp_bg_m2	106,213,64,14;100,215,6,10	12:8	105,213,64,14	LilitaOne-Regular.ttf@12	1	12:1								不思議	0
+ban_00_clr		Bg/contest_exp_obj_s2:c00	20,12,168,40	14:1													0
+ban_00_0	And Thus the Legend Begins	Bg/contest_exp_obj_s2:c00			12,25,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_01_clr		Bg/contest_exp_obj_s2:c01	20,12,168,40	14:1													0
+ban_01_0	You can even be a little devil!	Bg/contest_exp_obj_s2:c01			12,17,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_01_1	Please use our outfits!	Bg/contest_exp_obj_s2:c01			12,32,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_02_clr		Bg/contest_exp_obj_s2:c02	10,16,188,32	14:1													0
+ban_02_0	White Magic Contest	Bg/contest_exp_obj_s2:c02			12,25,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_03_clr		Bg/contest_exp_obj_s2:c03	20,12,168,40	14:1													0
+ban_03_0	Great Galactic Showdown!?	Bg/contest_exp_obj_s2:c03			12,17,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_03_1	Galaxy Ojousama Has Arrived!	Bg/contest_exp_obj_s2:c03			12,32,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_04_clr		Bg/contest_exp_obj_s2:c04	20,12,168,40	14:1													0
+ban_04_0	Songs soothe the heart, so	Bg/contest_exp_obj_s2:c04			12,17,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_04_1	sing! MY I♥DOL	Bg/contest_exp_obj_s2:c04			12,32,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_05_clr		Bg/contest_exp_obj_s2:c05	20,12,168,40	14:1													0
+ban_05_0	Who Gets the	Bg/contest_exp_obj_s2:c05			12,17,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_05_1	Valentine Kiss!?	Bg/contest_exp_obj_s2:c05			12,32,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_06_clr		Bg/contest_exp_obj_s2:c06	16,8,176,48	14:1													0
+ban_06_0	Gold Woman ~	Bg/contest_exp_obj_s2:c06			12,10,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_06_1	Your age shows by what you picture	Bg/contest_exp_obj_s2:c06			12,25,184,14	LiberationSans-Bold.ttf@11	0.9	14:f								キャッチ	0
+ban_06_2	when you hear “GW”	Bg/contest_exp_obj_s2:c06			12,40,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_07_clr		Bg/contest_exp_obj_s2:c07	8,24,192,16	14:1													0
+ban_07	Gather Round, Forest Friends!!	Bg/contest_exp_obj_s2:c07			12,24,184,16	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_08_clr		Bg/contest_exp_obj_s2:c08	16,8,176,48	14:1													0
+ban_08_0	When the snow melts, spring comes.	Bg/contest_exp_obj_s2:c08			12,10,184,14	LiberationSans-Bold.ttf@11	0.9	14:f								キャッチ	0
+ban_08_1	So let's fall in love,	Bg/contest_exp_obj_s2:c08			12,25,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_08_2	Little Girls	Bg/contest_exp_obj_s2:c08			12,40,184,14	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+ban_09_clr		Bg/contest_exp_obj_s2:c09	8,24,192,16	14:1													0
+ban_09	Shake My Hand Under the Legendary Tree!	Bg/contest_exp_obj_s2:c09			12,24,184,16	LiberationSans-Bold.ttf@11	0.8	14:f								キャッチ	0
+ban_10_clr		Bg/contest_exp_obj_s2:c10	8,24,192,16	14:1													0
+ban_10	This Time It's a Battle!!	Bg/contest_exp_obj_s2:c10			12,24,184,16	LiberationSans-Bold.ttf@12	1.0	14:f								キャッチ	0
+plate_obj_m_00	Nagi Sanzenin	Bg/contest_exp_obj_m:c00	0,0,80,16	0	2,0,76,16	LilitaOne-Regular.ttf@11	1.0	6:1		6:7,6:7						三千院 ナギ	0
+plate_obj_m_01	Maria	Bg/contest_exp_obj_m:c01	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						マリア	0
+plate_obj_m_02	Hinagiku Katsura	Bg/contest_exp_obj_m:c02	0,0,80,16	0	2,0,76,16	LilitaOne-Regular.ttf@10	0.9	6:1		6:7,6:7						桂 ヒナギク	0
+plate_obj_m_03	Sakuya Aizawa	Bg/contest_exp_obj_m:c03	0,0,64,16	0	2,0,60,16	LilitaOne-Regular.ttf@10	0.8	6:1		6:7,6:7						愛沢 咲夜	0
+plate_obj_m_04	Isumi Saginomiya	Bg/contest_exp_obj_m:c04	0,0,80,16	0	2,0,76,16	LilitaOne-Regular.ttf@10	0.9	6:1		6:7,6:7						鷺ノ宮 伊澄	0
+plate_obj_m_05	Saki Kijima	Bg/contest_exp_obj_m:c05	0,0,64,16	0	2,0,60,16	LilitaOne-Regular.ttf@11	1.0	6:1		6:7,6:7						貴嶋 サキ	0
+plate_obj_m_06	Wataru	Bg/contest_exp_obj_m:c06	0,0,64,16	0	2,0,60,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						橘 ワタル	0
+plate_obj_m_07	Ayumu	Bg/contest_exp_obj_m:c07	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						西沢 歩	0
+plate_obj_m_08	Izumi	Bg/contest_exp_obj_m:c08	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						瀬川 泉	0
+plate_obj_m_09	Yukiji	Bg/contest_exp_obj_m:c09	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						桂 雪路	0
+plate_obj_m_10	Hermione	Bg/contest_exp_obj_m:c10	0,0,96,16	0	2,0,92,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						ハーマイオニー	0
+plate_obj_m1_00	Nagi Sanzenin	Bg/contest_exp_obj_m1:c00	0,0,80,16	0	2,0,76,16	LilitaOne-Regular.ttf@11	1.0	6:1		6:7,6:7						三千院 ナギ	0
+plate_obj_m1_01	Maria	Bg/contest_exp_obj_m1:c01	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						マリア	0
+plate_obj_m1_02	Hinagiku Katsura	Bg/contest_exp_obj_m1:c02	0,0,80,16	0	2,0,76,16	LilitaOne-Regular.ttf@10	0.9	6:1		6:7,6:7						桂 ヒナギク	0
+plate_obj_m1_03	Sakuya Aizawa	Bg/contest_exp_obj_m1:c03	0,0,64,16	0	2,0,60,16	LilitaOne-Regular.ttf@10	0.8	6:1		6:7,6:7						愛沢 咲夜	0
+plate_obj_m1_04	Isumi Saginomiya	Bg/contest_exp_obj_m1:c04	0,0,80,16	0	2,0,76,16	LilitaOne-Regular.ttf@10	0.9	6:1		6:7,6:7						鷺ノ宮 伊澄	0
+plate_obj_m1_05	Saki Kijima	Bg/contest_exp_obj_m1:c05	0,0,64,16	0	2,0,60,16	LilitaOne-Regular.ttf@11	1.0	6:1		6:7,6:7						貴嶋 サキ	0
+plate_obj_m1_06	Wataru	Bg/contest_exp_obj_m1:c06	0,0,64,16	0	2,0,60,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						橘 ワタル	0
+plate_obj_m1_07	Ayumu	Bg/contest_exp_obj_m1:c07	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						西沢 歩	0
+plate_obj_m1_08	Izumi	Bg/contest_exp_obj_m1:c08	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						瀬川 泉	0
+plate_obj_m1_09	Yukiji	Bg/contest_exp_obj_m1:c09	0,0,48,16	0	2,0,44,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						桂 雪路	0
+plate_obj_m1_10	Hermione	Bg/contest_exp_obj_m1:c10	0,0,96,16	0	2,0,92,16	LilitaOne-Regular.ttf@12	1.0	6:1		6:7,6:7						ハーマイオニー	0
+no_word	No.	Bg/contest_exp_obj_s:c24	0,0,24,24	0	1,2,22,20	LilitaOne-Regular.ttf@12	1	9:4	9:e,9:6	9:f,9:3	9:a	0,1				第	0
+kai_word		Bg/contest_exp_obj_s:c25	0,0,24,24	0												回	0
+ojousama_contest	Ojousama Contest	Bg/contest_exp_obj_s:c37	0,0,104,24	0	2,2,100,20	LilitaOne-Regular.ttf@14	0.75	9:4	9:e,9:6	9:f,9:3	9:a	0,1				お嬢様コンテスト	0
+free_contest	Free Contest	Bg/contest_exp_obj_s:c38	0,0,104,24	0	2,2,100,20	LilitaOne-Regular.ttf@16	0.8	9:4	9:e,9:6	9:f,9:3	9:a	0,1				フリーコンテスト	0
+ok_01	OK	Bg/contest_exp_obj_s:c01	@-19,-17,40,24	under:4	@-17,-15,36,16	button-s	1	0:8	0:6	0:1,0:c	0:d	0,2				決定	1
+ok_03	OK	Bg/contest_exp_obj_s:c03	@-19,-17,40,24	under:4	@-17,-15,36,16	button-s	1	1:8	1:6	1:1,1:c	1:d	0,2				決定	1
+ok_05	OK	Bg/contest_exp_obj_s:c05	@-19,-15,40,24	under:4	@-17,-13,36,16	button-s	1	0:8	0:6	0:1,0:c	0:d	0,2				決定	1
+next_02	NEXT	Bg/contest_exp_obj_s:c02	@-19,-17,40,24	under:4	@-17,-15,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				進む	1
+next_04	NEXT	Bg/contest_exp_obj_s:c04	@-19,-17,40,24	under:4	@-17,-15,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				進む	1
+next_06	NEXT	Bg/contest_exp_obj_s:c06	@-19,-15,40,24	under:4	@-17,-13,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				進む	1
+yes_07	YES	Bg/contest_exp_obj_s:c07	@-20,-17,40,24	under:4	@-18,-15,36,16	button	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	1
+yes_09	YES	Bg/contest_exp_obj_s:c09	@-20,-17,40,24	under:4	@-18,-15,36,16	button	0.9	1:8	1:6	1:1,1:c	1:d	0,2				はい	1
+yes_11	YES	Bg/contest_exp_obj_s:c11	@-20,-17,40,24	under:4	@-18,-15,36,16	button	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	1
+no_08	NO	Bg/contest_exp_obj_s:c08	@-24,-17,48,24	under:4	@-22,-15,44,16	button	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	1
+no_10	NO	Bg/contest_exp_obj_s:c10	@-24,-17,48,24	under:4	@-22,-15,44,16	button	1	1:8	1:6	1:1,1:c	1:d	0,2				いいえ	1
+no_12	NO	Bg/contest_exp_obj_s:c12	@-24,-17,48,24	under:4	@-22,-15,44,16	button	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	1
+badge_obj_m_c23_a		Bg/contest_exp_obj_m:c23	33,2,55,30	0:0												ツンデレ	0
+badge_obj_m_c23_b		Bg/contest_exp_obj_m:c23	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	0:9												ツンデレ	0
+badge_obj_m_c23	Tsundere	Bg/contest_exp_obj_m:c23			33,3,54,16	LilitaOne-Regular.ttf@14	0.85	0:5	0:7,0:6	0:f						ツンデレ	0
+badge_obj_m_c23_roma	TSUNDERE	Bg/contest_exp_obj_m:c23			40,23,46,8	pixel-b	0.8	0:f								ローマ字	0
+badge_obj_m2_c00_a		Bg/contest_exp_obj_m2:c00	33,2,55,30	0:0												ツンデレ	0
+badge_obj_m2_c00_b		Bg/contest_exp_obj_m2:c00	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	0:9												ツンデレ	0
+badge_obj_m2_c00	Tsundere	Bg/contest_exp_obj_m2:c00			33,3,54,16	LilitaOne-Regular.ttf@14	0.85	0:5	0:7,0:6	0:f						ツンデレ	0
+badge_obj_m2_c00_roma	TSUNDERE	Bg/contest_exp_obj_m2:c00			40,23,46,8	pixel-b	0.8	0:f								ローマ字	0
+badge_obj_m_c24_a		Bg/contest_exp_obj_m:c24	33,2,55,30	1:0												元気	0
+badge_obj_m_c24_b		Bg/contest_exp_obj_m:c24	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	1:9												元気	0
+badge_obj_m_c24	Peppy	Bg/contest_exp_obj_m:c24			33,3,54,16	LilitaOne-Regular.ttf@14	1	1:5	1:7,1:6	1:f						元気	0
+badge_obj_m_c24_roma	PEPPY	Bg/contest_exp_obj_m:c24			40,23,46,8	pixel-b	1	1:f								ローマ字	0
+badge_obj_m2_c01_a		Bg/contest_exp_obj_m2:c01	33,2,55,30	1:0												元気	0
+badge_obj_m2_c01_b		Bg/contest_exp_obj_m2:c01	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	1:9												元気	0
+badge_obj_m2_c01	Peppy	Bg/contest_exp_obj_m2:c01			33,3,54,16	LilitaOne-Regular.ttf@14	1	1:5	1:7,1:6	1:f						元気	0
+badge_obj_m2_c01_roma	PEPPY	Bg/contest_exp_obj_m2:c01			40,23,46,8	pixel-b	1	1:f								ローマ字	0
+badge_obj_m_c25_a		Bg/contest_exp_obj_m:c25	33,2,55,30	2:0												可憐	0
+badge_obj_m_c25_b		Bg/contest_exp_obj_m:c25	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	2:9												可憐	0
+badge_obj_m_c25	Graceful	Bg/contest_exp_obj_m:c25			33,3,54,16	LilitaOne-Regular.ttf@14	0.85	2:5	2:7,2:6	2:f						可憐	0
+badge_obj_m_c25_roma	GRACEFUL	Bg/contest_exp_obj_m:c25			40,23,46,8	pixel-b	0.8	2:f								ローマ字	0
+badge_obj_m3_c00_a		Bg/contest_exp_obj_m3:c00	33,2,55,30	2:0												可憐	0
+badge_obj_m3_c00_b		Bg/contest_exp_obj_m3:c00	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	2:9												可憐	0
+badge_obj_m3_c00	Graceful	Bg/contest_exp_obj_m3:c00			33,3,54,16	LilitaOne-Regular.ttf@14	0.85	2:5	2:7,2:6	2:f						可憐	0
+badge_obj_m3_c00_roma	GRACEFUL	Bg/contest_exp_obj_m3:c00			40,23,46,8	pixel-b	0.8	2:f								ローマ字	0
+badge_obj_m_c26_a		Bg/contest_exp_obj_m:c26	33,2,55,30	3:0												クール	0
+badge_obj_m_c26_b		Bg/contest_exp_obj_m:c26	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	3:8												クール	0
+badge_obj_m_c26	Cool	Bg/contest_exp_obj_m:c26			33,3,54,16	LilitaOne-Regular.ttf@14	1	3:5	3:7,3:6	3:f						クール	0
+badge_obj_m_c26_roma	COOL	Bg/contest_exp_obj_m:c26			40,23,46,8	pixel-b	1	3:f								ローマ字	0
+badge_obj_m3_c01_a		Bg/contest_exp_obj_m3:c01	33,2,55,30	3:0												クール	0
+badge_obj_m3_c01_b		Bg/contest_exp_obj_m3:c01	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	3:8												クール	0
+badge_obj_m3_c01	Cool	Bg/contest_exp_obj_m3:c01			33,3,54,16	LilitaOne-Regular.ttf@14	1	3:5	3:7,3:6	3:f						クール	0
+badge_obj_m3_c01_roma	COOL	Bg/contest_exp_obj_m3:c01			40,23,46,8	pixel-b	1	3:f								ローマ字	0
+badge_obj_m_c27_a		Bg/contest_exp_obj_m:c27	33,2,55,30	4:0												萌え	0
+badge_obj_m_c27_b		Bg/contest_exp_obj_m:c27	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	4:b												萌え	0
+badge_obj_m_c27	Moe	Bg/contest_exp_obj_m:c27			33,3,54,16	LilitaOne-Regular.ttf@14	1	4:5	4:7,4:6	4:f						萌え	0
+badge_obj_m_c27_roma	MOE	Bg/contest_exp_obj_m:c27			40,23,46,8	pixel-b	1	4:f								ローマ字	0
+badge_obj_m4_c00_a		Bg/contest_exp_obj_m4:c00	33,2,55,30	4:0												萌え	0
+badge_obj_m4_c00_b		Bg/contest_exp_obj_m4:c00	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	4:b												萌え	0
+badge_obj_m4_c00	Moe	Bg/contest_exp_obj_m4:c00			33,3,54,16	LilitaOne-Regular.ttf@14	1	4:5	4:7,4:6	4:f						萌え	0
+badge_obj_m4_c00_roma	MOE	Bg/contest_exp_obj_m4:c00			40,23,46,8	pixel-b	1	4:f								ローマ字	0
+badge_obj_m_c28_a		Bg/contest_exp_obj_m:c28	33,2,55,30	5:0												不思議	0
+badge_obj_m_c28_b		Bg/contest_exp_obj_m:c28	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	5:a												不思議	0
+badge_obj_m_c28	Mystic	Bg/contest_exp_obj_m:c28			33,3,54,16	LilitaOne-Regular.ttf@14	1	5:5	5:7,5:6	5:f						不思議	0
+badge_obj_m_c28_roma	MYSTIC	Bg/contest_exp_obj_m:c28			40,23,46,8	pixel-b	1	5:f								ローマ字	0
+badge_obj_m4_c01_a		Bg/contest_exp_obj_m4:c01	33,2,55,30	5:0												不思議	0
+badge_obj_m4_c01_b		Bg/contest_exp_obj_m4:c01	60,17,28,2;52,19,36,2;46,21,42,2;42,23,46,3;36,26,52,6	5:a												不思議	0
+badge_obj_m4_c01	Mystic	Bg/contest_exp_obj_m4:c01			33,3,54,16	LilitaOne-Regular.ttf@14	1	5:5	5:7,5:6	5:f						不思議	0
+badge_obj_m4_c01_roma	MYSTIC	Bg/contest_exp_obj_m4:c01			40,23,46,8	pixel-b	1	5:f								ローマ字	0
+sp_43	Nagi	Bg/contest_exp_obj_s:c43	0,0,56,24	0	28,2,40,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						三千院 ナギ	0
+sp_44	Nagi	Bg/contest_exp_obj_s:c44	0,0,40,24	0	-28,2,40,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						三千院 ナギ	0
+sp_45	Maria	Bg/contest_exp_obj_s:c45	0,0,56,24	0	1,2,53,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						マリア	0
+sp_46	Hinagiku	Bg/contest_exp_obj_s:c46	0,0,48,24	0	10,2,75,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						桂 ヒナギク	0
+sp_47	Hinagiku	Bg/contest_exp_obj_s:c47	0,0,48,24	0	-38,2,75,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						桂 ヒナギク	0
+sp_48	Sakuya	Bg/contest_exp_obj_s:c48	0,0,40,24	0	7,2,65,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						愛沢 咲夜	0
+sp_49	Sakuya	Bg/contest_exp_obj_s:c49	0,0,40,24	0	-33,2,65,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						愛沢 咲夜	0
+sp_50	Isumi	Bg/contest_exp_obj_s:c50	0,0,56,24	0	22,2,51,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						鷺ノ宮 伊澄	0
+sp_51	Isumi	Bg/contest_exp_obj_s:c51	0,0,40,24	0	-34,2,51,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						鷺ノ宮 伊澄	0
+sp_52	Saki	Bg/contest_exp_obj_s:c52	0,0,40,24	0	21,2,38,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						貴嶋 サキ	0
+sp_53	Saki	Bg/contest_exp_obj_s:c53	0,0,40,24	0	-19,2,38,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						貴嶋 サキ	0
+sp_54	Wataru	Bg/contest_exp_obj_s:c54	0,0,24,24	0	5,2,69,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						橘 ワタル	0
+sp_55	Wataru	Bg/contest_exp_obj_s:c55	0,0,56,24	0	-19,2,69,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						橘 ワタル	0
+sp_56	Ayumu	Bg/contest_exp_obj_s:c56	0,0,64,24	0	1,2,62,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						西沢 歩	0
+sp_57	Izumi	Bg/contest_exp_obj_s:c57	0,0,64,24	0	6,2,51,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						瀬川 泉	0
+sp_58	Yukiji	Bg/contest_exp_obj_s:c58	0,0,64,24	0	7,2,50,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						桂 雪路	0
+sp_59	Hermione	Bg/contest_exp_obj_s:c59	0,0,64,24	0	19,2,81,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						ハーマイオニー	0
+sp_60	Hermione	Bg/contest_exp_obj_s:c60	0,0,56,24	0	-45,2,81,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						ハーマイオニー	0
+logo_kana		Bg/contest_exp_obj_m1:c23	23,22,65,18	0								0,2	7:f,7:1	7:3		コンテスト	0

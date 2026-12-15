@@ -1,0 +1,561 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	dy
+pow	POW	Bg/rentalshop_bg_m:m	12,42,22,10	7:5	12,42,22,10	pixel	1	7:f								威力	0
+bar_tsundere	Tsundere	Bg/rentalshop_bg_m:m	12,58,79,12	9:8	16,58,74,12	LilitaOne-Regular.ttf@12	1	9:2								ツンデレ	0
+bar_peppy	Peppy	Bg/rentalshop_bg_m:m	12,74,79,12	9:7	16,74,74,12	LilitaOne-Regular.ttf@12	1	9:1								元気	0
+bar_graceful	Graceful	Bg/rentalshop_bg_m:m	12,90,79,12	9:6	16,90,74,12	LilitaOne-Regular.ttf@12	1	9:f								可憐	0
+bar_cool	Cool	Bg/rentalshop_bg_m:m	12,106,79,12	10:6	16,106,74,12	LilitaOne-Regular.ttf@12	1	10:f								クール	0
+bar_moe	Moe	Bg/rentalshop_bg_m:m	12,122,79,12	10:8	16,122,74,12	LilitaOne-Regular.ttf@12	1	10:2								萌え	0
+bar_mystic	Mystic	Bg/rentalshop_bg_m:m	12,138,79,12	10:7	16,138,74,12	LilitaOne-Regular.ttf@12	1	10:1								不思議	0
+appeal	Appeal	Bg/rentalshop_bg_m:m	10,165,58,11	5:8	10,165,58,11	LilitaOne-Regular.ttf@10	1	5:e								アピール技	0
+info_m	Info	Bg/rentalshop_bg_m:m	12,199,23,10	1:6	12,199,23,10	LilitaOne-Regular.ttf@10	1	1:f								詳細	0
+sub_s0	VIDEO RENTAL	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s0	103,23,83,8	2:e	103,23,83,8	LiberationSans-Bold.ttf@10	1	2:5	2:8							レンタルショップ	0
+sub_s1	VIDEO RENTAL	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s1	103,23,83,8	2:e	103,23,83,8	LiberationSans-Bold.ttf@10	1	2:5	2:8							レンタルショップ	0
+ask	Rent this video?	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s1	5,86,182,21	4:8	5,86,182,21	LilitaOne-Regular.ttf@16	1	4:f		4:e						このビデオをレンタルしますか？	0
+info_s1	Info	Bg/rentalshop_bg_s:m=Bg/rentalshop_bg_s1	12,130,23,11	1:6	12,130,23,11	LilitaOne-Regular.ttf@10	1	1:f								詳細	0
+back_23	BACK	Bg/rentalshop_obj_s:c23	@-19,-16,40,24	under:4	@-17,-14,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				戻る	1
+back_24	BACK	Bg/rentalshop_obj_s:c24	@-19,-14,40,24	under:4	@-17,-12,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				戻る	1
+back_25	BACK	Bg/rentalshop_obj_s:c25	@-19,-16,40,24	under:4	@-17,-14,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				戻る	1
+rent_26	RENT	Bg/rentalshop_obj_s:c26	@-24,-15,48,24	under:4	@-18,-13,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				借りる	1
+rent_27	RENT	Bg/rentalshop_obj_s:c27	@-24,-13,48,22	under:4	@-18,-12,36,16	button-s	0.85	0:8	0:6	0:1,0:c	0:d	0,2				借りる	1
+rent_28	RENT	Bg/rentalshop_obj_s:c28	@-24,-15,48,24	under:4	@-18,-13,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				借りる	1
+no_29	NO	Bg/rentalshop_obj_s:c29	@-24,-13,48,24	under:4	@-20,-11,40,16	button	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	1
+no_30	NO	Bg/rentalshop_obj_s:c30	@-24,-13,48,24	under:4	@-20,-11,40,16	button	1	0:8	0:6	0:1,0:c	0:d	0,2				いいえ	1
+no_31	NO	Bg/rentalshop_obj_s:c31	@-24,-13,48,24	under:4	@-20,-11,40,16	button	1	1:8	1:6	1:1,1:c	1:d	0,2				いいえ	1
+yes_32	YES	Bg/rentalshop_obj_s:c32	@-19,-13,40,24	under:4	@-17,-11,36,16	button	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	1
+yes_33	YES	Bg/rentalshop_obj_s:c33	@-19,-13,40,24	under:4	@-17,-11,36,16	button	0.9	0:8	0:6	0:1,0:c	0:d	0,2				はい	1
+yes_34	YES	Bg/rentalshop_obj_s:c34	@-19,-13,40,24	under:4	@-17,-11,36,16	button	0.9	1:8	1:6	1:1,1:c	1:d	0,2				はい	1
+tag_tsundere	Tsundere	Bg/rentalshop_obj_s:c58	0,0,48,16	0	1,2,46,9	LiberationSans-Bold.ttf@8	1.0	2:1		2:6,2:6	2:f	0,2				ツンデレ	0
+tag_peppy	Peppy	Bg/rentalshop_obj_s:c59	0,0,24,16	0	1,2,22,9	LiberationSans-Bold.ttf@8	0.75	2:1		2:d,2:d	2:f	0,2				元気	0
+tag_graceful	Graceful	Bg/rentalshop_obj_s:c60	0,0,32,16	0	1,2,30,9	LiberationSans-Bold.ttf@8	0.8	3:1		3:8,3:8	3:f	0,2				可憐	0
+tag_cool	Cool	Bg/rentalshop_obj_s:c61	0,0,40,16	0	1,2,38,9	LiberationSans-Bold.ttf@8	1.0	3:1		3:e,3:e	3:f	0,2				クール	0
+tag_moe	Moe	Bg/rentalshop_obj_s:c62	0,0,24,16	0	1,2,22,9	LiberationSans-Bold.ttf@8	1.0	4:1		4:7,4:7	4:f	0,2				萌え	0
+tag_mystic	Mystic	Bg/rentalshop_obj_s:c63	0,0,40,16	0	1,2,38,9	LiberationSans-Bold.ttf@8	1.0	4:1		4:d,4:d	4:f	0,2				不思議	0
+stamp_s_0	R	Bg/rentalshop_obj_s:c64	7,6,9,11	5:1	7,6,9,11	pixel	1	5:f								レンタル中	0
+stamp_s_1	E	Bg/rentalshop_obj_s:c64	13,6,9,11	5:1	13,6,9,11	pixel	1	5:f								レンタル中	0
+stamp_s_2	N	Bg/rentalshop_obj_s:c64	19,6,9,11	5:1	19,6,9,11	pixel	1	5:f								レンタル中	0
+stamp_s_3	T	Bg/rentalshop_obj_s:c64	25,7,9,11	5:1	25,7,9,11	pixel	1	5:f								レンタル中	0
+stamp_s_4	E	Bg/rentalshop_obj_s:c64	31,7,9,11	5:1	31,7,9,11	pixel	1	5:f								レンタル中	0
+stamp_s_5	D	Bg/rentalshop_obj_s:c64	37,7,9,11	5:1	37,7,9,11	pixel	1	5:f								レンタル中	0
+banner_a_1	Ojousama Squadron	Bg/rentalshop_obj_m0a:c00	0,0,174,32	0	4,0,166,16	LilitaOne-Regular.ttf@12	1	44		143,143,39	67	0,2				お嬢様戦隊ツンバスター	0
+banner_a_2	Tsunbuster	Bg/rentalshop_obj_m0a:c00			4,15,166,16	LilitaOne-Regular.ttf@12	1	44		143,143,39	67	0,2				お嬢様戦隊ツンバスター	0
+banner_b	Ace Is an Ojousama	Bg/rentalshop_obj_m0b:c00	0,0,174,32	0	2,3,170,24	LilitaOne-Regular.ttf@15	1	18		143,143,28	53	0,2				エースはお嬢様	0
+banner_c	Afternoon Ojousama	Bg/rentalshop_obj_m0c:c00	0,0,174,32	0	2,3,170,24	LilitaOne-Regular.ttf@15	1	12		143,143,34	66	0,2				午後のお嬢様	0
+banner_e	Ojousama? Maid Squad	Bg/rentalshop_obj_m0e:c00	0,0,174,32	0	2,3,170,24	LilitaOne-Regular.ttf@14	1	18		143,143,31	62	0,2				お嬢様？メイド隊	0
+banner_f_1	A Most Mysterious	Bg/rentalshop_obj_m0f:c00	0,0,174,32	0	4,0,166,16	LilitaOne-Regular.ttf@12	1	43		143,143,64	92	0,2				世にも不思議な伝説	0
+banner_f_2	Legend	Bg/rentalshop_obj_m0f:c00			4,15,166,16	LilitaOne-Regular.ttf@12	1	43		143,143,64	92	0,2				世にも不思議な伝説	0
+stamp_a03_clr		Bg/rentalshop_obj_m0a:c03	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a03_0	R	Bg/rentalshop_obj_m0a:c03			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a03_1	E	Bg/rentalshop_obj_m0a:c03			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a03_2	N	Bg/rentalshop_obj_m0a:c03			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a03_3	T	Bg/rentalshop_obj_m0a:c03			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a03_4	E	Bg/rentalshop_obj_m0a:c03			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a03_5	D	Bg/rentalshop_obj_m0a:c03			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a04_clr		Bg/rentalshop_obj_m0a:c04	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a04_0	R	Bg/rentalshop_obj_m0a:c04			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a04_1	E	Bg/rentalshop_obj_m0a:c04			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a04_2	N	Bg/rentalshop_obj_m0a:c04			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a04_3	T	Bg/rentalshop_obj_m0a:c04			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a04_4	E	Bg/rentalshop_obj_m0a:c04			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a04_5	D	Bg/rentalshop_obj_m0a:c04			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a05_clr		Bg/rentalshop_obj_m0a:c05	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a05_0	R	Bg/rentalshop_obj_m0a:c05			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a05_1	E	Bg/rentalshop_obj_m0a:c05			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a05_2	N	Bg/rentalshop_obj_m0a:c05			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a05_3	T	Bg/rentalshop_obj_m0a:c05			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a05_4	E	Bg/rentalshop_obj_m0a:c05			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a05_5	D	Bg/rentalshop_obj_m0a:c05			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a06_clr		Bg/rentalshop_obj_m0a:c06	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a06_0	R	Bg/rentalshop_obj_m0a:c06			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a06_1	E	Bg/rentalshop_obj_m0a:c06			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a06_2	N	Bg/rentalshop_obj_m0a:c06			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a06_3	T	Bg/rentalshop_obj_m0a:c06			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a06_4	E	Bg/rentalshop_obj_m0a:c06			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a06_5	D	Bg/rentalshop_obj_m0a:c06			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a07_clr		Bg/rentalshop_obj_m0a:c07	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a07_0	R	Bg/rentalshop_obj_m0a:c07			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a07_1	E	Bg/rentalshop_obj_m0a:c07			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a07_2	N	Bg/rentalshop_obj_m0a:c07			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a07_3	T	Bg/rentalshop_obj_m0a:c07			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a07_4	E	Bg/rentalshop_obj_m0a:c07			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a07_5	D	Bg/rentalshop_obj_m0a:c07			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a08_clr		Bg/rentalshop_obj_m0a:c08	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a08_0	R	Bg/rentalshop_obj_m0a:c08			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a08_1	E	Bg/rentalshop_obj_m0a:c08			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a08_2	N	Bg/rentalshop_obj_m0a:c08			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a08_3	T	Bg/rentalshop_obj_m0a:c08			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a08_4	E	Bg/rentalshop_obj_m0a:c08			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a08_5	D	Bg/rentalshop_obj_m0a:c08			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a09_clr		Bg/rentalshop_obj_m0a:c09	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a09_0	R	Bg/rentalshop_obj_m0a:c09			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a09_1	E	Bg/rentalshop_obj_m0a:c09			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a09_2	N	Bg/rentalshop_obj_m0a:c09			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a09_3	T	Bg/rentalshop_obj_m0a:c09			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a09_4	E	Bg/rentalshop_obj_m0a:c09			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a09_5	D	Bg/rentalshop_obj_m0a:c09			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a10_clr		Bg/rentalshop_obj_m0a:c10	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a10_0	R	Bg/rentalshop_obj_m0a:c10			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a10_1	E	Bg/rentalshop_obj_m0a:c10			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a10_2	N	Bg/rentalshop_obj_m0a:c10			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a10_3	T	Bg/rentalshop_obj_m0a:c10			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a10_4	E	Bg/rentalshop_obj_m0a:c10			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a10_5	D	Bg/rentalshop_obj_m0a:c10			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a11_clr		Bg/rentalshop_obj_m0a:c11	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a11_0	R	Bg/rentalshop_obj_m0a:c11			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a11_1	E	Bg/rentalshop_obj_m0a:c11			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a11_2	N	Bg/rentalshop_obj_m0a:c11			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a11_3	T	Bg/rentalshop_obj_m0a:c11			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a11_4	E	Bg/rentalshop_obj_m0a:c11			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a11_5	D	Bg/rentalshop_obj_m0a:c11			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a12_clr		Bg/rentalshop_obj_m0a:c12	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a12_0	R	Bg/rentalshop_obj_m0a:c12			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a12_1	E	Bg/rentalshop_obj_m0a:c12			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a12_2	N	Bg/rentalshop_obj_m0a:c12			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a12_3	T	Bg/rentalshop_obj_m0a:c12			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a12_4	E	Bg/rentalshop_obj_m0a:c12			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a12_5	D	Bg/rentalshop_obj_m0a:c12			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_a13_clr		Bg/rentalshop_obj_m0a:c13	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_a13_0	R	Bg/rentalshop_obj_m0a:c13			11,18,7,10	pixel-b	1	51								レンタル中	0
+stamp_a13_1	E	Bg/rentalshop_obj_m0a:c13			17,19,7,10	pixel-b	1	51								レンタル中	0
+stamp_a13_2	N	Bg/rentalshop_obj_m0a:c13			23,20,7,10	pixel-b	1	51								レンタル中	0
+stamp_a13_3	T	Bg/rentalshop_obj_m0a:c13			28,21,7,10	pixel-b	1	51								レンタル中	0
+stamp_a13_4	E	Bg/rentalshop_obj_m0a:c13			34,22,7,10	pixel-b	1	51								レンタル中	0
+stamp_a13_5	D	Bg/rentalshop_obj_m0a:c13			39,23,7,10	pixel-b	1	51								レンタル中	0
+stamp_b03_clr		Bg/rentalshop_obj_m0b:c03	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b03_0	R	Bg/rentalshop_obj_m0b:c03			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b03_1	E	Bg/rentalshop_obj_m0b:c03			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b03_2	N	Bg/rentalshop_obj_m0b:c03			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b03_3	T	Bg/rentalshop_obj_m0b:c03			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b03_4	E	Bg/rentalshop_obj_m0b:c03			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b03_5	D	Bg/rentalshop_obj_m0b:c03			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b04_clr		Bg/rentalshop_obj_m0b:c04	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b04_0	R	Bg/rentalshop_obj_m0b:c04			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b04_1	E	Bg/rentalshop_obj_m0b:c04			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b04_2	N	Bg/rentalshop_obj_m0b:c04			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b04_3	T	Bg/rentalshop_obj_m0b:c04			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b04_4	E	Bg/rentalshop_obj_m0b:c04			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b04_5	D	Bg/rentalshop_obj_m0b:c04			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b05_clr		Bg/rentalshop_obj_m0b:c05	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b05_0	R	Bg/rentalshop_obj_m0b:c05			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b05_1	E	Bg/rentalshop_obj_m0b:c05			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b05_2	N	Bg/rentalshop_obj_m0b:c05			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b05_3	T	Bg/rentalshop_obj_m0b:c05			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b05_4	E	Bg/rentalshop_obj_m0b:c05			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b05_5	D	Bg/rentalshop_obj_m0b:c05			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b06_clr		Bg/rentalshop_obj_m0b:c06	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b06_0	R	Bg/rentalshop_obj_m0b:c06			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b06_1	E	Bg/rentalshop_obj_m0b:c06			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b06_2	N	Bg/rentalshop_obj_m0b:c06			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b06_3	T	Bg/rentalshop_obj_m0b:c06			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b06_4	E	Bg/rentalshop_obj_m0b:c06			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b06_5	D	Bg/rentalshop_obj_m0b:c06			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b07_clr		Bg/rentalshop_obj_m0b:c07	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b07_0	R	Bg/rentalshop_obj_m0b:c07			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b07_1	E	Bg/rentalshop_obj_m0b:c07			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b07_2	N	Bg/rentalshop_obj_m0b:c07			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b07_3	T	Bg/rentalshop_obj_m0b:c07			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b07_4	E	Bg/rentalshop_obj_m0b:c07			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b07_5	D	Bg/rentalshop_obj_m0b:c07			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b08_clr		Bg/rentalshop_obj_m0b:c08	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b08_0	R	Bg/rentalshop_obj_m0b:c08			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b08_1	E	Bg/rentalshop_obj_m0b:c08			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b08_2	N	Bg/rentalshop_obj_m0b:c08			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b08_3	T	Bg/rentalshop_obj_m0b:c08			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b08_4	E	Bg/rentalshop_obj_m0b:c08			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b08_5	D	Bg/rentalshop_obj_m0b:c08			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b09_clr		Bg/rentalshop_obj_m0b:c09	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b09_0	R	Bg/rentalshop_obj_m0b:c09			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b09_1	E	Bg/rentalshop_obj_m0b:c09			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b09_2	N	Bg/rentalshop_obj_m0b:c09			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b09_3	T	Bg/rentalshop_obj_m0b:c09			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b09_4	E	Bg/rentalshop_obj_m0b:c09			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b09_5	D	Bg/rentalshop_obj_m0b:c09			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b10_clr		Bg/rentalshop_obj_m0b:c10	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b10_0	R	Bg/rentalshop_obj_m0b:c10			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b10_1	E	Bg/rentalshop_obj_m0b:c10			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b10_2	N	Bg/rentalshop_obj_m0b:c10			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b10_3	T	Bg/rentalshop_obj_m0b:c10			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b10_4	E	Bg/rentalshop_obj_m0b:c10			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b10_5	D	Bg/rentalshop_obj_m0b:c10			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b11_clr		Bg/rentalshop_obj_m0b:c11	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b11_0	R	Bg/rentalshop_obj_m0b:c11			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b11_1	E	Bg/rentalshop_obj_m0b:c11			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b11_2	N	Bg/rentalshop_obj_m0b:c11			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b11_3	T	Bg/rentalshop_obj_m0b:c11			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b11_4	E	Bg/rentalshop_obj_m0b:c11			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b11_5	D	Bg/rentalshop_obj_m0b:c11			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b12_clr		Bg/rentalshop_obj_m0b:c12	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b12_0	R	Bg/rentalshop_obj_m0b:c12			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b12_1	E	Bg/rentalshop_obj_m0b:c12			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b12_2	N	Bg/rentalshop_obj_m0b:c12			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b12_3	T	Bg/rentalshop_obj_m0b:c12			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b12_4	E	Bg/rentalshop_obj_m0b:c12			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b12_5	D	Bg/rentalshop_obj_m0b:c12			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_b13_clr		Bg/rentalshop_obj_m0b:c13	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_b13_0	R	Bg/rentalshop_obj_m0b:c13			11,18,7,10	pixel-b	1	38								レンタル中	0
+stamp_b13_1	E	Bg/rentalshop_obj_m0b:c13			17,19,7,10	pixel-b	1	38								レンタル中	0
+stamp_b13_2	N	Bg/rentalshop_obj_m0b:c13			23,20,7,10	pixel-b	1	38								レンタル中	0
+stamp_b13_3	T	Bg/rentalshop_obj_m0b:c13			28,21,7,10	pixel-b	1	38								レンタル中	0
+stamp_b13_4	E	Bg/rentalshop_obj_m0b:c13			34,22,7,10	pixel-b	1	38								レンタル中	0
+stamp_b13_5	D	Bg/rentalshop_obj_m0b:c13			39,23,7,10	pixel-b	1	38								レンタル中	0
+stamp_c03_clr		Bg/rentalshop_obj_m0c:c03	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c03_0	R	Bg/rentalshop_obj_m0c:c03			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c03_1	E	Bg/rentalshop_obj_m0c:c03			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c03_2	N	Bg/rentalshop_obj_m0c:c03			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c03_3	T	Bg/rentalshop_obj_m0c:c03			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c03_4	E	Bg/rentalshop_obj_m0c:c03			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c03_5	D	Bg/rentalshop_obj_m0c:c03			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c04_clr		Bg/rentalshop_obj_m0c:c04	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c04_0	R	Bg/rentalshop_obj_m0c:c04			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c04_1	E	Bg/rentalshop_obj_m0c:c04			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c04_2	N	Bg/rentalshop_obj_m0c:c04			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c04_3	T	Bg/rentalshop_obj_m0c:c04			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c04_4	E	Bg/rentalshop_obj_m0c:c04			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c04_5	D	Bg/rentalshop_obj_m0c:c04			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c05_clr		Bg/rentalshop_obj_m0c:c05	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c05_0	R	Bg/rentalshop_obj_m0c:c05			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c05_1	E	Bg/rentalshop_obj_m0c:c05			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c05_2	N	Bg/rentalshop_obj_m0c:c05			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c05_3	T	Bg/rentalshop_obj_m0c:c05			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c05_4	E	Bg/rentalshop_obj_m0c:c05			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c05_5	D	Bg/rentalshop_obj_m0c:c05			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c06_clr		Bg/rentalshop_obj_m0c:c06	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c06_0	R	Bg/rentalshop_obj_m0c:c06			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c06_1	E	Bg/rentalshop_obj_m0c:c06			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c06_2	N	Bg/rentalshop_obj_m0c:c06			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c06_3	T	Bg/rentalshop_obj_m0c:c06			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c06_4	E	Bg/rentalshop_obj_m0c:c06			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c06_5	D	Bg/rentalshop_obj_m0c:c06			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c07_clr		Bg/rentalshop_obj_m0c:c07	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c07_0	R	Bg/rentalshop_obj_m0c:c07			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c07_1	E	Bg/rentalshop_obj_m0c:c07			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c07_2	N	Bg/rentalshop_obj_m0c:c07			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c07_3	T	Bg/rentalshop_obj_m0c:c07			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c07_4	E	Bg/rentalshop_obj_m0c:c07			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c07_5	D	Bg/rentalshop_obj_m0c:c07			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c08_clr		Bg/rentalshop_obj_m0c:c08	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c08_0	R	Bg/rentalshop_obj_m0c:c08			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c08_1	E	Bg/rentalshop_obj_m0c:c08			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c08_2	N	Bg/rentalshop_obj_m0c:c08			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c08_3	T	Bg/rentalshop_obj_m0c:c08			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c08_4	E	Bg/rentalshop_obj_m0c:c08			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c08_5	D	Bg/rentalshop_obj_m0c:c08			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c09_clr		Bg/rentalshop_obj_m0c:c09	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c09_0	R	Bg/rentalshop_obj_m0c:c09			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c09_1	E	Bg/rentalshop_obj_m0c:c09			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c09_2	N	Bg/rentalshop_obj_m0c:c09			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c09_3	T	Bg/rentalshop_obj_m0c:c09			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c09_4	E	Bg/rentalshop_obj_m0c:c09			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c09_5	D	Bg/rentalshop_obj_m0c:c09			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c10_clr		Bg/rentalshop_obj_m0c:c10	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c10_0	R	Bg/rentalshop_obj_m0c:c10			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c10_1	E	Bg/rentalshop_obj_m0c:c10			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c10_2	N	Bg/rentalshop_obj_m0c:c10			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c10_3	T	Bg/rentalshop_obj_m0c:c10			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c10_4	E	Bg/rentalshop_obj_m0c:c10			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c10_5	D	Bg/rentalshop_obj_m0c:c10			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c11_clr		Bg/rentalshop_obj_m0c:c11	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c11_0	R	Bg/rentalshop_obj_m0c:c11			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c11_1	E	Bg/rentalshop_obj_m0c:c11			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c11_2	N	Bg/rentalshop_obj_m0c:c11			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c11_3	T	Bg/rentalshop_obj_m0c:c11			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c11_4	E	Bg/rentalshop_obj_m0c:c11			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c11_5	D	Bg/rentalshop_obj_m0c:c11			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c12_clr		Bg/rentalshop_obj_m0c:c12	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c12_0	R	Bg/rentalshop_obj_m0c:c12			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c12_1	E	Bg/rentalshop_obj_m0c:c12			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c12_2	N	Bg/rentalshop_obj_m0c:c12			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c12_3	T	Bg/rentalshop_obj_m0c:c12			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c12_4	E	Bg/rentalshop_obj_m0c:c12			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c12_5	D	Bg/rentalshop_obj_m0c:c12			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_c13_clr		Bg/rentalshop_obj_m0c:c13	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_c13_0	R	Bg/rentalshop_obj_m0c:c13			11,18,7,10	pixel-b	1	45								レンタル中	0
+stamp_c13_1	E	Bg/rentalshop_obj_m0c:c13			17,19,7,10	pixel-b	1	45								レンタル中	0
+stamp_c13_2	N	Bg/rentalshop_obj_m0c:c13			23,20,7,10	pixel-b	1	45								レンタル中	0
+stamp_c13_3	T	Bg/rentalshop_obj_m0c:c13			28,21,7,10	pixel-b	1	45								レンタル中	0
+stamp_c13_4	E	Bg/rentalshop_obj_m0c:c13			34,22,7,10	pixel-b	1	45								レンタル中	0
+stamp_c13_5	D	Bg/rentalshop_obj_m0c:c13			39,23,7,10	pixel-b	1	45								レンタル中	0
+stamp_d03_clr		Bg/rentalshop_obj_m0d:c03	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d03_0	R	Bg/rentalshop_obj_m0d:c03			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d03_1	E	Bg/rentalshop_obj_m0d:c03			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d03_2	N	Bg/rentalshop_obj_m0d:c03			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d03_3	T	Bg/rentalshop_obj_m0d:c03			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d03_4	E	Bg/rentalshop_obj_m0d:c03			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d03_5	D	Bg/rentalshop_obj_m0d:c03			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d04_clr		Bg/rentalshop_obj_m0d:c04	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d04_0	R	Bg/rentalshop_obj_m0d:c04			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d04_1	E	Bg/rentalshop_obj_m0d:c04			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d04_2	N	Bg/rentalshop_obj_m0d:c04			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d04_3	T	Bg/rentalshop_obj_m0d:c04			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d04_4	E	Bg/rentalshop_obj_m0d:c04			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d04_5	D	Bg/rentalshop_obj_m0d:c04			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d05_clr		Bg/rentalshop_obj_m0d:c05	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d05_0	R	Bg/rentalshop_obj_m0d:c05			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d05_1	E	Bg/rentalshop_obj_m0d:c05			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d05_2	N	Bg/rentalshop_obj_m0d:c05			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d05_3	T	Bg/rentalshop_obj_m0d:c05			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d05_4	E	Bg/rentalshop_obj_m0d:c05			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d05_5	D	Bg/rentalshop_obj_m0d:c05			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d06_clr		Bg/rentalshop_obj_m0d:c06	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d06_0	R	Bg/rentalshop_obj_m0d:c06			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d06_1	E	Bg/rentalshop_obj_m0d:c06			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d06_2	N	Bg/rentalshop_obj_m0d:c06			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d06_3	T	Bg/rentalshop_obj_m0d:c06			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d06_4	E	Bg/rentalshop_obj_m0d:c06			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d06_5	D	Bg/rentalshop_obj_m0d:c06			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d07_clr		Bg/rentalshop_obj_m0d:c07	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d07_0	R	Bg/rentalshop_obj_m0d:c07			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d07_1	E	Bg/rentalshop_obj_m0d:c07			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d07_2	N	Bg/rentalshop_obj_m0d:c07			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d07_3	T	Bg/rentalshop_obj_m0d:c07			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d07_4	E	Bg/rentalshop_obj_m0d:c07			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d07_5	D	Bg/rentalshop_obj_m0d:c07			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d08_clr		Bg/rentalshop_obj_m0d:c08	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d08_0	R	Bg/rentalshop_obj_m0d:c08			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d08_1	E	Bg/rentalshop_obj_m0d:c08			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d08_2	N	Bg/rentalshop_obj_m0d:c08			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d08_3	T	Bg/rentalshop_obj_m0d:c08			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d08_4	E	Bg/rentalshop_obj_m0d:c08			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d08_5	D	Bg/rentalshop_obj_m0d:c08			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d09_clr		Bg/rentalshop_obj_m0d:c09	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d09_0	R	Bg/rentalshop_obj_m0d:c09			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d09_1	E	Bg/rentalshop_obj_m0d:c09			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d09_2	N	Bg/rentalshop_obj_m0d:c09			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d09_3	T	Bg/rentalshop_obj_m0d:c09			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d09_4	E	Bg/rentalshop_obj_m0d:c09			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d09_5	D	Bg/rentalshop_obj_m0d:c09			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d10_clr		Bg/rentalshop_obj_m0d:c10	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d10_0	R	Bg/rentalshop_obj_m0d:c10			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d10_1	E	Bg/rentalshop_obj_m0d:c10			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d10_2	N	Bg/rentalshop_obj_m0d:c10			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d10_3	T	Bg/rentalshop_obj_m0d:c10			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d10_4	E	Bg/rentalshop_obj_m0d:c10			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d10_5	D	Bg/rentalshop_obj_m0d:c10			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d11_clr		Bg/rentalshop_obj_m0d:c11	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d11_0	R	Bg/rentalshop_obj_m0d:c11			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d11_1	E	Bg/rentalshop_obj_m0d:c11			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d11_2	N	Bg/rentalshop_obj_m0d:c11			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d11_3	T	Bg/rentalshop_obj_m0d:c11			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d11_4	E	Bg/rentalshop_obj_m0d:c11			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d11_5	D	Bg/rentalshop_obj_m0d:c11			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d12_clr		Bg/rentalshop_obj_m0d:c12	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d12_0	R	Bg/rentalshop_obj_m0d:c12			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d12_1	E	Bg/rentalshop_obj_m0d:c12			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d12_2	N	Bg/rentalshop_obj_m0d:c12			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d12_3	T	Bg/rentalshop_obj_m0d:c12			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d12_4	E	Bg/rentalshop_obj_m0d:c12			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d12_5	D	Bg/rentalshop_obj_m0d:c12			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_d13_clr		Bg/rentalshop_obj_m0d:c13	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_d13_0	R	Bg/rentalshop_obj_m0d:c13			11,18,7,10	pixel-b	1	67								レンタル中	0
+stamp_d13_1	E	Bg/rentalshop_obj_m0d:c13			17,19,7,10	pixel-b	1	67								レンタル中	0
+stamp_d13_2	N	Bg/rentalshop_obj_m0d:c13			23,20,7,10	pixel-b	1	67								レンタル中	0
+stamp_d13_3	T	Bg/rentalshop_obj_m0d:c13			28,21,7,10	pixel-b	1	67								レンタル中	0
+stamp_d13_4	E	Bg/rentalshop_obj_m0d:c13			34,22,7,10	pixel-b	1	67								レンタル中	0
+stamp_d13_5	D	Bg/rentalshop_obj_m0d:c13			39,23,7,10	pixel-b	1	67								レンタル中	0
+stamp_e03_clr		Bg/rentalshop_obj_m0e:c03	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e03_0	R	Bg/rentalshop_obj_m0e:c03			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e03_1	E	Bg/rentalshop_obj_m0e:c03			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e03_2	N	Bg/rentalshop_obj_m0e:c03			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e03_3	T	Bg/rentalshop_obj_m0e:c03			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e03_4	E	Bg/rentalshop_obj_m0e:c03			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e03_5	D	Bg/rentalshop_obj_m0e:c03			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e04_clr		Bg/rentalshop_obj_m0e:c04	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e04_0	R	Bg/rentalshop_obj_m0e:c04			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e04_1	E	Bg/rentalshop_obj_m0e:c04			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e04_2	N	Bg/rentalshop_obj_m0e:c04			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e04_3	T	Bg/rentalshop_obj_m0e:c04			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e04_4	E	Bg/rentalshop_obj_m0e:c04			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e04_5	D	Bg/rentalshop_obj_m0e:c04			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e05_clr		Bg/rentalshop_obj_m0e:c05	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e05_0	R	Bg/rentalshop_obj_m0e:c05			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e05_1	E	Bg/rentalshop_obj_m0e:c05			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e05_2	N	Bg/rentalshop_obj_m0e:c05			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e05_3	T	Bg/rentalshop_obj_m0e:c05			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e05_4	E	Bg/rentalshop_obj_m0e:c05			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e05_5	D	Bg/rentalshop_obj_m0e:c05			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e06_clr		Bg/rentalshop_obj_m0e:c06	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e06_0	R	Bg/rentalshop_obj_m0e:c06			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e06_1	E	Bg/rentalshop_obj_m0e:c06			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e06_2	N	Bg/rentalshop_obj_m0e:c06			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e06_3	T	Bg/rentalshop_obj_m0e:c06			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e06_4	E	Bg/rentalshop_obj_m0e:c06			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e06_5	D	Bg/rentalshop_obj_m0e:c06			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e07_clr		Bg/rentalshop_obj_m0e:c07	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e07_0	R	Bg/rentalshop_obj_m0e:c07			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e07_1	E	Bg/rentalshop_obj_m0e:c07			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e07_2	N	Bg/rentalshop_obj_m0e:c07			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e07_3	T	Bg/rentalshop_obj_m0e:c07			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e07_4	E	Bg/rentalshop_obj_m0e:c07			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e07_5	D	Bg/rentalshop_obj_m0e:c07			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e08_clr		Bg/rentalshop_obj_m0e:c08	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e08_0	R	Bg/rentalshop_obj_m0e:c08			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e08_1	E	Bg/rentalshop_obj_m0e:c08			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e08_2	N	Bg/rentalshop_obj_m0e:c08			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e08_3	T	Bg/rentalshop_obj_m0e:c08			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e08_4	E	Bg/rentalshop_obj_m0e:c08			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e08_5	D	Bg/rentalshop_obj_m0e:c08			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e09_clr		Bg/rentalshop_obj_m0e:c09	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e09_0	R	Bg/rentalshop_obj_m0e:c09			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e09_1	E	Bg/rentalshop_obj_m0e:c09			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e09_2	N	Bg/rentalshop_obj_m0e:c09			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e09_3	T	Bg/rentalshop_obj_m0e:c09			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e09_4	E	Bg/rentalshop_obj_m0e:c09			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e09_5	D	Bg/rentalshop_obj_m0e:c09			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e10_clr		Bg/rentalshop_obj_m0e:c10	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e10_0	R	Bg/rentalshop_obj_m0e:c10			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e10_1	E	Bg/rentalshop_obj_m0e:c10			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e10_2	N	Bg/rentalshop_obj_m0e:c10			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e10_3	T	Bg/rentalshop_obj_m0e:c10			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e10_4	E	Bg/rentalshop_obj_m0e:c10			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e10_5	D	Bg/rentalshop_obj_m0e:c10			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e11_clr		Bg/rentalshop_obj_m0e:c11	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e11_0	R	Bg/rentalshop_obj_m0e:c11			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e11_1	E	Bg/rentalshop_obj_m0e:c11			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e11_2	N	Bg/rentalshop_obj_m0e:c11			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e11_3	T	Bg/rentalshop_obj_m0e:c11			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e11_4	E	Bg/rentalshop_obj_m0e:c11			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e11_5	D	Bg/rentalshop_obj_m0e:c11			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e12_clr		Bg/rentalshop_obj_m0e:c12	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e12_0	R	Bg/rentalshop_obj_m0e:c12			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e12_1	E	Bg/rentalshop_obj_m0e:c12			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e12_2	N	Bg/rentalshop_obj_m0e:c12			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e12_3	T	Bg/rentalshop_obj_m0e:c12			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e12_4	E	Bg/rentalshop_obj_m0e:c12			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e12_5	D	Bg/rentalshop_obj_m0e:c12			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_e13_clr		Bg/rentalshop_obj_m0e:c13	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_e13_0	R	Bg/rentalshop_obj_m0e:c13			11,18,7,10	pixel-b	1	46								レンタル中	0
+stamp_e13_1	E	Bg/rentalshop_obj_m0e:c13			17,19,7,10	pixel-b	1	46								レンタル中	0
+stamp_e13_2	N	Bg/rentalshop_obj_m0e:c13			23,20,7,10	pixel-b	1	46								レンタル中	0
+stamp_e13_3	T	Bg/rentalshop_obj_m0e:c13			28,21,7,10	pixel-b	1	46								レンタル中	0
+stamp_e13_4	E	Bg/rentalshop_obj_m0e:c13			34,22,7,10	pixel-b	1	46								レンタル中	0
+stamp_e13_5	D	Bg/rentalshop_obj_m0e:c13			39,23,7,10	pixel-b	1	46								レンタル中	0
+stamp_f03_clr		Bg/rentalshop_obj_m0f:c03	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f03_0	R	Bg/rentalshop_obj_m0f:c03			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f03_1	E	Bg/rentalshop_obj_m0f:c03			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f03_2	N	Bg/rentalshop_obj_m0f:c03			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f03_3	T	Bg/rentalshop_obj_m0f:c03			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f03_4	E	Bg/rentalshop_obj_m0f:c03			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f03_5	D	Bg/rentalshop_obj_m0f:c03			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f04_clr		Bg/rentalshop_obj_m0f:c04	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f04_0	R	Bg/rentalshop_obj_m0f:c04			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f04_1	E	Bg/rentalshop_obj_m0f:c04			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f04_2	N	Bg/rentalshop_obj_m0f:c04			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f04_3	T	Bg/rentalshop_obj_m0f:c04			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f04_4	E	Bg/rentalshop_obj_m0f:c04			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f04_5	D	Bg/rentalshop_obj_m0f:c04			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f05_clr		Bg/rentalshop_obj_m0f:c05	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f05_0	R	Bg/rentalshop_obj_m0f:c05			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f05_1	E	Bg/rentalshop_obj_m0f:c05			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f05_2	N	Bg/rentalshop_obj_m0f:c05			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f05_3	T	Bg/rentalshop_obj_m0f:c05			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f05_4	E	Bg/rentalshop_obj_m0f:c05			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f05_5	D	Bg/rentalshop_obj_m0f:c05			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f06_clr		Bg/rentalshop_obj_m0f:c06	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f06_0	R	Bg/rentalshop_obj_m0f:c06			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f06_1	E	Bg/rentalshop_obj_m0f:c06			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f06_2	N	Bg/rentalshop_obj_m0f:c06			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f06_3	T	Bg/rentalshop_obj_m0f:c06			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f06_4	E	Bg/rentalshop_obj_m0f:c06			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f06_5	D	Bg/rentalshop_obj_m0f:c06			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f07_clr		Bg/rentalshop_obj_m0f:c07	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f07_0	R	Bg/rentalshop_obj_m0f:c07			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f07_1	E	Bg/rentalshop_obj_m0f:c07			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f07_2	N	Bg/rentalshop_obj_m0f:c07			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f07_3	T	Bg/rentalshop_obj_m0f:c07			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f07_4	E	Bg/rentalshop_obj_m0f:c07			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f07_5	D	Bg/rentalshop_obj_m0f:c07			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f08_clr		Bg/rentalshop_obj_m0f:c08	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f08_0	R	Bg/rentalshop_obj_m0f:c08			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f08_1	E	Bg/rentalshop_obj_m0f:c08			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f08_2	N	Bg/rentalshop_obj_m0f:c08			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f08_3	T	Bg/rentalshop_obj_m0f:c08			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f08_4	E	Bg/rentalshop_obj_m0f:c08			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f08_5	D	Bg/rentalshop_obj_m0f:c08			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f09_clr		Bg/rentalshop_obj_m0f:c09	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f09_0	R	Bg/rentalshop_obj_m0f:c09			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f09_1	E	Bg/rentalshop_obj_m0f:c09			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f09_2	N	Bg/rentalshop_obj_m0f:c09			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f09_3	T	Bg/rentalshop_obj_m0f:c09			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f09_4	E	Bg/rentalshop_obj_m0f:c09			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f09_5	D	Bg/rentalshop_obj_m0f:c09			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f10_clr		Bg/rentalshop_obj_m0f:c10	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f10_0	R	Bg/rentalshop_obj_m0f:c10			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f10_1	E	Bg/rentalshop_obj_m0f:c10			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f10_2	N	Bg/rentalshop_obj_m0f:c10			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f10_3	T	Bg/rentalshop_obj_m0f:c10			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f10_4	E	Bg/rentalshop_obj_m0f:c10			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f10_5	D	Bg/rentalshop_obj_m0f:c10			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f11_clr		Bg/rentalshop_obj_m0f:c11	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f11_0	R	Bg/rentalshop_obj_m0f:c11			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f11_1	E	Bg/rentalshop_obj_m0f:c11			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f11_2	N	Bg/rentalshop_obj_m0f:c11			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f11_3	T	Bg/rentalshop_obj_m0f:c11			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f11_4	E	Bg/rentalshop_obj_m0f:c11			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f11_5	D	Bg/rentalshop_obj_m0f:c11			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f12_clr		Bg/rentalshop_obj_m0f:c12	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f12_0	R	Bg/rentalshop_obj_m0f:c12			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f12_1	E	Bg/rentalshop_obj_m0f:c12			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f12_2	N	Bg/rentalshop_obj_m0f:c12			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f12_3	T	Bg/rentalshop_obj_m0f:c12			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f12_4	E	Bg/rentalshop_obj_m0f:c12			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f12_5	D	Bg/rentalshop_obj_m0f:c12			39,23,7,10	pixel-b	1	76								レンタル中	0
+stamp_f13_clr		Bg/rentalshop_obj_m0f:c13	8,15,3,13;11,16,3,13;14,16,3,13;17,17,3,13;20,18,3,13;23,18,3,13;26,19,3,13;29,19,3,13;32,20,3,13;35,20,3,13;38,21,3,13;41,21,3,13;44,22,3,13	143												レンタル中	0
+stamp_f13_0	R	Bg/rentalshop_obj_m0f:c13			11,18,7,10	pixel-b	1	76								レンタル中	0
+stamp_f13_1	E	Bg/rentalshop_obj_m0f:c13			17,19,7,10	pixel-b	1	76								レンタル中	0
+stamp_f13_2	N	Bg/rentalshop_obj_m0f:c13			23,20,7,10	pixel-b	1	76								レンタル中	0
+stamp_f13_3	T	Bg/rentalshop_obj_m0f:c13			28,21,7,10	pixel-b	1	76								レンタル中	0
+stamp_f13_4	E	Bg/rentalshop_obj_m0f:c13			34,22,7,10	pixel-b	1	76								レンタル中	0
+stamp_f13_5	D	Bg/rentalshop_obj_m0f:c13			39,23,7,10	pixel-b	1	76								レンタル中	0
+card_00	Chapter 1	Bg/rentalshop_obj_m1:c00	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第1章～	0
+card_01	Chapter 2	Bg/rentalshop_obj_m1:c01	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第2章～	0
+card_02	Chapter 3	Bg/rentalshop_obj_m1:c02	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第3章～	0
+card_03	Chapter 4	Bg/rentalshop_obj_m1:c03	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第4章～	0
+card_04	Chapter 5	Bg/rentalshop_obj_m1:c04	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第5章～	0
+card_05	Chapter 6	Bg/rentalshop_obj_m1:c05	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第6章～	0
+card_06	Chapter 7	Bg/rentalshop_obj_m1:c06	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第7章～	0
+card_07	Chapter 8	Bg/rentalshop_obj_m1:c07	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～第8章～	0
+card_08	Movie	Bg/rentalshop_obj_m1:c08	0,0,64,24	0	3,2,58,17	LilitaOne-Regular.ttf@11	1	9:7		9:1,9:c,9:c	9:f	0,2				～劇場版～	0
+card_09	Chapter 1	Bg/rentalshop_obj_m1:c09	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第1章～	0
+card_10	Chapter 2	Bg/rentalshop_obj_m1:c10	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第2章～	0
+card_11	Chapter 3	Bg/rentalshop_obj_m1:c11	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第3章～	0
+card_12	Chapter 4	Bg/rentalshop_obj_m1:c12	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第4章～	0
+card_13	Chapter 5	Bg/rentalshop_obj_m1:c13	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第5章～	0
+card_14	Chapter 6	Bg/rentalshop_obj_m1:c14	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第6章～	0
+card_15	Chapter 7	Bg/rentalshop_obj_m1:c15	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第7章～	0
+card_16	Chapter 8	Bg/rentalshop_obj_m1:c16	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～第8章～	0
+card_17	Movie	Bg/rentalshop_obj_m1:c17	0,0,64,24	0	3,2,58,17	LilitaOne-Regular.ttf@11	1	10:7		10:1,10:c,10:c	10:f	0,2				～劇場版～	0
+card_18	Chapter 1	Bg/rentalshop_obj_m1:c18	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第1章～	0
+card_19	Chapter 2	Bg/rentalshop_obj_m1:c19	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第2章～	0
+card_20	Chapter 3	Bg/rentalshop_obj_m1:c20	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第3章～	0
+card_21	Chapter 4	Bg/rentalshop_obj_m1:c21	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第4章～	0
+card_22	Chapter 5	Bg/rentalshop_obj_m1:c22	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第5章～	0
+card_23	Chapter 6	Bg/rentalshop_obj_m1:c23	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第6章～	0
+card_24	Chapter 7	Bg/rentalshop_obj_m1:c24	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第7章～	0
+card_25	Chapter 8	Bg/rentalshop_obj_m1:c25	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～第8章～	0
+card_26	Movie	Bg/rentalshop_obj_m1:c26	0,0,64,24	0	3,2,58,17	LilitaOne-Regular.ttf@11	1	11:7		11:1,11:c,11:c	11:f	0,2				～劇場版～	0
+card_27	Chapter 1	Bg/rentalshop_obj_m1:c27	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第1章～	0
+card_28	Chapter 2	Bg/rentalshop_obj_m1:c28	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第2章～	0
+card_29	Chapter 3	Bg/rentalshop_obj_m1:c29	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第3章～	0
+card_30	Chapter 4	Bg/rentalshop_obj_m1:c30	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第4章～	0
+card_31	Chapter 5	Bg/rentalshop_obj_m1:c31	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第5章～	0
+card_32	Chapter 6	Bg/rentalshop_obj_m1:c32	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第6章～	0
+card_33	Chapter 7	Bg/rentalshop_obj_m1:c33	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第7章～	0
+card_34	Chapter 8	Bg/rentalshop_obj_m1:c34	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～第8章～	0
+card_35	Movie	Bg/rentalshop_obj_m1:c35	0,0,64,24	0	3,2,58,17	LilitaOne-Regular.ttf@11	1	12:7		12:1,12:c,12:c	12:f	0,2				～劇場版～	0
+card_36	Chapter 1	Bg/rentalshop_obj_m1:c36	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第1章～	0
+card_37	Chapter 2	Bg/rentalshop_obj_m1:c37	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第2章～	0
+card_38	Chapter 3	Bg/rentalshop_obj_m1:c38	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第3章～	0
+card_39	Chapter 4	Bg/rentalshop_obj_m1:c39	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第4章～	0
+card_40	Chapter 5	Bg/rentalshop_obj_m1:c40	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第5章～	0
+card_41	Chapter 6	Bg/rentalshop_obj_m1:c41	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第6章～	0
+card_42	Chapter 7	Bg/rentalshop_obj_m1:c42	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第7章～	0
+card_43	Chapter 8	Bg/rentalshop_obj_m1:c43	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～第8章～	0
+card_44	Movie	Bg/rentalshop_obj_m1:c44	0,0,64,24	0	3,2,58,17	LilitaOne-Regular.ttf@11	1	13:7		13:1,13:c,13:c	13:f	0,2				～劇場版～	0
+card_45	Chapter 1	Bg/rentalshop_obj_m1:c45	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第1章～	0
+card_46	Chapter 2	Bg/rentalshop_obj_m1:c46	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第2章～	0
+card_47	Chapter 3	Bg/rentalshop_obj_m1:c47	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第3章～	0
+card_48	Chapter 4	Bg/rentalshop_obj_m1:c48	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第4章～	0
+card_49	Chapter 5	Bg/rentalshop_obj_m1:c49	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第5章～	0
+card_50	Chapter 6	Bg/rentalshop_obj_m1:c50	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第6章～	0
+card_51	Chapter 7	Bg/rentalshop_obj_m1:c51	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第7章～	0
+card_52	Chapter 8	Bg/rentalshop_obj_m1:c52	0,0,72,24	0	3,2,66,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～第8章～	0
+card_53	Movie	Bg/rentalshop_obj_m1:c53	0,0,64,24	0	3,2,58,17	LilitaOne-Regular.ttf@11	1	14:7		14:1,14:c,14:c	14:f	0,2				～劇場版～	0
