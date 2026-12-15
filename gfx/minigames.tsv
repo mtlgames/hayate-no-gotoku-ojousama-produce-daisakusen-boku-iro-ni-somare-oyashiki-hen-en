@@ -57,13 +57,6 @@ g5_cap1	Touch the dishes	Bg/game5_bg_s:m	96,183,87,11	9:f	96,183,87,11	Liberatio
 g5_cap2	to score points!	Bg/game5_bg_s:m	10,194,172,11	9:f	10,194,172,11	LiberationSans-Bold.ttf@10	1	9:e								タッチすると得点になるぞ！	r	
 g5_cap3	Chain hits for a high score!	Bg/game5_bg_s:m	10,205,172,11	9:f	10,205,172,11	LiberationSans-Bold.ttf@10	1	9:e								連続で成功すると高得点！	r	
 g5_play	1 Play	Bg/game5_bg_s:m	46,237,48,12	8:a	46,237,48,12	LiberationSans-Bold.ttf@11	1	8:f								1プレイ	l	
-res_next_c21	Next	Bg/gameresult_obj_m:c21	0,0,48,28	under:4	4,2,40,15	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				進む		
-res_next_c22	Next	Bg/gameresult_obj_m:c22	0,0,48,28	under:4	4,2,40,15	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				進む		
-res_next_c23	Next	Bg/gameresult_obj_m:c23	0,0,48,28	under:4	4,2,40,15	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				進む		
-res_items_fill		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0	14,141,92,14															row
-res_items_top		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0	14,136,92,5	0														
-res_items	Prizes	Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0			14,139,92,15	button-s	1	4:f		4:7	4:3	0,2				入手アイテム	l	
 paint_Bg_game1_bg_m0		Bg/game1_bg_m:m=Bg/game1_bg_m0																
 paint_Bg_game2_bg_m0		Bg/game2_bg_m:m=Bg/game2_bg_m0																
 paint_Bg_game5_bg_m2		Bg/game5_bg_m:m=Bg/game5_bg_m2																
-paint_Bg_gameresult_bg_m1		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m1																

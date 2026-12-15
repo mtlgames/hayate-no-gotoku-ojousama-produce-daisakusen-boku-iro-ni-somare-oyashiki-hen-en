@@ -273,7 +273,7 @@ def game5_sign(path):
 
 PAINTERS = {
     "Bg__game5_bg_m.m=Bg__game5_bg_m2.png": [game5_sign],
-    "Bg__gameresult_bg_m.m=Bg__gameresult_bg_m1.png": [result_subtitle],
+    # gameresult_* belongs to the game_results group (tools/gfx_game_results.py); two groups may not draw one view
     "Bg__game1_bg_s.m.png": [game1_logo_s, game1_sign_s],
     "Bg__game1_bg_m.m=Bg__game1_bg_m0.png": [game1_logo_m, game1_sign_m],
     "Bg__game2_bg_s.m.png": [game2_logo_s],
