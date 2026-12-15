@@ -496,7 +496,7 @@
    "off": 4479,
    "bytes": 54,
    "jp": "いよいよ最終ラウンド。@n@5が@n逃げ切ってしまうのか！？",
-   "en": "Final round at last. Will @5 hold on to the end?!"
+   "en": "Final round at last! Can @5 hold out to the end?!"
   },
   {
    "id": "cont_mesage#0063",
@@ -752,7 +752,7 @@
    "off": 6121,
    "bytes": 48,
    "jp": "さぁ場内に残った@n&aファンを@nどうしていくのか。",
-   "en": "Now, what will they do with the &a fans still in the hall?"
+   "en": "So what happens to the &a fans still in the hall?"
   },
   {
    "id": "cont_mesage#0095",
@@ -864,7 +864,7 @@
    "off": 6860,
    "bytes": 34,
    "jp": "@1、@n@2の@n２人とも一歩も引かず！",
-   "en": "@1 and @2 both refuse to back down!"
+   "en": "@1 and @2 refuse to back down!"
   },
   {
    "id": "cont_mesage#0109",
@@ -944,7 +944,7 @@
    "off": 7369,
    "bytes": 34,
    "jp": "@1、@n@2、@nどちらも応援してます！",
-   "en": "@1, @2, I'm rooting for you both!"
+   "en": "I'm rooting for both @1 and @2!"
   },
   {
    "id": "cont_mesage#0119",
@@ -1112,7 +1112,7 @@
    "off": 8502,
    "bytes": 34,
    "jp": "@1、@n@2、@nどちらも応援してます！",
-   "en": "@1, @2, I'm rooting for you both!"
+   "en": "I'm rooting for both @1 and @2!"
   },
   {
    "id": "cont_mesage#0140",
@@ -1200,7 +1200,7 @@
    "off": 9075,
    "bytes": 48,
    "jp": "@1は@nどんなアピールをもって@nくるのでしょうか。",
-   "en": "What sort of appeal will @1 bring out?"
+   "en": "What appeal will @1 bring out?"
   },
   {
    "id": "cont_mesage#0151",
@@ -1720,7 +1720,7 @@
    "off": 12218,
    "bytes": 40,
    "jp": "この数の差は大きい！@n@4は@nどうする！？",
-   "en": "What a big gap! What will @4 do?!"
+   "en": "Big gap there!@nWhat will @4 do?!"
   },
   {
    "id": "cont_mesage#0216",
@@ -2120,7 +2120,7 @@
    "off": 14637,
    "bytes": 18,
    "jp": "@1、@n得意の&v！！",
-   "en": "Pure @1@n&v!!"
+   "en": "@1's@n&v!!"
   },
   {
    "id": "cont_mesage#0266",
@@ -2160,7 +2160,7 @@
    "off": 14797,
    "bytes": 18,
    "jp": "@2、@n得意の&w！！",
-   "en": "Pure @2@n&w!!"
+   "en": "@2's@n&w!!"
   },
   {
    "id": "cont_mesage#0271",

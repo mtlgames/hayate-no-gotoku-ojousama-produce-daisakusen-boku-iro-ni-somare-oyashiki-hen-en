@@ -61,3 +61,7 @@ type_c19	Moe	Bg/charasel_obj_s:c19			33,34,55,13	LiberationSans-Bold.ttf@12	1	13
 profile_c11		Bg/charasel_obj_m:c11														プロフィール			
 logo_bg2s		Bg/charasel_bg2_s:m														キャラクターセレクト			
 logo_bg3s		Bg/charasel_bg3_s:m														キャラクターセレクト			
+logo_bg2s_en1	Choose Your	Bg/charasel_bg2_s:m	73,21,60,9	15	72,20,66,10	LilitaOne-Regular.ttf@10	0.8	3								キャラクター			
+logo_bg2s_en2	Ojousama	Bg/charasel_bg2_s:m	101,31,34,8	15	100,30,36,10	LilitaOne-Regular.ttf@10	0.8	3								セレクト			
+logo_bg3s_en1	Choose Your	Bg/charasel_bg3_s:m	73,21,60,9	15	72,20,66,10	LilitaOne-Regular.ttf@10	0.8	3								キャラクター			
+logo_bg3s_en2	Ojousama	Bg/charasel_bg3_s:m	101,31,34,8	15	100,30,36,10	LilitaOne-Regular.ttf@10	0.8	3								セレクト			

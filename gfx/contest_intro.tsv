@@ -226,3 +226,5 @@ sp_58	Yukiji	Bg/contest_exp_obj_s:c58	0,0,64,24	0	7,2,50,20	LilitaOne-Regular.tt
 sp_59	Hermione	Bg/contest_exp_obj_s:c59	0,0,64,24	0	19,2,81,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						ハーマイオニー	0
 sp_60	Hermione	Bg/contest_exp_obj_s:c60	0,0,56,24	0	-45,2,81,20	LilitaOne-Regular.ttf@18	1	15:1		15:7,15:7						ハーマイオニー	0
 logo_kana		Bg/contest_exp_obj_m1:c23	23,22,65,18	0								0,2	7:f,7:1	7:3		コンテスト	0
+unit_m_c22		Bg/contest_exp_obj_m:c22	0,0,16,16	0												人	0
+unit_m1_c22		Bg/contest_exp_obj_m1:c22	0,0,16,16	0												人	0

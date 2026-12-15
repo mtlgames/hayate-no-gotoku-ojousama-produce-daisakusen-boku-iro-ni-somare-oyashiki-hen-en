@@ -7,6 +7,7 @@ scripts via marker_build.repack, updates all six UTF-16LE banner slots with CRC1
 writes before applying them, and exports work/insert/text.tsv for boxes.py.
 """
 from collections import defaultdict
+import itertools
 import json
 import re
 import struct
@@ -142,9 +143,63 @@ def _expand_for_boxes(text):
     return "".join(out)
 
 
+def _align_codes(lines, width):
+    """Contest commentary: join lines with @n so every two-byte code starts at an even byte offset, or None.
+
+    The announcer box (cont_mesage) steps through its string two bytes at a time, as if every character were
+    full-width: an @n or &N/@N/%x code that starts at an odd offset is drawn as text ("in!@nThe"). A space goes
+    before such a code (at a line end it is invisible); a line the pad pushes past the box returns None.
+    """
+    parts, nbytes = [], 0
+    for i, ln in enumerate(lines):
+        seg = ""
+        for m in textfit.PIECE.finditer(ln):
+            s = m[0]
+            if textfit.TOKEN.fullmatch(s) and (nbytes + len(seg.encode("cp932"))) % 2:
+                seg += " "
+            seg += s
+        if i < len(lines) - 1 and (nbytes + len(seg.encode("cp932"))) % 2:
+            seg += " "
+        if textfit.cells(seg) > width and not any(tok in seg for tok in _WIDE_TOKENS):
+            return None
+        parts.append(seg)
+        nbytes += len(seg.encode("cp932")) + 2
+    return "@n".join(parts)
+
+
+def _contest_layout(en, width, max_lines):
+    """The greedy layout if it aligns; else the most even break choice (hard breaks kept) that does."""
+    greedy = textfit.layout(en, width, True)
+    stored = _align_codes(greedy, width)
+    if stored is not None and textfit.rendered_lines(greedy, width) <= max_lines:
+        return stored
+    paragraphs = [p.split(" ") for p in textfit.hard_lines(en)]
+    gaps = [(i, j) for i, words in enumerate(paragraphs) for j in range(1, len(words))]
+    free = max_lines - len(paragraphs)
+    best = None
+    for k in range(free + 1):
+        for cut in itertools.combinations(gaps, k):
+            lines = []
+            for i, words in enumerate(paragraphs):
+                edges = [0] + [j for p, j in cut if p == i] + [len(words)]
+                lines += [" ".join(words[a:b]) for a, b in zip(edges, edges[1:])]
+            stored = _align_codes(lines, width)
+            if stored is None or textfit.rendered_lines(lines, width) > max_lines:
+                continue
+            score = (len(lines), sum((width - textfit.cells(ln)) ** 2 for ln in lines))
+            if best is None or score < best[0]:
+                best = (score, stored)
+    return best and best[1]
+
+
 def format_ika(en, box, boxes):
     """Format one IKA English entry to its in-ROM string (before CP932 encoding) and display lines."""
     wrap_mode, width, max_lines = boxes[box]
+    if box == "contest":
+        stored = _contest_layout(en, width, max_lines)
+        if stored is None:
+            raise ValueError(f"contest: no line breaks put every two-byte code at an even offset: {en!r}")
+        return stored, stored.split("@n")
     lines = textfit.layout(en, width, wrap_mode != "none")
     for ln in lines:
         if textfit.cells(ln) > width and not (wrap_mode == "self" and any(tok in ln for tok in _WIDE_TOKENS)):

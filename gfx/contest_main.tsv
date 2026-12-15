@@ -59,18 +59,18 @@ vs_s2_head_b80		Bg/contest_vs_bg2:m=Bg/contest_vs_bg_s2	80,161,8,8	1:9										
 vs_s2_head_a88		Bg/contest_vs_bg2:m=Bg/contest_vs_bg_s2	88,147,2,14	0															現在ファン数 (backdrop above the body edge)
 vs_s2_head_b88		Bg/contest_vs_bg2:m=Bg/contest_vs_bg_s2	88,161,2,8	1:9															現在ファン数 (body below the edge)
 vs_s2_head	Current Fans	Bg/contest_vs_bg2:m=Bg/contest_vs_bg_s2			3,150,82,12	LilitaOne-Regular.ttf@14	0.9				1:f		1:5,1:5	1:3	0,2				現在ファン数
-ap_s11_tsundere	Tsundere	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	9,154,81,12	1:5	13,155,76,9	TitanOne-Regular.ttf@11	1		l		1:1								ツンデレ
-ap_s11_cool	Cool	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	101,154,81,12	4:4	105,155,76,9	TitanOne-Regular.ttf@11	1		l		4:1								クール
-ap_s11_peppy	Peppy	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	9,178,81,12	2:4	13,179,76,9	TitanOne-Regular.ttf@11	1		l		2:1								元気
-ap_s11_moe	Moe	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	101,178,81,12	5:5	105,179,76,9	TitanOne-Regular.ttf@11	1		l		5:1								萌え
-ap_s11_graceful	Graceful	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	9,202,81,12	3:4	13,203,76,9	TitanOne-Regular.ttf@11	1		l		3:1								可憐
-ap_s11_mystic	Mystic	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	101,202,81,12	6:4	105,203,76,9	TitanOne-Regular.ttf@11	1		l		6:1								不思議
-ap_s12_tsundere	Tsundere	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	9,42,81,12	1:5	13,43,76,9	TitanOne-Regular.ttf@11	1		l		1:1								ツンデレ
-ap_s12_cool	Cool	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	101,42,81,12	4:4	105,43,76,9	TitanOne-Regular.ttf@11	1		l		4:1								クール
-ap_s12_peppy	Peppy	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	9,66,81,12	2:4	13,67,76,9	TitanOne-Regular.ttf@11	1		l		2:1								元気
-ap_s12_moe	Moe	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	101,66,81,12	5:5	105,67,76,9	TitanOne-Regular.ttf@11	1		l		5:1								萌え
-ap_s12_graceful	Graceful	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	9,90,81,12	3:4	13,91,76,9	TitanOne-Regular.ttf@11	1		l		3:1								可憐
-ap_s12_mystic	Mystic	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	101,90,81,12	6:4	105,91,76,9	TitanOne-Regular.ttf@11	1		l		6:1								不思議
+ap_s11_tsundere	Tsundere	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	9,154,81,12	1:5	13,155,76,9	TitanOne-Regular.ttf@10	0.7		l		1:1								ツンデレ
+ap_s11_cool	Cool	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	101,154,81,12	4:4	105,155,76,9	TitanOne-Regular.ttf@10	0.7		l		4:1								クール
+ap_s11_peppy	Peppy	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	9,178,81,12	2:4	13,179,76,9	TitanOne-Regular.ttf@10	0.7		l		2:1								元気
+ap_s11_moe	Moe	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	101,178,81,12	5:5	105,179,76,9	TitanOne-Regular.ttf@10	0.7		l		5:1								萌え
+ap_s11_graceful	Graceful	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	9,202,81,12	3:4	13,203,76,9	TitanOne-Regular.ttf@10	0.7		l		3:1								可憐
+ap_s11_mystic	Mystic	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s11	101,202,81,12	6:4	105,203,76,9	TitanOne-Regular.ttf@10	0.7		l		6:1								不思議
+ap_s12_tsundere	Tsundere	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	9,42,81,12	1:5	13,43,76,9	TitanOne-Regular.ttf@10	0.7		l		1:1								ツンデレ
+ap_s12_cool	Cool	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	101,42,81,12	4:4	105,43,76,9	TitanOne-Regular.ttf@10	0.7		l		4:1								クール
+ap_s12_peppy	Peppy	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	9,66,81,12	2:4	13,67,76,9	TitanOne-Regular.ttf@10	0.7		l		2:1								元気
+ap_s12_moe	Moe	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	101,66,81,12	5:5	105,67,76,9	TitanOne-Regular.ttf@10	0.7		l		5:1								萌え
+ap_s12_graceful	Graceful	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	9,90,81,12	3:4	13,91,76,9	TitanOne-Regular.ttf@10	0.7		l		3:1								可憐
+ap_s12_mystic	Mystic	Bg/contest_main_bg_s0:m=Bg/contest_main_bg_s12	101,90,81,12	6:4	105,91,76,9	TitanOne-Regular.ttf@10	0.7		l		6:1								不思議
 ok_c01	OK	Bg/contest_main_obj_m:c01	0,0,48,30	under:4	4,3,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
 ok_c02	OK	Bg/contest_main_obj_m:c02	0,0,48,30	under:4	4,3,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
 ok_c03	OK	Bg/contest_main_obj_m:c03	0,0,48,30	under:4	4,3,40,15	button	1				1:8	1:4	1:1,1:c	1:d	0,2				決定

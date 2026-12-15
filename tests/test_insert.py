@@ -67,7 +67,8 @@ def test_full_rom_verification_and_counts(built):
     )
     assert ok, "\n".join(errs)
     assert stats["scra"] == 176
-    assert stats["gfx"] == 421  # +Bg/status_bg_s.NSCR: the phase 8 stat labels needed 7 new tiles
+    # 421 + phase 8 round 3: the shop "How many?" prompt sheet (Bg/shop_bg_s1) and the day-screen logo (Bg/today_bg)
+    assert stats["gfx"] == 423
     assert stats["tex"] == 14
     assert stats["arm9_verified"] > 0
 
