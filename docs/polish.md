@@ -2123,3 +2123,6 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] sys_uranai#0219 - 「早死にしそうな職業」 suggests a profession that shortens one's life - "Get you killed young" implies a more specific cause of death - Doesn't it seem like being a butler takes years off your life?
 - [ ] sys_uranai#0226 - 「真実はひとつです！」 echoes Detective Conan's catchphrase - The literal translation misses the recognizable English catchphrase - One truth prevails!
 - [ ] sys_uranai#0235 - 「すき焼きの基本はやっぱり豚肉ですよね」 confidently assumes pork is standard - "The basic choice" weakens the understated food joke - You have to use pork for sukiyaki, right?
+- [ ] adv_op_00#0016 - Hayate names the game before revealing its protagonist - Title differs from the glossary's established wording - `In "Ojousama Produce Operation: Be Dyed in My Colors!"...`
+- [ ] adv_op_01#0006 - Hayate sheepishly admits his disappointment - The sing-song tilde weakens his embarrassed hesitation - `I'd hoped you'd spare me this one... Just kidding.`
+- [ ] adv_op_01#0028 - Hayate announces the game title again - Align both appearances with the glossary while preserving the explicit breaks - `Now, Hayate the Combat Butler!@n"Ojousama Produce Operation:@nBe Dyed in My Colors!"`

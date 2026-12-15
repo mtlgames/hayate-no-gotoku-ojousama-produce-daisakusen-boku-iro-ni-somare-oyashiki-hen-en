@@ -80,7 +80,7 @@
    "off": 694,
    "bytes": 50,
    "jp": "失敗の確率が低い、確実な@nプロデュースを行います。",
-   "en": "you'll produce her reliably, with a low chance of failure."
+   "en": "there's very little chance of failure."
   },
   {
    "id": "sys_tut_00#0011",
@@ -128,7 +128,7 @@
    "off": 950,
    "bytes": 80,
    "jp": "失敗は多いですが、うまくいけばパラメーターをドーンとアップ@nさせる事ができます！",
-   "en": "you'll fail often, but when you succeed, her parameters will shoot way up!"
+   "en": "you'll fail often, but get it right and those parameters shoot way up!"
   },
   {
    "id": "sys_tut_00#0017",
@@ -208,7 +208,7 @@
    "off": 1478,
    "bytes": 90,
    "jp": "パラメーターの変化によっては、お嬢様の属性が変わってしまう@n場合がありますので、ご注意を。",
-   "en": "Be careful: depending on how her parameters change, your ojousama's type may change."
+   "en": "Careful! A change in parameters can change your ojousama's type, too."
   },
   {
    "id": "sys_tut_00#0027",
