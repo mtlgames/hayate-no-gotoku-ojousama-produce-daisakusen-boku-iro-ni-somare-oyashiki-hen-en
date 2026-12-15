@@ -23,6 +23,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
 
+# status_bg_m keeps the six TYPE badges in its bare tile sheet (patched into the map at run time); until tools/gfx.py
+# lists it in SHEET_TOO this wrapper does
+gfx.SHEET_TOO.add("Bg/status_bg_m")
 _files = None
 _views = {}
 _orig_draw_row = gfx.draw_row

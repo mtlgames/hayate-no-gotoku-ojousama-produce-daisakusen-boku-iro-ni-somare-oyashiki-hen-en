@@ -341,7 +341,8 @@ FOREIGN_MAPS = {
 # engine copies into the top-screen map at run time, so the sheet ("t") is a view beside its maps.
 # myroom_bg_s1-3 keep the six TYPE badges (tiles 480+), which the game patches into the map at run time;
 # rentalshop_bg_m keeps the twelve type bars (colour and pale) it copies into the POW panel.
-SHEET_TOO = {"Bg/adv_bg_m", "Bg/myroom_bg_s1", "Bg/myroom_bg_s2", "Bg/myroom_bg_s3", "Bg/rentalshop_bg_m"}
+SHEET_TOO = {"Bg/adv_bg_m", "Bg/myroom_bg_s1", "Bg/myroom_bg_s2", "Bg/myroom_bg_s3", "Bg/rentalshop_bg_m",
+             "Bg/status_bg_m"}  # status_bg_m: the same six TYPE badges for the status screen
 
 
 def views_of(files, key):

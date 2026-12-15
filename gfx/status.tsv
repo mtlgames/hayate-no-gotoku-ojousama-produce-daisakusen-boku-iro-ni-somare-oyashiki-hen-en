@@ -55,3 +55,4 @@ bgs_stat11_hi		Bg/status_bg_s:m	119,132,63,9	115												(band)
 bgs_stat11	Cuteness	Bg/status_bg_s:m	119,141,63,5	173	122,132,37,12	LiberationSans-Bold.ttf@11	0.75	7								かわいさ				
 bgs_wearing	Wearing	Bg/status_bg_s:m	6,148,72,24	mode	8,150,64,16	LilitaOne-Regular.ttf@14	1.0	238		119,92	27	0,2				着ている服				near
 bgs_details	Details	Bg/status_bg_s:m	5,175,32,22	mode	6,177,40,16	LilitaOne-Regular.ttf@14	0.85	238		119,92	27	0,2				詳細				near
+bgm_type_sheet		Bg/status_bg_m:t														(TYPE badges)				
