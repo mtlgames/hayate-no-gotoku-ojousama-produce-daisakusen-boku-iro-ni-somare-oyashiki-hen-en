@@ -35,7 +35,7 @@ name_c13	Saki Kijima	Bg/charasel_obj_s:c13	21,0,64,16	0	21,0,64,16	LiberationSan
 type_a_c13		Bg/charasel_obj_s:c13	32,26,56,18;88,44,0,6	0												萌え			
 type_b_c13		Bg/charasel_obj_s:c13	32,44,56,9;32,53,55,2;32,55,53,1	13:b												萌え			
 type_c13	Moe	Bg/charasel_obj_s:c13			33,34,55,13	LiberationSans-Bold.ttf@12	1	13:3	13:5	13:f						萌え			
-name_c14	Wataru	Bg/charasel_obj_s:c14	21,0,64,16	0	21,0,64,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						橘 ワタル			
+name_c14	Wataru Tachibana	Bg/charasel_obj_s:c14	21,0,64,16	0	21,0,64,16	LiberationSans-Bold.ttf@9	0.8	15:1		15:7						橘 ワタル			
 type_a_c14		Bg/charasel_obj_s:c14	32,26,56,18;88,44,0,6	0												ツンデレ			
 type_b_c14		Bg/charasel_obj_s:c14	32,44,56,9;32,53,55,2;32,55,53,1	9:9												ツンデレ			
 type_c14	Tsundere	Bg/charasel_obj_s:c14			33,34,55,13	LiberationSans-Bold.ttf@12	0.95	9:5	9:4	9:f						ツンデレ			
@@ -43,11 +43,11 @@ name_c15	Ayumu	Bg/charasel_obj_s:c15	29,0,48,16	0	29,0,48,16	LiberationSans-Bold
 type_a_c15		Bg/charasel_obj_s:c15	32,26,56,18;88,44,0,6	0												元気			
 type_b_c15		Bg/charasel_obj_s:c15	32,44,56,9;32,53,55,2;32,55,53,1	10:9												元気			
 type_c15	Peppy	Bg/charasel_obj_s:c15			33,34,55,13	LiberationSans-Bold.ttf@12	1	10:3	10:5	10:f						元気			
-name_c16	Izumi	Bg/charasel_obj_s:c16	30,0,48,16	0	30,0,48,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						瀬川 泉			
+name_c16	Izumi Segawa	Bg/charasel_obj_s:c16	30,0,48,16	0	30,0,48,16	LiberationSans-Bold.ttf@9	0.75	15:1		15:7						瀬川 泉			
 type_a_c16		Bg/charasel_obj_s:c16	32,26,56,18;88,44,0,6	0												不思議			
 type_b_c16		Bg/charasel_obj_s:c16	32,44,56,9;32,53,55,2;32,55,53,1	14:a												不思議			
 type_c16	Mystic	Bg/charasel_obj_s:c16			33,34,55,13	LiberationSans-Bold.ttf@12	1	14:2	14:5	14:f						不思議			
-name_c17	Yukiji	Bg/charasel_obj_s:c17	28,0,48,16	0	28,0,48,16	LiberationSans-Bold.ttf@9	1	15:1		15:7						桂 雪路			
+name_c17	Yukiji Katsura	Bg/charasel_obj_s:c17	28,0,48,16	0	28,0,48,16	LiberationSans-Bold.ttf@9	0.75	15:1		15:7						桂 雪路			
 type_a_c17		Bg/charasel_obj_s:c17	32,26,56,18;88,44,0,6	0												元気			
 type_b_c17		Bg/charasel_obj_s:c17	32,44,56,9;32,53,55,2;32,55,53,1	10:9												元気			
 type_c17	Peppy	Bg/charasel_obj_s:c17			33,34,55,13	LiberationSans-Bold.ttf@12	1	10:3	10:5	10:f						元気			

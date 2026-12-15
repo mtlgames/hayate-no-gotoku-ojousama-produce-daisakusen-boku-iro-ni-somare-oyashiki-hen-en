@@ -69,12 +69,23 @@ def review(stem, spec):
     return stem, rc, out[-300:]
 
 
+def findings(stem, sections=("Critical", "Important")):
+    """[(id, note, suggestion)] with grouped ids (`a, #b, #c - ...`) expanded; unparsed lines raise."""
+    found = parse((REPORTS / f"{stem}.md").read_text(encoding="utf-8"))
+    out = []
+    for sec in sections:
+        for f in found[sec]:
+            if not f["ids"]:
+                raise SystemExit(f"{stem}.md:{f['line']}: cannot parse finding, handle it by hand: {f['raw']}")
+            out += [(i, f["note"], f["suggestion"]) for i in f["ids"]]
+    return out
+
+
 def fix(stems):
     for stem in stems:
-        found = parse((REPORTS / f"{stem}.md").read_text(encoding="utf-8"))
         good = 0
         for sec in ("Critical", "Important"):
-            for i, note, sug in found[sec]:
+            for i, note, sug in findings(stem, (sec,)):
                 one = ROOT / "work/review/story.one.tsv"
                 one.write_text(f"{i}\t{sug}\n", encoding="utf-8", newline="\n")
                 rc, out = run("tools/batches.py", "fix", str(one), "--dry") if sug else (1, "no suggestion")
@@ -116,8 +127,7 @@ def blocks(stem):
 def recheck(stem, spec):
     """Independent check that the last report's Critical/Important findings are fixed in the current chapter file;
     when they all are, records verdicts/<stem>.recheck.tsv as fixed (qa_gate reads the newest line per id)."""
-    found = parse((REPORTS / f"{stem}.md").read_text(encoding="utf-8"))
-    items = found["Critical"] + found["Important"]
+    items = findings(stem)
     order, body = blocks(stem)
     pos = {i: n for n, i in enumerate(order)}
     parts = [RECHECK, "# Findings\n"]

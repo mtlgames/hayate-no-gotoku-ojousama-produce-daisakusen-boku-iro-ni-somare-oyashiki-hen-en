@@ -318,10 +318,162 @@ def draw_badge(img, text):
             px[x0 + x, y0 + y] = min(grey, key=lambda g: abs(g[0] - v))[1]
 
 
+# ------------------------------------------------------------------ effect props with lettering (Model/eff_obj_*)
+# These A3I5 textures are stored the way the DS draws them; the player holds the DS sideways, so the upright picture
+# is the texture turned 90 degrees counter-clockwise (the bottle's 酒 lies on its side in the file). Each one is
+# redrawn upright (RGBA, colours from the texture's own palette) and turned back; encode() snaps to the palette.
+
+def _aa_text(text, font_px, font=BADGE_FONT, SS=4):
+    """Antialiased L mask of `text`, cropped to ink."""
+    from PIL import ImageDraw, ImageFont
+    f = ImageFont.truetype(str(ROOT / "fonts" / font), font_px * SS)
+    box = f.getbbox(text)
+    big = Image.new("L", (box[2] - box[0] + 4 * SS, box[3] - box[1] + 4 * SS), 0)
+    ImageDraw.Draw(big).text((2 * SS - box[0], 2 * SS - box[1]), text, font=f, fill=255)
+    big = big.crop(big.getbbox())
+    return big.resize((max(1, round(big.width / SS)), max(1, round(big.height / SS))), Image.Resampling.BOX)
+
+
+def _blend(px, x, y, colour, a):
+    if a <= 0:
+        return
+    r, g, b, al = px[x, y]
+    px[x, y] = (round(r + (colour[0] - r) * a), round(g + (colour[1] - g) * a), round(b + (colour[2] - b) * a), al)
+
+
+def _stamp(img, mask, centre, colour, rotate=0.0, outline=None):
+    """Paint an L mask (optionally rotated counter-clockwise, with a 1 px outline colour) centred at `centre`."""
+    from PIL import ImageFilter
+    if rotate:
+        big = mask.resize((mask.width * 4, mask.height * 4), Image.Resampling.BICUBIC).rotate(
+            rotate, resample=Image.Resampling.BICUBIC, expand=True)
+        mask = big.resize((max(1, round(big.width / 4)), max(1, round(big.height / 4))), Image.Resampling.BOX)
+    x0, y0 = round(centre[0] - mask.width / 2), round(centre[1] - mask.height / 2)
+    px = img.load()
+    layers = []
+    if outline is not None:
+        hard = mask.point(lambda v: 255 if v >= 90 else 0)
+        pad = Image.new("L", (mask.width + 4, mask.height + 4), 0)
+        pad.paste(hard, (2, 2))
+        layers.append((pad.filter(ImageFilter.MaxFilter(3)), outline, -2))
+    layers.append((mask, colour, 0))
+    for m, col, off in layers:
+        for y in range(m.height):
+            for x in range(m.width):
+                X, Y = x0 + x + off, y0 + y + off
+                if 0 <= X < img.width and 0 <= Y < img.height and px[X, Y][3]:
+                    _blend(px, X, Y, col, min(1.0, m.getpixel((x, y)) / 255 * 1.4))
+
+
+def draw_talisman(tex):
+    """eff_obj_022: an exorcism charm (ofuda), 御 above its knot and 悪霊退散 between the two long strokes.
+    -> 御 wiped, BEGONE stacked in the column."""
+    img = tex.transpose(Image.Transpose.ROTATE_90)
+    px = img.load()
+    WHITE, RED = (255, 255, 255), (239, 24, 33)
+    for y0, y1 in ((19, 26), (50, 107)):           # 御 (the knot starts at row 27); the column between the strokes
+        for y in range(y0, y1):
+            for x in range(55, 73):
+                r, g, b, a = px[x, y]
+                if a and (r - b > 20 or g < 230):
+                    px[x, y] = (*WHITE, a)
+    word, step = "BEGONE", 9.6
+    top = 79 - step * (len(word) - 1) / 2
+    for i, ch in enumerate(word):
+        _stamp(img, _aa_text(ch, 10, "LiberationSans-Bold.ttf"), (64.0, top + i * step), RED)
+    return img.transpose(Image.Transpose.ROTATE_270)
+
+
+def draw_ring(tex):
+    """eff_obj_034: nine old-style numerals (弐, 参, 四, 五, 七, 八, 九 ...) in a ring, crimson with a white edge in a
+    soft purple halo, tops toward the centre. -> the whole texture redrawn: digits 1-9 at the same nine places,
+    clockwise from the top as the player sees it, upright (a 9 turned over would read 6), same colours and halo."""
+    import math
+    from PIL import ImageFilter
+    img = tex.transpose(Image.Transpose.ROTATE_90)
+    px = img.load()
+    W, H = img.size
+    PURPLE, WHITE, CRIMSON = (165, 107, 198), (255, 255, 255), (214, 49, 74)
+    glyph = [(x, y) for y in range(H) for x in range(W) if px[x, y][3] == 255 and px[x, y][0] > px[x, y][2] + 10]
+    cx = sum(x for x, _ in glyph) / len(glyph)
+    cy = sum(y for _, y in glyph) / len(glyph)
+    radius = sum(math.hypot(x - cx, y - cy) for x, y in glyph) / len(glyph)
+    # the nine places sit 40 degrees apart: their phase is the circular mean of 9 x angle
+    ang = [math.atan2(x - cx, -(y - cy)) for x, y in glyph]
+    phase = math.atan2(sum(math.sin(9 * a) for a in ang), sum(math.cos(9 * a) for a in ang)) / 9
+    places = sorted((phase + math.radians(40 * n)) % (2 * math.pi) for n in range(9))   # clockwise from the top
+    cover = Image.new("L", (W, H), 0)               # crimson ink; the white edge and the halo grow from it
+    for k, t in enumerate(places):
+        x, y = cx + radius * math.sin(t), cy - radius * math.cos(t)
+        m = _aa_text(str(k + 1), 27, "LiberationSans-Bold.ttf")
+        cover.paste(m, (round(x - m.width / 2), round(y - m.height / 2)), m)
+    hard = cover.point(lambda v: 255 if v >= 90 else 0)
+    edge = hard.filter(ImageFilter.MaxFilter(3))
+    halo = [edge]
+    for _ in range(4):
+        halo.append(halo[-1].filter(ImageFilter.MaxFilter(3)))
+    out = Image.new("RGBA", (W, H), (*PURPLE, 0))
+    op = out.load()
+    alpha = {0: 255, 1: 255, 2: 218, 3: 145, 4: 72}  # halo rings from the white edge outwards
+    for y in range(H):
+        for x in range(W):
+            ring = next((k for k, m in enumerate(halo) if m.getpixel((x, y))), None)
+            if ring is None:
+                continue
+            if ring == 0:
+                c = cover.getpixel((x, y)) / 255
+                col = tuple(round(WHITE[i] + (CRIMSON[i] - WHITE[i]) * min(1.0, c * 1.3)) for i in range(3))
+                op[x, y] = (*col, 255)
+            else:
+                op[x, y] = (*PURPLE, alpha[ring])
+    return out.transpose(Image.Transpose.ROTATE_270), radius
+
+
+def draw_bottle(tex):
+    """eff_obj_039: a bottle with 酒 in an orange oval stamp. -> SAKE in the oval."""
+    img = tex.transpose(Image.Transpose.ROTATE_90)
+    px = img.load()
+    W, H = img.size
+    ORANGE, CREAM = (189, 74, 0), (255, 222, 189)
+    # the stamp's oranges (189,74,0) (214,115,41) (222,148,99); the bottle's brown outline (173,123,66) is not one
+    # (a few edge pixels of the bottle match too: look only round the label, upright x 32-95, y 40-89)
+    stamp = [(x, y) for y in range(40, 90) for x in range(32, 96)
+             if px[x, y][3] == 255 and px[x, y][0] > 180 and px[x, y][1] < 160 and px[x, y][2] < 110]
+    xs, ys = [p[0] for p in stamp], [p[1] for p in stamp]
+    cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    rx, ry = (max(xs) - min(xs)) / 2, (max(ys) - min(ys)) / 2
+    for y in range(H):                             # the kanji runs into the ring: wipe both, then draw a new ring
+        for x in range(W):
+            r, g, b, a = px[x, y]
+            if a and ((x - cx) / (rx + 1.5)) ** 2 + ((y - cy) / (ry + 1.5)) ** 2 <= 1 and b < 180:
+                px[x, y] = (*CREAM, a)
+    from PIL import ImageDraw
+    SS = 4
+    ring = Image.new("L", (W * SS, H * SS), 0)
+    ImageDraw.Draw(ring).ellipse([((cx - rx + 0.5) * SS, (cy - ry + 0.5) * SS),
+                                  ((cx + rx + 0.5) * SS, (cy + ry + 0.5) * SS)], outline=255, width=round(2.2 * SS))
+    ring = ring.resize((W, H), Image.Resampling.BOX)
+    _stamp(img, ring, (W / 2, H / 2), ORANGE)
+    _stamp(img, _aa_text("SAKE", 11, "LiberationSans-Bold.ttf"), (cx + 0.5, cy + 0.5), ORANGE)
+    return img.transpose(Image.Transpose.ROTATE_270)
+
+
+EFFECTS = {"Model/eff_obj_022.nsbmd": draw_talisman, "Model/eff_obj_034.nsbmd": lambda t: draw_ring(t)[0],
+           "Model/eff_obj_039.nsbmd": draw_bottle}
+
+
 def draw_all(files, out=OUT):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
     made = []
+    for name, fn in EFFECTS.items():
+        data = files[name]
+        info = parse(data)
+        tex = info["textures"][0]
+        img = fn(decode(data, info, tex).convert("RGBA"))
+        p = out / png_name(name, tex["name"])
+        img.save(p)
+        made.append(p)
     for n, text in enumerate(BADGES):
         name = f"1Body/b_039_{n:02d}.nsbmd"
         data = files[name]

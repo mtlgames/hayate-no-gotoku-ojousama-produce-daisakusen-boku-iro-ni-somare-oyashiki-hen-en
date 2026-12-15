@@ -63,16 +63,16 @@ bg_dm_s6		Bg/network_datamanagement_bg_s4:m=Bg/network_datamanagement_bg_s6	255,
 bg_dg_s		Bg/network_dataget_bg_s:m	255,255,1,1	0												データ受信
 bg_dg_s4		Bg/network_dataget_bg_s:m=Bg/network_dataget_bg_s4	255,255,1,1	0												データ受信
 bg_dg_s2		Bg/network_dataget_bg_s2:m	255,255,1,1	0												データ受信
-dm_n_nagi	Nagi	Bg/network_datamanagement_obj_m:c10	0,0,72,16	0	0,1,72,14	plain	1	1:f		1:1,1:1						三千院ナギ
+dm_n_nagi	Nagi Sanzenin	Bg/network_datamanagement_obj_m:c10	0,0,72,16	0	0,1,72,14	LiberationSans-Bold.ttf@11	0.9	1:f		1:1,1:1						三千院ナギ
 dm_n_maria	Maria	Bg/network_datamanagement_obj_m:c11	0,0,40,16	0	0,1,40,14	plain	1	1:f		1:1,1:1						マリア
-dm_n_hinagiku	Hinagiku	Bg/network_datamanagement_obj_m:c12	0,0,72,16	0	0,1,72,14	plain	1	1:f		1:1,1:1						桂ヒナギク
-dm_n_isumi	Isumi	Bg/network_datamanagement_obj_m:c13	0,0,72,16	0	0,1,72,14	plain	1	1:f		1:1,1:1						鷺ノ宮伊澄
-dm_n_sakuya	Sakuya	Bg/network_datamanagement_obj_m:c14	0,0,64,16	0	0,1,64,14	plain	1	1:f		1:1,1:1						愛沢咲夜
-dm_n_wataru	Wataru	Bg/network_datamanagement_obj_m:c15	0,0,64,16	0	0,1,64,14	plain	1	1:f		1:1,1:1						橘ワタル
-dm_n_saki	Saki	Bg/network_datamanagement_obj_m:c16	0,0,56,16	0	0,1,56,14	plain	1	1:f		1:1,1:1						貴嶋サキ
+dm_n_hinagiku	Hinagiku Katsura	Bg/network_datamanagement_obj_m:c12	0,0,72,16	0	0,1,72,14	LiberationSans-Bold.ttf@10	0.85	1:f		1:1,1:1						桂ヒナギク
+dm_n_isumi	Isumi Saginomiya	Bg/network_datamanagement_obj_m:c13	0,0,72,16	0	0,1,72,14	LiberationSans-Bold.ttf@10	0.8	1:f		1:1,1:1						鷺ノ宮伊澄
+dm_n_sakuya	Sakuya Aizawa	Bg/network_datamanagement_obj_m:c14	0,0,64,16	0	0,1,64,14	LiberationSans-Bold.ttf@10	0.85	1:f		1:1,1:1						愛沢咲夜
+dm_n_wataru	Wataru Tachibana	Bg/network_datamanagement_obj_m:c15	0,0,64,16	0	0,1,64,14	LiberationSans-Bold.ttf@8	0.85	1:f		1:1,1:1						橘ワタル
+dm_n_saki	Saki Kijima	Bg/network_datamanagement_obj_m:c16	0,0,56,16	0	0,1,56,14	LiberationSans-Bold.ttf@11	0.9	1:f		1:1,1:1						貴嶋サキ
 dm_n_yukiji	Yukiji	Bg/network_datamanagement_obj_m:c17	0,0,48,16	0	0,1,48,14	plain	1	1:f		1:1,1:1						桂雪路
 dm_n_ayumu	Ayumu	Bg/network_datamanagement_obj_m:c18	0,0,48,16	0	0,1,48,14	plain	1	1:f		1:1,1:1						西沢歩
-dm_n_izumi	Izumi	Bg/network_datamanagement_obj_m:c19	0,0,48,16	0	0,1,48,14	plain	1	1:f		1:1,1:1						瀬川泉
+dm_n_izumi	Izumi Segawa	Bg/network_datamanagement_obj_m:c19	0,0,48,16	0	0,1,48,14	LiberationSans-Bold.ttf@9	0.75	1:f		1:1,1:1						瀬川泉
 dm_n_hermione	Hermione	Bg/network_datamanagement_obj_m:c20	0,0,88,16	0	0,1,88,14	plain	1	1:f		1:1,1:1						ハーマイオニー
 dm_m_all	Go All Out!	Bg/network_datamanagement_obj_m:c42	0,0,104,16	0	0,1,104,14	TitanOne-Regular.ttf@13	0.9	2:3		2:f,2:f						とにかくぜんりょく！
 dm_m_def	Defense First!	Bg/network_datamanagement_obj_m:c43	0,0,96,16	0	0,1,96,14	TitanOne-Regular.ttf@13	0.9	3:5		3:f,3:f						ぼうぎょがだいじ！

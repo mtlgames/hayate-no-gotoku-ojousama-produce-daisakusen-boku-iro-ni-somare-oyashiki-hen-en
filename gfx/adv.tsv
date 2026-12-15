@@ -10,7 +10,7 @@ loc03	Hakuo Academy Courtyard	Bg/adv_bg_m:t	9,51,142,13	5	9,50,142,13	Liberation
 loc04_top		Bg/adv_bg_m:t	9,65,142,2	3												白皇学院　教室			
 loc04	Hakuo Academy Classroom	Bg/adv_bg_m:t	9,67,142,13	5	9,66,142,13	LiberationSans-Bold.ttf@10	1.0	14								白皇学院　教室			
 loc05_top		Bg/adv_bg_m:t	9,81,142,2	3												白皇学院　生徒会室			
-loc05	Hakuo Acad. Student Council Room	Bg/adv_bg_m:t	9,83,142,13	5	9,82,142,13	LiberationSans-Bold.ttf@10	0.81	14								白皇学院　生徒会室			
+loc05	Hakuo Academy Student Council Room	Bg/adv_bg_m:t	9,83,142,13	5	9,82,142,13	LiberationSans-Bold.ttf@10	0.75	14								白皇学院　生徒会室			
 loc06_top		Bg/adv_bg_m:t	9,97,142,2	3												白皇学院　時計塔			
 loc06	Hakuo Academy Clock Tower	Bg/adv_bg_m:t	9,99,142,13	5	9,98,142,13	LiberationSans-Bold.ttf@10	0.97	14								白皇学院　時計塔			
 loc07_top		Bg/adv_bg_m:t	9,113,142,2	3												白皇学院　講堂			

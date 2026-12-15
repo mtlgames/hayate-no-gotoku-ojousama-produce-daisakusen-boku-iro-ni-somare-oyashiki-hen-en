@@ -1,5 +1,6 @@
-"""Redraw the text painted into two event stills: the cake plate message (Bg/cg_013_r) and the manga cover
-(bga/cg_032_r). Both are 8bpp antialiased art, so like tools/gfx_locations.py this paints RGB text over the retail
+"""Redraw the text painted into three event stills: the cake plate message (Bg/cg_013_r), the hiragana practice
+sheets on the floor (bga/cg_022_r) and the manga cover (bga/cg_032_r). Sources are the retail views extracted into
+work/gfx/src/<stem>/ (`tools/gfx.py extract bga/cg_022_r --out work/gfx/src/cg_022_r`). Both are 8bpp antialiased art, so like tools/gfx_locations.py this paints RGB text over the retail
 PNGs and snaps every touched pixel to the nearest palette colour. Run after
 `python -X utf8 tools/gfx.py render cg` (which writes the untouched views and deletes stale PNGs):
     python -X utf8 tools/gfx_cg.py              # writes gfx/out/cg/*.png
@@ -152,7 +153,65 @@ def cg_032_r():
     cv.save("bga__cg_032_r.m.png", OUT)
 
 
+# ------------------------------------------------------------------ cg_022_r brush kana on the papers on the floor
+# Three sheets of hiragana practice lie by the drawer (right half). The kana are erased from inside each sheet (the
+# sheet outlines and the shadow where sheet A overlaps B stay) and lettered again as English handwriting practice,
+# along each sheet's own slant. The left half's paper holds only unreadable specks and is left alone.
+PAPERS = {   # polygon (upright px), text, centre, angle (degrees counter-clockwise), size
+    "A": ([(131, 203), (144, 183), (178, 162), (192, 160), (192, 188), (158, 207)], "abc", (170.0, 184.0), 24.0, 14),
+    "B": ([(141, 209), (158, 208), (192, 202), (192, 228), (141, 241)], "def", (167.0, 222.0), 14.0, 14),
+    "C": ([(122, 256), (127, 246), (192, 243), (192, 256)], "mno", (152.0, 252.0), 2.0, 13),
+}
+
+
+def inside(poly, xx, yy, margin):
+    """Points inside a convex polygon (any winding) and at least `margin` px from every edge."""
+    sign = None
+    ok = np.ones(xx.shape, bool)
+    n = len(poly)
+    area = sum(poly[i][0] * poly[(i + 1) % n][1] - poly[(i + 1) % n][0] * poly[i][1] for i in range(n))
+    sign = 1 if area > 0 else -1
+    for i in range(n):
+        (x0, y0), (x1, y1) = poly[i], poly[(i + 1) % n]
+        ex, ey = x1 - x0, y1 - y0
+        d = (ex * (yy - y0) - ey * (xx - x0)) * sign / np.hypot(ex, ey)
+        ok &= d >= margin
+    return ok
+
+
+def cg_022_r():
+    cv = Canvas(SRC / "cg_022_r/bga__cg_022_r.m.png")
+    H, W = cv.H, cv.W
+    rgb = cv.rgb().astype(int)
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    lum = (r + g + b) / 3
+    yy, xx = np.mgrid[0:H, 0:W]
+    # brush ink is 8-35 luminance and neutral; the grey sheet outlines and the shadow where A overlaps B are 75-130,
+    # the carpet is blue (b - r >= 40). The drawer corner at the top left is the only other near-black.
+    floor = b - r >= 38
+    area = (xx >= 128) & (yy >= 158) & ~((xx < 146) & (yy < 170))
+    core = area & (lum < 55) & ~floor
+    soft = core.copy()
+    soft[1:] |= core[:-1]
+    soft[:-1] |= core[1:]
+    soft[:, 1:] |= core[:, :-1]
+    soft[:, :-1] |= core[:, 1:]
+    erase = core | (soft & area & ~floor & (lum < 150))
+    sheet = (lum >= 150) & ~floor
+    cv.inpaint(erase, ok=sheet & ~erase)
+    rgb = cv.rgb().astype(int)
+    paper = ((rgb.sum(2) / 3) >= 140) & (rgb[..., 2] - rgb[..., 0] < 38)
+    INK = (22, 22, 34)
+    for key, (poly, text, centre, angle, px) in PAPERS.items():
+        flat = flat_text(text, "LiberationSans-Bold.ttf", px)
+        layer = np.array(place((W, H), flat, centre, angle)) * inside(poly, xx, yy, 0.0) * paper
+        cv.paint(Image.fromarray(layer.astype(np.uint8)), INK, gain=1.6)
+    cv.save("bga__cg_022_r.m.png", OUT)
+    return int(erase.sum())
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     print("cg_013_r", cg_013_r())
     cg_032_r()
+    print("cg_022_r erased", cg_022_r())

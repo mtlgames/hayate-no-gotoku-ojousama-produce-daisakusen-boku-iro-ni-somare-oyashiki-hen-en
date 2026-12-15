@@ -1,13 +1,13 @@
 id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
-nf_n_nagi	Nagi	Bg/network_fight_obj_s:c00	0,0,80,16	0	0,1,80,14	plain	1	6:1		6:7,6:7						三千院ナギ
+nf_n_nagi	Nagi Sanzenin	Bg/network_fight_obj_s:c00	0,0,80,16	0	0,1,80,14	LiberationSans-Bold.ttf@11	1	6:1		6:7,6:7						三千院ナギ
 nf_n_maria	Maria	Bg/network_fight_obj_s:c01	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						マリア
-nf_n_hinagiku	Hinagiku	Bg/network_fight_obj_s:c02	0,0,80,16	0	0,1,80,14	plain	1	6:1		6:7,6:7						桂ヒナギク
-nf_n_sakuya	Sakuya	Bg/network_fight_obj_s:c03	0,0,64,16	0	0,1,64,14	plain	1	6:1		6:7,6:7						愛沢咲夜
-nf_n_isumi	Isumi	Bg/network_fight_obj_s:c04	0,0,80,16	0	0,1,80,14	plain	1	6:1		6:7,6:7						鷺ノ宮伊澄
-nf_n_saki	Saki	Bg/network_fight_obj_s:c05	0,0,64,16	0	0,1,64,14	plain	1	6:1		6:7,6:7						貴嶋サキ
-nf_n_wataru	Wataru	Bg/network_fight_obj_s:c06	0,0,64,16	0	0,1,64,14	plain	1	6:1		6:7,6:7						橘ワタル
+nf_n_hinagiku	Hinagiku Katsura	Bg/network_fight_obj_s:c02	0,0,80,16	0	0,1,80,14	LiberationSans-Bold.ttf@11	0.85	6:1		6:7,6:7						桂ヒナギク
+nf_n_sakuya	Sakuya Aizawa	Bg/network_fight_obj_s:c03	0,0,64,16	0	0,1,64,14	LiberationSans-Bold.ttf@10	0.85	6:1		6:7,6:7						愛沢咲夜
+nf_n_isumi	Isumi Saginomiya	Bg/network_fight_obj_s:c04	0,0,80,16	0	0,1,80,14	LiberationSans-Bold.ttf@11	0.8	6:1		6:7,6:7						鷺ノ宮伊澄
+nf_n_saki	Saki Kijima	Bg/network_fight_obj_s:c05	0,0,64,16	0	0,1,64,14	LiberationSans-Bold.ttf@11	1	6:1		6:7,6:7						貴嶋サキ
+nf_n_wataru	Wataru Tachibana	Bg/network_fight_obj_s:c06	0,0,64,16	0	0,1,64,14	LiberationSans-Bold.ttf@8	0.85	6:1		6:7,6:7						橘ワタル
 nf_n_ayumu	Ayumu	Bg/network_fight_obj_s:c07	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						西沢歩
-nf_n_izumi	Izumi	Bg/network_fight_obj_s:c08	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						瀬川泉
+nf_n_izumi	Izumi Segawa	Bg/network_fight_obj_s:c08	0,0,48,16	0	0,1,48,14	LiberationSans-Bold.ttf@9	0.75	6:1		6:7,6:7						瀬川泉
 nf_n_yukiji	Yukiji	Bg/network_fight_obj_s:c09	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						桂雪路
 nf_n_hermione	Hermione	Bg/network_fight_obj_s:c10	0,0,96,16	0	0,1,96,14	plain	1	6:1		6:7,6:7						ハーマイオニー
 nf_unit		Bg/network_fight_obj_s:c22	0,0,16,16	0												人

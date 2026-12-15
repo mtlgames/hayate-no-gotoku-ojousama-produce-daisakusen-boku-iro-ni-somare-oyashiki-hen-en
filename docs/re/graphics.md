@@ -77,6 +77,25 @@ redraw queue and inspect each matching material in motion.
 Move IDs in decimal, with leading zeros in filenames, are 002, 004, 005, 007, 009, 010,
 015–018, 021–024, 027–029, 031, 034, 035, 037–040, 043, 046, 047, 049, 051, 052 and 055–087.
 
+**Coverage.** `gfx/survey.tsv` records each asset above that has no redrawn picture (Latin, art
+only, a byte-identical twin) and each named item, with the reason; `tools/survey_audit.py`
+fails on any glob or item that is neither redrawn nor recorded (part of `tools/check_translate.py`).
+Phase 6 review fixes: CG 022 right half (hiragana practice sheets, lettered abc / def / mno;
+the left half's sheet has only illegible specks), the charm `eff_obj_022` (御 / 悪霊退散 ->
+BEGONE, stacked), the numeral ring `eff_obj_034` (old-style numerals -> 1-9, upright, clockwise
+from the top) and the bottle `eff_obj_039` (酒 -> SAKE). The textures are stored as the DS draws
+them; upright is the texture turned 90° counter-clockwise, like the tile art. Redraws in
+`tools/gfx_cg.py` and `tools/gfx_textures.py draw`.
+
+**Short name forms kept (D12).** Full names are used wherever they fit at 9 px or more and read
+cleanly at 4x zoom (status, character select, network screens). Given names stay where the full
+name does not fit legibly: Ayumu in every 48 px slot (status, character select, network data,
+network fight); Yukiji in the two-ring 48 px network slots; Wataru, Izumi, Yukiji and Ayumu on the
+contest-intro plates (Lilita with two outline rings; full names at 9-10 px blur); and the 18 px
+contestant callouts `sp_43`-`sp_59` (given names for all eleven, as the retail callout style;
+Nagi, Saki and Isumi do not fit at a readable size). Widening these OBJ cells is engine work for
+phase 7 if wanted.
+
 ## Limits and import notes
 
 - 312 tiled 4bpp, 272 tiled 8bpp and 18 linear twins (14 8bpp, four 4bpp) in RGCN.

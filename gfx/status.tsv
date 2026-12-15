@@ -4,11 +4,11 @@ name_c01	Maria	Bg/status_obj_m:c01	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf
 name_c02	Hinagiku Katsura	Bg/status_obj_m:c02	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	0.85	2:1		2:7						桂ヒナギク				
 name_c03	Isumi Saginomiya	Bg/status_obj_m:c03	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@10	0.9	2:1		2:7						鷺ノ宮伊澄				
 name_c04	Sakuya Aizawa	Bg/status_obj_m:c04	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@10	0.85	2:1		2:7						愛沢咲夜				
-name_c05	Wataru	Bg/status_obj_m:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@11	1.0	2:1		2:7						橘ワタル				
+name_c05	Wataru Tachibana	Bg/status_obj_m:c05	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@9	0.8	2:1		2:7						橘ワタル				
 name_c06	Saki Kijima	Bg/status_obj_m:c06	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@11	1.0	2:1		2:7						貴嶋サキ				
 name_c07	Ayumu	Bg/status_obj_m:c07	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1.0	2:1		2:7						西沢歩				
-name_c08	Yukiji	Bg/status_obj_m:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1.0	2:1		2:7						桂雪路				
-name_c09	Izumi	Bg/status_obj_m:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1.0	2:1		2:7						瀬川泉				
+name_c08	Yukiji Katsura	Bg/status_obj_m:c08	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75	2:1		2:7						桂雪路				
+name_c09	Izumi Segawa	Bg/status_obj_m:c09	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@9	0.75	2:1		2:7						瀬川泉				
 name_c10	Hermione	Bg/status_obj_m:c10	0,0,96,16	0	0,0,96,16	LiberationSans-Bold.ttf@11	1.0	2:1		2:7						ハーマイオニー				
 mood_c11	Cheerful	Bg/status_obj_m:c11	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@12	1.0	2:1		2:7						じょうきげん				
 mood_c12	So-So	Bg/status_obj_m:c12	0,0,64,16	0	0,0,64,16	LiberationSans-Bold.ttf@12	1.0	2:1		2:7						まあまあ				

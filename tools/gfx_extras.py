@@ -78,11 +78,11 @@ INK = (115, 90, 33)
 # other VRAM data out). The text boxes therefore stay inside the tiles the Japanese lettering covered (x, and the
 # rows of its tile rows).
 PILLS = [
-    ("Previous Track", (40, 19, 110, 12), (40, 17, 107, 16), 0),
+    ("Previous Track", (40, 18, 110, 13), (40, 17, 107, 16), 0),
     ("Play", (40, 44, 32, 12), (40, 42, 32, 16), 0),
-    ("Stop", (40, 69, 32, 12), (40, 67, 32, 16), 0),
-    ("Next Track", (40, 95, 110, 12), (40, 93, 107, 16), 2),
-    ("Play All", (90, 124, 58, 12), (91, 122, 52, 16), 0),
+    ("Stop", (39, 69, 33, 12), (40, 67, 32, 16), 0),
+    ("Next Track", (39, 95, 111, 12), (40, 93, 107, 16), 2),
+    ("Play All", (90, 123, 58, 13), (91, 122, 52, 16), 0),
     ("Loop", (90, 148, 71, 12), (91, 147, 52, 16), -3),
 ]
 ORANGE_TAP = (230, 160, 40)
@@ -112,11 +112,47 @@ def bgm_screen():
     a.save()
 
 
+def regions():
+    """{PNG name: [x,y,w,h]} every rect this pass may change, for `rectcover.py ORIG RECTS --new EN`."""
+    out = {}
+    for stem, view, _text, xl, xr in GLOSSES:
+        rects = [(xl, 23, xr - xl + 1, 11)]          # the white fill is rows 24-32; i dots and g tails reach 23/33
+        if stem == "omake_bg3_s":
+            rects.append((10, 46, 65, 12))
+        out.setdefault(name(stem, view), []).extend(rects)
+    bgm = []
+    for _text, (x, y, w, h), (bx, by, bw, bh), dy in PILLS:
+        x0, y0 = min(x, bx), min(y, by + dy)
+        bgm.append((x0, y0, max(x + w, bx + bw) - x0, max(y + h, by + bh + dy) - y0))
+    bgm += [(2, 122, 44, 40), (2, 195, 127, 44)]     # Tap to switch, the speech bubble
+    out[name("omake_bg_m4", "m")] = bgm
+    return out
+
+
+def check():
+    """rectcover --new on every view this pass rewrites: no pixel may change outside its regions."""
+    import subprocess
+    skill = subprocess.run([sys.executable, str(ROOT / "tools/skill.py")], capture_output=True, text=True,
+                           check=True).stdout.strip()
+    bad = 0
+    for png, rects in regions().items():
+        stem = png.split(".")[0][4:]
+        cmd = [sys.executable, "-X", "utf8", str(Path(skill) / "scripts/rectcover.py"), str(SRC / stem / png),
+               *[",".join(map(str, r)) for r in rects], "--new", str(OUT / png)]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        print(f"{png}: {'ok' if r.returncode == 0 else 'FAIL'} {r.stdout.strip().splitlines()[-1] if r.stdout.strip() else ''}")
+        bad += r.returncode != 0
+    return 1 if bad else 0
+
+
 def main():
+    if sys.argv[1:] == ["check"]:
+        return check()
     glosses()
     bgm_screen()
     nd.clip_footprint("extras")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

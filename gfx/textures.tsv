@@ -10,3 +10,6 @@ id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow
 #tex_badge_08	Izumi	1Body/b_039_08.nsbmd:name								イズミ
 #tex_badge_09	Yukiji	1Body/b_039_09.nsbmd:name								ユキジ
 #tex_badge_10	Hermione	1Body/b_039_10.nsbmd:name								ハーマイオニー
+#tex_eff_022	BEGONE	Model/eff_obj_022.nsbmd:eff_obj_022								御 / 悪霊退散 (charm; tools/gfx_textures.py draw_talisman)
+#tex_eff_034	1-9	Model/eff_obj_034.nsbmd:eff_obj_034								old-style numerals in a ring (draw_ring)
+#tex_eff_039	SAKE	Model/eff_obj_039.nsbmd:eff_obj_039								酒 (bottle label; draw_bottle)

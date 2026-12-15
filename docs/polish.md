@@ -2336,7 +2336,7 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [x] `arm9#11e18c` - Manly Romance? 6 - Same recurring joke - `Manly Romance? 6` - fixed: "A Man's Dream? 6"
 - [x] `arm9#11e1ac` - Manly Romance? 8 - Same recurring joke - `Manly Romance? 8` - fixed: "A Man's Dream? 8"
 - [x] `arm9#11e2bc` - Manly Romance? 1 - Same recurring joke - `Manly Romance? 1` - fixed: "A Man's Dream? 1"
-- [ ] `arm9#1025bc` - Culprit at the punning temple - “Bonnou Temple” loses the localized joke used throughout the voice gallery - `The Perp's at Temptation Temple`
+- [x] `arm9#1025bc` - Culprit at the punning temple - “Bonnou Temple” loses the localized joke used throughout the voice gallery - `The Perp's at Temptation Temple` (waived: the gallery copies now use the move's name "The Culprit's at Bonnou Temple", matching the vtr_034 graphic; story pass 19_system_text)
 - [ ] `arm9#102920` - Underwhelming campfire - Match the gallery's temperature pun - `A Lukewarm Campfire`
 - [ ] adv_op_00#0016 - Hayate names the game before revealing its new hero - The title differs from the glossary and weakens recognition of the title-screen callback - `In "Ojousama Produce Operation: Be Dyed in My Colors!"...`
 - [ ] adv_op_01#0006 - Hayate sheepishly wishes the player had spared him - The sing-song tilde makes his reluctant aside sound teasing - `I'd kind of hoped you'd spare me this one... Just kidding.`
@@ -2563,7 +2563,7 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [x] arm9#11e71c - Chinese Tenshin Burst Fist - Same move changes names within the gallery - `Chinese Tenshin Burst Fist` - waived: all copies are "Tianjin Burst Fist"
 - [x] arm9#102260 - Instakill Ghost Wave - The appeal has three different English names across gameplay and Extras - `Supreme Instakill Ghost Wave` - waived: unified on "Overlord: Instakill Ghost Wave" (覇王 = overlord; matches the redrawn caption)
 - [x] arm9#11ef9c - Instakill Ghost Wave - This gallery entry diverges from the other six recordings - `Supreme Instakill Ghost Wave` - fixed: now "Overlord: Instakill Ghost Wave" like the other copies
-- [ ] arm9#1025bc - The culprit is at Bonnou Temple - The detective parody changes its location name across all seven gallery recordings - `The Perp's at Temptation Temple`
+- [x] arm9#1025bc - The culprit is at Bonnou Temple - The detective parody changes its location name across all seven gallery recordings - `The Perp's at Temptation Temple` (waived: the gallery copies now use the move's name "The Culprit's at Bonnou Temple", matching the vtr_034 graphic; story pass 19_system_text)
 - [ ] arm9#102920 - A decidedly underwhelming campfire - “So-So Campfire” loses the gallery's temperature joke - `A Lukewarm Campfire`
 - [ ] arm9#102bc0 - Mystery transformation - “Metamorphose” breaks continuity with the seven gallery labels - `Mystery Metamorphosis`
 - [ ] arm9#1143cc - Gym outfit without bike shorts - “No Shorts!” obscures the specific bike-shorts gag repeated at #11a624 and #1026f8 - `Gym: No Bike Shorts!`
@@ -2571,3 +2571,34 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] arm9#122354 - The road forms behind me - “I carve my own path” smooths Wataru's boast into a familiar motivational slogan and loses the backwards image - `"The road follows ME!!"`
 - [ ] arm9#122484 - Finally here, you secretary - The uninterrupted exclamation loses Wataru's characteristic pause before the affectionate insult - `"About time... Secretary Boy!"`
 - [ ] arm9#122538 - See? Our fortune is rosy - Restore Sakuya's teasing invitation to agree while retaining the roses callback - `"See? We're comin' up roses!"`
+- [ ] adv_03_09#0026 - Teasing Wataru for getting sentimental - Four dialect markers crowd the opening jab - Gazin' at the stars and sighin'... Since when are you such a sap?
+- [ ] adv_03_17#0122 - Yukiji's impressive self-deception skill - The cumbersome wording slows Sakuya's deadpan punchline - ...Maxed out her self-deception skill... That's an adult for ya.
+- [ ] adv_03_18#0160 - Reflecting on what she learned from the match - “In that sense” slips into essay-like prose - Guess I got a lot outta that match after all.
+- [ ] adv_03_22#0015 - Even the fiftieth viewing teaches something new - “50th-viewing discovery” sounds mechanical for her mock-serious comedy lesson - There's stuff ya only catch the 50th time!
+- [ ] adv_03_22#0019 - Deadpan dismissal after the player admits disliking comedy - Eleven periods undermine the abrupt delivery - ...You're fired.
+- [ ] adv_03_25#0016 - The Tree interrupts her lecture on comic timing - Nine periods distract from the deliberately timed interruption - ...This could take a while. Can I go home?
+- [ ] adv_03_25#0042 - The Tree directs her wish to the person beside her - “Wish it of” is awkward at the central romantic realization - Ask it of the one beside thee...
+- [ ] adv_03_25b#0016 - Relief that their partnership survives - Excessive dialect distracts from her embarrassed denial - Phew... Wait! I-it ain't like I'm happy! I just hate leavin' things half-done!
+- [ ] adv_03_26#0026 - Affectionate final “idiot” - Nine periods interrupt the closing beat - ...Wait, look how happy ya are... Idiot!
+- [ ] adv_03_30#0068 - High hopes for the player as her partner - The dangling modifier makes Sakuya sound like her own partner - I got high hopes for ya, partner!
+- [ ] adv_03_30#0082 - Gilbert identified as her older brother - Use the established “big bro” for the recurring visitor gag - My big bro Gilbert?
+- [ ] adv_03_30#0088 - Denying she plans to cook his favorite food - Five dialect markers make her embarrassment sound exaggerated - I-I'm just curious! It ain't like I'm gonna cook your favorite or anything!
+- [ ] adv_03_31#0082 - Gilbert still hasn't left - Carry “big bro” through to the final affection tier - Huh? Big bro's still here? He never left?
+- [ ] adv_03_32#0054 - Flustered reaction to the player accepting her contrarian streak - Eleven periods distract from the payoff - ...I-idiot!
+- [ ] adv_03_32#0112 - Insisting their bond is strictly between master and butler - “Mistress” breaks the established “master and butler” wording from their double act - ...J-just so we're clear, I mean the bond between a master and her butler.
+- [ ] `arm9#11dd7c` - Cleaning up life - Gallery adds “Your” to the established move name - `Cleaning Up Life!`
+- [ ] `arm9#11efb0` - Exasperated reaction 1 - Inconsistent with the other six characters' matching reactions - `Exasperated 1`
+- [ ] `arm9#11efd8` - Exasperated reaction 2 - Same inconsistency - `Exasperated 2`
+- [ ] `arm9#11efec` - Exasperated reaction 3 - Same inconsistency - `Exasperated 3`
+- [ ] `arm9#11f9bc, #11fa64, #11fc14, #11fdac, #11fdf4, #11fe24, #11ff8c` - Afro launching - Gallery spelling differs from the established Gundam parody title - `Afro, Launching!`
+- [ ] `arm9#11fa1c, #11fa4c, #11faac, #11fc5c, #11fe0c, #11fe54, #11ffbc` - Rare card drop - Gallery reverses the established move title - `Drop: Rare Card`
+- [ ] `arm9#11fadc, #11faf4, #11fb0c, #11fc8c, #11fe9c, #11feb4, #11ffec` - Incorrect spell - Gallery changes the wording of the RPG error-message parody - `That's the Wrong Spell`
+- [ ] `arm9#1200ac, #1200dc, #12010c, #1201e4, #12025c, #1202bc, #1203c4` - Mediocre campfire - Gallery substitutes a different joke for the established move title - `So-So Campfire`
+- [ ] `arm9#120740, #120820, #120858, #1209a8, #120ba0, #120bd8, #120d7c` - Off-kilter as a human - Gallery adds “Being” to the appeal title - `Off-Kilter as a Human~`
+- [ ] `arm9#120eb0, #120f20, #120f3c, #12101c, #12124c, #121268, #121380` - A page of cool history - Gallery rearranges the parody title - `A Page of Cool History?!`
+- [ ] `arm9#120f58, #120f74, #120f90, #121038, #121284, #1212a0, #1213b8` - Mystery transformation - Gallery changes the established transformation call - `Mystery Metamorphose`
+- [ ] `arm9#120fac` - Japanese anime is the best - Gallery loses the punchier wording of the original appeal title - `Japanese Anime Rules!!`
+- [ ] `arm9#1217e8, #121828, #121868, #1218a8, #1218e8, #121948, #121ac8` - Heartbeat until burnout - Gallery changes the established parody's wording and rhythm - `Heartbeat Till I Burn Out!`
+- [ ] `arm9#121808, #121848, #121888, #1218c8, #121928, #121968, #121ae8` - Million-volt smile carnival - Gallery rearranges the established title - `Million-Volt Smile Carnival`
+- [ ] `arm9#122138` - Wataru's hesitant thanks for the video - Slightly neutral for his rough, affectionate voice and the tape-collecting scene - `"...Thanks for the tape, man."`
+- [ ] `arm9#122484` - Wataru finally greets his new secretary - The missing hesitation weakens his embarrassed affection at the epilogue payoff - `"About time... Secretary Boy!"`

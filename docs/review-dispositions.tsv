@@ -41,3 +41,10 @@ sys_08_05#0353	waived	…言ってはない？ = "...I didn't say it out loud?";
 b112:L15	waived	Source note, no fix: the feminine lines under Wataru's speaker fields are in the Japanese itself (copied scripts); translated as written, flagged for phase 8 reachability
 sys_tut_00#0016	waived	"those parameters" refers to the ojousama's parameters named in the line before; no gender slip in the English
 sys_tut_02#0006	waived	"parameter levels" is the status screen's own label; the possessive is implied
+arm9#11f0f0	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)
+arm9#11f190	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)
+arm9#11f384	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)
+arm9#11f53c	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)
+arm9#11f578	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)
+arm9#11f76c	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)
+arm9#11f7f8	fixed	story pass (19_system_text) set the gallery copy to the move's own name "The Culprit's at Bonnou Temple" (arm9#1025bc, gfx/moves.tsv vtr_034)

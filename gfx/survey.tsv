@@ -1,0 +1,24 @@
+asset	status	reason
+bga/cg_022_r	redrawn	hiragana practice sheets on the floor lettered abc / def / mno (tools/gfx_cg.py)
+bga/cg_022_l	kept	the sheet by her head holds only 1-2 px specks, no legible characters at 5x zoom (phase 6 review fix)
+Bg/cg_013_r	redrawn	cake plate 何でも -> Anything (tools/gfx_cg.py)
+bga/cg_032_r	redrawn	manga cover -> Magical Destroyer / DOOM LEGEND (tools/gfx_cg.py)
+Model/eff_obj_022:eff_obj_022	redrawn	exorcism charm 御 / 悪霊退散 -> BEGONE stacked (tools/gfx_textures.py draw_talisman)
+Model/eff_obj_034:eff_obj_034	redrawn	ring of old-style numerals -> digits 1-9 (tools/gfx_textures.py draw_ring)
+Model/eff_obj_039:eff_obj_039	redrawn	bottle label 酒 -> SAKE (tools/gfx_textures.py draw_bottle)
+Model/eff_obj_015:eff_obj_015	kept	trading card: rows of 1 px microprint dots, no legible characters
+Model/eff_obj_020:eff_obj_020	kept	pentagram ring: dotted ring pattern, no characters
+1Body/b_032:breast00	kept	white cross and geometric panel marks, no text
+1Body/b_044:breast00	kept	red shirt brush emblem (one stroke mark, not a readable character)
+1Body/b_047:breast00	kept	crest with a Latin S
+1Body/b_075:logo00	latin	Hayate logo in Latin; the line under it is 2-3 px grey microprint, not legible
+Bg/titile_obj_m	twin	Bg/title_obj_m: byte-identical NCGR, tools/gfx.py import writes both
+Bg/KONAMI_logo	latin	KONAMI wordmark only
+Bg/title_bg_m	kept	title portraits, no lettering
+Bg/title_bg_s	kept	title background swirl art, no lettering
+Bg/chara_00	kept	character select portraits chara_00-10: art only (checked 00 and 05)
+Bg/chname00_m	latin	name art chname00-10_m is Latin (NAGI, SAKI ...)
+Bg/adv_obj_m	latin	TOUCH prompt (Latin), hamster icon, bars
+Bg/adv_obj_s	latin	TOUCH prompt (Latin), message window parts
+Bg/end_bg1	kept	ending stage curtain art, no lettering (the おしまい lettering is end_bg2, redrawn)
+Bg/end_obj	kept	135 chibi character sprites for the ending, no lettering
