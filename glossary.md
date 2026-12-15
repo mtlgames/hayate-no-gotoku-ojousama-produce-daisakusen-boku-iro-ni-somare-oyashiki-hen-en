@@ -123,4 +123,23 @@ appear in the English. Words with several natural renderings are under "Preferre
   Hamster Crash!!; マジカルハーマイオニーパワ～！ Magical Hermione Power~!
 
 ## Decisions from earlier batches
-- (none yet)
+Merged from translator NEW TERM reports (wave 1, b001-b115); not enforced, follow them in fixes and polish.
+- People: ギルバート Gilbert (Sakuya's brother; 兄貴 "big bro"); 美希/理沙/虎鉄 Miki/Risa/Kotetsu (ミキちゃん Miki-chan,
+  リサちん Risa-chin); 牧村先生 Makimura-sensei; 花菱さん/朝風さん Hanabishi-san/Asakaze-san; ピーコ Peeko; マッフィー Muffy;
+  ヒナえもん Hina-emon; ヒナさん Hina-san; 桂ちゃん Katsura-chan; 橘君 Tachibana-kun; いいんちょ(さん) Class Rep; 師匠 master;
+  生徒会長さん President-san; 会長 President; 執事さん "Mr. Butler" (not "butler-san"); 借金執事 Debt Butler; 若 Young Master.
+- Moves and names: パッチワークの舞 Patchwork Dance; ダブルハンドソープ Double Hand Soap; フットソープ Foot Soap; 二人八葉十六式
+  Futari Hachiyou Juurokushiki; 不都合滅却 Futsugou Mekkyaku; 虎の子ファイター Tiger Cub Fighter; カミナリサーブ Thunder Serve;
+  元気一発！ Peppy Blast!; 投げキッちゅ Blown Kissy; 獅子座流星群 Leonid Meteor Shower; 生徒会長の号令！ The President's Command!
+  (one form; b033-036 wrote "President's Orders!": align in polish); ○○通常 Graceful Basic ... Tsundere Basic.
+- Places/things: 家庭菜園場 garden plot; 乙女ロード Otome Road; 執事カフェ butler cafe; ゲームセンター arcade; 講堂 auditorium
+  (白皇学院 講堂 Hakuo Academy Auditorium); 中庭 courtyard; 正門 main gate; 時計塔 clock tower; 生徒会室 student council room;
+  ハリセン paper fan (おおきにハリセン Much-Obliged Paper Fan); 竹刀 shinai; 学ラン gakuran; 私服 Casuals; 劇場版 Movie.
+- Contest/system: 第%d回お嬢様コンテスト Ojousama Contest No. %d; 封印 seal(ing); 対戦用データ versus data; クリアデータ clear data;
+  おまけ(モード/メニュー) Extras (Mode/Menu); カード (saves) Game Card; 【予備】 [Spare]; 第N章 Ch. N (8-cell field, flagged);
+  レアビデオ自慢コンテスト Rare Video Bragging Contest; 執事/メイドコンテスト Butler/Maid Contest; けっきょく難局庭冒険 Antarctic
+  Garden Quest; banner "Hayate the Combat Butler! 2 / Mansion Edition"; title お嬢様プロデュース大作戦 ボク色にそまれっ！
+  Ojousama Produce Operation: Be Dyed in My Colors! (logo art: "Ojousama Produce Operation", slogan "Be My Color!").
+- Catchphrases: 信じるか信じないかは…あなた次第… "Whether you believe it or not... is up to you..."; もうかりまっか/ぼちぼちでんな
+  "Makin' any money?"/"Gettin' by, gettin' by."; Sakuya's scouting line "D-don't get the wrong idea! It ain't like I came
+  all this way to see yer moves!"

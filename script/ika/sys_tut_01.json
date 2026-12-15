@@ -16,7 +16,7 @@
    "off": 274,
    "bytes": 70,
    "jp": "借りてきたビデオは、装備を@nしている時だけコンテストで@n使用できます。",
-   "en": ""
+   "en": "The videos you've rented can only be used in a contest while they're equipped."
   },
   {
    "id": "sys_tut_01#0003",
@@ -32,7 +32,7 @@
    "off": 370,
    "bytes": 26,
    "jp": "その数は、最高で５本まで。",
-   "en": ""
+   "en": "You can equip up to 5 of them."
   },
   {
    "id": "sys_tut_01#0005",
@@ -48,7 +48,7 @@
    "off": 470,
    "bytes": 80,
    "jp": "ビデオは自動で『スロット』に@n装備されますが、５本以上@n借りてしまっている場合、",
-   "en": ""
+   "en": "Videos go into 'slots' automatically, but if you've rented 5 or more,"
   },
   {
    "id": "sys_tut_01#0007",
@@ -64,7 +64,7 @@
    "off": 576,
    "bytes": 86,
    "jp": "使いたいビデオが『スロット』に入ってない時は、その中のものと入れ替える必要があります。",
-   "en": ""
+   "en": "and a video you want to use isn't in a 'slot', you'll need to swap it with one that is."
   },
   {
    "id": "sys_tut_01#0009",
@@ -80,7 +80,7 @@
    "off": 688,
    "bytes": 58,
    "jp": "まずは、『スロット』から@n交換したいビデオを@n選択します。",
-   "en": ""
+   "en": "First, select the video you want to swap out of its 'slot'."
   },
   {
    "id": "sys_tut_01#0011",
@@ -96,7 +96,7 @@
    "off": 796,
    "bytes": 78,
    "jp": "そして、借りてきたビデオの@n一覧から、セットしたいビデオを選んで、決定します。",
-   "en": ""
+   "en": "Then pick the video you want to set from your list of rentals, and confirm."
   },
   {
    "id": "sys_tut_01#0013",
@@ -112,7 +112,7 @@
    "off": 924,
    "bytes": 48,
    "jp": "これで新しいビデオを@nセットすることができます。",
-   "en": ""
+   "en": "And that's how you set a new video."
   },
   {
    "id": "sys_tut_01#0015",
@@ -128,7 +128,7 @@
    "off": 998,
    "bytes": 58,
    "jp": "コンテストで勝利するためには@nライバル達の力量を見極めて、",
-   "en": ""
+   "en": "To win a contest, the trick is to size up your rivals' strengths,"
   },
   {
    "id": "sys_tut_01#0017",
@@ -144,7 +144,7 @@
    "off": 1082,
    "bytes": 60,
    "jp": "対戦時に有利になれそうなものをセットしておくのがコツですね。",
-   "en": ""
+   "en": "and set the videos that look like they'll give you the edge in the match."
   }
  ]
 }

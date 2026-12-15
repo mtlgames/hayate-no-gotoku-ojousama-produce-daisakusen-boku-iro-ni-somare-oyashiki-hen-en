@@ -16,7 +16,7 @@
    "off": 274,
    "bytes": 40,
    "jp": "いよいよ、お嬢様コンテストの@n開始です！",
-   "en": ""
+   "en": "At last, the Ojousama Contest begins!"
   },
   {
    "id": "sys_tut_05#0003",
@@ -32,7 +32,7 @@
    "off": 340,
    "bytes": 72,
    "jp": "コンテストは、お嬢様とお嬢様のプライドを賭けた一騎打ち方式で行われます。",
-   "en": ""
+   "en": "Contests are one-on-one duels, ojousama against ojousama, with their pride at stake."
   },
   {
    "id": "sys_tut_05#0005",
@@ -48,7 +48,7 @@
    "off": 478,
    "bytes": 62,
    "jp": "あなたが戦いたい、勝ちたい@nお嬢様は、@nいったいどなたですか？",
-   "en": ""
+   "en": "Which ojousama do you want to fight, and to beat?"
   },
   {
    "id": "sys_tut_05#0007",
@@ -64,7 +64,7 @@
    "off": 566,
    "bytes": 26,
    "jp": "さあ、指名をしてください。",
-   "en": ""
+   "en": "Now, please name your opponent."
   }
  ]
 }

@@ -8,7 +8,7 @@
    "off": 225,
    "bytes": 16,
    "jp": "どこに行こうか？",
-   "en": ""
+   "en": "Where should we go?"
   },
   {
    "id": "sys_map_02b#0002",
@@ -16,7 +16,7 @@
    "off": 267,
    "bytes": 16,
    "jp": "アイテムショップ",
-   "en": ""
+   "en": "Item Shop"
   },
   {
    "id": "sys_map_02b#0003",
@@ -24,7 +24,7 @@
    "off": 293,
    "bytes": 14,
    "jp": "ドレスショップ",
-   "en": ""
+   "en": "Dress Shop"
   },
   {
    "id": "sys_map_02b#0004",
@@ -32,7 +32,7 @@
    "off": 317,
    "bytes": 14,
    "jp": "やっぱりやめる",
-   "en": ""
+   "en": "Never mind"
   },
   {
    "id": "sys_map_02b#0005",
@@ -48,7 +48,7 @@
    "off": 695,
    "bytes": 16,
    "jp": "もうかりまっか？",
-   "en": ""
+   "en": "Makin' any money?"
   },
   {
    "id": "sys_map_02b#0007",
@@ -56,7 +56,7 @@
    "off": 737,
    "bytes": 10,
    "jp": "買い物する",
-   "en": ""
+   "en": "Do some shopping"
   },
   {
    "id": "sys_map_02b#0008",
@@ -64,7 +64,7 @@
    "off": 757,
    "bytes": 14,
    "jp": "やっぱりやめる",
-   "en": ""
+   "en": "Never mind"
   },
   {
    "id": "sys_map_02b#0009",
@@ -80,7 +80,7 @@
    "off": 916,
    "bytes": 42,
    "jp": "ノリ悪いなぁ…。@nま、ぎょうさん買うてや。",
-   "en": ""
+   "en": "You're no fun... Well, buy plenty, ya hear?"
   },
   {
    "id": "sys_map_02b#0011",
@@ -96,7 +96,7 @@
    "off": 1036,
    "bytes": 26,
    "jp": "なんや、冷やかしかいな…。",
-   "en": ""
+   "en": "What, just window-shoppin'...?"
   },
   {
    "id": "sys_map_02b#0013",
@@ -112,7 +112,7 @@
    "off": 1359,
    "bytes": 42,
    "jp": "いらっしゃいませ。@nドレスをお求めですか？",
-   "en": ""
+   "en": "Welcome! Are you looking for a dress?"
   },
   {
    "id": "sys_map_02b#0015",
@@ -120,7 +120,7 @@
    "off": 1427,
    "bytes": 10,
    "jp": "買い物する",
-   "en": ""
+   "en": "Do some shopping"
   },
   {
    "id": "sys_map_02b#0016",
@@ -128,7 +128,7 @@
    "off": 1447,
    "bytes": 14,
    "jp": "やっぱりやめる",
-   "en": ""
+   "en": "Never mind"
   },
   {
    "id": "sys_map_02b#0017",
@@ -144,7 +144,7 @@
    "off": 1605,
    "bytes": 26,
    "jp": "ごゆっくりご覧くださいね。",
-   "en": ""
+   "en": "Please take your time looking around!"
   },
   {
    "id": "sys_map_02b#0019",
@@ -160,7 +160,7 @@
    "off": 1708,
    "bytes": 22,
    "jp": "またおいでくださいね。",
-   "en": ""
+   "en": "Please come again!"
   }
  ]
 }

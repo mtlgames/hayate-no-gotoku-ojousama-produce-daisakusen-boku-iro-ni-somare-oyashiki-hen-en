@@ -16,7 +16,7 @@
    "off": 274,
    "bytes": 48,
    "jp": "さあ、お嬢様を@nプロデュース@nしていきましょう！",
-   "en": ""
+   "en": "Now then, let's produce your ojousama!"
   },
   {
    "id": "sys_tut_00#0003",
@@ -32,7 +32,7 @@
    "off": 348,
    "bytes": 66,
    "jp": "お嬢様をプロデュースするためのコマンドは、@n全部で１２個あります。",
-   "en": ""
+   "en": "There are 12 commands in all for producing your ojousama."
   },
   {
    "id": "sys_tut_00#0005",
@@ -48,7 +48,7 @@
    "off": 440,
    "bytes": 88,
    "jp": "これらのコマンドを使って、@nお嬢様の能力を示す１２種類の@nパラメーターをアップさせます。",
-   "en": ""
+   "en": "These commands raise the 12 parameters that show your ojousama's abilities."
   },
   {
    "id": "sys_tut_00#0007",
@@ -64,7 +64,7 @@
    "off": 608,
    "bytes": 60,
    "jp": "このピンクの@n顔アイコンがついている@nコマンドを選択すると、",
-   "en": ""
+   "en": "If you select a command with this pink face icon,"
   },
   {
    "id": "sys_tut_00#0009",
@@ -80,7 +80,7 @@
    "off": 694,
    "bytes": 50,
    "jp": "失敗の確率が低い、確実な@nプロデュースを行います。",
-   "en": ""
+   "en": "you'll produce her reliably, with a low chance of failure."
   },
   {
    "id": "sys_tut_00#0011",
@@ -96,7 +96,7 @@
    "off": 770,
    "bytes": 44,
    "jp": "堅実にいくなら、@nこちらをオススメしますよ。",
-   "en": ""
+   "en": "If you want to play it safe, I recommend these."
   },
   {
    "id": "sys_tut_00#0013",
@@ -112,7 +112,7 @@
    "off": 864,
    "bytes": 60,
    "jp": "このブルーの@n顔アイコンがついている@nコマンドを選択すると、",
-   "en": ""
+   "en": "If you select a command with this blue face icon,"
   },
   {
    "id": "sys_tut_00#0015",
@@ -128,7 +128,7 @@
    "off": 950,
    "bytes": 80,
    "jp": "失敗は多いですが、うまくいけばパラメーターをドーンとアップ@nさせる事ができます！",
-   "en": ""
+   "en": "you'll fail often, but when you succeed, her parameters will shoot way up!"
   },
   {
    "id": "sys_tut_00#0017",
@@ -144,7 +144,7 @@
    "off": 1056,
    "bytes": 58,
    "jp": "ちょっとギャンブル的な度胸が@n必要になっちゃいますけどね。",
-   "en": ""
+   "en": "It does take a bit of a gambler's nerve, though."
   },
   {
    "id": "sys_tut_00#0019",
@@ -160,7 +160,7 @@
    "off": 1164,
    "bytes": 52,
    "jp": "このグリーンの@n顔アイコンがついている@nコマンドは、",
-   "en": ""
+   "en": "The commands with this green face icon are..."
   },
   {
    "id": "sys_tut_00#0021",
@@ -176,7 +176,7 @@
    "off": 1242,
    "bytes": 70,
    "jp": "そうですね、ピンクとブルーの@n中間ぐらい、と言ったところ@nでしょうか？",
-   "en": ""
+   "en": "Let's see, somewhere in between pink and blue, I suppose?"
   },
   {
    "id": "sys_tut_00#0023",
@@ -192,7 +192,7 @@
    "off": 1362,
    "bytes": 90,
    "jp": "それぞれ特徴の違う、３種類の@nコマンドを使い分けていく事が@nうまいプロデュースのコツです。",
-   "en": ""
+   "en": "The trick is knowing when to use each of the 3 types of commands."
   },
   {
    "id": "sys_tut_00#0025",
@@ -208,7 +208,7 @@
    "off": 1478,
    "bytes": 90,
    "jp": "パラメーターの変化によっては、お嬢様の属性が変わってしまう@n場合がありますので、ご注意を。",
-   "en": ""
+   "en": "Be careful: depending on how her parameters change, your ojousama's type may change."
   },
   {
    "id": "sys_tut_00#0027",
@@ -224,7 +224,7 @@
    "off": 1594,
    "bytes": 72,
    "jp": "お嬢様をどう育てていくかは、@n全てあなた次第です！@n頑張ってくださいね。",
-   "en": ""
+   "en": "How you raise your ojousama is entirely up to you! Good luck!"
   }
  ]
 }

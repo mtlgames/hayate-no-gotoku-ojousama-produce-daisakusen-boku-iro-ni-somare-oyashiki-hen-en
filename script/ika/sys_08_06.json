@@ -16,7 +16,7 @@
    "off": 582,
    "bytes": 38,
    "jp": "こんなところで@n油売ってていいのかよ？",
-   "en": ""
+   "en": "You sure you got time to be slacking off here?"
   },
   {
    "id": "sys_08_06#0003",
@@ -32,7 +32,7 @@
    "off": 708,
    "bytes": 22,
    "jp": "お嬢様コンテストねぇ…",
-   "en": ""
+   "en": "The Ojousama Contest, huh..."
   },
   {
    "id": "sys_08_06#0005",
@@ -48,7 +48,7 @@
    "off": 782,
    "bytes": 40,
    "jp": "オレが興味あるのは@n伝説の樹だけだしな。",
-   "en": ""
+   "en": "The only thing I care about is the Legendary Tree."
   },
   {
    "id": "sys_08_06#0007",
@@ -64,7 +64,7 @@
    "off": 874,
    "bytes": 38,
    "jp": "コンテスト自体は@nどうでもいいんだよ。",
-   "en": ""
+   "en": "I don't give a crap about the contest itself."
   },
   {
    "id": "sys_08_06#0009",
@@ -72,7 +72,7 @@
    "off": 938,
    "bytes": 24,
    "jp": "でも、頑張ってますよね。",
-   "en": ""
+   "en": "But you're trying hard, right?"
   },
   {
    "id": "sys_08_06#0010",
@@ -80,7 +80,7 @@
    "off": 972,
    "bytes": 48,
    "jp": "結構　　　　　　　　　　ノリノリじゃないですか。",
-   "en": ""
+   "en": "You're pretty into it, though."
   },
   {
    "id": "sys_08_06#0011",
@@ -88,7 +88,7 @@
    "off": 1030,
    "bytes": 22,
    "jp": "なるほど…と納得する。",
-   "en": ""
+   "en": "Nod, convinced."
   },
   {
    "id": "sys_08_06#0012",
@@ -104,7 +104,7 @@
    "off": 1356,
    "bytes": 32,
    "jp": "べ、べつに@nがんばってなんか……",
-   "en": ""
+   "en": "I-I ain't trying hard or anything..."
   },
   {
    "id": "sys_08_06#0014",
@@ -120,7 +120,7 @@
    "off": 1434,
    "bytes": 32,
    "jp": "ただ、@n負けるのが嫌いなだけだ！",
-   "en": ""
+   "en": "I just hate losing, that's all!"
   },
   {
    "id": "sys_08_06#0016",
@@ -136,7 +136,7 @@
    "off": 1524,
    "bytes": 46,
    "jp": "…そ、その、にやけた顔で@nオレを見るのやめろ！",
-   "en": ""
+   "en": "...Qu-quit grinning at me like that!"
   },
   {
    "id": "sys_08_06#0018",
@@ -152,7 +152,7 @@
    "off": 1671,
    "bytes": 12,
    "jp": "どこがだよ！",
-   "en": ""
+   "en": "Into it how?!"
   },
   {
    "id": "sys_08_06#0020",
@@ -168,7 +168,7 @@
    "off": 1737,
    "bytes": 18,
    "jp": "お前の目は節穴か！",
-   "en": ""
+   "en": "Are you blind or what?!"
   },
   {
    "id": "sys_08_06#0022",
@@ -184,7 +184,7 @@
    "off": 1801,
    "bytes": 52,
    "jp": "女共に囲まれた@nオレの気持ちなんて@nわかんねーよな！",
-   "en": ""
+   "en": "You'd never get how it feels to be surrounded by a bunch of girls!"
   },
   {
    "id": "sys_08_06#0024",
@@ -216,7 +216,7 @@
    "off": 1988,
    "bytes": 50,
    "jp": "オマエ、@n本当はよく分かってないのに@n頷いただろ。",
-   "en": ""
+   "en": "You nodded even though you don't really get it, didn't you?"
   },
   {
    "id": "sys_08_06#0028",
@@ -232,7 +232,7 @@
    "off": 2092,
    "bytes": 30,
    "jp": "あっ、今、@n視線そらしたなっ！",
-   "en": ""
+   "en": "Ah, you just looked away!"
   },
   {
    "id": "sys_08_06#0030",
@@ -248,7 +248,7 @@
    "off": 2303,
    "bytes": 14,
    "jp": "へへ、まぁな！",
-   "en": ""
+   "en": "Heh, I guess so!"
   },
   {
    "id": "sys_08_06#0032",
@@ -264,7 +264,7 @@
    "off": 2369,
    "bytes": 34,
    "jp": "やるからには@n全力でやらねぇとな！",
-   "en": ""
+   "en": "If I'm gonna do it, I gotta go all out!"
   },
   {
    "id": "sys_08_06#0034",
@@ -280,7 +280,7 @@
    "off": 2445,
    "bytes": 28,
    "jp": "オマエも、@n頑張ってくれよ！",
-   "en": ""
+   "en": "You do your best too, yeah?"
   },
   {
    "id": "sys_08_06#0036",
@@ -296,7 +296,7 @@
    "off": 2574,
    "bytes": 12,
    "jp": "そ、そうか？",
-   "en": ""
+   "en": "Y-you think so?"
   },
   {
    "id": "sys_08_06#0038",
@@ -312,7 +312,7 @@
    "off": 2632,
    "bytes": 52,
    "jp": "まぁ、@nたしかにやってみると@n結構悪くねぇーしな…。",
-   "en": ""
+   "en": "Well, now that I'm doing it, it's actually not that bad..."
   },
   {
    "id": "sys_08_06#0040",
@@ -328,7 +328,7 @@
    "off": 2736,
    "bytes": 30,
    "jp": "どうせなら、@n楽しみたいだろ？",
-   "en": ""
+   "en": "If I gotta do it anyway, might as well have fun, right?"
   },
   {
    "id": "sys_08_06#0042",
@@ -344,7 +344,7 @@
    "off": 2818,
    "bytes": 28,
    "jp": "もちろん@n優勝は狙うけどな！",
-   "en": ""
+   "en": "Of course I'm gonna aim to win!"
   },
   {
    "id": "sys_08_06#0044",
@@ -360,7 +360,7 @@
    "off": 2947,
    "bytes": 40,
    "jp": "なんだよ@n分かったように@n頷きやがって！",
-   "en": ""
+   "en": "What's with nodding like you get it?!"
   },
   {
    "id": "sys_08_06#0046",
@@ -376,7 +376,7 @@
    "off": 3029,
    "bytes": 44,
    "jp": "相づち打てば@nいいってもんじゃ@nねーんだぞ！",
-   "en": ""
+   "en": "Just nodding along doesn't cut it, y'know!"
   },
   {
    "id": "sys_08_06#0048",
@@ -392,7 +392,7 @@
    "off": 3129,
    "bytes": 30,
    "jp": "もう帰ろうぜ。@n時間の無駄だ。",
-   "en": ""
+   "en": "Let's just go home. This is a waste of time."
   },
   {
    "id": "sys_08_06#0050",
@@ -408,7 +408,7 @@
    "off": 3310,
    "bytes": 14,
    "jp": "ま、まぁな…。",
-   "en": ""
+   "en": "W-well, yeah..."
   },
   {
    "id": "sys_08_06#0052",
@@ -424,7 +424,7 @@
    "off": 3358,
    "bytes": 38,
    "jp": "柄じゃねぇけど…@n優勝のためだからな。",
-   "en": ""
+   "en": "It ain't really my style... but it's for the win."
   },
   {
    "id": "sys_08_06#0054",
@@ -440,7 +440,7 @@
    "off": 3430,
    "bytes": 46,
    "jp": "でも、@nオレの実力が@nこんなモンだと思うなよ？",
-   "en": ""
+   "en": "But don't go thinking this is all I've got, yeah?"
   },
   {
    "id": "sys_08_06#0056",
@@ -456,7 +456,7 @@
    "off": 3557,
    "bytes": 44,
    "jp": "オマエ…。@nオレが遊んでると@n思ってんのか？",
-   "en": ""
+   "en": "You... You think I'm just messing around?"
   },
   {
    "id": "sys_08_06#0058",
@@ -472,7 +472,7 @@
    "off": 3635,
    "bytes": 36,
    "jp": "人が真剣に@nやってるっていうのに…。",
-   "en": ""
+   "en": "And here I am, taking it seriously..."
   },
   {
    "id": "sys_08_06#0060",
@@ -488,7 +488,7 @@
    "off": 3705,
    "bytes": 14,
    "jp": "…もう帰んぞ！",
-   "en": ""
+   "en": "...I'm going home!"
   },
   {
    "id": "sys_08_06#0062",
@@ -504,7 +504,7 @@
    "off": 3800,
    "bytes": 40,
    "jp": "コンテストの内容は@nなんだっていいんだ。",
-   "en": ""
+   "en": "I don't care what the contest's about."
   },
   {
    "id": "sys_08_06#0064",
@@ -520,7 +520,7 @@
    "off": 3874,
    "bytes": 50,
    "jp": "でも、@n優勝するには@nそれなりの努力はしねぇとな。",
-   "en": ""
+   "en": "But if I wanna win, I gotta put in some real effort."
   },
   {
    "id": "sys_08_06#0066",
@@ -536,7 +536,7 @@
    "off": 3958,
    "bytes": 28,
    "jp": "ま、いろいろと@nよろしくな。",
-   "en": ""
+   "en": "So, y'know, I'm counting on you."
   },
   {
    "id": "sys_08_06#0068",
@@ -552,7 +552,7 @@
    "off": 4149,
    "bytes": 8,
    "jp": "ふん…。",
-   "en": ""
+   "en": "Hmph..."
   },
   {
    "id": "sys_08_06#0070",
@@ -568,7 +568,7 @@
    "off": 4211,
    "bytes": 34,
    "jp": "これぐらい@nどうってことねぇよ…。",
-   "en": ""
+   "en": "This much ain't nothing..."
   },
   {
    "id": "sys_08_06#0072",
@@ -584,7 +584,7 @@
    "off": 4291,
    "bytes": 42,
    "jp": "でも、優勝するには@n今のままじゃ駄目だな。",
-   "en": ""
+   "en": "But if I wanna win, I can't stay like this."
   },
   {
    "id": "sys_08_06#0074",
@@ -600,7 +600,7 @@
    "off": 4375,
    "bytes": 36,
    "jp": "オマエも、こんなんで@n満足すんなよ。",
-   "en": ""
+   "en": "Don't you go getting satisfied with this either."
   },
   {
    "id": "sys_08_06#0076",
@@ -632,7 +632,7 @@
    "off": 4576,
    "bytes": 50,
    "jp": "オレが適当な気持ちで@nやってるとでも言いたいのか？",
-   "en": ""
+   "en": "You saying I'm only half-assing it?"
   },
   {
    "id": "sys_08_06#0080",
@@ -648,7 +648,7 @@
    "off": 4672,
    "bytes": 8,
    "jp": "…帰る。",
-   "en": ""
+   "en": "...I'm going home."
   },
   {
    "id": "sys_08_06#0082",
@@ -664,7 +664,7 @@
    "off": 4714,
    "bytes": 34,
    "jp": "オマエは後から@n一人で帰ってこい！",
-   "en": ""
+   "en": "You can head back later by yourself!"
   },
   {
    "id": "sys_08_06#0084",
@@ -680,7 +680,7 @@
    "off": 4837,
    "bytes": 48,
    "jp": "伝説の樹の力が@n本当かどうかは@nしらねぇけど…。",
-   "en": ""
+   "en": "I dunno if the Legendary Tree's power is for real..."
   },
   {
    "id": "sys_08_06#0086",
@@ -696,7 +696,7 @@
    "off": 4939,
    "bytes": 32,
    "jp": "試せることは@n試してみてぇんだ。",
-   "en": ""
+   "en": "but I wanna try whatever I can."
   },
   {
    "id": "sys_08_06#0088",
@@ -712,7 +712,7 @@
    "off": 5023,
    "bytes": 28,
    "jp": "ま…。@n最後までよろしくな。",
-   "en": ""
+   "en": "So... I'm counting on you till the end."
   },
   {
    "id": "sys_08_06#0090",
@@ -728,7 +728,7 @@
    "off": 5202,
    "bytes": 16,
    "jp": "それなりにな…。",
-   "en": ""
+   "en": "Sorta..."
   },
   {
    "id": "sys_08_06#0092",
@@ -744,7 +744,7 @@
    "off": 5252,
    "bytes": 42,
    "jp": "いっとくけど、@nオマエのためじゃねぇぞ！？",
-   "en": ""
+   "en": "Just so you know, it ain't for your sake!"
   },
   {
    "id": "sys_08_06#0094",
@@ -760,7 +760,7 @@
    "off": 5328,
    "bytes": 42,
    "jp": "オレは、オレのために@nやってるんだからな！",
-   "en": ""
+   "en": "I'm doing this for me, got it?!"
   },
   {
    "id": "sys_08_06#0096",
@@ -776,7 +776,7 @@
    "off": 5404,
    "bytes": 58,
    "jp": "…ま、まぁ…@nオマエが喜ぶ顔を見るのも@nわるくねーけどさ。",
-   "en": ""
+   "en": "...W-well... seeing you look happy ain't so bad, I guess."
   },
   {
    "id": "sys_08_06#0098",
@@ -792,7 +792,7 @@
    "off": 5543,
    "bytes": 4,
    "jp": "ん？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "sys_08_06#0100",
@@ -808,7 +808,7 @@
    "off": 5581,
    "bytes": 16,
    "jp": "どういう意味だ？",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "sys_08_06#0102",
@@ -824,7 +824,7 @@
    "off": 5631,
    "bytes": 40,
    "jp": "ふざけてやってるつもり@nねーんだけど…。",
-   "en": ""
+   "en": "I ain't doing it as a joke or anything..."
   },
   {
    "id": "sys_08_06#0104",
@@ -840,7 +840,7 @@
    "off": 5752,
    "bytes": 16,
    "jp": "な、なんだよ…。",
-   "en": ""
+   "en": "Wh-what?"
   },
   {
    "id": "sys_08_06#0106",
@@ -856,7 +856,7 @@
    "off": 5802,
    "bytes": 34,
    "jp": "そんなに真面目な顔で@n見るなって！",
-   "en": ""
+   "en": "Don't look at me with such a serious face!"
   },
   {
    "id": "sys_08_06#0108",
@@ -872,7 +872,7 @@
    "off": 5870,
    "bytes": 34,
    "jp": "オレだって@n色々考えてるんだよ…。",
-   "en": ""
+   "en": "I think about stuff too, y'know..."
   },
   {
    "id": "sys_08_06#0110",
@@ -888,7 +888,7 @@
    "off": 5938,
    "bytes": 60,
    "jp": "…オマエのことも@n少しは、オレなりに考えて@nやってるからな。",
-   "en": ""
+   "en": "...I'm thinking about you a little too, in my own way."
   },
   {
    "id": "sys_08_06#0112",
@@ -904,7 +904,7 @@
    "off": 6149,
    "bytes": 26,
    "jp": "はぁ？@nなにいってんだよ？",
-   "en": ""
+   "en": "Huh? What're you talking about?"
   },
   {
    "id": "sys_08_06#0114",
@@ -920,7 +920,7 @@
    "off": 6209,
    "bytes": 24,
    "jp": "そんなの@n当たり前だろ？",
-   "en": ""
+   "en": "Isn't that obvious?"
   },
   {
    "id": "sys_08_06#0116",
@@ -936,7 +936,7 @@
    "off": 6267,
    "bytes": 34,
    "jp": "適当にやってるように@n見えるのか？",
-   "en": ""
+   "en": "Does it look like I'm half-assing it?"
   },
   {
    "id": "sys_08_06#0118",
@@ -952,7 +952,7 @@
    "off": 6382,
    "bytes": 34,
    "jp": "はじめは@n馬鹿にしてたんだけどさ…",
-   "en": ""
+   "en": "At first I thought it was stupid, but..."
   },
   {
    "id": "sys_08_06#0120",
@@ -968,7 +968,7 @@
    "off": 6450,
    "bytes": 42,
    "jp": "結構、このコンテスト@n奥が深いんだよなー。",
-   "en": ""
+   "en": "this contest's actually pretty deep."
   },
   {
    "id": "sys_08_06#0122",
@@ -984,7 +984,7 @@
    "off": 6526,
    "bytes": 34,
    "jp": "自分の実力が@n試せる良い機会だし…",
-   "en": ""
+   "en": "It's a good chance to test what I can do..."
   },
   {
    "id": "sys_08_06#0124",
@@ -1000,7 +1000,7 @@
    "off": 6594,
    "bytes": 32,
    "jp": "やるなら@n徹底的にやらねーとな！",
-   "en": ""
+   "en": "If I'm gonna do it, I gotta go all the way!"
   },
   {
    "id": "sys_08_06#0126",
@@ -1016,7 +1016,7 @@
    "off": 6707,
    "bytes": 50,
    "jp": "ま、オマエが@nどう思ってるのかは@nしらねーけど…。",
-   "en": ""
+   "en": "Well, I dunno what you think about it, though..."
   },
   {
    "id": "sys_08_06#0128",
@@ -1032,7 +1032,7 @@
    "off": 6791,
    "bytes": 48,
    "jp": "オレはお嬢様に@nなりたいわけじゃ@nねぇって事だ。",
-   "en": ""
+   "en": "Point is, I don't wanna BE an ojousama."
   },
   {
    "id": "sys_08_06#0130",
@@ -1048,7 +1048,7 @@
    "off": 6873,
    "bytes": 38,
    "jp": "やるからには@nなりきってみせるけどな！",
-   "en": ""
+   "en": "But if I'm doing it, I'll play the part all the way!"
   },
   {
    "id": "sys_08_06#0132",
@@ -1064,7 +1064,7 @@
    "off": 6991,
    "bytes": 56,
    "jp": "このコンテストってさ@nお嬢様らしさを@n競い合うモンだろ？",
-   "en": ""
+   "en": "This contest's about competing over who's the most ojousama-like, right?"
   },
   {
    "id": "sys_08_06#0134",
@@ -1080,7 +1080,7 @@
    "off": 7111,
    "bytes": 44,
    "jp": "でも、@nお嬢様らしさって@nなんなんだろうな。",
-   "en": ""
+   "en": "But what does being ojousama-like even mean?"
   },
   {
    "id": "sys_08_06#0136",
@@ -1096,7 +1096,7 @@
    "off": 7219,
    "bytes": 46,
    "jp": "オマエ、@n理想のお嬢様って@nどんなんだと思う？",
-   "en": ""
+   "en": "Hey, what do you think the ideal ojousama is like?"
   },
   {
    "id": "sys_08_06#0138",
@@ -1104,7 +1104,7 @@
    "off": 7291,
    "bytes": 20,
    "jp": "気品と教養がある人。",
-   "en": ""
+   "en": "Someone elegant and cultured."
   },
   {
    "id": "sys_08_06#0139",
@@ -1112,7 +1112,7 @@
    "off": 7321,
    "bytes": 20,
    "jp": "ワタルの事だという。",
-   "en": ""
+   "en": "Say it's Wataru."
   },
   {
    "id": "sys_08_06#0140",
@@ -1120,7 +1120,7 @@
    "off": 7351,
    "bytes": 16,
    "jp": "やっぱり見た目。",
-   "en": ""
+   "en": "Looks, of course."
   },
   {
    "id": "sys_08_06#0141",
@@ -1136,7 +1136,7 @@
    "off": 7659,
    "bytes": 20,
    "jp": "気品は無理だけど…。",
-   "en": ""
+   "en": "Elegance is out of the question, but..."
   },
   {
    "id": "sys_08_06#0143",
@@ -1152,7 +1152,7 @@
    "off": 7733,
    "bytes": 34,
    "jp": "でも、教養なら@nオレは問題ないな！",
-   "en": ""
+   "en": "when it comes to culture, I'm golden!"
   },
   {
    "id": "sys_08_06#0145",
@@ -1168,7 +1168,7 @@
    "off": 7819,
    "bytes": 30,
    "jp": "ビデオで得た知識は@nすげーぞ！",
-   "en": ""
+   "en": "The stuff I've learned from videos is crazy!"
   },
   {
    "id": "sys_08_06#0147",
@@ -1184,7 +1184,7 @@
    "off": 7913,
    "bytes": 36,
    "jp": "な、なんだよ！@nなんか文句あるかっ！",
-   "en": ""
+   "en": "Wh-what?! Got a problem with that?!"
   },
   {
    "id": "sys_08_06#0149",
@@ -1216,7 +1216,7 @@
    "off": 8114,
    "bytes": 28,
    "jp": "ばっ…！@nばかじゃねーの！？",
-   "en": ""
+   "en": "Wha--! Are you stupid or something?!"
   },
   {
    "id": "sys_08_06#0153",
@@ -1232,7 +1232,7 @@
    "off": 8184,
    "bytes": 46,
    "jp": "お嬢様っていっただろ！@nちゃんと聞いてたか！？",
-   "en": ""
+   "en": "I said ojousama! Were you even listening?!"
   },
   {
    "id": "sys_08_06#0155",
@@ -1248,7 +1248,7 @@
    "off": 8276,
    "bytes": 16,
    "jp": "も、もう帰るぞ！",
-   "en": ""
+   "en": "I-I'm going home!"
   },
   {
    "id": "sys_08_06#0157",
@@ -1280,7 +1280,7 @@
    "off": 8445,
    "bytes": 34,
    "jp": "オマエ、@n相手がオレで良かったな。",
-   "en": ""
+   "en": "Lucky for you it's me you said that to."
   },
   {
    "id": "sys_08_06#0161",
@@ -1296,7 +1296,7 @@
    "off": 8543,
    "bytes": 48,
    "jp": "今の発言、ヘタすると@n全世界の女子を敵に回すぞ。",
-   "en": ""
+   "en": "What you just said could turn every girl in the world against you!"
   },
   {
    "id": "sys_08_06#0163",
@@ -1312,7 +1312,7 @@
    "off": 8762,
    "bytes": 10,
    "jp": "なんだよ！",
-   "en": ""
+   "en": "What the heck!"
   },
   {
    "id": "sys_08_06#0165",
@@ -1328,7 +1328,7 @@
    "off": 8806,
    "bytes": 44,
    "jp": "遠回しに@nオレじゃ無理って@nいってんのか！？",
-   "en": ""
+   "en": "You're beating around the bush saying I can't pull it off?!"
   },
   {
    "id": "sys_08_06#0167",
@@ -1344,7 +1344,7 @@
    "off": 8896,
    "bytes": 16,
    "jp": "もういい、帰る！",
-   "en": ""
+   "en": "Forget it, I'm going home!"
   },
   {
    "id": "sys_08_06#0169",
@@ -1360,7 +1360,7 @@
    "off": 9013,
    "bytes": 16,
    "jp": "はぁ？　オレが？",
-   "en": ""
+   "en": "Huh? Me?"
   },
   {
    "id": "sys_08_06#0171",
@@ -1376,7 +1376,7 @@
    "off": 9075,
    "bytes": 40,
    "jp": "まぁ…@n言われて悪い気は@nしねーけど…。",
-   "en": ""
+   "en": "Well... I don't mind hearing it, but..."
   },
   {
    "id": "sys_08_06#0173",
@@ -1392,7 +1392,7 @@
    "off": 9169,
    "bytes": 36,
    "jp": "オマエの理想って@nちょっと変かもな。",
-   "en": ""
+   "en": "Your ideal might be kinda weird."
   },
   {
    "id": "sys_08_06#0175",
@@ -1408,7 +1408,7 @@
    "off": 9304,
    "bytes": 28,
    "jp": "男はみんな@n見た目だよな…。",
-   "en": ""
+   "en": "Guys only care about looks, huh..."
   },
   {
    "id": "sys_08_06#0177",
@@ -1424,7 +1424,7 @@
    "off": 9388,
    "bytes": 32,
    "jp": "化粧一つで@n女は化けるからなぁ。",
-   "en": ""
+   "en": "Girls can totally transform with just some makeup."
   },
   {
    "id": "sys_08_06#0179",
@@ -1440,7 +1440,7 @@
    "off": 9462,
    "bytes": 56,
    "jp": "オマエ…。@n見た目に騙されて、@n借金背負ったりすんなよ。",
-   "en": ""
+   "en": "You... Don't go getting fooled by looks and ending up in debt."
   },
   {
    "id": "sys_08_06#0181",
@@ -1456,7 +1456,7 @@
    "off": 9669,
    "bytes": 56,
    "jp": "お、なんだよ@n結構まともな意見だな。@nオレもそう思うぜ。",
-   "en": ""
+   "en": "Oh, hey, that's a pretty decent answer. I think so too."
   },
   {
    "id": "sys_08_06#0183",
@@ -1472,7 +1472,7 @@
    "off": 9759,
    "bytes": 30,
    "jp": "例えるなら、@n伊澄みたいな…。",
-   "en": ""
+   "en": "Like, someone like Isumi..."
   },
   {
    "id": "sys_08_06#0185",
@@ -1488,7 +1488,7 @@
    "off": 9823,
    "bytes": 46,
    "jp": "な、なんでもねぇ！！@nオレは何も言ってないぞ！",
-   "en": ""
+   "en": "N-nothing!! I didn't say anything!"
   },
   {
    "id": "sys_08_06#0187",
@@ -1504,7 +1504,7 @@
    "off": 9950,
    "bytes": 32,
    "jp": "オマエ…。@nオレの話聞いてたか？",
-   "en": ""
+   "en": "You... Were you even listening to me?"
   },
   {
    "id": "sys_08_06#0189",
@@ -1520,7 +1520,7 @@
    "off": 10016,
    "bytes": 40,
    "jp": "どうみても@nオレはお嬢様じゃ@nねーだろ。",
-   "en": ""
+   "en": "Any way you look at it, I ain't an ojousama."
   },
   {
    "id": "sys_08_06#0191",
@@ -1536,7 +1536,7 @@
    "off": 10090,
    "bytes": 44,
    "jp": "…はぁ。@nオマエに聞いた俺が@n馬鹿だったよ。",
-   "en": ""
+   "en": "...Sigh. I was an idiot for asking you."
   },
   {
    "id": "sys_08_06#0193",
@@ -1552,7 +1552,7 @@
    "off": 10215,
    "bytes": 26,
    "jp": "ま、@nそれもあるだろうな。",
-   "en": ""
+   "en": "Well, I guess that's part of it."
   },
   {
    "id": "sys_08_06#0195",
@@ -1568,7 +1568,7 @@
    "off": 10275,
    "bytes": 30,
    "jp": "身だしなみとか@n身振りとか…。",
-   "en": ""
+   "en": "Grooming, body language..."
   },
   {
    "id": "sys_08_06#0197",
@@ -1584,7 +1584,7 @@
    "off": 10339,
    "bytes": 56,
    "jp": "オマエも、@nオレの執事なんだから@n変な格好とかするなよ。",
-   "en": ""
+   "en": "You're my butler, so don't go dressing all weird either."
   },
   {
    "id": "sys_08_06#0199",
@@ -1600,7 +1600,7 @@
    "off": 10564,
    "bytes": 26,
    "jp": "王道といえば@n王道だな…。",
-   "en": ""
+   "en": "That's the classic answer, I guess..."
   },
   {
    "id": "sys_08_06#0201",
@@ -1616,7 +1616,7 @@
    "off": 10646,
    "bytes": 56,
    "jp": "まぁ、@nオマエの言いたいことも@n分からなくもねぇけど…。",
-   "en": ""
+   "en": "Well, I kinda get what you're saying, but..."
   },
   {
    "id": "sys_08_06#0203",
@@ -1632,7 +1632,7 @@
    "off": 10756,
    "bytes": 52,
    "jp": "もう少し、ビデオでも見て@n勉強した方が良さそうだな。",
-   "en": ""
+   "en": "Looks like you oughta study up by watching some videos or something."
   },
   {
    "id": "sys_08_06#0205",
@@ -1648,7 +1648,7 @@
    "off": 10909,
    "bytes": 46,
    "jp": "冗談で言ったんなら@n言うタイミング@n最悪だな。",
-   "en": ""
+   "en": "If that was a joke, your timing's the worst."
   },
   {
    "id": "sys_08_06#0207",
@@ -1664,7 +1664,7 @@
    "off": 10999,
    "bytes": 30,
    "jp": "本気なら、@nなおさら最悪だな。",
-   "en": ""
+   "en": "If you meant it, that's even worse."
   },
   {
    "id": "sys_08_06#0209",
@@ -1680,7 +1680,7 @@
    "off": 11075,
    "bytes": 30,
    "jp": "……帰る。@nなんか、しらけた。",
-   "en": ""
+   "en": "......I'm going home. You killed the mood."
   },
   {
    "id": "sys_08_06#0211",
@@ -1696,7 +1696,7 @@
    "off": 11194,
    "bytes": 38,
    "jp": "顔が一番とか言ったら@n殴ってたけど…。",
-   "en": ""
+   "en": "If you'd said a pretty face is everything, I'd have punched you, but..."
   },
   {
    "id": "sys_08_06#0213",
@@ -1712,7 +1712,7 @@
    "off": 11286,
    "bytes": 46,
    "jp": "オマエが言いたいのは@n仕草とか表情のことだろ？",
-   "en": ""
+   "en": "you mean stuff like gestures and expressions, right?"
   },
   {
    "id": "sys_08_06#0215",
@@ -1728,7 +1728,7 @@
    "off": 11374,
    "bytes": 24,
    "jp": "悪くない答えだと思うぜ。",
-   "en": ""
+   "en": "Not a bad answer, I'd say."
   },
   {
    "id": "sys_08_06#0217",
@@ -1744,7 +1744,7 @@
    "off": 11450,
    "bytes": 40,
    "jp": "人間やっぱり、@n第一印象は大事だからな。",
-   "en": ""
+   "en": "First impressions really matter with people, after all."
   },
   {
    "id": "sys_08_06#0219",
@@ -1760,7 +1760,7 @@
    "off": 11641,
    "bytes": 24,
    "jp": "ふーん。@nなるほどな…。",
-   "en": ""
+   "en": "Hmm. I see..."
   },
   {
    "id": "sys_08_06#0221",
@@ -1776,7 +1776,7 @@
    "off": 11699,
    "bytes": 26,
    "jp": "結構まともな@n答えだなー。",
-   "en": ""
+   "en": "That's a pretty decent answer."
   },
   {
    "id": "sys_08_06#0223",
@@ -1792,7 +1792,7 @@
    "off": 11759,
    "bytes": 64,
    "jp": "オマエのことだから@n縦ロールとか馬鹿なこと@n言うかと思ったけど。",
-   "en": ""
+   "en": "Knowing you, I figured you'd say something dumb like ringlet curls."
   },
   {
    "id": "sys_08_06#0225",
@@ -1808,7 +1808,7 @@
    "off": 11857,
    "bytes": 54,
    "jp": "オマエも、@n少しづつ執事として@n成長してるみてーだな。",
-   "en": ""
+   "en": "Looks like you're growing as a butler bit by bit, too."
   },
   {
    "id": "sys_08_06#0227",
@@ -1824,7 +1824,7 @@
    "off": 11992,
    "bytes": 24,
    "jp": "な、なんでオレなんだよ。",
-   "en": ""
+   "en": "Wh-why me?!"
   },
   {
    "id": "sys_08_06#0229",
@@ -1840,7 +1840,7 @@
    "off": 12050,
    "bytes": 26,
    "jp": "オマエ…。@n趣味悪いな…。",
-   "en": ""
+   "en": "You... You've got bad taste..."
   },
   {
    "id": "sys_08_06#0231",
@@ -1872,7 +1872,7 @@
    "off": 12154,
    "bytes": 24,
    "jp": "…うん。@n趣味悪いな…。",
-   "en": ""
+   "en": "...Yeah. Bad taste..."
   },
   {
    "id": "sys_08_06#0235",
@@ -1888,7 +1888,7 @@
    "off": 12259,
    "bytes": 42,
    "jp": "オレが聞いてんのは@nそう言う事じゃねーよ！",
-   "en": ""
+   "en": "That ain't what I'm asking!"
   },
   {
    "id": "sys_08_06#0237",
@@ -1904,7 +1904,7 @@
    "off": 12335,
    "bytes": 34,
    "jp": "オマエ、@n全然わかってねーなー…。",
-   "en": ""
+   "en": "You don't get it at all, do you..."
   },
   {
    "id": "sys_08_06#0239",
@@ -1920,7 +1920,7 @@
    "off": 12403,
    "bytes": 26,
    "jp": "やってらんねー。@n帰ろ…。",
-   "en": ""
+   "en": "I can't deal with this. I'm going home..."
   },
   {
    "id": "sys_08_06#0241",
@@ -1936,7 +1936,7 @@
    "off": 12580,
    "bytes": 22,
    "jp": "つまんねー答えだなー。",
-   "en": ""
+   "en": "What a boring answer."
   },
   {
    "id": "sys_08_06#0243",
@@ -1952,7 +1952,7 @@
    "off": 12636,
    "bytes": 30,
    "jp": "もっと広く@n考えられねーのか？",
-   "en": ""
+   "en": "Can't you think a little bigger?"
   },
   {
    "id": "sys_08_06#0245",
@@ -1968,7 +1968,7 @@
    "off": 12700,
    "bytes": 48,
    "jp": "まぁ、@nオマエに多くを求めても@n無駄って奴か…。",
-   "en": ""
+   "en": "Well, I guess expecting a lot from you is pointless..."
   },
   {
    "id": "sys_08_06#0247",
@@ -1984,7 +1984,7 @@
    "off": 12829,
    "bytes": 24,
    "jp": "おいおい…。@n冗談だろ？",
-   "en": ""
+   "en": "Whoa, whoa... You're kidding, right?"
   },
   {
    "id": "sys_08_06#0249",
@@ -2000,7 +2000,7 @@
    "off": 12887,
    "bytes": 42,
    "jp": "ま、まぁ…。@n言われて悪い気はしねぇし…。",
-   "en": ""
+   "en": "W-well... I don't mind hearing it..."
   },
   {
    "id": "sys_08_06#0251",
@@ -2016,7 +2016,7 @@
    "off": 12963,
    "bytes": 36,
    "jp": "誉め言葉として@nもらっといてやるよ。",
-   "en": ""
+   "en": "I'll take it as a compliment."
   },
   {
    "id": "sys_08_06#0253",
@@ -2032,7 +2032,7 @@
    "off": 13080,
    "bytes": 10,
    "jp": "オマエ…。",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "sys_08_06#0255",
@@ -2048,7 +2048,7 @@
    "off": 13124,
    "bytes": 36,
    "jp": "真面目そうに見えて@n結構スケベだな。",
-   "en": ""
+   "en": "You look all serious, but you're a total perv."
   },
   {
    "id": "sys_08_06#0257",
@@ -2064,7 +2064,7 @@
    "off": 13194,
    "bytes": 36,
    "jp": "しかも、@n顔より足を見るタイプだろ。",
-   "en": ""
+   "en": "And you're the type who looks at legs before faces, huh?"
   },
   {
    "id": "sys_08_06#0259",
@@ -2080,7 +2080,7 @@
    "off": 13264,
    "bytes": 56,
    "jp": "隠しても無駄だぞ。@nオレには全部@nお見通しなんだからな！",
-   "en": ""
+   "en": "No use hiding it. I see right through you!"
   },
   {
    "id": "sys_08_06#0261",
@@ -2096,7 +2096,7 @@
    "off": 13400,
    "bytes": 28,
    "jp": "オレ、@n思ったんだけどよ…。",
-   "en": ""
+   "en": "I was thinking..."
   },
   {
    "id": "sys_08_06#0263",
@@ -2112,7 +2112,7 @@
    "off": 13470,
    "bytes": 38,
    "jp": "執事っつーのはさ、@n主人の考えてる事を",
-   "en": ""
+   "en": "a butler's gotta be able to read"
   },
   {
    "id": "sys_08_06#0265",
@@ -2128,7 +2128,7 @@
    "off": 13562,
    "bytes": 36,
    "jp": "先読みすることぐらい@nできねーとな。",
-   "en": ""
+   "en": "what his master's thinking before he says it."
   },
   {
    "id": "sys_08_06#0267",
@@ -2144,7 +2144,7 @@
    "off": 13652,
    "bytes": 46,
    "jp": "オマエ、@nオレが今、何して欲しいか@n分かるか？",
-   "en": ""
+   "en": "So, you know what I want you to do right now?"
   },
   {
    "id": "sys_08_06#0269",
@@ -2152,7 +2152,7 @@
    "off": 13724,
    "bytes": 42,
    "jp": "ビデオの　　　　　　　　録画をして欲しい。",
-   "en": ""
+   "en": "You want a show recorded."
   },
   {
    "id": "sys_08_06#0270",
@@ -2160,7 +2160,7 @@
    "off": 13776,
    "bytes": 18,
    "jp": "肩を揉んで欲しい。",
-   "en": ""
+   "en": "You want a shoulder rub."
   },
   {
    "id": "sys_08_06#0271",
@@ -2168,7 +2168,7 @@
    "off": 13804,
    "bytes": 34,
    "jp": "レアビデオについて　　　語りたい。",
-   "en": ""
+   "en": "You want to talk about rare videos."
   },
   {
    "id": "sys_08_06#0272",
@@ -2184,7 +2184,7 @@
    "off": 14142,
    "bytes": 28,
    "jp": "な、なんで@n分かったんだ…？",
-   "en": ""
+   "en": "H-how did you know...?"
   },
   {
    "id": "sys_08_06#0274",
@@ -2200,7 +2200,7 @@
    "off": 14212,
    "bytes": 56,
    "jp": "ちょっとはずせない@n用事があって@n頼もうかと思ってた…。",
-   "en": ""
+   "en": "I've got some business I can't skip, so I was thinkin' of asking you..."
   },
   {
    "id": "sys_08_06#0276",
@@ -2216,7 +2216,7 @@
    "off": 14314,
    "bytes": 36,
    "jp": "…くそっ、@n嬉しそうな顔しやがって！",
-   "en": ""
+   "en": "...Dammit, quit looking so happy about it!"
   },
   {
    "id": "sys_08_06#0278",
@@ -2232,7 +2232,7 @@
    "off": 14392,
    "bytes": 44,
    "jp": "ＣＭカット版と@n通常版の２個、録画しとけよ！",
-   "en": ""
+   "en": "Tape two copies, one with the commercials cut and one regular, got it?!"
   },
   {
    "id": "sys_08_06#0280",
@@ -2248,7 +2248,7 @@
    "off": 14547,
    "bytes": 8,
    "jp": "オイ…。",
-   "en": ""
+   "en": "Hey..."
   },
   {
    "id": "sys_08_06#0282",
@@ -2264,7 +2264,7 @@
    "off": 14607,
    "bytes": 34,
    "jp": "そういうのは@n桂先生にでも言えよ。",
-   "en": ""
+   "en": "Go say that kinda stuff to Katsura-sensei or somebody."
   },
   {
    "id": "sys_08_06#0284",
@@ -2280,7 +2280,7 @@
    "off": 14683,
    "bytes": 54,
    "jp": "この歳で、@n肩なんて凝ってたら@nシャレにならねぇだろ。",
-   "en": ""
+   "en": "If I had stiff shoulders at my age, that wouldn't even be funny."
   },
   {
    "id": "sys_08_06#0286",
@@ -2296,7 +2296,7 @@
    "off": 14830,
    "bytes": 16,
    "jp": "……は、はずれ。",
-   "en": ""
+   "en": "......W-wrong."
   },
   {
    "id": "sys_08_06#0288",
@@ -2312,7 +2312,7 @@
    "off": 14898,
    "bytes": 52,
    "jp": "べ、べつに@nオマエに語りてぇとか@n思ってないからな。",
-   "en": ""
+   "en": "I-it's not like I wanna talk to YOU about 'em or anything."
   },
   {
    "id": "sys_08_06#0290",
@@ -2328,7 +2328,7 @@
    "off": 15014,
    "bytes": 46,
    "jp": "…お前がどうしても@nっていうんなら別だけど…。",
-   "en": ""
+   "en": "...Unless you're dying to hear it, that is..."
   },
   {
    "id": "sys_08_06#0292",
@@ -2344,7 +2344,7 @@
    "off": 15231,
    "bytes": 10,
    "jp": "ちげーよ。",
-   "en": ""
+   "en": "Nope."
   },
   {
    "id": "sys_08_06#0294",
@@ -2360,7 +2360,7 @@
    "off": 15283,
    "bytes": 56,
    "jp": "オマエに録画任せたら@nテープがワカメになる@n気がするし。",
-   "en": ""
+   "en": "If I left the taping to you, I bet the tape'd come out all tangled up like seaweed."
   },
   {
    "id": "sys_08_06#0296",
@@ -2376,7 +2376,7 @@
    "off": 15383,
    "bytes": 36,
    "jp": "やっぱり、オマエは@nまだまだだな…。",
-   "en": ""
+   "en": "Yeah, you've still got a long way to go..."
   },
   {
    "id": "sys_08_06#0298",
@@ -2392,7 +2392,7 @@
    "off": 15512,
    "bytes": 22,
    "jp": "あー…。@nそうだな…。",
-   "en": ""
+   "en": "Ahh... Lemme think..."
   },
   {
    "id": "sys_08_06#0300",
@@ -2408,7 +2408,7 @@
    "off": 15588,
    "bytes": 68,
    "jp": "ここん所結構ハードだったし。@n軽くマッサージでも@nしてもらおうかな。",
-   "en": ""
+   "en": "Things've been pretty rough lately. Maybe I'll have you give me a quick massage."
   },
   {
    "id": "sys_08_06#0302",
@@ -2424,7 +2424,7 @@
    "off": 15698,
    "bytes": 34,
    "jp": "オマエ、@n結構気が利いてんじゃん。",
-   "en": ""
+   "en": "Heh, you're pretty thoughtful, huh?"
   },
   {
    "id": "sys_08_06#0304",
@@ -2440,7 +2440,7 @@
    "off": 15833,
    "bytes": 22,
    "jp": "…驚いた。@n正解だぜ。",
-   "en": ""
+   "en": "...I'm impressed. That's right."
   },
   {
    "id": "sys_08_06#0306",
@@ -2456,7 +2456,7 @@
    "off": 15911,
    "bytes": 70,
    "jp": "そろそろオマエにも@nビデオの素晴らしさを@n語ってやろうと思ってたんだ。",
-   "en": ""
+   "en": "I was thinkin' it's about time I told you how awesome videos are."
   },
   {
    "id": "sys_08_06#0308",
@@ -2472,7 +2472,7 @@
    "off": 16033,
    "bytes": 40,
    "jp": "１時間は軽く越えるから@n覚悟して聞けよ！",
-   "en": ""
+   "en": "It'll go way over an hour, so brace yourself!"
   },
   {
    "id": "sys_08_06#0310",
@@ -2488,7 +2488,7 @@
    "off": 16224,
    "bytes": 34,
    "jp": "うーん…。@n遠からず近からずだな。",
-   "en": ""
+   "en": "Hmm... You're not way off, but I wouldn't call it close."
   },
   {
    "id": "sys_08_06#0312",
@@ -2504,7 +2504,7 @@
    "off": 16292,
    "bytes": 52,
    "jp": "オレのコレクション棚の@n整理でもしようと思っててさ。",
-   "en": ""
+   "en": "I was thinkin' of sorting out my collection shelves."
   },
   {
    "id": "sys_08_06#0314",
@@ -2520,7 +2520,7 @@
    "off": 16378,
    "bytes": 32,
    "jp": "オマエ@nちょっと手伝ってくれよ。",
-   "en": ""
+   "en": "Gimme a hand, will ya?"
   },
   {
    "id": "sys_08_06#0316",
@@ -2536,7 +2536,7 @@
    "off": 16444,
    "bytes": 58,
    "jp": "お礼に、オレの@nとっておきコレクション@n見せてやるからさ。",
-   "en": ""
+   "en": "As thanks, I'll show you my prized collection."
   },
   {
    "id": "sys_08_06#0318",
@@ -2552,7 +2552,7 @@
    "off": 16583,
    "bytes": 52,
    "jp": "オマエ、@nオレがそんなに@n肩こってるように見えるか？",
-   "en": ""
+   "en": "Do I really look that stiff in the shoulders to you?"
   },
   {
    "id": "sys_08_06#0320",
@@ -2568,7 +2568,7 @@
    "off": 16669,
    "bytes": 66,
    "jp": "大きな使命を背負ってる…@nとか、上手いこと言ってんじゃ@nねーよ！！",
-   "en": ""
+   "en": "Don't get cute with me about \"shouldering a big responsibility\"!!"
   },
   {
    "id": "sys_08_06#0322",
@@ -2584,7 +2584,7 @@
    "off": 16769,
    "bytes": 62,
    "jp": "グループ復興の夢は@nオレにとって、@n重荷でも何でもねーんだよ！",
-   "en": ""
+   "en": "The dream of reviving the Group ain't some burden to me or anything!"
   },
   {
    "id": "sys_08_06#0324",
@@ -2600,7 +2600,7 @@
    "off": 16912,
    "bytes": 12,
    "jp": "オマエな…。",
-   "en": ""
+   "en": "Geez, you..."
   },
   {
    "id": "sys_08_06#0326",
@@ -2616,7 +2616,7 @@
    "off": 16958,
    "bytes": 60,
    "jp": "オレが年中、@nレアビデオのことばっかり@n考えてると思ったら…",
-   "en": ""
+   "en": "If you think I spend all year thinking about nothing but rare videos..."
   },
   {
    "id": "sys_08_06#0328",
@@ -2648,7 +2648,7 @@
    "off": 17096,
    "bytes": 22,
    "jp": "いや、@n考えてるな…？",
-   "en": ""
+   "en": "Wait, actually, I do...?"
   },
   {
    "id": "sys_08_06#0332",
@@ -2664,7 +2664,7 @@
    "off": 17152,
    "bytes": 48,
    "jp": "オマエ…。@n結構オレのこと@n見抜いてるんだな…。",
-   "en": ""
+   "en": "You... You really see right through me, huh..."
   },
   {
    "id": "sys_08_06#0334",
@@ -2680,7 +2680,7 @@
    "off": 17371,
    "bytes": 22,
    "jp": "何でそうなるんだよ…。",
-   "en": ""
+   "en": "How'd you come up with THAT..."
   },
   {
    "id": "sys_08_06#0336",
@@ -2696,7 +2696,7 @@
    "off": 17445,
    "bytes": 56,
    "jp": "やっぱり、@nオマエに優秀さを@n求めたのが間違いだったな。",
-   "en": ""
+   "en": "Guess it was a mistake to expect brilliance from you."
   },
   {
    "id": "sys_08_06#0338",
@@ -2712,7 +2712,7 @@
    "off": 17547,
    "bytes": 24,
    "jp": "もういいから、帰ろうぜ。",
-   "en": ""
+   "en": "Forget it, let's head home."
   },
   {
    "id": "sys_08_06#0340",
@@ -2728,7 +2728,7 @@
    "off": 17660,
    "bytes": 42,
    "jp": "別に、揉んで欲しいとは@n思ってねーけど…。",
-   "en": ""
+   "en": "It's not like I want a shoulder rub or anything, but..."
   },
   {
    "id": "sys_08_06#0342",
@@ -2744,7 +2744,7 @@
    "off": 17748,
    "bytes": 58,
    "jp": "そういわれると@nちょっと肩の辺りが@n重いような気もするな。",
-   "en": ""
+   "en": "Now that you mention it, my shoulders do feel kinda heavy."
   },
   {
    "id": "sys_08_06#0344",
@@ -2760,7 +2760,7 @@
    "off": 17860,
    "bytes": 36,
    "jp": "じゃ、家に帰ったら@n少しだけ頼むわ。",
-   "en": ""
+   "en": "Fine, when we get home, gimme a quick one."
   },
   {
    "id": "sys_08_06#0346",
@@ -2776,7 +2776,7 @@
    "off": 17997,
    "bytes": 52,
    "jp": "ふん。@nだいぶオレのことが@n分かって来たみたいだな。",
-   "en": ""
+   "en": "Hmph. Looks like you're really starting to get me."
   },
   {
    "id": "sys_08_06#0348",
@@ -2792,7 +2792,7 @@
    "off": 18101,
    "bytes": 58,
    "jp": "よし、そうと決まれば@nさっさと戻って@n朝までレアビデオだ！",
-   "en": ""
+   "en": "Alright, that settles it! Let's hurry back and watch rare videos till morning!"
   },
   {
    "id": "sys_08_06#0350",
@@ -2808,7 +2808,7 @@
    "off": 18227,
    "bytes": 26,
    "jp": "ぐずぐすすんな！@n帰るぜ！",
-   "en": ""
+   "en": "Quit dawdling! We're going home!"
   },
   {
    "id": "sys_08_06#0352",
@@ -2824,7 +2824,7 @@
    "off": 18404,
    "bytes": 44,
    "jp": "あー…。@n悪くない発想だけど@nまだまだだな。",
-   "en": ""
+   "en": "Ahh... Not a bad idea, but you ain't there yet."
   },
   {
    "id": "sys_08_06#0354",
@@ -2840,7 +2840,7 @@
    "off": 18482,
    "bytes": 44,
    "jp": "オマエ、@nビデオ録画のテク@n持ってないだろ？",
-   "en": ""
+   "en": "You don't have any taping skills, do ya?"
   },
   {
    "id": "sys_08_06#0356",
@@ -2856,7 +2856,7 @@
    "off": 18560,
    "bytes": 70,
    "jp": "ま、そのうち上手く@n録画できるようになったら@n頼むかもしれねぇけどさ。",
-   "en": ""
+   "en": "Well, once you get good at taping, maybe I'll ask you sometime."
   },
   {
    "id": "sys_08_06#0358",
@@ -2888,7 +2888,7 @@
    "off": 18755,
    "bytes": 22,
    "jp": "な、なんで@nわかっ…。",
-   "en": ""
+   "en": "H-how'd you kno..."
   },
   {
    "id": "sys_08_06#0362",
@@ -2904,7 +2904,7 @@
    "off": 18803,
    "bytes": 38,
    "jp": "い、いや…！@n肩なんてこってねぇぞ！？",
-   "en": ""
+   "en": "N-no...! My shoulders ain't stiff at all!"
   },
   {
    "id": "sys_08_06#0364",
@@ -2920,7 +2920,7 @@
    "off": 18875,
    "bytes": 66,
    "jp": "で、でも、@nどうしてもって言うんなら@n揉ませてやらないこともない。",
-   "en": ""
+   "en": "B-but if you're that set on it, I guess I could let you rub 'em."
   },
   {
    "id": "sys_08_06#0366",
@@ -2936,7 +2936,7 @@
    "off": 18975,
    "bytes": 24,
    "jp": "ま、その…。@n……頼む。",
-   "en": ""
+   "en": "So, uh... ......please."
   },
   {
    "id": "sys_08_06#0368",
@@ -2952,7 +2952,7 @@
    "off": 19072,
    "bytes": 66,
    "jp": "オマエが聞きたいって@n言うんなら、聞かせてやっても@nいいけどよ…。",
-   "en": ""
+   "en": "If you say you wanna hear it, I guess I could tell ya..."
   },
   {
    "id": "sys_08_06#0370",
@@ -2968,7 +2968,7 @@
    "off": 19172,
    "bytes": 42,
    "jp": "初心者にはちょっと@n難しいんじゃねーかな。",
-   "en": ""
+   "en": "But it might be a little tough for a beginner."
   },
   {
    "id": "sys_08_06#0372",
@@ -2984,7 +2984,7 @@
    "off": 19248,
    "bytes": 52,
    "jp": "もう少し、@nビデオに詳しくなったら@n聞かせてやるよ。",
-   "en": ""
+   "en": "I'll tell you once you know a bit more about videos."
   },
   {
    "id": "sys_08_06#0374",
@@ -3000,7 +3000,7 @@
    "off": 19451,
    "bytes": 16,
    "jp": "ビデオの録画ぁ？",
-   "en": ""
+   "en": "Taping videos?"
   },
   {
    "id": "sys_08_06#0376",
@@ -3016,7 +3016,7 @@
    "off": 19501,
    "bytes": 50,
    "jp": "…なんだよ@nオマエも録画のテク@n身につけたいのか？",
-   "en": ""
+   "en": "...What, you wanna learn taping skills too?"
   },
   {
    "id": "sys_08_06#0378",
@@ -3032,7 +3032,7 @@
    "off": 19585,
    "bytes": 58,
    "jp": "しょうがねぇなー…。@nそんじゃ、家に帰って@nやってみるか。",
-   "en": ""
+   "en": "Guess I've got no choice... Fine, let's go home and give it a shot."
   },
   {
    "id": "sys_08_06#0380",
@@ -3048,7 +3048,7 @@
    "off": 19724,
    "bytes": 44,
    "jp": "オレよりオマエの方が@n肩こってんじゃねーの？",
-   "en": ""
+   "en": "Aren't YOUR shoulders the stiff ones?"
   },
   {
    "id": "sys_08_06#0382",
@@ -3064,7 +3064,7 @@
    "off": 19802,
    "bytes": 38,
    "jp": "ま、こってても@n揉んでやらねーけどな！",
-   "en": ""
+   "en": "Well, even if they are, I ain't rubbing 'em!"
   },
   {
    "id": "sys_08_06#0384",
@@ -3080,7 +3080,7 @@
    "off": 19874,
    "bytes": 48,
    "jp": "さーてと、@nとっとと戻ろうぜ。@n時間の無駄無駄！",
-   "en": ""
+   "en": "Alrighty, let's hurry back. What a waste of time, a total waste!"
   },
   {
    "id": "sys_08_06#0386",
@@ -3096,7 +3096,7 @@
    "off": 20003,
    "bytes": 52,
    "jp": "お、なんだなんだ。@nオマエもついに@n目覚めたのか！！",
-   "en": ""
+   "en": "Oh, what's this, what's this?! Have you finally awakened?!"
   },
   {
    "id": "sys_08_06#0388",
@@ -3112,7 +3112,7 @@
    "off": 20089,
    "bytes": 48,
    "jp": "オレも、@nそろそろかなー…@nとは思ってたけどよ！",
-   "en": ""
+   "en": "I had a feeling it was about time, too!"
   },
   {
    "id": "sys_08_06#0390",
@@ -3128,7 +3128,7 @@
    "off": 20171,
    "bytes": 48,
    "jp": "よーし、今日はとことん@nオマエとビデオトークだ！",
-   "en": ""
+   "en": "Alright, today it's nonstop video talk with you!"
   },
   {
    "id": "sys_08_06#0392",
@@ -3144,7 +3144,7 @@
    "off": 20307,
    "bytes": 62,
    "jp": "オレなりにさ@n執事っつーのがどんなものか@n考えたんだけどよ…。",
-   "en": ""
+   "en": "I've been thinkin' in my own way about what a butler's supposed to be..."
   },
   {
    "id": "sys_08_06#0394",
@@ -3160,7 +3160,7 @@
    "off": 20423,
    "bytes": 54,
    "jp": "やっぱり、@n執事は主人のためにあれ！@nって感じだよな。",
-   "en": ""
+   "en": "Basically, a butler's gotta live for his master! That's the idea, right?"
   },
   {
    "id": "sys_08_06#0396",
@@ -3168,7 +3168,7 @@
    "off": 20503,
    "bytes": 24,
    "jp": "命をかけてお守りします。",
-   "en": ""
+   "en": "I'll protect you with my life."
   },
   {
    "id": "sys_08_06#0397",
@@ -3176,7 +3176,7 @@
    "off": 20537,
    "bytes": 20,
    "jp": "給料の分は働きます。",
-   "en": ""
+   "en": "I'll work as much as I'm paid."
   },
   {
    "id": "sys_08_06#0398",
@@ -3184,7 +3184,7 @@
    "off": 20567,
    "bytes": 14,
    "jp": "軽く聞き流す。",
-   "en": ""
+   "en": "Tune him out."
   },
   {
    "id": "sys_08_06#0399",
@@ -3200,7 +3200,7 @@
    "off": 20885,
    "bytes": 52,
    "jp": "お、オマエ…。@n良くそんなこと@nさらっと言えるな…。",
-   "en": ""
+   "en": "Wh-whoa, you... How can you say stuff like that so casually..."
   },
   {
    "id": "sys_08_06#0401",
@@ -3216,7 +3216,7 @@
    "off": 20991,
    "bytes": 44,
    "jp": "…オレなんかに@n命かけたっていいことねーぞ。",
-   "en": ""
+   "en": "...What good's risking your neck for a guy like me gonna do you?"
   },
   {
    "id": "sys_08_06#0403",
@@ -3232,7 +3232,7 @@
    "off": 21077,
    "bytes": 48,
    "jp": "…ま、まぁ…。@nオマエの誠意は@nかってやるけど。",
-   "en": ""
+   "en": "...W-well... I'll give you credit for your sincerity."
   },
   {
    "id": "sys_08_06#0405",
@@ -3248,7 +3248,7 @@
    "off": 21226,
    "bytes": 56,
    "jp": "オ、オマエ…、@nそういう気持ちで@nオレについてたのか！？",
-   "en": ""
+   "en": "Y-you... THAT's how you felt working for me?!"
   },
   {
    "id": "sys_08_06#0407",
@@ -3264,7 +3264,7 @@
    "off": 21326,
    "bytes": 18,
    "jp": "現実的っつーか…。",
-   "en": ""
+   "en": "That's realistic, or, like..."
   },
   {
    "id": "sys_08_06#0409",
@@ -3280,7 +3280,7 @@
    "off": 21408,
    "bytes": 38,
    "jp": "ちょっと期待した@nオレが馬鹿だった…。",
-   "en": ""
+   "en": "Guess I was an idiot for getting my hopes up..."
   },
   {
    "id": "sys_08_06#0411",
@@ -3296,7 +3296,7 @@
    "off": 21504,
    "bytes": 30,
    "jp": "…なんでもねぇ！@nオレは帰る！",
-   "en": ""
+   "en": "...Nothing! I'm going home!"
   },
   {
    "id": "sys_08_06#0413",
@@ -3328,7 +3328,7 @@
    "off": 21683,
    "bytes": 58,
    "jp": "…なんだよ。@nオレがオマエのこと@n気にしてやってんのに…。",
-   "en": ""
+   "en": "...What's with you? Here I am looking out for you..."
   },
   {
    "id": "sys_08_06#0417",
@@ -3344,7 +3344,7 @@
    "off": 21795,
    "bytes": 46,
    "jp": "なっ！@n何で今のセリフには@n食い付くんだよ！！",
-   "en": ""
+   "en": "Wha--! Why'd you bite on THAT line?!"
   },
   {
    "id": "sys_08_06#0419",
@@ -3360,7 +3360,7 @@
    "off": 21895,
    "bytes": 22,
    "jp": "うるせぇ！@n聞き流せ！",
-   "en": ""
+   "en": "Shut up! Tune that part out, too!"
   },
   {
    "id": "sys_08_06#0421",
@@ -3376,7 +3376,7 @@
    "off": 22088,
    "bytes": 54,
    "jp": "お、なんかどっかの@n借金執事みてーな事@nいってんなー。",
-   "en": ""
+   "en": "Heh, you sound just like a certain Debt Butler I know."
   },
   {
    "id": "sys_08_06#0423",
@@ -3392,7 +3392,7 @@
    "off": 22186,
    "bytes": 36,
    "jp": "ま、やる気があるのは@n良い事だよな！",
-   "en": ""
+   "en": "Well, being fired up is a good thing!"
   },
   {
    "id": "sys_08_06#0425",
@@ -3408,7 +3408,7 @@
    "off": 22286,
    "bytes": 16,
    "jp": "よろしく頼むぜ！",
-   "en": ""
+   "en": "I'm counting on you!"
   },
   {
    "id": "sys_08_06#0427",
@@ -3424,7 +3424,7 @@
    "off": 22395,
    "bytes": 28,
    "jp": "オマエ、@n結構現実的だなぁ。",
-   "en": ""
+   "en": "You're pretty realistic, huh."
   },
   {
    "id": "sys_08_06#0429",
@@ -3440,7 +3440,7 @@
    "off": 22477,
    "bytes": 26,
    "jp": "ま、夢見すぎより@nいいか！",
-   "en": ""
+   "en": "Well, better than dreaming too big!"
   },
   {
    "id": "sys_08_06#0431",
@@ -3456,7 +3456,7 @@
    "off": 22557,
    "bytes": 62,
    "jp": "先にいっとくけど@nボーナスとか期待すんなよ。@n絶対でねーから！",
-   "en": ""
+   "en": "Just so you know, don't expect a bonus or anything. You're NEVER getting one!"
   },
   {
    "id": "sys_08_06#0433",
@@ -3472,7 +3472,7 @@
    "off": 22724,
    "bytes": 12,
    "jp": "……帰るか。",
-   "en": ""
+   "en": "......Let's go home."
   },
   {
    "id": "sys_08_06#0435",
@@ -3488,7 +3488,7 @@
    "off": 22788,
    "bytes": 70,
    "jp": "なんだよ、@nオレの話、聞く気がないなら@nこんなトコいても意味無いだろ。",
-   "en": ""
+   "en": "What, if you ain't gonna listen to me, there's no point hanging around here."
   },
   {
    "id": "sys_08_06#0437",
@@ -3504,7 +3504,7 @@
    "off": 22904,
    "bytes": 10,
    "jp": "じゃーな。",
-   "en": ""
+   "en": "See ya."
   },
   {
    "id": "sys_08_06#0439",
@@ -3520,7 +3520,7 @@
    "off": 23065,
    "bytes": 40,
    "jp": "ま、真顔でそう言うセリフ@n言うなよ……。",
-   "en": ""
+   "en": "D-don't say lines like that with a straight face......"
   },
   {
    "id": "sys_08_06#0441",
@@ -3536,7 +3536,7 @@
    "off": 23139,
    "bytes": 38,
    "jp": "…でも、@n言われて悪い気はしねーな…。",
-   "en": ""
+   "en": "...But I gotta admit, I don't mind hearing it..."
   },
   {
    "id": "sys_08_06#0443",
@@ -3552,7 +3552,7 @@
    "off": 23211,
    "bytes": 34,
    "jp": "じゃ…@n何かあった時はよろしくな。",
-   "en": ""
+   "en": "Then... I'm counting on you if anything happens."
   },
   {
    "id": "sys_08_06#0445",
@@ -3568,7 +3568,7 @@
    "off": 23318,
    "bytes": 40,
    "jp": "……オマエさぁ。@nもう少し、言葉選べよ。",
-   "en": ""
+   "en": "......Hey, you. Choose your words a little better."
   },
   {
    "id": "sys_08_06#0447",
@@ -3584,7 +3584,7 @@
    "off": 23392,
    "bytes": 30,
    "jp": "そんなんじゃ@n女にもてねーぞ。",
-   "en": ""
+   "en": "Talk like that and you'll never be popular with girls."
   },
   {
    "id": "sys_08_06#0449",
@@ -3600,7 +3600,7 @@
    "off": 23456,
    "bytes": 28,
    "jp": "ま、オレには関係ねぇけどな。",
-   "en": ""
+   "en": "Not that it's any of my business."
   },
   {
    "id": "sys_08_06#0451",
@@ -3632,7 +3632,7 @@
    "off": 23609,
    "bytes": 38,
    "jp": "冗談だよ、冗談！@n言ってみただけだろ？",
-   "en": ""
+   "en": "I'm kidding, kidding! I was just saying it, right?"
   },
   {
    "id": "sys_08_06#0455",
@@ -3648,7 +3648,7 @@
    "off": 23681,
    "bytes": 68,
    "jp": "オマエは、オマエなりに@nオレの役に立とうとして@n頑張ってるもんな…。",
-   "en": ""
+   "en": "You're doing your best to be useful to me, in your own way..."
   },
   {
    "id": "sys_08_06#0457",
@@ -3664,7 +3664,7 @@
    "off": 23783,
    "bytes": 26,
    "jp": "変な事言って、悪かったな。",
-   "en": ""
+   "en": "Sorry for saying weird stuff."
   },
   {
    "id": "sys_08_06#0459",
@@ -3680,7 +3680,7 @@
    "off": 23980,
    "bytes": 8,
    "jp": "うわ…。",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "sys_08_06#0461",
@@ -3696,7 +3696,7 @@
    "off": 24030,
    "bytes": 44,
    "jp": "オマエ、@nそういうセリフ@n似合わねぇって…。",
-   "en": ""
+   "en": "Lines like that don't suit you, man..."
   },
   {
    "id": "sys_08_06#0463",
@@ -3712,7 +3712,7 @@
    "off": 24126,
    "bytes": 14,
    "jp": "無理すんなよ。",
-   "en": ""
+   "en": "Don't push yourself."
   },
   {
    "id": "sys_08_06#0465",
@@ -3728,7 +3728,7 @@
    "off": 24229,
    "bytes": 20,
    "jp": "ああ、当たり前だろ。",
-   "en": ""
+   "en": "Yeah, obviously."
   },
   {
    "id": "sys_08_06#0467",
@@ -3744,7 +3744,7 @@
    "off": 24293,
    "bytes": 36,
    "jp": "失敗するたびに@n給料下げてくからな。",
-   "en": ""
+   "en": "Every time you screw up, I'm cutting your pay."
   },
   {
    "id": "sys_08_06#0469",
@@ -3760,7 +3760,7 @@
    "off": 24393,
    "bytes": 34,
    "jp": "失敗してくれた方が@nオレも助かる。",
-   "en": ""
+   "en": "Honestly, it'd help me out if you DID screw up."
   },
   {
    "id": "sys_08_06#0471",
@@ -3776,7 +3776,7 @@
    "off": 24469,
    "bytes": 34,
    "jp": "……嘘だよ。@nそんな変な顔するな。",
-   "en": ""
+   "en": "......Kidding. Don't make that weird face."
   },
   {
    "id": "sys_08_06#0473",
@@ -3792,7 +3792,7 @@
    "off": 24604,
    "bytes": 36,
    "jp": "オレの話を@nサラリと聞き流すとは…。",
-   "en": ""
+   "en": "You just tuned me out without missing a beat..."
   },
   {
    "id": "sys_08_06#0475",
@@ -3808,7 +3808,7 @@
    "off": 24686,
    "bytes": 42,
    "jp": "いつの間にか@nそんな技を身につけたんだ…。",
-   "en": ""
+   "en": "When'd you pick up a skill like that..."
   },
   {
    "id": "sys_08_06#0477",
@@ -3824,7 +3824,7 @@
    "off": 24782,
    "bytes": 42,
    "jp": "ま、何でもハイハイ頷く奴より@nいいかもな。",
-   "en": ""
+   "en": "Well, maybe that beats a guy who just nods \"yes, yes\" to everything."
   },
   {
    "id": "sys_08_06#0479",
@@ -3840,7 +3840,7 @@
    "off": 24868,
    "bytes": 42,
    "jp": "オレが言ったことも@n冗談だ。@n気にすんな。",
-   "en": ""
+   "en": "What I said was a joke too. Don't sweat it."
   },
   {
    "id": "sys_08_06#0481",
@@ -3856,7 +3856,7 @@
    "off": 25061,
    "bytes": 26,
    "jp": "ごほっごほっごほっ！！！！",
-   "en": ""
+   "en": "Koff! Koff! Koff!!!!"
   },
   {
    "id": "sys_08_06#0483",
@@ -3872,7 +3872,7 @@
    "off": 25121,
    "bytes": 60,
    "jp": "な、なんだって！？@n……い、いやッ、@n二度も言わなくていい！",
-   "en": ""
+   "en": "Wh-what did you say?! ......N-no, you don't have to say it twice!"
   },
   {
    "id": "sys_08_06#0485",
@@ -3888,7 +3888,7 @@
    "off": 25215,
    "bytes": 62,
    "jp": "お、オマエ……。@n顔に似合わず、結構大胆なこと@nいうんだな…。",
-   "en": ""
+   "en": "Y-you...... You say some pretty bold stuff for someone with that face..."
   },
   {
    "id": "sys_08_06#0487",
@@ -3904,7 +3904,7 @@
    "off": 25311,
    "bytes": 16,
    "jp": "……ありがとな。",
-   "en": ""
+   "en": "......Thanks."
   },
   {
    "id": "sys_08_06#0489",
@@ -3920,7 +3920,7 @@
    "off": 25408,
    "bytes": 12,
    "jp": "……帰るか。",
-   "en": ""
+   "en": "......Let's go home."
   },
   {
    "id": "sys_08_06#0491",
@@ -3936,7 +3936,7 @@
    "off": 25446,
    "bytes": 66,
    "jp": "あのなぁ…。@nそんな現実的な話しされたら@nしらけるの当たり前だろ？",
-   "en": ""
+   "en": "Look... Anybody'd get turned off if you talk all realistic like that, right?"
   },
   {
    "id": "sys_08_06#0493",
@@ -3952,7 +3952,7 @@
    "off": 25538,
    "bytes": 38,
    "jp": "オレだって本気で@n言った訳じゃねーよ。",
-   "en": ""
+   "en": "It's not like I meant it seriously either."
   },
   {
    "id": "sys_08_06#0495",
@@ -3968,7 +3968,7 @@
    "off": 25610,
    "bytes": 22,
    "jp": "ちぇ。@nつまんねー奴。",
-   "en": ""
+   "en": "Tch. What a bore."
   },
   {
    "id": "sys_08_06#0497",
@@ -3984,7 +3984,7 @@
    "off": 25713,
    "bytes": 54,
    "jp": "お、おい！@nもうちょっと何か@nリアクションとかしろよ！",
-   "en": ""
+   "en": "H-hey! Give me some kinda reaction or something!"
   },
   {
    "id": "sys_08_06#0499",
@@ -4000,7 +4000,7 @@
    "off": 25801,
    "bytes": 42,
    "jp": "な、なんだよ…。@nもしかして、拗ねたのか？",
-   "en": ""
+   "en": "Wh-what... Are you sulking or something?"
   },
   {
    "id": "sys_08_06#0501",
@@ -4016,7 +4016,7 @@
    "off": 25877,
    "bytes": 48,
    "jp": "……わ、悪かったよ。@n本気で言ったわけじゃねぇ。",
-   "en": ""
+   "en": "......F-fine, I'm sorry. I didn't mean it."
   },
   {
    "id": "sys_08_06#0503",
@@ -4032,7 +4032,7 @@
    "off": 25959,
    "bytes": 40,
    "jp": "オマエがいてくれて…@n色々助かってるよ。",
-   "en": ""
+   "en": "Having you around... helps me out a lot."
   },
   {
    "id": "sys_08_06#0505",
@@ -4048,7 +4048,7 @@
    "off": 26150,
    "bytes": 14,
    "jp": "…４０点だな。",
-   "en": ""
+   "en": "...Forty points."
   },
   {
    "id": "sys_08_06#0507",
@@ -4064,7 +4064,7 @@
    "off": 26198,
    "bytes": 66,
    "jp": "何がって、今の答えだよ。@nナギ辺りだったら@nもう少し貰えたかもな。",
-   "en": ""
+   "en": "For what? For that answer. Somebody like Nagi might've given you a few more."
   },
   {
    "id": "sys_08_06#0509",
@@ -4080,7 +4080,7 @@
    "off": 26298,
    "bytes": 64,
    "jp": "ま、オレから高得点が@n貰いたかったら、@nもう少し頑張るこったな。",
-   "en": ""
+   "en": "Well, if you want a high score from me, you'd better try harder."
   },
   {
    "id": "sys_08_06#0511",
@@ -4096,7 +4096,7 @@
    "off": 26443,
    "bytes": 68,
    "jp": "オマエさー…。@nもう少しボキャブラリー@n持った方がいいんじゃねぇの？",
-   "en": ""
+   "en": "Y'know... Maybe you oughta get yourself a bigger vocabulary."
   },
   {
    "id": "sys_08_06#0513",
@@ -4112,7 +4112,7 @@
    "off": 26545,
    "bytes": 72,
    "jp": "そのへんにいる@nサラリーマンじゃねーんだし@n話術も身につけた方が良いな。",
-   "en": ""
+   "en": "You ain't some random salaryman, so you oughta learn how to talk to people."
   },
   {
    "id": "sys_08_06#0515",
@@ -4128,7 +4128,7 @@
    "off": 26651,
    "bytes": 20,
    "jp": "じゃ、オレは帰るぞ。",
-   "en": ""
+   "en": "Alright, I'm going home."
   },
   {
    "id": "sys_08_06#0517",
@@ -4144,7 +4144,7 @@
    "off": 26705,
    "bytes": 36,
    "jp": "お前と話してても@n面白くねーからな。",
-   "en": ""
+   "en": "Talking with you's no fun."
   },
   {
    "id": "sys_08_06#0519",
@@ -4160,7 +4160,7 @@
    "off": 26822,
    "bytes": 50,
    "jp": "ふーん…。@n自分に都合の悪いことは@n聞き流すか…。",
-   "en": ""
+   "en": "Huh... So you tune out anything you don't wanna hear..."
   },
   {
    "id": "sys_08_06#0521",
@@ -4176,7 +4176,7 @@
    "off": 26906,
    "bytes": 32,
    "jp": "オマエ、@n度胸がついてきたなー。",
-   "en": ""
+   "en": "You're getting some nerve, huh?"
   },
   {
    "id": "sys_08_06#0523",
@@ -4192,7 +4192,7 @@
    "off": 26972,
    "bytes": 48,
    "jp": "それぐらいの方が@n張り合いがあって面白いかもな。",
-   "en": ""
+   "en": "Maybe it's more fun that way. Gives me some competition."
   },
   {
    "id": "sys_08_06#0525",
@@ -4208,7 +4208,7 @@
    "off": 27054,
    "bytes": 50,
    "jp": "折角、外に出たんだし…@nもう少しゆっくりしてくか。",
-   "en": ""
+   "en": "Since we came all the way out here... let's hang out a bit longer."
   },
   {
    "id": "sys_08_06#0527",
@@ -4224,7 +4224,7 @@
    "off": 27214,
    "bytes": 46,
    "jp": "なんで、@nお嬢様コンテスト@nなんだろうなー…。",
-   "en": ""
+   "en": "Why's it gotta be an Ojousama Contest anyway..."
   },
   {
    "id": "sys_08_06#0529",
@@ -4240,7 +4240,7 @@
    "off": 27312,
    "bytes": 54,
    "jp": "レアビデオ自慢コンテスト@nだったら、良かったのになぁ…",
-   "en": ""
+   "en": "If only it was a Rare Video Bragging Contest..."
   },
   {
    "id": "sys_08_06#0531",
@@ -4248,7 +4248,7 @@
    "off": 27392,
    "bytes": 18,
    "jp": "誰も勝てませんよ。",
-   "en": ""
+   "en": "Nobody could beat you."
   },
   {
    "id": "sys_08_06#0532",
@@ -4256,7 +4256,7 @@
    "off": 27420,
    "bytes": 40,
    "jp": "勝敗の基準が　　　　　　難しそうですね。",
-   "en": ""
+   "en": "Judging it sounds tricky."
   },
   {
    "id": "sys_08_06#0533",
@@ -4264,7 +4264,7 @@
    "off": 27470,
    "bytes": 24,
    "jp": "美少年コンテストとかは？",
-   "en": ""
+   "en": "How about a pretty-boy contest?"
   },
   {
    "id": "sys_08_06#0534",
@@ -4280,7 +4280,7 @@
    "off": 27798,
    "bytes": 50,
    "jp": "な、なんだよ@nその人を小馬鹿に@nしたような目は…。",
-   "en": ""
+   "en": "Wh-what's with that look, like you're making fun of me..."
   },
   {
    "id": "sys_08_06#0536",
@@ -4296,7 +4296,7 @@
    "off": 27890,
    "bytes": 40,
    "jp": "いっとくけどな@nオレはオタクじゃねぇぞ！",
-   "en": ""
+   "en": "For the record, I'm NOT an otaku!"
   },
   {
    "id": "sys_08_06#0538",
@@ -4312,7 +4312,7 @@
    "off": 27972,
    "bytes": 36,
    "jp": "ただ純粋に@nビデオが好きなだけだ！！",
-   "en": ""
+   "en": "I just purely love videos, that's all!!"
   },
   {
    "id": "sys_08_06#0540",
@@ -4328,7 +4328,7 @@
    "off": 28054,
    "bytes": 34,
    "jp": "…も、もう帰るからな！@n……ふん！",
-   "en": ""
+   "en": "...I-I'm going home! ......Hmph!"
   },
   {
    "id": "sys_08_06#0542",
@@ -4344,7 +4344,7 @@
    "off": 28189,
    "bytes": 48,
    "jp": "確かに、@nレア度で競うとなると@n難しそうだな…。",
-   "en": ""
+   "en": "Yeah, competing on rarity does sound tricky..."
   },
   {
    "id": "sys_08_06#0544",
@@ -4360,7 +4360,7 @@
    "off": 28291,
    "bytes": 56,
    "jp": "で、でも@nオレのコレクションには@nスゲー奴があるからな！",
-   "en": ""
+   "en": "B-but my collection's got some crazy stuff in it!"
   },
   {
    "id": "sys_08_06#0546",
@@ -4376,7 +4376,7 @@
    "off": 28389,
    "bytes": 36,
    "jp": "その辺の奴には@n簡単には負けねぇぞ！",
-   "en": ""
+   "en": "I ain't losing easily to just anybody!"
   },
   {
    "id": "sys_08_06#0548",
@@ -4392,7 +4392,7 @@
    "off": 28526,
    "bytes": 22,
    "jp": "ば、ばかじゃねーの！？",
-   "en": ""
+   "en": "A-are you stupid?!"
   },
   {
    "id": "sys_08_06#0550",
@@ -4408,7 +4408,7 @@
    "off": 28602,
    "bytes": 40,
    "jp": "そんなんに、@nオレが出れるワケねーだろ！",
-   "en": ""
+   "en": "No way I could enter something like that!"
   },
   {
    "id": "sys_08_06#0552",
@@ -4424,7 +4424,7 @@
    "off": 28688,
    "bytes": 38,
    "jp": "……えー…とか、@n残念そうな声出すな！",
-   "en": ""
+   "en": "......Don't go \"Awww\" like you're all disappointed!"
   },
   {
    "id": "sys_08_06#0554",
@@ -4440,7 +4440,7 @@
    "off": 28780,
    "bytes": 34,
    "jp": "ったく…。@n本当に、バカ執事だな。",
-   "en": ""
+   "en": "Geez... You really are an idiot butler."
   },
   {
    "id": "sys_08_06#0556",
@@ -4456,7 +4456,7 @@
    "off": 28985,
    "bytes": 26,
    "jp": "お、やっぱりそう思うか！？",
-   "en": ""
+   "en": "Oh, so you think so too?!"
   },
   {
    "id": "sys_08_06#0558",
@@ -4472,7 +4472,7 @@
    "off": 29045,
    "bytes": 38,
    "jp": "オレのコレクションは@nすげーからなー！",
-   "en": ""
+   "en": "'Cause my collection is awesome!"
   },
   {
    "id": "sys_08_06#0560",
@@ -4488,7 +4488,7 @@
    "off": 29135,
    "bytes": 48,
    "jp": "オマエも、俺の凄さが@n分かるようになってきたか。",
-   "en": ""
+   "en": "Looks like you're starting to get how great I am."
   },
   {
    "id": "sys_08_06#0562",
@@ -4504,7 +4504,7 @@
    "off": 29235,
    "bytes": 50,
    "jp": "特別に、レア中のレアビデオ@n見せてやっても良いぜ？",
-   "en": ""
+   "en": "Just this once, maybe I'll show you the rarest of the rare, yeah?"
   },
   {
    "id": "sys_08_06#0564",
@@ -4520,7 +4520,7 @@
    "off": 29386,
    "bytes": 22,
    "jp": "ま、まぁ…たしかにな。",
-   "en": ""
+   "en": "W-well... You've got a point."
   },
   {
    "id": "sys_08_06#0566",
@@ -4536,7 +4536,7 @@
    "off": 29460,
    "bytes": 42,
    "jp": "人によってレア度も@n変わってくるしなー…。",
-   "en": ""
+   "en": "Rarity's different depending on the person..."
   },
   {
    "id": "sys_08_06#0568",
@@ -4552,7 +4552,7 @@
    "off": 29544,
    "bytes": 44,
    "jp": "やっぱ、@nレアビデオコンテストは@n無理か…。",
-   "en": ""
+   "en": "Guess a Rare Video Contest is a no-go..."
   },
   {
    "id": "sys_08_06#0570",
@@ -4568,7 +4568,7 @@
    "off": 29689,
    "bytes": 40,
    "jp": "はぁ！？@nオレに出ろっていってんのか！？",
-   "en": ""
+   "en": "Huh?! You're telling ME to enter?!"
   },
   {
    "id": "sys_08_06#0572",
@@ -4584,7 +4584,7 @@
    "off": 29771,
    "bytes": 32,
    "jp": "そんなん@n無理に決まってんだろ！",
-   "en": ""
+   "en": "Obviously there's no way!"
   },
   {
    "id": "sys_08_06#0574",
@@ -4600,7 +4600,7 @@
    "off": 29845,
    "bytes": 36,
    "jp": "オレをバカにするのも@n程々にしろよ！",
-   "en": ""
+   "en": "Quit making fun of me already!"
   },
   {
    "id": "sys_08_06#0576",
@@ -4616,7 +4616,7 @@
    "off": 30032,
    "bytes": 20,
    "jp": "そんなことねーだろ。",
-   "en": ""
+   "en": "Nah, that ain't true."
   },
   {
    "id": "sys_08_06#0578",
@@ -4632,7 +4632,7 @@
    "off": 30086,
    "bytes": 50,
    "jp": "オレだって持ってない@nビデオがまだ何本もあるんだ。",
-   "en": ""
+   "en": "There's still a bunch of videos even I don't have."
   },
   {
    "id": "sys_08_06#0580",
@@ -4648,7 +4648,7 @@
    "off": 30170,
    "bytes": 32,
    "jp": "オレよりスゴイ@nコレクターか…。",
-   "en": ""
+   "en": "A bigger collector than me, huh..."
   },
   {
    "id": "sys_08_06#0582",
@@ -4664,7 +4664,7 @@
    "off": 30236,
    "bytes": 38,
    "jp": "一度ぐらいは会ってみたい@n気もするな。",
-   "en": ""
+   "en": "Kinda feel like I'd wanna meet 'em at least once."
   },
   {
    "id": "sys_08_06#0584",
@@ -4680,7 +4680,7 @@
    "off": 30355,
    "bytes": 60,
    "jp": "そんなことねぇよ。@n…っていっても@nオマエにはわかんねぇか。",
-   "en": ""
+   "en": "That ain't true. ...Not that you'd get it."
   },
   {
    "id": "sys_08_06#0586",
@@ -4696,7 +4696,7 @@
    "off": 30449,
    "bytes": 56,
    "jp": "……よし！@nオレが特別に、@nレア度の付け方教えてやるよ！",
-   "en": ""
+   "en": "......Alright! Just for you, I'll teach you how to rate rarity!"
   },
   {
    "id": "sys_08_06#0588",
@@ -4712,7 +4712,7 @@
    "off": 30539,
    "bytes": 52,
    "jp": "これでオマエも立派な、@nレアビデオ鑑定士になれるぜ？",
-   "en": ""
+   "en": "With this, you'll be a full-fledged rare video appraiser, yeah?"
   },
   {
    "id": "sys_08_06#0590",
@@ -4728,7 +4728,7 @@
    "off": 30672,
    "bytes": 34,
    "jp": "…いや、@nそれってどうなんだよ…。",
-   "en": ""
+   "en": "...Nah, what kinda idea is that..."
   },
   {
    "id": "sys_08_06#0592",
@@ -4744,7 +4744,7 @@
    "off": 30740,
    "bytes": 28,
    "jp": "オレが出れると思ってんのか？",
-   "en": ""
+   "en": "You think I could enter that?"
   },
   {
    "id": "sys_08_06#0594",
@@ -4760,7 +4760,7 @@
    "off": 30802,
    "bytes": 44,
    "jp": "オマエの美の基準が@nオレには理解できねぇ…。",
-   "en": ""
+   "en": "I can't understand your standards of beauty at all..."
   },
   {
    "id": "sys_08_06#0596",
@@ -4776,7 +4776,7 @@
    "off": 31005,
    "bytes": 16,
    "jp": "まぁ、確かにな。",
-   "en": ""
+   "en": "Well, yeah, true."
   },
   {
    "id": "sys_08_06#0598",
@@ -4792,7 +4792,7 @@
    "off": 31075,
    "bytes": 68,
    "jp": "オレのコレクションに@n勝てる奴なんて、@nそうそういねーと思うけど…。",
-   "en": ""
+   "en": "I don't figure there's many guys out there whose collection could beat mine..."
   },
   {
    "id": "sys_08_06#0600",
@@ -4808,7 +4808,7 @@
    "off": 31195,
    "bytes": 72,
    "jp": "日本レアビデオコンテスト@n優勝…っつー肩書き@nちょっとかっこいいじゃん？",
-   "en": ""
+   "en": "\"Japan Rare Video Contest Champion\"... That title's kinda cool, huh?"
   },
   {
    "id": "sys_08_06#0602",
@@ -4824,7 +4824,7 @@
    "off": 31319,
    "bytes": 58,
    "jp": "もし、開催されたら…@nオマエ、応援に来いよ。@n分かったな？",
-   "en": ""
+   "en": "If they ever hold one... you come cheer me on. Got it?"
   },
   {
    "id": "sys_08_06#0604",
@@ -4840,7 +4840,7 @@
    "off": 31478,
    "bytes": 64,
    "jp": "なんだ、@nてっきりバカにするかと@n思ったら、真面目に答えてんの。",
-   "en": ""
+   "en": "Huh, I figured you'd make fun of me, but you're answering seriously."
   },
   {
    "id": "sys_08_06#0606",
@@ -4856,7 +4856,7 @@
    "off": 31606,
    "bytes": 48,
    "jp": "でも、そう考えると@n確かに、基準は難しそうだな。",
-   "en": ""
+   "en": "But thinking about it that way, judging does sound tricky."
   },
   {
    "id": "sys_08_06#0608",
@@ -4872,7 +4872,7 @@
    "off": 31718,
    "bytes": 28,
    "jp": "でも、優勝する自信はあるぜ。",
-   "en": ""
+   "en": "Still, I'm sure I'd win."
   },
   {
    "id": "sys_08_06#0610",
@@ -4888,7 +4888,7 @@
    "off": 31788,
    "bytes": 66,
    "jp": "レンタルショップタチバナの@n実力…いつかオマエにも@n見せてやるよ。",
-   "en": ""
+   "en": "The true power of Rental Shop Tachibana... someday I'll show you."
   },
   {
    "id": "sys_08_06#0612",
@@ -4904,7 +4904,7 @@
    "off": 31965,
    "bytes": 24,
    "jp": "……オマエ、@nアホだな。",
-   "en": ""
+   "en": "......You're an idiot, y'know."
   },
   {
    "id": "sys_08_06#0614",
@@ -4920,7 +4920,7 @@
    "off": 32041,
    "bytes": 20,
    "jp": "付き合ってらんねぇ。",
-   "en": ""
+   "en": "I can't deal with you."
   },
   {
    "id": "sys_08_06#0616",
@@ -4936,7 +4936,7 @@
    "off": 32107,
    "bytes": 18,
    "jp": "オレは帰るからな。",
-   "en": ""
+   "en": "I'm going home."
   },
   {
    "id": "sys_08_06#0618",
@@ -4952,7 +4952,7 @@
    "off": 32276,
    "bytes": 26,
    "jp": "ん？@nそれって、つまり…。",
-   "en": ""
+   "en": "Hm? So what you're saying is..."
   },
   {
    "id": "sys_08_06#0620",
@@ -4968,7 +4968,7 @@
    "off": 32336,
    "bytes": 22,
    "jp": "オレがスゴイって事か？",
-   "en": ""
+   "en": "I'm amazing?"
   },
   {
    "id": "sys_08_06#0622",
@@ -4984,7 +4984,7 @@
    "off": 32392,
    "bytes": 58,
    "jp": "そ、そうか？@nそんなに誉められる事じゃ@nねーと思うけど…。",
-   "en": ""
+   "en": "Y-you think? It ain't really worth that much praise..."
   },
   {
    "id": "sys_08_06#0624",
@@ -5000,7 +5000,7 @@
    "off": 32484,
    "bytes": 40,
    "jp": "い、一応礼は言っとくよ。@n……ありがと。",
-   "en": ""
+   "en": "W-well, I'll thank you anyway. ......Thanks."
   },
   {
    "id": "sys_08_06#0626",
@@ -5016,7 +5016,7 @@
    "off": 32605,
    "bytes": 62,
    "jp": "あのなー…。@nたとえばの話しなんだから@nもっと、楽に考えろよ。",
-   "en": ""
+   "en": "Look... It's a what-if, so just take it easy."
   },
   {
    "id": "sys_08_06#0628",
@@ -5032,7 +5032,7 @@
    "off": 32701,
    "bytes": 40,
    "jp": "そんな事言ったら@nなんにも出来ねぇだろ？",
-   "en": ""
+   "en": "Talk like that and nothing'd ever get done, right?"
   },
   {
    "id": "sys_08_06#0630",
@@ -5048,7 +5048,7 @@
    "off": 32775,
    "bytes": 48,
    "jp": "オマエ…もう少し、@n心にゆとり持った方がいいよ。",
-   "en": ""
+   "en": "You... you oughta loosen up a little."
   },
   {
    "id": "sys_08_06#0632",
@@ -5064,7 +5064,7 @@
    "off": 32904,
    "bytes": 42,
    "jp": "オマエ…美少年の意味@n分かってねーだろ…。",
-   "en": ""
+   "en": "You... don't know what \"pretty boy\" means, do you..."
   },
   {
    "id": "sys_08_06#0634",
@@ -5080,7 +5080,7 @@
    "off": 32980,
    "bytes": 56,
    "jp": "だ、だからって@nショタコンテストとか@n言いかえんな！！！",
-   "en": ""
+   "en": "Th-that doesn't mean you get to rephrase it as a \"shota contest\"!!!"
   },
   {
    "id": "sys_08_06#0636",
@@ -5096,7 +5096,7 @@
    "off": 33070,
    "bytes": 36,
    "jp": "男が可愛いなんて言われて@n喜ぶかよ！",
-   "en": ""
+   "en": "Like a guy's gonna be happy getting called cute!"
   },
   {
    "id": "sys_08_06#0638",
@@ -5112,7 +5112,7 @@
    "off": 33140,
    "bytes": 42,
    "jp": "ったく…。@nオマエといると@n調子狂うぜ…。",
-   "en": ""
+   "en": "Geez... Being around you throws me off..."
   },
   {
    "id": "sys_08_06#0640",
@@ -5128,7 +5128,7 @@
    "off": 33333,
    "bytes": 62,
    "jp": "オレが一番スゴイとか@n遠回しに誉めたつもりかも@nしれねーけど…",
-   "en": ""
+   "en": "Maybe you meant it as a roundabout way of saying I'm the best..."
   },
   {
    "id": "sys_08_06#0642",
@@ -5144,7 +5144,7 @@
    "off": 33429,
    "bytes": 66,
    "jp": "レアビデオなんて@nどうでもイイヤ的な顔して@n言うセリフじゃねーぞ。",
-   "en": ""
+   "en": "But that ain't a line you say with a face like you couldn't care less about rare videos."
   },
   {
    "id": "sys_08_06#0644",
@@ -5160,7 +5160,7 @@
    "off": 33529,
    "bytes": 38,
    "jp": "今さら、@nフォローしたって遅いんだよ！",
-   "en": ""
+   "en": "It's too late to cover for it now!"
   },
   {
    "id": "sys_08_06#0646",
@@ -5176,7 +5176,7 @@
    "off": 33601,
    "bytes": 54,
    "jp": "オレを怒らせたバツとして@nビデオ棚の掃除、やっとけよ！",
-   "en": ""
+   "en": "As punishment for ticking me off, go clean my video shelves!"
   },
   {
    "id": "sys_08_06#0648",
@@ -5192,7 +5192,7 @@
    "off": 33736,
    "bytes": 46,
    "jp": "うーん、そうだな…。@n部門分けするのはどうだ？",
-   "en": ""
+   "en": "Hmm, let's see... How about splitting it into categories?"
   },
   {
    "id": "sys_08_06#0650",
@@ -5208,7 +5208,7 @@
    "off": 33816,
    "bytes": 74,
    "jp": "年代別とか、邦画・洋画とか…。そうすりゃ、審査も@nしやすいんじゃねーかな？",
-   "en": ""
+   "en": "By decade, or Japanese and foreign films... That'd make judging easier, right?"
   },
   {
    "id": "sys_08_06#0652",
@@ -5224,7 +5224,7 @@
    "off": 33924,
    "bytes": 48,
    "jp": "なんか、話してたら@nビデオ見たくなってきたな…。",
-   "en": ""
+   "en": "Y'know, all this talk's making me wanna watch a video..."
   },
   {
    "id": "sys_08_06#0654",
@@ -5240,7 +5240,7 @@
    "off": 34006,
    "bytes": 60,
    "jp": "よし、家に戻って見るか！@nもちろん、@nオマエも付き合うよな？",
-   "en": ""
+   "en": "Alright, let's go home and watch one! You're coming too, of course, right?"
   },
   {
    "id": "sys_08_06#0656",
@@ -5256,7 +5256,7 @@
    "off": 34147,
    "bytes": 58,
    "jp": "…ははっ！@nオマエ、そう言う冗談@n言うようになったんだな。",
-   "en": ""
+   "en": "...Haha! So you've started cracking jokes like that, huh?"
   },
   {
    "id": "sys_08_06#0658",
@@ -5272,7 +5272,7 @@
    "off": 34239,
    "bytes": 36,
    "jp": "初めの頃は@nそんな余裕なかったのに。",
-   "en": ""
+   "en": "You were way too uptight to joke around at first."
   },
   {
    "id": "sys_08_06#0660",
@@ -5288,7 +5288,7 @@
    "off": 34309,
    "bytes": 34,
    "jp": "ちょっと@nネタ的には微妙だけど…。",
-   "en": ""
+   "en": "Kinda iffy as a gag, though..."
   },
   {
    "id": "sys_08_06#0662",
@@ -5304,7 +5304,7 @@
    "off": 34377,
    "bytes": 36,
    "jp": "まあ、面白かったから@n許してやるよ。",
-   "en": ""
+   "en": "Well, it was funny, so I'll let it slide."
   },
   {
    "id": "sys_08_06#0664",
@@ -5320,7 +5320,7 @@
    "off": 34493,
    "bytes": 48,
    "jp": "え？@n優勝したら、伝説の樹に@n何を願うのかって？",
-   "en": ""
+   "en": "Huh? What would I wish for from the Legendary Tree if I win?"
   },
   {
    "id": "sys_08_06#0666",
@@ -5336,7 +5336,7 @@
    "off": 34595,
    "bytes": 48,
    "jp": "今さらなにいってんだよ。@nオマエにも話しただろ？",
-   "en": ""
+   "en": "Why're you asking that now? I told you, didn't I?"
   },
   {
    "id": "sys_08_06#0668",
@@ -5344,7 +5344,7 @@
    "off": 34669,
    "bytes": 42,
    "jp": "ビデオ屋の　　　　　　　全国展開ですよね。",
-   "en": ""
+   "en": "Taking the video shop nationwide, right?"
   },
   {
    "id": "sys_08_06#0669",
@@ -5352,7 +5352,7 @@
    "off": 34721,
    "bytes": 16,
    "jp": "身長が欲しい…。",
-   "en": ""
+   "en": "To get taller..."
   },
   {
    "id": "sys_08_06#0670",
@@ -5360,7 +5360,7 @@
    "off": 34747,
    "bytes": 22,
    "jp": "レアビデオが欲しい…。",
-   "en": ""
+   "en": "A rare video..."
   },
   {
    "id": "sys_08_06#0671",
@@ -5376,7 +5376,7 @@
    "off": 35073,
    "bytes": 26,
    "jp": "それは最終目的じゃねーよ！",
-   "en": ""
+   "en": "That ain't the end goal!"
   },
   {
    "id": "sys_08_06#0673",
@@ -5392,7 +5392,7 @@
    "off": 35153,
    "bytes": 70,
    "jp": "橘グループ再興の足掛かりに@nビデオ屋をでっかくしようと@nしてるんだよ！",
-   "en": ""
+   "en": "I'm making the video shop huge as a stepping stone to reviving the Tachibana Group!"
   },
   {
    "id": "sys_08_06#0675",
@@ -5408,7 +5408,7 @@
    "off": 35277,
    "bytes": 50,
    "jp": "ったく…。@nオマエ、全然オレの話@nきいてねーな…。",
-   "en": ""
+   "en": "Geez... You don't listen to a word I say..."
   },
   {
    "id": "sys_08_06#0677",
@@ -5424,7 +5424,7 @@
    "off": 35381,
    "bytes": 60,
    "jp": "まぁ、@nあながちハズレでもねーし…@n今回だけは許してやるよ。",
-   "en": ""
+   "en": "Well, it ain't totally wrong... so I'll let it go just this once."
   },
   {
    "id": "sys_08_06#0679",
@@ -5440,7 +5440,7 @@
    "off": 35542,
    "bytes": 50,
    "jp": "…オマエ、今なんて言った？@nもう一回言ってみろ！！",
-   "en": ""
+   "en": "...What'd you just say? Say that again!!"
   },
   {
    "id": "sys_08_06#0681",
@@ -5456,7 +5456,7 @@
    "off": 35634,
    "bytes": 44,
    "jp": "…あっ！　本当にもう一回@n言いやがったな！？",
-   "en": ""
+   "en": "...Ah! You actually said it again?!"
   },
   {
    "id": "sys_08_06#0683",
@@ -5472,7 +5472,7 @@
    "off": 35720,
    "bytes": 36,
    "jp": "このっ…@n人が気にしてることをッ…。",
-   "en": ""
+   "en": "Why you... Rubbing in the thing I'm touchy about..."
   },
   {
    "id": "sys_08_06#0685",
@@ -5488,7 +5488,7 @@
    "off": 35802,
    "bytes": 38,
    "jp": "お、オレはもう帰る！！@nついてくんな！",
-   "en": ""
+   "en": "I-I'm going home!! Don't follow me!"
   },
   {
    "id": "sys_08_06#0687",
@@ -5504,7 +5504,7 @@
    "off": 35941,
    "bytes": 50,
    "jp": "た、確かに@n手に入らなくて@n欲しい奴はあるけど…。",
-   "en": ""
+   "en": "S-sure, there's ones I want that I can't get my hands on..."
   },
   {
    "id": "sys_08_06#0689",
@@ -5520,7 +5520,7 @@
    "off": 36045,
    "bytes": 36,
    "jp": "そうじゃなくて@nオレの願いはなっ…！",
-   "en": ""
+   "en": "But that's not it! My wish is...!"
   },
   {
    "id": "sys_08_06#0691",
@@ -5552,7 +5552,7 @@
    "off": 36175,
    "bytes": 40,
    "jp": "もういい…。@nオマエには教えてやんねぇ！",
-   "en": ""
+   "en": "Forget it... I ain't telling you!"
   },
   {
    "id": "sys_08_06#0695",
@@ -5568,7 +5568,7 @@
    "off": 36386,
    "bytes": 20,
    "jp": "何でそうなるんだよ！",
-   "en": ""
+   "en": "How'd you get THAT?!"
   },
   {
    "id": "sys_08_06#0697",
@@ -5584,7 +5584,7 @@
    "off": 36458,
    "bytes": 34,
    "jp": "ちゃんとオマエにも@n説明しただろ？",
-   "en": ""
+   "en": "I explained it to you properly, didn't I?"
   },
   {
    "id": "sys_08_06#0699",
@@ -5600,7 +5600,7 @@
    "off": 36556,
    "bytes": 40,
    "jp": "ったく…。@nそれでも、オレの執事かよー。",
-   "en": ""
+   "en": "Geez... And you call yourself my butler?"
   },
   {
    "id": "sys_08_06#0701",
@@ -5616,7 +5616,7 @@
    "off": 36697,
    "bytes": 20,
    "jp": "ば、バカヤロウ！！！",
-   "en": ""
+   "en": "Y-you idiot!!!"
   },
   {
    "id": "sys_08_06#0703",
@@ -5632,7 +5632,7 @@
    "off": 36767,
    "bytes": 36,
    "jp": "それとこれとは@n関係ねーだろ！！！！",
-   "en": ""
+   "en": "That's got nothing to do with this!!!!"
   },
   {
    "id": "sys_08_06#0705",
@@ -5648,7 +5648,7 @@
    "off": 36855,
    "bytes": 42,
    "jp": "オマエ…。@n今の言葉、@n忘れるんじゃねーぞ",
-   "en": ""
+   "en": "You... Don't you forget what you just said."
   },
   {
    "id": "sys_08_06#0707",
@@ -5664,7 +5664,7 @@
    "off": 36949,
    "bytes": 26,
    "jp": "絶対、後で仕返ししてやる！",
-   "en": ""
+   "en": "I'm SO getting you back later!"
   },
   {
    "id": "sys_08_06#0709",
@@ -5680,7 +5680,7 @@
    "off": 37086,
    "bytes": 8,
    "jp": "ははっ！",
-   "en": ""
+   "en": "Haha!"
   },
   {
    "id": "sys_08_06#0711",
@@ -5696,7 +5696,7 @@
    "off": 37138,
    "bytes": 36,
    "jp": "確かに、@n欲しいビデオはあるけどな。",
-   "en": ""
+   "en": "Sure, there's videos I want."
   },
   {
    "id": "sys_08_06#0713",
@@ -5712,7 +5712,7 @@
    "off": 37216,
    "bytes": 38,
    "jp": "…でも、@n自分で集めるからいいんだよ。",
-   "en": ""
+   "en": "...But collecting 'em myself is the whole point."
   },
   {
    "id": "sys_08_06#0715",
@@ -5728,7 +5728,7 @@
    "off": 37296,
    "bytes": 46,
    "jp": "男の浪漫ってやつだな！@nオマエにも分かるだろ？",
-   "en": ""
+   "en": "That's what a guy lives for! You get it, right?"
   },
   {
    "id": "sys_08_06#0717",
@@ -5744,7 +5744,7 @@
    "off": 37493,
    "bytes": 30,
    "jp": "あー…。@n惜しいけど、違うな。",
-   "en": ""
+   "en": "Ahh... Close, but nope."
   },
   {
    "id": "sys_08_06#0719",
@@ -5760,7 +5760,7 @@
    "off": 37557,
    "bytes": 54,
    "jp": "橘グループの再興って@n話しただろ？@nもう、忘れたのか？",
-   "en": ""
+   "en": "I told you, reviving the Tachibana Group. Forgot already?"
   },
   {
    "id": "sys_08_06#0721",
@@ -5776,7 +5776,7 @@
    "off": 37645,
    "bytes": 56,
    "jp": "え？　オレがビデオの@n話しばかりするから@n間違えたって？",
-   "en": ""
+   "en": "Huh? You got it wrong 'cause I talk about videos all the time?"
   },
   {
    "id": "sys_08_06#0723",
@@ -5792,7 +5792,7 @@
    "off": 37735,
    "bytes": 36,
    "jp": "そ、そっか…。@nそれは悪かったな…。",
-   "en": ""
+   "en": "O-oh... My bad, then..."
   },
   {
    "id": "sys_08_06#0725",
@@ -5808,7 +5808,7 @@
    "off": 37852,
    "bytes": 14,
    "jp": "オマエね……。",
-   "en": ""
+   "en": "You, seriously......"
   },
   {
    "id": "sys_08_06#0727",
@@ -5824,7 +5824,7 @@
    "off": 37900,
    "bytes": 34,
    "jp": "そんなにオレを@n怒らせて楽しいか？",
-   "en": ""
+   "en": "Is ticking me off really that much fun?"
   },
   {
    "id": "sys_08_06#0729",
@@ -5840,7 +5840,7 @@
    "off": 37968,
    "bytes": 52,
    "jp": "…小さい方が可愛いですよ@nなんてフォローいらねーよ！",
-   "en": ""
+   "en": "...Don't try to cheer me up with \"You're cuter short\"!"
   },
   {
    "id": "sys_08_06#0731",
@@ -5856,7 +5856,7 @@
    "off": 38054,
    "bytes": 20,
    "jp": "性格悪いぞ、オマエ！",
-   "en": ""
+   "en": "You've got a rotten personality!"
   },
   {
    "id": "sys_08_06#0733",
@@ -5872,7 +5872,7 @@
    "off": 38155,
    "bytes": 44,
    "jp": "…オレってそんなに@nビデオマニアに見えるか？",
-   "en": ""
+   "en": "...Do I really look like that much of a video maniac?"
   },
   {
    "id": "sys_08_06#0735",
@@ -5888,7 +5888,7 @@
    "off": 38233,
    "bytes": 22,
    "jp": "…思いっきり頷いたな。",
-   "en": ""
+   "en": "...You nodded real hard just now."
   },
   {
    "id": "sys_08_06#0737",
@@ -5904,7 +5904,7 @@
    "off": 38289,
    "bytes": 66,
    "jp": "オマエの中で@nオレの設定が、どういうものか@n今のでよーく分かった。",
-   "en": ""
+   "en": "Now I know exactly what kinda character I am in your head."
   },
   {
    "id": "sys_08_06#0739",
@@ -5920,7 +5920,7 @@
    "off": 38389,
    "bytes": 32,
    "jp": "今さらフォローしても、@n遅いぞ！",
-   "en": ""
+   "en": "Too late to cover for it now!"
   },
   {
    "id": "sys_08_06#0741",
@@ -5936,7 +5936,7 @@
    "off": 38602,
    "bytes": 22,
    "jp": "その答えは違うけど…。",
-   "en": ""
+   "en": "That's not the answer, but..."
   },
   {
    "id": "sys_08_06#0743",
@@ -5952,7 +5952,7 @@
    "off": 38676,
    "bytes": 56,
    "jp": "まぁ、@n確かに全国規模に@nなって欲しいのは嘘じゃねーな。",
-   "en": ""
+   "en": "Well, it's no lie that I want it to go nationwide."
   },
   {
    "id": "sys_08_06#0745",
@@ -5968,7 +5968,7 @@
    "off": 38786,
    "bytes": 62,
    "jp": "でも、優勝して@n願いが叶ったら…@n関係なくなっちまうかもな…。",
-   "en": ""
+   "en": "But if I win and my wish comes true... that might not matter anymore..."
   },
   {
    "id": "sys_08_06#0747",
@@ -5984,7 +5984,7 @@
    "off": 38902,
    "bytes": 40,
    "jp": "…いや、@nなんでもねぇよ。@n気にすんな。",
-   "en": ""
+   "en": "...Nah, it's nothing. Don't worry about it."
   },
   {
    "id": "sys_08_06#0749",
@@ -6000,7 +6000,7 @@
    "off": 39045,
    "bytes": 28,
    "jp": "……オイ。@n歯ぁ食いしばれ。",
-   "en": ""
+   "en": "......Hey. Grit your teeth."
   },
   {
    "id": "sys_08_06#0751",
@@ -6016,7 +6016,7 @@
    "off": 39137,
    "bytes": 70,
    "jp": "あっ、コラ逃げんな！！！@n逃げるぐらいなら@nそんな事言うんじゃねぇよ！",
-   "en": ""
+   "en": "Ah, hey, don't run!!! If you're gonna run, don't say stuff like that!"
   },
   {
    "id": "sys_08_06#0753",
@@ -6032,7 +6032,7 @@
    "off": 39261,
    "bytes": 16,
    "jp": "戻ってこーい！！",
-   "en": ""
+   "en": "Get back here!!"
   },
   {
    "id": "sys_08_06#0755",
@@ -6048,7 +6048,7 @@
    "off": 39388,
    "bytes": 38,
    "jp": "…そうか。@nそういう願いもありなのか。",
-   "en": ""
+   "en": "...I see. So that kinda wish works too."
   },
   {
    "id": "sys_08_06#0757",
@@ -6064,7 +6064,7 @@
    "off": 39480,
    "bytes": 48,
    "jp": "って、ビデオとグループを@n比べちゃ駄目だよな…。",
-   "en": ""
+   "en": "Wait, I can't go comparing videos with the Group..."
   },
   {
    "id": "sys_08_06#0759",
@@ -6080,7 +6080,7 @@
    "off": 39584,
    "bytes": 32,
    "jp": "オレの願いは@n橘グループの再興！",
-   "en": ""
+   "en": "My wish is reviving the Tachibana Group!"
   },
   {
    "id": "sys_08_06#0761",
@@ -6096,7 +6096,7 @@
    "off": 39658,
    "bytes": 14,
    "jp": "…それだけだ！",
-   "en": ""
+   "en": "...That's it!"
   },
   {
    "id": "sys_08_06#0763",
@@ -6112,7 +6112,7 @@
    "off": 39823,
    "bytes": 24,
    "jp": "なんで、そうなるんだよ。",
-   "en": ""
+   "en": "How'd you get that?"
   },
   {
    "id": "sys_08_06#0765",
@@ -6128,7 +6128,7 @@
    "off": 39881,
    "bytes": 30,
    "jp": "最初にオマエに@n説明しただろ？",
-   "en": ""
+   "en": "I explained it to you at the start, didn't I?"
   },
   {
    "id": "sys_08_06#0767",
@@ -6144,7 +6144,7 @@
    "off": 39945,
    "bytes": 46,
    "jp": "ビデオ屋はあくまでも@n足掛かりであってだな…。",
-   "en": ""
+   "en": "The video shop's only a stepping stone, see..."
   },
   {
    "id": "sys_08_06#0769",
@@ -6160,7 +6160,7 @@
    "off": 40025,
    "bytes": 52,
    "jp": "ああ、もう！@n一から説明してやるから@nそこに座れっ！",
-   "en": ""
+   "en": "Argh, fine! I'll explain it from the top, so sit right there!"
   },
   {
    "id": "sys_08_06#0771",
@@ -6176,7 +6176,7 @@
    "off": 40158,
    "bytes": 48,
    "jp": "オマエ今、小さな声で@n身長が欲しいって言ったな。",
-   "en": ""
+   "en": "You just said \"to get taller\" under your breath."
   },
   {
    "id": "sys_08_06#0773",
@@ -6192,7 +6192,7 @@
    "off": 40240,
    "bytes": 36,
    "jp": "今さら、首を振っても@n無駄だぞ！！！",
-   "en": ""
+   "en": "No use shaking your head now!!!"
   },
   {
    "id": "sys_08_06#0775",
@@ -6208,7 +6208,7 @@
    "off": 40310,
    "bytes": 42,
    "jp": "言いたいことがあるなら@nはっきり言えよっ！",
-   "en": ""
+   "en": "If you've got something to say, say it straight!"
   },
   {
    "id": "sys_08_06#0777",
@@ -6224,7 +6224,7 @@
    "off": 40386,
    "bytes": 76,
    "jp": "い、いや、やっぱりいい！@nここで言うと、誰に聞かれるか@nわかんねーからなっ！",
-   "en": ""
+   "en": "N-no, actually forget it! Who knows who'd hear if you said it here!"
   },
   {
    "id": "sys_08_06#0779",
@@ -6240,7 +6240,7 @@
    "off": 40543,
    "bytes": 18,
    "jp": "そういわれると…。",
-   "en": ""
+   "en": "Now that you mention it..."
   },
   {
    "id": "sys_08_06#0781",
@@ -6256,7 +6256,7 @@
    "off": 40595,
    "bytes": 84,
    "jp": "もう二度と手に入らない@nと言われる、幻のあのビデオが@n手にはいるかもしれねぇのか…。",
-   "en": ""
+   "en": "That phantom video they say you can never get again... I might get my hands on it..."
   },
   {
    "id": "sys_08_06#0783",
@@ -6272,7 +6272,7 @@
    "off": 40713,
    "bytes": 12,
    "jp": "……いいな。",
-   "en": ""
+   "en": "......Nice."
   },
   {
    "id": "sys_08_06#0785",
@@ -6288,7 +6288,7 @@
    "off": 40759,
    "bytes": 42,
    "jp": "い、イヤ駄目だ！！@n願いは一つだけなんだ！",
-   "en": ""
+   "en": "N-no, no good!! I only get one wish!"
   },
   {
    "id": "sys_08_06#0787",
@@ -6304,7 +6304,7 @@
    "off": 40835,
    "bytes": 36,
    "jp": "しっかりしろ…。@nしっかりしろオレ！",
-   "en": ""
+   "en": "Get a grip... Get a grip, me!"
   },
   {
    "id": "sys_08_06#0789",
@@ -6320,7 +6320,7 @@
    "off": 41022,
    "bytes": 54,
    "jp": "あー…。@n確かに全国チェーンになったら@nいいよなー…。",
-   "en": ""
+   "en": "Ahh... Being a nationwide chain sure would be nice..."
   },
   {
    "id": "sys_08_06#0791",
@@ -6336,7 +6336,7 @@
    "off": 41110,
    "bytes": 30,
    "jp": "全国各地に@nレアビデオが……。",
-   "en": ""
+   "en": "Rare videos all over the country......"
   },
   {
    "id": "sys_08_06#0793",
@@ -6352,7 +6352,7 @@
    "off": 41174,
    "bytes": 64,
    "jp": "って、違うだろ！@n危うく、オマエの話しに@n騙されるトコだったぞ！",
-   "en": ""
+   "en": "Wait, no! I almost got suckered by your sales pitch!"
   },
   {
    "id": "sys_08_06#0795",
@@ -6368,7 +6368,7 @@
    "off": 41319,
    "bytes": 36,
    "jp": "そ、そんなこと@n願うわけねぇだろ！！",
-   "en": ""
+   "en": "L-like I'd ever wish for that!!"
   },
   {
    "id": "sys_08_06#0797",
@@ -6384,7 +6384,7 @@
    "off": 41389,
    "bytes": 34,
    "jp": "オレは、@nこれから成長期なんだよ！",
-   "en": ""
+   "en": "I'm about to hit my growth spurt!"
   },
   {
    "id": "sys_08_06#0799",
@@ -6400,7 +6400,7 @@
    "off": 41457,
    "bytes": 38,
    "jp": "あ、こら！@n人の頭をなでんじゃねぇっ！",
-   "en": ""
+   "en": "Ah, hey! Don't pat my head!"
   },
   {
    "id": "sys_08_06#0801",
@@ -6416,7 +6416,7 @@
    "off": 41529,
    "bytes": 42,
    "jp": "くっ、くそ～～！@n絶対でっかくなってやる！",
-   "en": ""
+   "en": "Gh, dammit~! I'm totally gonna get big!"
   },
   {
    "id": "sys_08_06#0803",
@@ -6432,7 +6432,7 @@
    "off": 41652,
    "bytes": 64,
    "jp": "何でも願いが叶うってのに@nレアビデオ下さい、なんて@nいわねーよ。",
-   "en": ""
+   "en": "I could wish for anything! Like I'd say, \"Gimme a rare video\"!"
   },
   {
    "id": "sys_08_06#0805",
@@ -6448,7 +6448,7 @@
    "off": 41750,
    "bytes": 30,
    "jp": "オレには、橘グループ復興の…。",
-   "en": ""
+   "en": "I've got the Tachibana Group's revival to..."
   },
   {
    "id": "sys_08_06#0807",
@@ -6464,7 +6464,7 @@
    "off": 41814,
    "bytes": 64,
    "jp": "………いや、@nでも…あのビデオが、@nもしかしたら手に入るのか…？",
-   "en": ""
+   "en": ".........Wait, but... could I maybe get that video...?"
   },
   {
    "id": "sys_08_06#0809",
@@ -6480,7 +6480,7 @@
    "off": 41912,
    "bytes": 60,
    "jp": "……いやいやいや！@nオレはグループの復興しか@n考えてないぞ！",
-   "en": ""
+   "en": "......No no no! All I'm thinking about is reviving the Group!"
   },
   {
    "id": "sys_08_06#0811",
@@ -6496,7 +6496,7 @@
    "off": 42006,
    "bytes": 16,
    "jp": "本当だからなっ！",
-   "en": ""
+   "en": "I mean it!"
   },
   {
    "id": "sys_08_06#0813",
@@ -6512,7 +6512,7 @@
    "off": 42102,
    "bytes": 36,
    "jp": "コンテストに出れて@n良かったかって？",
-   "en": ""
+   "en": "Am I glad I got into the contest?"
   },
   {
    "id": "sys_08_06#0815",
@@ -6528,7 +6528,7 @@
    "off": 42192,
    "bytes": 62,
    "jp": "そうだなぁー…。@nなんだかんだで@n結構、面白くなってきたしな。",
-   "en": ""
+   "en": "Lemme see... One way or another, it's gotten pretty fun."
   },
   {
    "id": "sys_08_06#0817",
@@ -6544,7 +6544,7 @@
    "off": 42310,
    "bytes": 56,
    "jp": "コンテストのおかげで@nオマエとも@n知り合えたわけだし…。",
-   "en": ""
+   "en": "And thanks to the contest, I got to meet you too..."
   },
   {
    "id": "sys_08_06#0819",
@@ -6552,7 +6552,7 @@
    "off": 42392,
    "bytes": 12,
    "jp": "素直に喜ぶ。",
-   "en": ""
+   "en": "Be openly happy."
   },
   {
    "id": "sys_08_06#0820",
@@ -6560,7 +6560,7 @@
    "off": 42414,
    "bytes": 20,
    "jp": "ワタルの言葉に驚く。",
-   "en": ""
+   "en": "Be surprised at what Wataru said."
   },
   {
    "id": "sys_08_06#0821",
@@ -6568,7 +6568,7 @@
    "off": 42444,
    "bytes": 18,
    "jp": "えへへ…と照れる。",
-   "en": ""
+   "en": "Blush and go \"Ehehe...\""
   },
   {
    "id": "sys_08_06#0822",
@@ -6584,7 +6584,7 @@
    "off": 42776,
    "bytes": 26,
    "jp": "な、なんで喜んでるんだよ。",
-   "en": ""
+   "en": "Wh-why're you so happy?"
   },
   {
    "id": "sys_08_06#0824",
@@ -6600,7 +6600,7 @@
    "off": 42856,
    "bytes": 52,
    "jp": "別にオマエに@n会えて良かったとか@n言ってねーだろ！？",
-   "en": ""
+   "en": "I didn't say I was glad I met you or anything, did I?!"
   },
   {
    "id": "sys_08_06#0826",
@@ -6616,7 +6616,7 @@
    "off": 42954,
    "bytes": 30,
    "jp": "ま、まぁ…@n良かったけどよ…。",
-   "en": ""
+   "en": "W-well... I am, though..."
   },
   {
    "id": "sys_08_06#0828",
@@ -6632,7 +6632,7 @@
    "off": 43095,
    "bytes": 40,
    "jp": "な、なんだよ！@n変な事言ってねぇだろ！？",
-   "en": ""
+   "en": "Wh-what?! I didn't say anything weird, did I?!"
   },
   {
    "id": "sys_08_06#0830",
@@ -6648,7 +6648,7 @@
    "off": 43177,
    "bytes": 46,
    "jp": "オレだって、たまには@n素直なときもあるんだよ！",
-   "en": ""
+   "en": "Even I can say how I feel once in a while!"
   },
   {
    "id": "sys_08_06#0832",
@@ -6664,7 +6664,7 @@
    "off": 43267,
    "bytes": 36,
    "jp": "うるせぇ！@nもう、二度といわねぇぞ！",
-   "en": ""
+   "en": "Shut up! I'm never saying it again!"
   },
   {
    "id": "sys_08_06#0834",
@@ -6680,7 +6680,7 @@
    "off": 43414,
    "bytes": 56,
    "jp": "な、なんだよ…。@nなんでオマエが、@n赤くなってんだよ…。",
-   "en": ""
+   "en": "Wh-what... Why are YOU turning red..."
   },
   {
    "id": "sys_08_06#0836",
@@ -6712,7 +6712,7 @@
    "off": 43564,
    "bytes": 40,
    "jp": "くそっ！@nこっちまで恥ずかしくなるだろ！",
-   "en": ""
+   "en": "Dammit! Now you're making ME embarrassed!"
   },
   {
    "id": "sys_08_06#0840",
@@ -6728,7 +6728,7 @@
    "off": 43656,
    "bytes": 28,
    "jp": "それ以上、照れるんじゃねえ！",
-   "en": ""
+   "en": "Quit blushing already!"
   },
   {
    "id": "sys_08_06#0842",
@@ -6744,7 +6744,7 @@
    "off": 43853,
    "bytes": 40,
    "jp": "ん？@nオマエも俺に会えて@n良かったって？",
-   "en": ""
+   "en": "Hm? You're glad you met me too?"
   },
   {
    "id": "sys_08_06#0844",
@@ -6760,7 +6760,7 @@
    "off": 43947,
    "bytes": 56,
    "jp": "そ、そうか？@nなんか面と向かって言われると@n照れんな…。",
-   "en": ""
+   "en": "Y-you think? Hearing it to my face is kinda embarrassing..."
   },
   {
    "id": "sys_08_06#0846",
@@ -6776,7 +6776,7 @@
    "off": 44047,
    "bytes": 34,
    "jp": "と、とにかく@n最後までよろしくな。",
-   "en": ""
+   "en": "A-anyway, I'm counting on you till the end."
   },
   {
    "id": "sys_08_06#0848",
@@ -6792,7 +6792,7 @@
    "off": 44172,
    "bytes": 16,
    "jp": "何、驚いてんだ？",
-   "en": ""
+   "en": "What're you so surprised about?"
   },
   {
    "id": "sys_08_06#0850",
@@ -6808,7 +6808,7 @@
    "off": 44230,
    "bytes": 30,
    "jp": "事実しかいってねーぞ、オレは？",
-   "en": ""
+   "en": "I'm only stating facts here, y'know?"
   },
   {
    "id": "sys_08_06#0852",
@@ -6824,7 +6824,7 @@
    "off": 44316,
    "bytes": 26,
    "jp": "…ったく。@n変な奴だなぁ。",
-   "en": ""
+   "en": "...Geez. You're a weird one."
   },
   {
    "id": "sys_08_06#0854",
@@ -6840,7 +6840,7 @@
    "off": 44453,
    "bytes": 56,
    "jp": "いや、なんでオマエが@n照れてるのか@nわかんねーんだけど。",
-   "en": ""
+   "en": "Nah, I don't get why YOU'RE blushing."
   },
   {
    "id": "sys_08_06#0856",
@@ -6856,7 +6856,7 @@
    "off": 44551,
    "bytes": 46,
    "jp": "オマエに会えて良かったとか@nいってねーからな？",
-   "en": ""
+   "en": "I didn't say I was glad I met you, okay?"
   },
   {
    "id": "sys_08_06#0858",
@@ -6872,7 +6872,7 @@
    "off": 44643,
    "bytes": 20,
    "jp": "勝手に誤解すんなよ。",
-   "en": ""
+   "en": "Don't go getting the wrong idea."
   },
   {
    "id": "sys_08_06#0860",
@@ -6888,7 +6888,7 @@
    "off": 44814,
    "bytes": 28,
    "jp": "そう素直に@n喜ばれると……。",
-   "en": ""
+   "en": "When you're that openly happy about it......"
   },
   {
    "id": "sys_08_06#0862",
@@ -6904,7 +6904,7 @@
    "off": 44876,
    "bytes": 20,
    "jp": "なんか、照れんな…。",
-   "en": ""
+   "en": "It's kinda embarrassing..."
   },
   {
    "id": "sys_08_06#0864",
@@ -6920,7 +6920,7 @@
    "off": 44930,
    "bytes": 32,
    "jp": "ま、相手がオマエで@n良かったよ。",
-   "en": ""
+   "en": "Well, I'm glad it was you."
   },
   {
    "id": "sys_08_06#0866",
@@ -6936,7 +6936,7 @@
    "off": 44996,
    "bytes": 22,
    "jp": "これからもよろしくな。",
-   "en": ""
+   "en": "I'm counting on you from here on too, yeah?"
   },
   {
    "id": "sys_08_06#0868",
@@ -6952,7 +6952,7 @@
    "off": 45099,
    "bytes": 26,
    "jp": "人が素直に言ってんのに…。",
-   "en": ""
+   "en": "Here I am being honest for once..."
   },
   {
    "id": "sys_08_06#0870",
@@ -6968,7 +6968,7 @@
    "off": 45159,
    "bytes": 38,
    "jp": "そういう、リアクションするか@n普通…？",
-   "en": ""
+   "en": "Who reacts like that, normally...?"
   },
   {
    "id": "sys_08_06#0872",
@@ -6984,7 +6984,7 @@
    "off": 45231,
    "bytes": 48,
    "jp": "なんか、やる気うせた。@nこの話、もうやめようぜ。",
-   "en": ""
+   "en": "Kinda killed my mood. Let's drop this."
   },
   {
    "id": "sys_08_06#0874",
@@ -7000,7 +7000,7 @@
    "off": 45360,
    "bytes": 24,
    "jp": "ま…、@nなんていうか…。",
-   "en": ""
+   "en": "Well... how do I put it..."
   },
   {
    "id": "sys_08_06#0876",
@@ -7016,7 +7016,7 @@
    "off": 45418,
    "bytes": 46,
    "jp": "コンテストが面白いのも@nオマエのおかげかもな。",
-   "en": ""
+   "en": "Maybe the contest's fun thanks to you."
   },
   {
    "id": "sys_08_06#0878",
@@ -7032,7 +7032,7 @@
    "off": 45498,
    "bytes": 26,
    "jp": "最後まで一緒に楽しもうぜ。",
-   "en": ""
+   "en": "Let's enjoy it together till the end."
   },
   {
    "id": "sys_08_06#0880",
@@ -7048,7 +7048,7 @@
    "off": 45705,
    "bytes": 52,
    "jp": "なんだよ、@nオレ、そんなに喜ぶようなこと@n言ったか？",
-   "en": ""
+   "en": "What, did I say something worth being that happy about?"
   },
   {
    "id": "sys_08_06#0882",
@@ -7064,7 +7064,7 @@
    "off": 45811,
    "bytes": 50,
    "jp": "まぁ…、@nオマエが喜んでるなら@nいいんだけどさ…。",
-   "en": ""
+   "en": "Well... if you're happy, then I guess that's fine..."
   },
   {
    "id": "sys_08_06#0884",
@@ -7080,7 +7080,7 @@
    "off": 45915,
    "bytes": 46,
    "jp": "次は、コンテストの結果で@n喜ばせてやるからな。",
-   "en": ""
+   "en": "Next time, I'll make you happy with the contest results."
   },
   {
    "id": "sys_08_06#0886",
@@ -7096,7 +7096,7 @@
    "off": 46064,
    "bytes": 50,
    "jp": "ん？@nオレがこういう話しするの@nそんなに珍しいか？",
-   "en": ""
+   "en": "Hm? Is it that rare for me to talk like this?"
   },
   {
    "id": "sys_08_06#0888",
@@ -7112,7 +7112,7 @@
    "off": 46168,
    "bytes": 58,
    "jp": "……ま、たまには@n労いの言葉の一つも@nいってやらねぇとな。",
-   "en": ""
+   "en": "......Well, once in a while I gotta thank you for all your hard work."
   },
   {
    "id": "sys_08_06#0890",
@@ -7128,7 +7128,7 @@
    "off": 46268,
    "bytes": 44,
    "jp": "オマエには色々期待してるぜ。@nよろしく頼む。",
-   "en": ""
+   "en": "I'm expecting a lot from you. Counting on ya."
   },
   {
    "id": "sys_08_06#0892",
@@ -7144,7 +7144,7 @@
    "off": 46423,
    "bytes": 14,
    "jp": "……キモいな。",
-   "en": ""
+   "en": "......That's creepy."
   },
   {
    "id": "sys_08_06#0894",
@@ -7160,7 +7160,7 @@
    "off": 46489,
    "bytes": 36,
    "jp": "男が、えへへ…とか@nありえねーだろ。",
-   "en": ""
+   "en": "A guy going \"Ehehe...\"? No way."
   },
   {
    "id": "sys_08_06#0896",
@@ -7176,7 +7176,7 @@
    "off": 46581,
    "bytes": 44,
    "jp": "コンテストの準備もあるし@n今日はもう帰るか。",
-   "en": ""
+   "en": "I've got contest prep anyway, so let's call it a day."
   },
   {
    "id": "sys_08_06#0898",
@@ -7192,7 +7192,7 @@
    "off": 46776,
    "bytes": 44,
    "jp": "え？@n自分もオレと知り合えて@n良かったって？",
-   "en": ""
+   "en": "Huh? You're glad you got to know me too?"
   },
   {
    "id": "sys_08_06#0900",
@@ -7208,7 +7208,7 @@
    "off": 46854,
    "bytes": 42,
    "jp": "…そ、そうか？@nそれならいいんだけどさ…。",
-   "en": ""
+   "en": "...R-really? Well, that's fine then..."
   },
   {
    "id": "sys_08_06#0902",
@@ -7224,7 +7224,7 @@
    "off": 46930,
    "bytes": 58,
    "jp": "その…。@n一応、頼りにしてるからさ@nこれからもよろしくな。",
-   "en": ""
+   "en": "Um... I'm kinda relying on you, so keep it up, yeah?"
   },
   {
    "id": "sys_08_06#0904",
@@ -7256,7 +7256,7 @@
    "off": 47113,
    "bytes": 22,
    "jp": "オマエ…。@nうるさい。",
-   "en": ""
+   "en": "You... Shut up."
   },
   {
    "id": "sys_08_06#0908",
@@ -7272,7 +7272,7 @@
    "off": 47169,
    "bytes": 26,
    "jp": "……おれ、もう帰るからな！",
-   "en": ""
+   "en": "......I'm going home!"
   },
   {
    "id": "sys_08_06#0910",
@@ -7288,7 +7288,7 @@
    "off": 47276,
    "bytes": 36,
    "jp": "な、なんでオマエも@n照れてるんだよ。",
-   "en": ""
+   "en": "Wh-why're YOU blushing too?"
   },
   {
    "id": "sys_08_06#0912",
@@ -7304,7 +7304,7 @@
    "off": 47346,
    "bytes": 42,
    "jp": "しかも、その歪んだ笑み@nどうにかしろよ…。",
-   "en": ""
+   "en": "And do something about that twisted grin..."
   },
   {
    "id": "sys_08_06#0914",
@@ -7320,7 +7320,7 @@
    "off": 47422,
    "bytes": 44,
    "jp": "…本当に、変な奴と@n知り合っちゃったよなぁ。",
-   "en": ""
+   "en": "...Man, I really went and met a weird one, huh?"
   },
   {
    "id": "sys_08_06#0916",
@@ -7336,7 +7336,7 @@
    "off": 47617,
    "bytes": 30,
    "jp": "なんだ、@nこんな事で喜ぶのか？",
-   "en": ""
+   "en": "What, that's enough to make you happy?"
   },
   {
    "id": "sys_08_06#0918",
@@ -7352,7 +7352,7 @@
    "off": 47681,
    "bytes": 40,
    "jp": "たいしたこと@n言ってねーのに、変な奴…。",
-   "en": ""
+   "en": "I didn't say anything special. Weirdo..."
   },
   {
    "id": "sys_08_06#0920",
@@ -7368,7 +7368,7 @@
    "off": 47755,
    "bytes": 40,
    "jp": "ま、とにかく@n最後まで一緒に頑張ろうな。",
-   "en": ""
+   "en": "Well, anyway, let's give it our all together till the end."
   },
   {
    "id": "sys_08_06#0922",
@@ -7384,7 +7384,7 @@
    "off": 47876,
    "bytes": 36,
    "jp": "なんだ？@nそんなに驚くこと言ったか？",
-   "en": ""
+   "en": "What? Did I say something that surprising?"
   },
   {
    "id": "sys_08_06#0924",
@@ -7400,7 +7400,7 @@
    "off": 47946,
    "bytes": 52,
    "jp": "まぁ…@n今までのオレだったら@n言わなかったかもな…。",
-   "en": ""
+   "en": "Well... the old me might not have said it..."
   },
   {
    "id": "sys_08_06#0926",
@@ -7416,7 +7416,7 @@
    "off": 48032,
    "bytes": 62,
    "jp": "オマエには@nいろいろ世話になってるし@nたまには良いと思ってさ。",
-   "en": ""
+   "en": "You've done a lot for me, so I figured once in a while wouldn't hurt."
   },
   {
    "id": "sys_08_06#0928",
@@ -7432,7 +7432,7 @@
    "off": 48128,
    "bytes": 44,
    "jp": "ま、これでもう、@nしばらくは言わねぇけどな。",
-   "en": ""
+   "en": "Well, I ain't saying it again for a while."
   },
   {
    "id": "sys_08_06#0930",
@@ -7448,7 +7448,7 @@
    "off": 48253,
    "bytes": 42,
    "jp": "……照れてる意味が@n分かんないんですけど。",
-   "en": ""
+   "en": "......I don't see what there is to blush about here."
   },
   {
    "id": "sys_08_06#0932",
@@ -7464,7 +7464,7 @@
    "off": 48329,
    "bytes": 40,
    "jp": "オマエと知り合えたって@n言っただけだぞ？",
-   "en": ""
+   "en": "All I said was we got to know each other, okay?"
   },
   {
    "id": "sys_08_06#0934",
@@ -7480,7 +7480,7 @@
    "off": 48403,
    "bytes": 30,
    "jp": "勝手に深読み@nすんじゃねーよ。",
-   "en": ""
+   "en": "Don't go reading into it."
   },
   {
    "id": "sys_08_06#0936",
@@ -7496,7 +7496,7 @@
    "off": 48525,
    "bytes": 26,
    "jp": "え？@nオマエからのご褒美？",
-   "en": ""
+   "en": "Huh? A reward from you?"
   },
   {
    "id": "sys_08_06#0938",
@@ -7512,7 +7512,7 @@
    "off": 48605,
    "bytes": 34,
    "jp": "まあ、くれるなら@nもらうけどさ…。",
-   "en": ""
+   "en": "Well, if you're giving, I'll take it..."
   },
   {
    "id": "sys_08_06#0940",
@@ -7528,7 +7528,7 @@
    "off": 48693,
    "bytes": 16,
    "jp": "何くれるんだよ？",
-   "en": ""
+   "en": "What're you giving me?"
   },
   {
    "id": "sys_08_06#0942",
@@ -7536,7 +7536,7 @@
    "off": 48735,
    "bytes": 12,
    "jp": "レアビデオ。",
-   "en": ""
+   "en": "A rare video."
   },
   {
    "id": "sys_08_06#0943",
@@ -7544,7 +7544,7 @@
    "off": 48757,
    "bytes": 14,
    "jp": "自分の手料理。",
-   "en": ""
+   "en": "My home cooking."
   },
   {
    "id": "sys_08_06#0944",
@@ -7552,7 +7552,7 @@
    "off": 48781,
    "bytes": 40,
    "jp": "ワタルの成長を　　　　　記録したビデオ。",
-   "en": ""
+   "en": "A video of Wataru's progress."
   },
   {
    "id": "sys_08_06#0945",
@@ -7568,7 +7568,7 @@
    "off": 49125,
    "bytes": 14,
    "jp": "え、まじで！？",
-   "en": ""
+   "en": "Wait, seriously?!"
   },
   {
    "id": "sys_08_06#0947",
@@ -7584,7 +7584,7 @@
    "off": 49193,
    "bytes": 54,
    "jp": "い、いや…でも@nオマエに何がレアなのか@nわかんのかよ？",
-   "en": ""
+   "en": "N-no... but can you even tell what's rare?"
   },
   {
    "id": "sys_08_06#0949",
@@ -7600,7 +7600,7 @@
    "off": 49293,
    "bytes": 38,
    "jp": "オレのために勉強した？@n…そ、そっか。",
-   "en": ""
+   "en": "You studied up for my sake? ...O-oh."
   },
   {
    "id": "sys_08_06#0951",
@@ -7616,7 +7616,7 @@
    "off": 49377,
    "bytes": 38,
    "jp": "じゃあ、@n貰ってやらないこともねーぞ。",
-   "en": ""
+   "en": "Well, I guess I could take it off your hands."
   },
   {
    "id": "sys_08_06#0953",
@@ -7632,7 +7632,7 @@
    "off": 49516,
    "bytes": 38,
    "jp": "オマエが、オレに？@n本気で言ってんの？",
-   "en": ""
+   "en": "You, for me? Are you serious?"
   },
   {
    "id": "sys_08_06#0955",
@@ -7648,7 +7648,7 @@
    "off": 49618,
    "bytes": 40,
    "jp": "…男の手料理ね…。@n気はのらねぇけど…。",
-   "en": ""
+   "en": "...A guy's home cooking, huh... Not really feelin' it, but..."
   },
   {
    "id": "sys_08_06#0957",
@@ -7664,7 +7664,7 @@
    "off": 49712,
    "bytes": 46,
    "jp": "どうしてもって言うなら@n食べてやっても良いぜ？",
-   "en": ""
+   "en": "If you insist, I guess I could eat it."
   },
   {
    "id": "sys_08_06#0959",
@@ -7680,7 +7680,7 @@
    "off": 49859,
    "bytes": 14,
    "jp": "……いらねぇ。",
-   "en": ""
+   "en": "......Don't want it."
   },
   {
    "id": "sys_08_06#0961",
@@ -7696,7 +7696,7 @@
    "off": 49919,
    "bytes": 50,
    "jp": "残念そうな声だすな！！@nそんなモン勝手に撮るなよ！",
-   "en": ""
+   "en": "Don't sound so disappointed!! Don't go filming stuff like that behind my back!"
   },
   {
    "id": "sys_08_06#0963",
@@ -7712,7 +7712,7 @@
    "off": 50011,
    "bytes": 40,
    "jp": "っていうか、今すぐ@nそのビデオを捨てろ！",
-   "en": ""
+   "en": "Actually, throw that video out right now!"
   },
   {
    "id": "sys_08_06#0965",
@@ -7728,7 +7728,7 @@
    "off": 50222,
    "bytes": 16,
    "jp": "うそ、まじで！？",
-   "en": ""
+   "en": "No way, seriously?!"
   },
   {
    "id": "sys_08_06#0967",
@@ -7744,7 +7744,7 @@
    "off": 50282,
    "bytes": 38,
    "jp": "オマエって、@nやっぱりオレの執事だな！",
-   "en": ""
+   "en": "You really are my butler!"
   },
   {
    "id": "sys_08_06#0969",
@@ -7760,7 +7760,7 @@
    "off": 50372,
    "bytes": 26,
    "jp": "ちゃんと分かってんじゃん！",
-   "en": ""
+   "en": "You totally get it!"
   },
   {
    "id": "sys_08_06#0971",
@@ -7776,7 +7776,7 @@
    "off": 50440,
    "bytes": 42,
    "jp": "楽しみにしてるからな@nオマエからのご褒美！",
-   "en": ""
+   "en": "I'm looking forward to it, that reward of yours!"
   },
   {
    "id": "sys_08_06#0973",
@@ -7792,7 +7792,7 @@
    "off": 50583,
    "bytes": 32,
    "jp": "オマエ、@n料理なんて出来んのか？",
-   "en": ""
+   "en": "Can you even cook?"
   },
   {
    "id": "sys_08_06#0975",
@@ -7808,7 +7808,7 @@
    "off": 50669,
    "bytes": 32,
    "jp": "自信ないけど@n頑張りますって…。",
-   "en": ""
+   "en": "\"I'm not confident, but I'll try my best\"..."
   },
   {
    "id": "sys_08_06#0977",
@@ -7824,7 +7824,7 @@
    "off": 50743,
    "bytes": 46,
    "jp": "分かった分かった！@nその気持ちだけもらっとく！",
-   "en": ""
+   "en": "Okay, okay! I appreciate the thought! You can skip the cooking!"
   },
   {
    "id": "sys_08_06#0979",
@@ -7840,7 +7840,7 @@
    "off": 50890,
    "bytes": 8,
    "jp": "なっ…。",
-   "en": ""
+   "en": "Wha..."
   },
   {
    "id": "sys_08_06#0981",
@@ -7856,7 +7856,7 @@
    "off": 50940,
    "bytes": 52,
    "jp": "何、勝手にとってんだよ！！@nそんなものいるかっ！！！",
-   "en": ""
+   "en": "Who said you could film that?! Like I want that!!!"
   },
   {
    "id": "sys_08_06#0983",
@@ -7872,7 +7872,7 @@
    "off": 51034,
    "bytes": 44,
    "jp": "捨てろ！@nいやッ、@n証拠を残すな、燃やせ！！",
-   "en": ""
+   "en": "Throw it out! No, don't leave any evidence. Burn it!!"
   },
   {
    "id": "sys_08_06#0985",
@@ -7888,7 +7888,7 @@
    "off": 51229,
    "bytes": 52,
    "jp": "へぇー。@nオマエが探してきた@nレアビデオくれるのか？",
-   "en": ""
+   "en": "Heh. You're giving me a rare video you hunted down?"
   },
   {
    "id": "sys_08_06#0987",
@@ -7904,7 +7904,7 @@
    "off": 51315,
    "bytes": 42,
    "jp": "まぁ、どんなものか大体@n想像はつくけど…。",
-   "en": ""
+   "en": "Well, I can pretty much guess what kinda thing it'll be..."
   },
   {
    "id": "sys_08_06#0989",
@@ -7920,7 +7920,7 @@
    "off": 51391,
    "bytes": 60,
    "jp": "オマエがくれること自体が@nレアだから、@nもらっといてやるか。",
-   "en": ""
+   "en": "You giving me anything is rare in itself, so I'll take it."
   },
   {
    "id": "sys_08_06#0991",
@@ -7936,7 +7936,7 @@
    "off": 51532,
    "bytes": 34,
    "jp": "手料理ねー…。@n何が得意なんだよ。",
-   "en": ""
+   "en": "Home cooking, huh... What're you good at?"
   },
   {
    "id": "sys_08_06#0993",
@@ -7952,7 +7952,7 @@
    "off": 51600,
    "bytes": 26,
    "jp": "…え？@nこれから練習する？",
-   "en": ""
+   "en": "...Huh? You're gonna start practicing?"
   },
   {
    "id": "sys_08_06#0995",
@@ -7968,7 +7968,7 @@
    "off": 51660,
    "bytes": 56,
    "jp": "まぁ…。オマエなら、@n何とか作れるように@nなりそうだな。",
-   "en": ""
+   "en": "Well... You'd probably manage to make something."
   },
   {
    "id": "sys_08_06#0997",
@@ -7984,7 +7984,7 @@
    "off": 51750,
    "bytes": 14,
    "jp": "期待してるぜ？",
-   "en": ""
+   "en": "I'm expecting good things, y'know?"
   },
   {
    "id": "sys_08_06#0999",
@@ -8000,7 +8000,7 @@
    "off": 51845,
    "bytes": 54,
    "jp": "あのさ…。@n自分しか映ってない@nビデオ貰って嬉しいか？",
-   "en": ""
+   "en": "Look... Would YOU be happy getting a video with nobody but yourself in it?"
   },
   {
    "id": "sys_08_06#1001",
@@ -8016,7 +8016,7 @@
    "off": 51933,
    "bytes": 26,
    "jp": "面白可笑しく編集してある？",
-   "en": ""
+   "en": "It's edited to be funny?"
   },
   {
    "id": "sys_08_06#1003",
@@ -8032,7 +8032,7 @@
    "off": 51993,
    "bytes": 50,
    "jp": "オマエ…そんなヒマあるなら@nもっと違うことしろよ。",
-   "en": ""
+   "en": "You... If you've got that much free time, do something else."
   },
   {
    "id": "sys_08_06#1005",
@@ -8048,7 +8048,7 @@
    "off": 52206,
    "bytes": 24,
    "jp": "そう言うと思ったけど…。",
-   "en": ""
+   "en": "I figured you'd say that, but..."
   },
   {
    "id": "sys_08_06#1007",
@@ -8064,7 +8064,7 @@
    "off": 52282,
    "bytes": 38,
    "jp": "オマエに@nビデオの価値が@n分かるのか？",
-   "en": ""
+   "en": "Do you even know what makes a video valuable?"
   },
   {
    "id": "sys_08_06#1009",
@@ -8080,7 +8080,7 @@
    "off": 52374,
    "bytes": 30,
    "jp": "ま、期待しないで@n待ってるよ。",
-   "en": ""
+   "en": "Well, I'll wait, but I won't get my hopes up."
   },
   {
    "id": "sys_08_06#1011",
@@ -8096,7 +8096,7 @@
    "off": 52505,
    "bytes": 16,
    "jp": "オマエの手料理？",
-   "en": ""
+   "en": "Your home cooking?"
   },
   {
    "id": "sys_08_06#1013",
@@ -8112,7 +8112,7 @@
    "off": 52575,
    "bytes": 20,
    "jp": "いや、遠慮しとく…。",
-   "en": ""
+   "en": "Nah, I'll pass..."
   },
   {
    "id": "sys_08_06#1015",
@@ -8128,7 +8128,7 @@
    "off": 52659,
    "bytes": 54,
    "jp": "コンテスト前に@n体調崩したら@nシャレにならねぇからな。",
-   "en": ""
+   "en": "If I got sick before the contest, it wouldn't even be funny."
   },
   {
    "id": "sys_08_06#1017",
@@ -8144,7 +8144,7 @@
    "off": 52814,
    "bytes": 46,
    "jp": "今までの@nオレの成長をまとめた@nビデオがある？",
-   "en": ""
+   "en": "You've got a video that sums up how I've grown so far?"
   },
   {
    "id": "sys_08_06#1019",
@@ -8160,7 +8160,7 @@
    "off": 52914,
    "bytes": 36,
    "jp": "オマエ、@n結構、役に立つじゃねーか。",
-   "en": ""
+   "en": "Heh, you're pretty useful after all."
   },
   {
    "id": "sys_08_06#1021",
@@ -8176,7 +8176,7 @@
    "off": 53014,
    "bytes": 48,
    "jp": "そのビデオ見れば@n自分の弱点が見つかりそうだな。",
-   "en": ""
+   "en": "Watching that, I could probably find my weak points."
   },
   {
    "id": "sys_08_06#1023",
@@ -8192,7 +8192,7 @@
    "off": 53126,
    "bytes": 52,
    "jp": "ご褒美とかいわねぇで@nとっととまとめて持って来いよ。",
-   "en": ""
+   "en": "Forget the \"reward\" stuff, just put it together and bring it already."
   },
   {
    "id": "sys_08_06#1025",
@@ -8208,7 +8208,7 @@
    "off": 53329,
    "bytes": 68,
    "jp": "レアビデオか…。@nそう言うんじゃねーかと@n思ってたけど、やっぱりな。",
-   "en": ""
+   "en": "A rare video... I figured you'd say that, and yup."
   },
   {
    "id": "sys_08_06#1027",
@@ -8224,7 +8224,7 @@
    "off": 53431,
    "bytes": 36,
    "jp": "いや、貰えるんなら@n嬉しいけどさ…。",
-   "en": ""
+   "en": "Nah, I'd be glad to get one, but..."
   },
   {
    "id": "sys_08_06#1029",
@@ -8240,7 +8240,7 @@
    "off": 53501,
    "bytes": 42,
    "jp": "褒美なんて、@n言葉だけでも構わないんだぜ？",
-   "en": ""
+   "en": "For a reward, just words would be fine, y'know?"
   },
   {
    "id": "sys_08_06#1031",
@@ -8256,7 +8256,7 @@
    "off": 53624,
    "bytes": 20,
    "jp": "オマエが、手料理！？",
-   "en": ""
+   "en": "YOU, cooking?!"
   },
   {
    "id": "sys_08_06#1033",
@@ -8272,7 +8272,7 @@
    "off": 53678,
    "bytes": 36,
    "jp": "オレに内緒で@nこっそり練習してた…？",
-   "en": ""
+   "en": "You were practicing in secret behind my back...?"
   },
   {
    "id": "sys_08_06#1035",
@@ -8288,7 +8288,7 @@
    "off": 53748,
    "bytes": 64,
    "jp": "ふーん…そうか。@nまぁ、そう言うことなら@n食べてやってもいいぜ。",
-   "en": ""
+   "en": "Hmm... I see. Well, if that's how it is, I'll eat it."
   },
   {
    "id": "sys_08_06#1037",
@@ -8304,7 +8304,7 @@
    "off": 53846,
    "bytes": 38,
    "jp": "オレのために@n頑張ってくれたんだしな。",
-   "en": ""
+   "en": "You did work hard for my sake, after all."
   },
   {
    "id": "sys_08_06#1039",
@@ -8320,7 +8320,7 @@
    "off": 53965,
    "bytes": 28,
    "jp": "ちょっ…。@nちょっとまて…。",
-   "en": ""
+   "en": "Wh... Wait a sec..."
   },
   {
    "id": "sys_08_06#1041",
@@ -8336,7 +8336,7 @@
    "off": 54027,
    "bytes": 38,
    "jp": "いつの間にそんなの@n撮ってたんだよ…。",
-   "en": ""
+   "en": "When did you film something like that..."
   },
   {
    "id": "sys_08_06#1043",
@@ -8352,7 +8352,7 @@
    "off": 54099,
    "bytes": 40,
    "jp": "あ、こら！@n今さら知らないふりするな！！",
-   "en": ""
+   "en": "Ah, hey! Don't play dumb now!!"
   },
   {
    "id": "sys_08_06#1045",
@@ -8368,7 +8368,7 @@
    "off": 54173,
    "bytes": 38,
    "jp": "今すぐ見せろ！@nそんなもん捨ててやる！",
-   "en": ""
+   "en": "Show me right now! I'm trashing it!"
   },
   {
    "id": "sys_08_06#1047",
@@ -8384,7 +8384,7 @@
    "off": 54362,
    "bytes": 28,
    "jp": "なるほど。@nレアビデオか…。",
-   "en": ""
+   "en": "I see. A rare video..."
   },
   {
    "id": "sys_08_06#1049",
@@ -8400,7 +8400,7 @@
    "off": 54424,
    "bytes": 32,
    "jp": "それなら貰っても@nこまらねぇな。",
-   "en": ""
+   "en": "That I wouldn't mind getting."
   },
   {
    "id": "sys_08_06#1051",
@@ -8416,7 +8416,7 @@
    "off": 54490,
    "bytes": 64,
    "jp": "オマエがどんな@nレア物、見つけだしてくるか@n楽しみにしてるからな",
-   "en": ""
+   "en": "I'm looking forward to seeing what kinda rare find you dig up."
   },
   {
    "id": "sys_08_06#1053",
@@ -8432,7 +8432,7 @@
    "off": 54635,
    "bytes": 6,
    "jp": "え…。",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "sys_08_06#1055",
@@ -8448,7 +8448,7 @@
    "off": 54675,
    "bytes": 36,
    "jp": "い、いや。@n男の手料理はちょっと…。",
-   "en": ""
+   "en": "N-no. A guy's home cooking is kinda..."
   },
   {
    "id": "sys_08_06#1057",
@@ -8464,7 +8464,7 @@
    "off": 54745,
    "bytes": 34,
    "jp": "くれるなら@nもっと別のモンくれよ。",
-   "en": ""
+   "en": "If you're giving me something, make it something else."
   },
   {
    "id": "sys_08_06#1059",
@@ -8480,7 +8480,7 @@
    "off": 54860,
    "bytes": 34,
    "jp": "オマエ、@nそんなもん撮ってたのか？",
-   "en": ""
+   "en": "You were filming stuff like that?"
   },
   {
    "id": "sys_08_06#1061",
@@ -8496,7 +8496,7 @@
    "off": 54928,
    "bytes": 24,
    "jp": "自分に興味はねぇけど…。",
-   "en": ""
+   "en": "I ain't interested in myself, but..."
   },
   {
    "id": "sys_08_06#1063",
@@ -8512,7 +8512,7 @@
    "off": 54986,
    "bytes": 34,
    "jp": "オマエの撮影の腕に@n興味はあるな。",
-   "en": ""
+   "en": "I'm interested in your camera skills."
   },
   {
    "id": "sys_08_06#1065",
@@ -8528,7 +8528,7 @@
    "off": 55054,
    "bytes": 36,
    "jp": "面白そうジャン。@n今度見せてくれよ。",
-   "en": ""
+   "en": "Sounds fun. Show me sometime."
   },
   {
    "id": "sys_08_06#1067",
@@ -8544,7 +8544,7 @@
    "off": 55190,
    "bytes": 44,
    "jp": "前から思ってたんだけどよ@nおまえって、結構…",
-   "en": ""
+   "en": "I've been thinking this for a while, but you're pretty..."
   },
   {
    "id": "sys_08_06#1069",
@@ -8560,7 +8560,7 @@
    "off": 55280,
    "bytes": 30,
    "jp": "あー…。@nえっと、アレだな…。",
-   "en": ""
+   "en": "Ahh... Um, y'know, the thing..."
   },
   {
    "id": "sys_08_06#1071",
@@ -8568,7 +8568,7 @@
    "off": 55336,
    "bytes": 12,
    "jp": "首を傾げる。",
-   "en": ""
+   "en": "Tilt my head."
   },
   {
    "id": "sys_08_06#1072",
@@ -8576,7 +8576,7 @@
    "off": 55358,
    "bytes": 8,
    "jp": "微笑む。",
-   "en": ""
+   "en": "Smile."
   },
   {
    "id": "sys_08_06#1073",
@@ -8584,7 +8584,7 @@
    "off": 55376,
    "bytes": 10,
    "jp": "追求する。",
-   "en": ""
+   "en": "Press him on it."
   },
   {
    "id": "sys_08_06#1074",
@@ -8600,7 +8600,7 @@
    "off": 55682,
    "bytes": 32,
    "jp": "いや…。@nその…なんつーかさ…。",
-   "en": ""
+   "en": "Well... Um... how do I put it..."
   },
   {
    "id": "sys_08_06#1076",
@@ -8616,7 +8616,7 @@
    "off": 55766,
    "bytes": 30,
    "jp": "オマエ、@n結構良い奴だよな…。",
-   "en": ""
+   "en": "You're a pretty good guy, y'know..."
   },
   {
    "id": "sys_08_06#1078",
@@ -8632,7 +8632,7 @@
    "off": 55860,
    "bytes": 34,
    "jp": "……って、@n言いたかっただけだよ！",
-   "en": ""
+   "en": "......That's all I wanted to say!"
   },
   {
    "id": "sys_08_06#1080",
@@ -8648,7 +8648,7 @@
    "off": 55936,
    "bytes": 32,
    "jp": "なんだよ！@nなんか文句あるか！？",
-   "en": ""
+   "en": "What?! Got a problem with that?!"
   },
   {
    "id": "sys_08_06#1082",
@@ -8664,7 +8664,7 @@
    "off": 56069,
    "bytes": 52,
    "jp": "な、なんで笑ってんだよ。@nまだ何にもいってねぇだろ。",
-   "en": ""
+   "en": "Wh-why're you smiling? I haven't said anything yet."
   },
   {
    "id": "sys_08_06#1084",
@@ -8680,7 +8680,7 @@
    "off": 56167,
    "bytes": 32,
    "jp": "え？@n言わなくても分かるって…。",
-   "en": ""
+   "en": "Huh? You get it without me saying it..."
   },
   {
    "id": "sys_08_06#1086",
@@ -8696,7 +8696,7 @@
    "off": 56253,
    "bytes": 50,
    "jp": "…くそっ。@nその余裕の笑みが@nむかつくんだよな…。",
-   "en": ""
+   "en": "...Dammit. That smug little smile of yours really bugs me..."
   },
   {
    "id": "sys_08_06#1088",
@@ -8712,7 +8712,7 @@
    "off": 56396,
    "bytes": 24,
    "jp": "い、いや。@n何でもねぇ！",
-   "en": ""
+   "en": "N-no. It's nothing!"
   },
   {
    "id": "sys_08_06#1090",
@@ -8728,7 +8728,7 @@
    "off": 56466,
    "bytes": 18,
    "jp": "しつこいぞオマエ！",
-   "en": ""
+   "en": "You don't give up, do you!"
   },
   {
    "id": "sys_08_06#1092",
@@ -8744,7 +8744,7 @@
    "off": 56530,
    "bytes": 24,
    "jp": "オレは先に帰るからなっ！",
-   "en": ""
+   "en": "I'm going home first!"
   },
   {
    "id": "sys_08_06#1094",
@@ -8760,7 +8760,7 @@
    "off": 56725,
    "bytes": 16,
    "jp": "あ、気にすんな！",
-   "en": ""
+   "en": "Ah, forget it!"
   },
   {
    "id": "sys_08_06#1096",
@@ -8776,7 +8776,7 @@
    "off": 56797,
    "bytes": 24,
    "jp": "本当なんでもねーからさ。",
-   "en": ""
+   "en": "Seriously, it's nothing."
   },
   {
    "id": "sys_08_06#1098",
@@ -8792,7 +8792,7 @@
    "off": 56879,
    "bytes": 18,
    "jp": "…ま、そのうちな。",
-   "en": ""
+   "en": "...Well, someday."
   },
   {
    "id": "sys_08_06#1100",
@@ -8808,7 +8808,7 @@
    "off": 56990,
    "bytes": 24,
    "jp": "…その。@n良い奴だよな。",
-   "en": ""
+   "en": "...Like. You're a good guy."
   },
   {
    "id": "sys_08_06#1102",
@@ -8824,7 +8824,7 @@
    "off": 57068,
    "bytes": 50,
    "jp": "うるせー時もあるけど@nオマエが執事で@n良かったよ。",
-   "en": ""
+   "en": "You're a pain sometimes, but I'm glad you're my butler."
   },
   {
    "id": "sys_08_06#1104",
@@ -8840,7 +8840,7 @@
    "off": 57172,
    "bytes": 34,
    "jp": "…それだけ、@n言いたかったんだよ！",
-   "en": ""
+   "en": "...That's all I wanted to say!"
   },
   {
    "id": "sys_08_06#1106",
@@ -8856,7 +8856,7 @@
    "off": 57307,
    "bytes": 18,
    "jp": "う、いや、その…。",
-   "en": ""
+   "en": "Uh, n-no, um..."
   },
   {
    "id": "sys_08_06#1108",
@@ -8872,7 +8872,7 @@
    "off": 57367,
    "bytes": 34,
    "jp": "オマエも、@n結構頑張ってるよな…。",
-   "en": ""
+   "en": "You've been working pretty hard too, huh..."
   },
   {
    "id": "sys_08_06#1110",
@@ -8888,7 +8888,7 @@
    "off": 57453,
    "bytes": 52,
    "jp": "だから、オレも@nここまでやって来れたんだと@n思う…。",
-   "en": ""
+   "en": "That's why I think I made it this far..."
   },
   {
    "id": "sys_08_06#1112",
@@ -8904,7 +8904,7 @@
    "off": 57569,
    "bytes": 34,
    "jp": "ま、その…。@nいろいろありがとな！",
-   "en": ""
+   "en": "So, uh... thanks for everything!"
   },
   {
    "id": "sys_08_06#1114",
@@ -8920,7 +8920,7 @@
    "off": 57754,
    "bytes": 48,
    "jp": "いや、その。@nたいしたことじゃ@nねーんだけど…。",
-   "en": ""
+   "en": "No, uh. It's no big deal, but..."
   },
   {
    "id": "sys_08_06#1116",
@@ -8936,7 +8936,7 @@
    "off": 57836,
    "bytes": 44,
    "jp": "オマエ結構、頑張ってるなって@n思っててさ…。",
-   "en": ""
+   "en": "I've been thinking you're working pretty hard..."
   },
   {
    "id": "sys_08_06#1118",
@@ -8952,7 +8952,7 @@
    "off": 57914,
    "bytes": 34,
    "jp": "別に、お世辞とかじゃ@nねーからな。",
-   "en": ""
+   "en": "And it ain't flattery or anything."
   },
   {
    "id": "sys_08_06#1120",
@@ -8968,7 +8968,7 @@
    "off": 57982,
    "bytes": 54,
    "jp": "ちょっと、@n言いたくなっただけだ。@n……それだけだよ。",
-   "en": ""
+   "en": "I just kinda felt like saying it. ......That's all."
   },
   {
    "id": "sys_08_06#1122",
@@ -8984,7 +8984,7 @@
    "off": 58117,
    "bytes": 32,
    "jp": "最初はどうなるかと@n思ったけど…",
-   "en": ""
+   "en": "At first I wondered how this'd turn out..."
   },
   {
    "id": "sys_08_06#1124",
@@ -9000,7 +9000,7 @@
    "off": 58183,
    "bytes": 26,
    "jp": "結構、@n執事に向いてるよ。",
-   "en": ""
+   "en": "But you're pretty cut out to be a butler."
   },
   {
    "id": "sys_08_06#1126",
@@ -9016,7 +9016,7 @@
    "off": 58243,
    "bytes": 40,
    "jp": "オマエのおかげで@n色々助かってるしさ…。",
-   "en": ""
+   "en": "You've helped me out a lot..."
   },
   {
    "id": "sys_08_06#1128",
@@ -9032,7 +9032,7 @@
    "off": 58317,
    "bytes": 12,
    "jp": "ありがとな。",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "sys_08_06#1130",
@@ -9064,7 +9064,7 @@
    "off": 58450,
    "bytes": 28,
    "jp": "オマエ、@n少しは空気を読め！",
-   "en": ""
+   "en": "Read the mood a little, would ya!"
   },
   {
    "id": "sys_08_06#1134",
@@ -9080,7 +9080,7 @@
    "off": 58512,
    "bytes": 22,
    "jp": "先に帰らせてもらうぞ！",
-   "en": ""
+   "en": "I'm heading home first!"
   },
   {
    "id": "sys_08_06#1136",
@@ -9096,7 +9096,7 @@
    "off": 58705,
    "bytes": 44,
    "jp": "いや、@nオレ達って結構上手く@nやってるよな。",
-   "en": ""
+   "en": "I mean, we make a pretty good team, huh?"
   },
   {
    "id": "sys_08_06#1138",
@@ -9112,7 +9112,7 @@
    "off": 58805,
    "bytes": 54,
    "jp": "オマエも、@n泣き言いわねぇで@nついて来てくれるしさ…。",
-   "en": ""
+   "en": "You stick with me without whining, too..."
   },
   {
    "id": "sys_08_06#1140",
@@ -9128,7 +9128,7 @@
    "off": 58915,
    "bytes": 24,
    "jp": "少しは感謝してるんだぜ？",
-   "en": ""
+   "en": "I'm kinda grateful, y'know?"
   },
   {
    "id": "sys_08_06#1142",
@@ -9144,7 +9144,7 @@
    "off": 59040,
    "bytes": 58,
    "jp": "オマエも、@nだいぶ執事としての@n動きが身に付いてきたよな。",
-   "en": ""
+   "en": "You've really gotten the moves of a butler down."
   },
   {
    "id": "sys_08_06#1144",
@@ -9160,7 +9160,7 @@
    "off": 59154,
    "bytes": 46,
    "jp": "執事コンテストがあったら@n良い線、行くかもな。",
-   "en": ""
+   "en": "If there was a butler contest, you might do pretty well."
   },
   {
    "id": "sys_08_06#1146",
@@ -9176,7 +9176,7 @@
    "off": 59264,
    "bytes": 50,
    "jp": "自慢の主人って言えるように@nオレも頑張らないとな。",
-   "en": ""
+   "en": "I gotta work hard too, so you can call me a master you're proud of."
   },
   {
    "id": "sys_08_06#1148",
@@ -9192,7 +9192,7 @@
    "off": 59425,
    "bytes": 42,
    "jp": "……たまには@n誉めてやろうと思ったけど…。",
-   "en": ""
+   "en": "......I was gonna praise you for once, but..."
   },
   {
    "id": "sys_08_06#1150",
@@ -9208,7 +9208,7 @@
    "off": 59523,
    "bytes": 10,
    "jp": "やめた…。",
-   "en": ""
+   "en": "Never mind..."
   },
   {
    "id": "sys_08_06#1152",
@@ -9224,7 +9224,7 @@
    "off": 59587,
    "bytes": 48,
    "jp": "誉めたら、今よりもっと@nつけあがりそうだからな。",
-   "en": ""
+   "en": "If I praise you, you'll just get even more full of yourself."
   },
   {
    "id": "sys_08_06#1154",
@@ -9240,7 +9240,7 @@
    "off": 59786,
    "bytes": 24,
    "jp": "い、いや。@nやっぱナシ。",
-   "en": ""
+   "en": "N-no. Forget it."
   },
   {
    "id": "sys_08_06#1156",
@@ -9256,7 +9256,7 @@
    "off": 59844,
    "bytes": 66,
    "jp": "今、言うことでもねーし@nオマエもよく分かってない@nみたいだからな。",
-   "en": ""
+   "en": "Now ain't the time, and you don't seem to get it anyway."
   },
   {
    "id": "sys_08_06#1158",
@@ -9272,7 +9272,7 @@
    "off": 59944,
    "bytes": 28,
    "jp": "ま…そのうち気が向いたらな。",
-   "en": ""
+   "en": "Well... maybe someday, if I feel like it."
   },
   {
    "id": "sys_08_06#1160",
@@ -9288,7 +9288,7 @@
    "off": 60053,
    "bytes": 42,
    "jp": "わ、分かるだろ？@n雰囲気で感じ取ってくれ。",
-   "en": ""
+   "en": "Y-you get it, right? Just pick up on the vibe."
   },
   {
    "id": "sys_08_06#1162",
@@ -9304,7 +9304,7 @@
    "off": 60129,
    "bytes": 32,
    "jp": "こう言うのは@n柄じゃねーんだよ。",
-   "en": ""
+   "en": "This kinda thing ain't my style."
   },
   {
    "id": "sys_08_06#1164",
@@ -9320,7 +9320,7 @@
    "off": 60195,
    "bytes": 18,
    "jp": "…つまり、その…。",
-   "en": ""
+   "en": "...What I mean is, uh..."
   },
   {
    "id": "sys_08_06#1166",
@@ -9336,7 +9336,7 @@
    "off": 60247,
    "bytes": 32,
    "jp": "…最後まで、@n一緒に頑張ろうな。",
-   "en": ""
+   "en": "...Let's give it our all together till the end."
   },
   {
    "id": "sys_08_06#1168",
@@ -9352,7 +9352,7 @@
    "off": 60360,
    "bytes": 44,
    "jp": "そ、そんなに追求すんなよ！@n言いにくいだろ！",
-   "en": ""
+   "en": "D-don't press me like that! It's hard enough to say!"
   },
   {
    "id": "sys_08_06#1170",
@@ -9368,7 +9368,7 @@
    "off": 60438,
    "bytes": 62,
    "jp": "だから、つまり…。@n結構、良い奴だなって@n言いたかったんだよ。",
-   "en": ""
+   "en": "So, like... I wanted to say you're a pretty good guy."
   },
   {
    "id": "sys_08_06#1172",
@@ -9384,7 +9384,7 @@
    "off": 60534,
    "bytes": 38,
    "jp": "今、言ったんだから@nもう追求すんなよ！",
-   "en": ""
+   "en": "There, I said it, so quit pressing me!"
   },
   {
    "id": "sys_08_06#1174",
@@ -9400,7 +9400,7 @@
    "off": 60723,
    "bytes": 44,
    "jp": "あー…そうだよな@n言わねぇとわかんねーよな。",
-   "en": ""
+   "en": "Ahh... Right, you wouldn't get it unless I said it."
   },
   {
    "id": "sys_08_06#1176",
@@ -9416,7 +9416,7 @@
    "off": 60801,
    "bytes": 44,
    "jp": "いや、オマエって結構@n面白い奴だと思ってさ。",
-   "en": ""
+   "en": "Nah, I just think you're a pretty fun guy."
   },
   {
    "id": "sys_08_06#1178",
@@ -9432,7 +9432,7 @@
    "off": 60879,
    "bytes": 26,
    "jp": "一緒にいて、飽きねぇしな。",
-   "en": ""
+   "en": "I never get bored hanging out with you."
   },
   {
    "id": "sys_08_06#1180",
@@ -9448,7 +9448,7 @@
    "off": 60939,
    "bytes": 36,
    "jp": "ま、もうしばらく@n付き合ってくれよ。",
-   "en": ""
+   "en": "Well, stick with me a while longer."
   },
   {
    "id": "sys_08_06#1182",
@@ -9464,7 +9464,7 @@
    "off": 61056,
    "bytes": 32,
    "jp": "…オマエさ、@nいい顔で笑うよな。",
-   "en": ""
+   "en": "...You've got a nice smile, y'know."
   },
   {
    "id": "sys_08_06#1184",
@@ -9480,7 +9480,7 @@
    "off": 61122,
    "bytes": 56,
    "jp": "見てるこっちも@nなんか楽しくなって@nくるっていうかさ…。",
-   "en": ""
+   "en": "Like, just looking at it kinda puts me in a good mood too..."
   },
   {
    "id": "sys_08_06#1186",
@@ -9496,7 +9496,7 @@
    "off": 61212,
    "bytes": 26,
    "jp": "あ、一応誉め言葉だからな？",
-   "en": ""
+   "en": "Ah, that's a compliment, by the way, okay?"
   },
   {
    "id": "sys_08_06#1188",
@@ -9512,7 +9512,7 @@
    "off": 61319,
    "bytes": 14,
    "jp": "あ、あのな…。",
-   "en": ""
+   "en": "L-look..."
   },
   {
    "id": "sys_08_06#1190",
@@ -9528,7 +9528,7 @@
    "off": 61367,
    "bytes": 58,
    "jp": "そんなに追求されたら@n言えることも、@n言えなくなるだろ？！",
-   "en": ""
+   "en": "If you press me that hard, I can't say what I was gonna say, right?!"
   },
   {
    "id": "sys_08_06#1192",
@@ -9544,7 +9544,7 @@
    "off": 61459,
    "bytes": 58,
    "jp": "って事で、@n今ので言えなくなったから@nもう言ってやんねぇ。",
-   "en": ""
+   "en": "So thanks to that, now I can't say it. I ain't telling you."
   },
   {
    "id": "sys_08_06#1194",
@@ -9560,7 +9560,7 @@
    "off": 61597,
    "bytes": 60,
    "jp": "そういや@nナギからナギナギランドの@nチケット貰ったんだよなー",
-   "en": ""
+   "en": "Come to think of it, Nagi gave me tickets to NagiNagi Land..."
   },
   {
    "id": "sys_08_06#1196",
@@ -9576,7 +9576,7 @@
    "off": 61711,
    "bytes": 42,
    "jp": "めんどくせーけど@nもったいねー気もするな…",
-   "en": ""
+   "en": "It's a hassle, but it'd kinda be a waste not to go..."
   },
   {
    "id": "sys_08_06#1198",
@@ -9584,7 +9584,7 @@
    "off": 61779,
    "bytes": 22,
    "jp": "一緒に行きましょうか。",
-   "en": ""
+   "en": "Shall we go together?"
   },
   {
    "id": "sys_08_06#1199",
@@ -9592,7 +9592,7 @@
    "off": 61811,
    "bytes": 36,
    "jp": "遊園地ですか、　　　　　いいですね。",
-   "en": ""
+   "en": "An amusement park? Sounds nice."
   },
   {
    "id": "sys_08_06#1200",
@@ -9600,7 +9600,7 @@
    "off": 61857,
    "bytes": 22,
    "jp": "デートのお誘いですか？",
-   "en": ""
+   "en": "Is that a date invitation?"
   },
   {
    "id": "sys_08_06#1201",
@@ -9616,7 +9616,7 @@
    "off": 62183,
    "bytes": 18,
    "jp": "オマエとオレで！？",
-   "en": ""
+   "en": "You and me?!"
   },
   {
    "id": "sys_08_06#1203",
@@ -9632,7 +9632,7 @@
    "off": 62255,
    "bytes": 42,
    "jp": "じょ、冗談だろ！？@n男二人で遊園地なんて！",
-   "en": ""
+   "en": "Y-you're kidding, right?! Two guys at an amusement park?!"
   },
   {
    "id": "sys_08_06#1205",
@@ -9664,7 +9664,7 @@
    "off": 62399,
    "bytes": 58,
    "jp": "ま、まぁ…@n連れてって欲しいんなら@n連れてってやるけどよ。",
-   "en": ""
+   "en": "W-well... if you want me to take you, I'll take you."
   },
   {
    "id": "sys_08_06#1209",
@@ -9680,7 +9680,7 @@
    "off": 62550,
    "bytes": 44,
    "jp": "なんだオマエ…。@nもしかして、行きたいのか？",
-   "en": ""
+   "en": "What's this... Do you wanna go, maybe?"
   },
   {
    "id": "sys_08_06#1211",
@@ -9696,7 +9696,7 @@
    "off": 62646,
    "bytes": 20,
    "jp": "あー…。@nうーん…。",
-   "en": ""
+   "en": "Ahh... Hmm..."
   },
   {
    "id": "sys_08_06#1213",
@@ -9712,7 +9712,7 @@
    "off": 62730,
    "bytes": 44,
    "jp": "そこまで言うなら@n行ってやらねぇ事もないぞ。",
-   "en": ""
+   "en": "If you're gonna push that hard, I guess I could go."
   },
   {
    "id": "sys_08_06#1215",
@@ -9728,7 +9728,7 @@
    "off": 62875,
    "bytes": 38,
    "jp": "ちげぇよ！！！@n何でそうなるんだよッ！",
-   "en": ""
+   "en": "No!!! How'd you get THAT?!"
   },
   {
    "id": "sys_08_06#1217",
@@ -9744,7 +9744,7 @@
    "off": 62947,
    "bytes": 38,
    "jp": "アイツとデートなんて@n死んでも嫌だ！！",
-   "en": ""
+   "en": "A date with her? Over my dead body!!"
   },
   {
    "id": "sys_08_06#1219",
@@ -9760,7 +9760,7 @@
    "off": 63027,
    "bytes": 42,
    "jp": "だったらオマエと@n一緒に行った方がましだ！",
-   "en": ""
+   "en": "I'd rather go with you!"
   },
   {
    "id": "sys_08_06#1221",
@@ -9776,7 +9776,7 @@
    "off": 63115,
    "bytes": 30,
    "jp": "…ほら！@nとっとと支度しろよ！",
-   "en": ""
+   "en": "...C'mon! Hurry up and get ready!"
   },
   {
    "id": "sys_08_06#1223",
@@ -9792,7 +9792,7 @@
    "off": 63308,
    "bytes": 52,
    "jp": "なんだよそれ。@nオレ一人じゃ心配@nって言いたいのか？",
-   "en": ""
+   "en": "What's that supposed to mean? You saying you're worried about me going alone?"
   },
   {
    "id": "sys_08_06#1225",
@@ -9808,7 +9808,7 @@
    "off": 63412,
    "bytes": 58,
    "jp": "ったくよー！@n本当はオマエが遊びに@n行きたいんじゃねーの？",
-   "en": ""
+   "en": "Geez! Don't you really just wanna go have fun yourself?"
   },
   {
    "id": "sys_08_06#1227",
@@ -9824,7 +9824,7 @@
    "off": 63526,
    "bytes": 62,
    "jp": "そうならそう言えよ。@n誰も連れてかねぇなんて@nいってねぇだろ？",
-   "en": ""
+   "en": "If so, just say so. Nobody said I wasn't taking anyone, right?"
   },
   {
    "id": "sys_08_06#1229",
@@ -9840,7 +9840,7 @@
    "off": 63681,
    "bytes": 28,
    "jp": "なんだ、オマエ行きたいのか？",
-   "en": ""
+   "en": "What, you wanna go?"
   },
   {
    "id": "sys_08_06#1231",
@@ -9856,7 +9856,7 @@
    "off": 63755,
    "bytes": 56,
    "jp": "うーん…。@nま、たまには@nオマエと遊びに行くのもアリか。",
-   "en": ""
+   "en": "Hmm... Well, hanging out with you once in a while could work."
   },
   {
    "id": "sys_08_06#1233",
@@ -9872,7 +9872,7 @@
    "off": 63865,
    "bytes": 44,
    "jp": "じゃあ、連れてってやるから@n支度して来いよ。",
-   "en": ""
+   "en": "Then I'll take you, so go get ready."
   },
   {
    "id": "sys_08_06#1235",
@@ -9888,7 +9888,7 @@
    "off": 64018,
    "bytes": 40,
    "jp": "バカヤロウ！！@nどうしてそうなるんだよ！",
-   "en": ""
+   "en": "You idiot!! How'd you get there?!"
   },
   {
    "id": "sys_08_06#1237",
@@ -9904,7 +9904,7 @@
    "off": 64100,
    "bytes": 80,
    "jp": "万が一そうだとしても@n絶対アイツとなんていかねぇぞ！@nオマエと行った方がマシだ！",
-   "en": ""
+   "en": "Even if that were true, no way I'm going with her! I'd rather go with you!"
   },
   {
    "id": "sys_08_06#1239",
@@ -9920,7 +9920,7 @@
    "off": 64222,
    "bytes": 30,
    "jp": "…ってことで、@n今から行くぞ！",
-   "en": ""
+   "en": "...So we're going right now!"
   },
   {
    "id": "sys_08_06#1241",
@@ -9936,7 +9936,7 @@
    "off": 64403,
    "bytes": 50,
    "jp": "私も同じことをあなたに@n伝えようと思ってましたわ。",
-   "en": ""
+   "en": "I was just about to tell you the very same thing."
   },
   {
    "id": "sys_08_06#1243",
@@ -9952,7 +9952,7 @@
    "off": 64487,
    "bytes": 68,
    "jp": "執事とお嬢様…@nケガでどちらかが欠けたら、@nコンテストに勝てません。",
-   "en": ""
+   "en": "Butler and ojousama... If either of us gets hurt, we can't win the contest."
   },
   {
    "id": "sys_08_06#1245",
@@ -9968,7 +9968,7 @@
    "off": 64589,
    "bytes": 40,
    "jp": "ケガに注意して、@nいっぱい遊びましょう！",
-   "en": ""
+   "en": "Let's be careful not to get hurt and have lots of fun!"
   },
   {
    "id": "sys_08_06#1247",
@@ -9984,7 +9984,7 @@
    "off": 64710,
    "bytes": 38,
    "jp": "ストレスを発散するのは@n良いですけど、",
-   "en": ""
+   "en": "Blowing off steam is fine,"
   },
   {
    "id": "sys_08_06#1249",
@@ -10000,7 +10000,7 @@
    "off": 64782,
    "bytes": 34,
    "jp": "やりすぎには@n注意してくださいね。",
-   "en": ""
+   "en": "but please be careful not to overdo it."
   },
   {
    "id": "sys_08_06#1251",
@@ -10016,7 +10016,7 @@
    "off": 64850,
    "bytes": 36,
    "jp": "…ケガでもされたら、@n困りますから。",
-   "en": ""
+   "en": "...It would be a problem if you got hurt, after all."
   },
   {
    "id": "sys_08_06#1253",
@@ -10032,7 +10032,7 @@
    "off": 64967,
    "bytes": 14,
    "jp": "そうですね…。",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "sys_08_06#1255",
@@ -10048,7 +10048,7 @@
    "off": 65015,
    "bytes": 66,
    "jp": "あなたは他に誰か@n連れてきたほうが良かったと@n思っているんですね？",
-   "en": ""
+   "en": "You think it would've been better to bring someone else along, don't you?"
   },
   {
    "id": "sys_08_06#1257",
@@ -10064,7 +10064,7 @@
    "off": 65115,
    "bytes": 52,
    "jp": "……もういいです、@nあなたの気持ちは@nわかりました！",
-   "en": ""
+   "en": "......Fine, I understand how you feel!"
   },
   {
    "id": "sys_08_06#1259",
@@ -10080,7 +10080,7 @@
    "off": 65348,
    "bytes": 20,
    "jp": "オマエと遊園地ね…。",
-   "en": ""
+   "en": "An amusement park with you, huh..."
   },
   {
    "id": "sys_08_06#1261",
@@ -10096,7 +10096,7 @@
    "off": 65420,
    "bytes": 50,
    "jp": "ヤロウと行って何が@n楽しいんだって気もするけど…。",
-   "en": ""
+   "en": "Kinda feel like, what's fun about going with some dude, but..."
   },
   {
    "id": "sys_08_06#1263",
@@ -10112,7 +10112,7 @@
    "off": 65516,
    "bytes": 30,
    "jp": "一人で行くよりは@nマシかもな。",
-   "en": ""
+   "en": "Maybe it beats going alone."
   },
   {
    "id": "sys_08_06#1265",
@@ -10128,7 +10128,7 @@
    "off": 65588,
    "bytes": 22,
    "jp": "じゃ、支度して来いよ。",
-   "en": ""
+   "en": "Go get ready, then."
   },
   {
    "id": "sys_08_06#1267",
@@ -10144,7 +10144,7 @@
    "off": 65711,
    "bytes": 48,
    "jp": "いいもんか。@n三千院の敷地内にある@n遊園地だぞ？",
-   "en": ""
+   "en": "Nice, my foot. It's an amusement park on the Sanzenin estate, y'know?"
   },
   {
    "id": "sys_08_06#1269",
@@ -10160,7 +10160,7 @@
    "off": 65823,
    "bytes": 44,
    "jp": "行ったって、@nオレたち以外に客はいねぇし…。",
-   "en": ""
+   "en": "Even if we go, there won't be any customers besides us..."
   },
   {
    "id": "sys_08_06#1271",
@@ -10176,7 +10176,7 @@
    "off": 65911,
    "bytes": 54,
    "jp": "貸し切り状態の遊園地ほど@n虚しい物はねぇと思うけどな。",
-   "en": ""
+   "en": "Nothing's as depressing as having a whole amusement park to yourself."
   },
   {
    "id": "sys_08_06#1273",
@@ -10192,7 +10192,7 @@
    "off": 66019,
    "bytes": 66,
    "jp": "ま、オマエが@n行きたいって言うんなら@n連れてってやってもいいけど。",
-   "en": ""
+   "en": "Well, if you say you wanna go, I could take you."
   },
   {
    "id": "sys_08_06#1275",
@@ -10208,7 +10208,7 @@
    "off": 66186,
    "bytes": 10,
    "jp": "…はぁ？！",
-   "en": ""
+   "en": "...Huh?!"
   },
   {
    "id": "sys_08_06#1277",
@@ -10224,7 +10224,7 @@
    "off": 66242,
    "bytes": 40,
    "jp": "あ、ああ…、@nチケットが二枚あるからか。",
-   "en": ""
+   "en": "Oh, r-right... 'cause there's two tickets."
   },
   {
    "id": "sys_08_06#1279",
@@ -10240,7 +10240,7 @@
    "off": 66336,
    "bytes": 36,
    "jp": "…デートじゃねーけど@n一緒に行くか？",
-   "en": ""
+   "en": "...It ain't a date, but wanna go together?"
   },
   {
    "id": "sys_08_06#1281",
@@ -10256,7 +10256,7 @@
    "off": 66416,
    "bytes": 38,
    "jp": "たまにはオマエも@nハメはずしたいだろ？",
-   "en": ""
+   "en": "You wanna cut loose once in a while too, right?"
   },
   {
    "id": "sys_08_06#1283",
@@ -10272,7 +10272,7 @@
    "off": 66605,
    "bytes": 18,
    "jp": "わかってますけど…",
-   "en": ""
+   "en": "I know, but..."
   },
   {
    "id": "sys_08_06#1285",
@@ -10288,7 +10288,7 @@
    "off": 66657,
    "bytes": 54,
    "jp": "こんなに@nたくさんのアトラクションを@n目の前にすると、",
-   "en": ""
+   "en": "With so many attractions right in front of me..."
   },
   {
    "id": "sys_08_06#1287",
@@ -10304,7 +10304,7 @@
    "off": 66745,
    "bytes": 48,
    "jp": "ちょっとわくわくして@n無理をしちゃいそうですっ！",
-   "en": ""
+   "en": "I'm so excited I might overdo it!"
   },
   {
    "id": "sys_08_06#1289",
@@ -10320,7 +10320,7 @@
    "off": 66874,
    "bytes": 36,
    "jp": "はい！@n今日は思いっきり遊びますっ！",
-   "en": ""
+   "en": "Yes! I'm going to play my heart out today!"
   },
   {
    "id": "sys_08_06#1291",
@@ -10336,7 +10336,7 @@
    "off": 66944,
    "bytes": 32,
    "jp": "あなたは@n何に乗りたいですか！？",
-   "en": ""
+   "en": "What do you want to ride?!"
   },
   {
    "id": "sys_08_06#1293",
@@ -10352,7 +10352,7 @@
    "off": 67010,
    "bytes": 62,
    "jp": "私は@nあなたが乗りたいものなら、@n何でもお付き合いしますよっ。",
-   "en": ""
+   "en": "I'll go along with anything you want to ride!"
   },
   {
    "id": "sys_08_06#1295",
@@ -10368,7 +10368,7 @@
    "off": 67153,
    "bytes": 24,
    "jp": "…本当に誰もいませんね。",
-   "en": ""
+   "en": "...There really is nobody here."
   },
   {
    "id": "sys_08_06#1297",
@@ -10384,7 +10384,7 @@
    "off": 67211,
    "bytes": 38,
    "jp": "…あれ？@nすごく寂しくなってきました。",
-   "en": ""
+   "en": "...Huh? I'm starting to feel really lonely."
   },
   {
    "id": "sys_08_06#1299",
@@ -10400,7 +10400,7 @@
    "off": 67283,
    "bytes": 32,
    "jp": "は、早く@nお家に帰りましょうっ！",
-   "en": ""
+   "en": "L-let's hurry home!"
   },
   {
    "id": "sys_08_06#1301",
@@ -10416,7 +10416,7 @@
    "off": 67466,
    "bytes": 36,
    "jp": "小さなケガならしても@nいいですよね？",
-   "en": ""
+   "en": "Small injuries are okay, right?"
   },
   {
    "id": "sys_08_06#1303",
@@ -10432,7 +10432,7 @@
    "off": 67536,
    "bytes": 42,
    "jp": "大きなケガがダメ…@nって言うことですよね？",
-   "en": ""
+   "en": "It's only big injuries that are off-limits... right?"
   },
   {
    "id": "sys_08_06#1305",
@@ -10448,7 +10448,7 @@
    "off": 67612,
    "bytes": 56,
    "jp": "…問題は、どこからが大きくて@nどこまでが小さいかですが…",
-   "en": ""
+   "en": "...The question is where big starts and small ends..."
   },
   {
    "id": "sys_08_06#1307",
@@ -10464,7 +10464,7 @@
    "off": 67702,
    "bytes": 40,
    "jp": "……あの、どうして@n呆れてるんですか！？",
-   "en": ""
+   "en": "...Um, why do you look so exasperated?!"
   },
   {
    "id": "sys_08_06#1309",
@@ -10480,7 +10480,7 @@
    "off": 67823,
    "bytes": 50,
    "jp": "思いっきり遊んだら、@n遊具が壊れてしまいますよ！？",
-   "en": ""
+   "en": "If we play all out, we'll break the rides!"
   },
   {
    "id": "sys_08_06#1311",
@@ -10496,7 +10496,7 @@
    "off": 67907,
    "bytes": 76,
    "jp": "その、ナギナギランドの遊具は@nちょっと整備が行き届いて@nいないのもあるので…",
-   "en": ""
+   "en": "You see, some of the NagiNagi Land rides aren't exactly well maintained..."
   },
   {
    "id": "sys_08_06#1313",
@@ -10512,7 +10512,7 @@
    "off": 68017,
    "bytes": 44,
    "jp": "……そんな不機嫌そうな顔を@nしないで下さい。",
-   "en": ""
+   "en": "...Please don't make such a grumpy face."
   },
   {
    "id": "sys_08_06#1315",
@@ -10528,7 +10528,7 @@
    "off": 68142,
    "bytes": 28,
    "jp": "ナイナイナイ♪@n誰もいない♪",
-   "en": ""
+   "en": "Nobody, nobody, nobody♪ Not a soul around♪"
   },
   {
    "id": "sys_08_06#1317",
@@ -10544,7 +10544,7 @@
    "off": 68204,
    "bytes": 34,
    "jp": "ナイナイナイ♪@n私とあなただけ～♪",
-   "en": ""
+   "en": "Nobody, nobody, nobody♪ Just you and me~♪"
   },
   {
    "id": "sys_08_06#1319",
@@ -10560,7 +10560,7 @@
    "off": 68272,
    "bytes": 38,
    "jp": "はっ！@n…わっ、私ったらな、何を…！？",
-   "en": ""
+   "en": "Ah! ...Wh-what am I d-doing...?!"
   },
   {
    "id": "sys_08_06#1321",
@@ -10576,7 +10576,7 @@
    "off": 68410,
    "bytes": 38,
    "jp": "あ、やべ。@n学校に忘れ物してきたかも。",
-   "en": ""
+   "en": "Ah, crap. I think I left something at school."
   },
   {
    "id": "sys_08_06#1323",
@@ -10592,7 +10592,7 @@
    "off": 68494,
    "bytes": 20,
    "jp": "取りにいかねーと…。",
-   "en": ""
+   "en": "Gotta go get it..."
   },
   {
    "id": "sys_08_06#1325",
@@ -10600,7 +10600,7 @@
    "off": 68540,
    "bytes": 24,
    "jp": "自分が取りに行くという。",
-   "en": ""
+   "en": "Offer to fetch it for him."
   },
   {
    "id": "sys_08_06#1326",
@@ -10608,7 +10608,7 @@
    "off": 68574,
    "bytes": 24,
    "jp": "一緒に行こうかと尋ねる。",
-   "en": ""
+   "en": "Ask if I should come along."
   },
   {
    "id": "sys_08_06#1327",
@@ -10616,7 +10616,7 @@
    "off": 68608,
    "bytes": 34,
    "jp": "行ってらっしゃいと　　　手を振る。",
-   "en": ""
+   "en": "Wave and say \"See you later.\""
   },
   {
    "id": "sys_08_06#1328",
@@ -10632,7 +10632,7 @@
    "off": 68958,
    "bytes": 34,
    "jp": "い、いいよ。@nオレの忘れ物だし…。",
-   "en": ""
+   "en": "N-nah, it's fine. It's my stuff I forgot..."
   },
   {
    "id": "sys_08_06#1330",
@@ -10648,7 +10648,7 @@
    "off": 69044,
    "bytes": 28,
    "jp": "そこまで迷惑かけらんねぇし。",
-   "en": ""
+   "en": "I can't put you out that much."
   },
   {
    "id": "sys_08_06#1332",
@@ -10664,7 +10664,7 @@
    "off": 69136,
    "bytes": 80,
    "jp": "…だったら、一緒に行くか？@nお、オマエに学校案内するのも@n悪くねぇかと思ってさ。",
-   "en": ""
+   "en": "...Then wanna come along? I-I figured giving you a tour of the school wouldn't be so bad."
   },
   {
    "id": "sys_08_06#1334",
@@ -10680,7 +10680,7 @@
    "off": 69329,
    "bytes": 26,
    "jp": "えっ…。@nオマエも一緒に？",
-   "en": ""
+   "en": "Huh... You're coming too?"
   },
   {
    "id": "sys_08_06#1336",
@@ -10696,7 +10696,7 @@
    "off": 69409,
    "bytes": 46,
    "jp": "べ、別にいいよ！@n心配しすぎなんだよオマエは！",
-   "en": ""
+   "en": "N-no need! You worry too much!"
   },
   {
    "id": "sys_08_06#1338",
@@ -10712,7 +10712,7 @@
    "off": 69509,
    "bytes": 44,
    "jp": "わ、分かったよ…。@nじゃあ、付いてきてくれ。",
-   "en": ""
+   "en": "F-fine... Then come with me."
   },
   {
    "id": "sys_08_06#1340",
@@ -10728,7 +10728,7 @@
    "off": 69666,
    "bytes": 32,
    "jp": "オイ…。@nなんだよその態度は！！",
-   "en": ""
+   "en": "Hey... What's with that attitude?!"
   },
   {
    "id": "sys_08_06#1342",
@@ -10744,7 +10744,7 @@
    "off": 69732,
    "bytes": 26,
    "jp": "オマエそれでも、執事か！？",
-   "en": ""
+   "en": "And you call yourself a butler?!"
   },
   {
    "id": "sys_08_06#1344",
@@ -10760,7 +10760,7 @@
    "off": 69804,
    "bytes": 32,
    "jp": "もういい、オマエも一緒に来い！　",
-   "en": ""
+   "en": "Forget it, you're coming with me! "
   },
   {
    "id": "sys_08_06#1346",
@@ -10776,7 +10776,7 @@
    "off": 70029,
    "bytes": 28,
    "jp": "え、まじで！？@nサンキュー！",
-   "en": ""
+   "en": "Wait, seriously?! Thanks!"
   },
   {
    "id": "sys_08_06#1348",
@@ -10792,7 +10792,7 @@
    "off": 70121,
    "bytes": 40,
    "jp": "あ、でも部外者は@nはいれねーんだよな…。",
-   "en": ""
+   "en": "Ah, but outsiders can't get in..."
   },
   {
    "id": "sys_08_06#1350",
@@ -10808,7 +10808,7 @@
    "off": 70215,
    "bytes": 36,
    "jp": "…そんじゃ、@n途中まで一緒に行くか？",
-   "en": ""
+   "en": "...Then wanna come partway with me?"
   },
   {
    "id": "sys_08_06#1352",
@@ -10824,7 +10824,7 @@
    "off": 70297,
    "bytes": 42,
    "jp": "オマエにもうちの学校@n見せてやりてぇしな。",
-   "en": ""
+   "en": "I kinda wanna show you my school too."
   },
   {
    "id": "sys_08_06#1354",
@@ -10840,7 +10840,7 @@
    "off": 70452,
    "bytes": 12,
    "jp": "お、そうか？",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "sys_08_06#1356",
@@ -10856,7 +10856,7 @@
    "off": 70516,
    "bytes": 44,
    "jp": "じゃあ、ついでに@nうちの学校案内してやるよ。",
-   "en": ""
+   "en": "Then while we're at it, I'll give you a tour of my school."
   },
   {
    "id": "sys_08_06#1358",
@@ -10872,7 +10872,7 @@
    "off": 70612,
    "bytes": 62,
    "jp": "部外者は立入禁止だけど…@n桂先生に見つからなきゃ@n問題ねーし！",
-   "en": ""
+   "en": "Outsiders are banned, but... no problem if Katsura-sensei doesn't catch us!"
   },
   {
    "id": "sys_08_06#1360",
@@ -10888,7 +10888,7 @@
    "off": 70787,
    "bytes": 34,
    "jp": "行ってらっしゃい…@nじゃねーよ！！",
-   "en": ""
+   "en": "\"See you later\"... Yeah, right!!"
   },
   {
    "id": "sys_08_06#1362",
@@ -10904,7 +10904,7 @@
    "off": 70863,
    "bytes": 20,
    "jp": "お前もくるんだよ！！",
-   "en": ""
+   "en": "You're coming too!!"
   },
   {
    "id": "sys_08_06#1364",
@@ -10920,7 +10920,7 @@
    "off": 70917,
    "bytes": 32,
    "jp": "執事なんだから@nそれぐらいしろ！",
-   "en": ""
+   "en": "You're a butler, so at least do that much!"
   },
   {
    "id": "sys_08_06#1366",
@@ -10936,7 +10936,7 @@
    "off": 71100,
    "bytes": 40,
    "jp": "大丈夫です。@n私、道はわかってますから。",
-   "en": ""
+   "en": "It's all right. I know the way."
   },
   {
    "id": "sys_08_06#1368",
@@ -10952,7 +10952,7 @@
    "off": 71174,
    "bytes": 42,
    "jp": "ここはナギお嬢様の家の@n敷地の中なんです。",
-   "en": ""
+   "en": "We're on the grounds of Nagi-ojousama's house."
   },
   {
    "id": "sys_08_06#1370",
@@ -10968,7 +10968,7 @@
    "off": 71250,
    "bytes": 54,
    "jp": "…うふふ。@nあなたが私を頼ってくれて、@n嬉しいですわ。",
-   "en": ""
+   "en": "...Ufufu. I'm so happy you're relying on me."
   },
   {
    "id": "sys_08_06#1372",
@@ -10984,7 +10984,7 @@
    "off": 71385,
    "bytes": 28,
    "jp": "そんなことはわかってますわ！",
-   "en": ""
+   "en": "I know that!"
   },
   {
    "id": "sys_08_06#1374",
@@ -11000,7 +11000,7 @@
    "off": 71447,
    "bytes": 76,
    "jp": "だけど、迷ってしまったから、@n困っているのです。@n私を見ればわかりますよね？",
-   "en": ""
+   "en": "But we're lost, and that's why I'm troubled. Can't you tell just by looking at me?"
   },
   {
    "id": "sys_08_06#1376",
@@ -11016,7 +11016,7 @@
    "off": 71557,
    "bytes": 24,
    "jp": "はぁ、どうしましょう…　",
-   "en": ""
+   "en": "Sigh, what should we do... "
   },
   {
    "id": "sys_08_06#1378",
@@ -11032,7 +11032,7 @@
    "off": 71662,
    "bytes": 64,
    "jp": "迷ってしまったので、@n焦ってもしょうがない…@nということですね。",
-   "en": ""
+   "en": "You mean, since we're lost anyway, there's no point panicking... right?"
   },
   {
    "id": "sys_08_06#1380",
@@ -11048,7 +11048,7 @@
    "off": 71760,
    "bytes": 38,
    "jp": "それにしても、@nちょっと迷いすぎです。",
-   "en": ""
+   "en": "Even so, we're a little too lost."
   },
   {
    "id": "sys_08_06#1382",
@@ -11064,7 +11064,7 @@
    "off": 71832,
    "bytes": 64,
    "jp": "このままずっと@n森から出られなくなったら、@nどうしましょうか…。",
-   "en": ""
+   "en": "What'll we do if we can never get out of this forest..."
   },
   {
    "id": "sys_08_06#1384",
@@ -11080,7 +11080,7 @@
    "off": 72079,
    "bytes": 34,
    "jp": "へぇ…。@n珍しいこともあるもんだ。",
-   "en": ""
+   "en": "Huh... There's a first for everything."
   },
   {
    "id": "sys_08_06#1386",
@@ -11096,7 +11096,7 @@
    "off": 72167,
    "bytes": 60,
    "jp": "気づかいは嬉しいけどさ@nうちの学校、部外者は@n入れねーんだ。",
-   "en": ""
+   "en": "Thanks for thinking of me, but outsiders can't get into my school."
   },
   {
    "id": "sys_08_06#1388",
@@ -11112,7 +11112,7 @@
    "off": 72269,
    "bytes": 36,
    "jp": "ま、折角だし@nオマエも一緒に来れば？",
-   "en": ""
+   "en": "Well, since you're here anyway, why not come along?"
   },
   {
    "id": "sys_08_06#1390",
@@ -11128,7 +11128,7 @@
    "off": 72339,
    "bytes": 46,
    "jp": "主人が通う学校なんだし@n見といて損はねぇだろ？",
-   "en": ""
+   "en": "It's the school your master goes to, so it can't hurt to see it, right?"
   },
   {
    "id": "sys_08_06#1392",
@@ -11144,7 +11144,7 @@
    "off": 72508,
    "bytes": 20,
    "jp": "オレは幼稚園児か…。",
-   "en": ""
+   "en": "What am I, a kindergartner..."
   },
   {
    "id": "sys_08_06#1394",
@@ -11160,7 +11160,7 @@
    "off": 72584,
    "bytes": 46,
    "jp": "心配してるのは@nわかるけど、いちいち聞くなよ。",
-   "en": ""
+   "en": "I know you're worried, but quit asking every little thing."
   },
   {
    "id": "sys_08_06#1396",
@@ -11176,7 +11176,7 @@
    "off": 72672,
    "bytes": 28,
    "jp": "オマエも、まだまだだなー…。",
-   "en": ""
+   "en": "You've still got a long way to go..."
   },
   {
    "id": "sys_08_06#1398",
@@ -11192,7 +11192,7 @@
    "off": 72758,
    "bytes": 40,
    "jp": "何ボサッとしてんだよ。@nとっとと行くぞ！",
-   "en": ""
+   "en": "What're you spacing out for? Let's go already!"
   },
   {
    "id": "sys_08_06#1400",
@@ -11208,7 +11208,7 @@
    "off": 72911,
    "bytes": 16,
    "jp": "オマエは新妻か！",
-   "en": ""
+   "en": "What are you, a newlywed wife?!"
   },
   {
    "id": "sys_08_06#1402",
@@ -11224,7 +11224,7 @@
    "off": 72991,
    "bytes": 46,
    "jp": "主人を一人で行かせる@n執事が何処にいるんだよ。",
-   "en": ""
+   "en": "Where've you ever seen a butler let his master go alone?"
   },
   {
    "id": "sys_08_06#1404",
@@ -11240,7 +11240,7 @@
    "off": 73101,
    "bytes": 48,
    "jp": "こういう時は、オマエも@n一緒に来るもんなんだよ。",
-   "en": ""
+   "en": "At times like this, you're supposed to come with me."
   },
   {
    "id": "sys_08_06#1406",
@@ -11256,7 +11256,7 @@
    "off": 73203,
    "bytes": 38,
    "jp": "ったく…。@n本当に駄目だなオマエはー。",
-   "en": ""
+   "en": "Geez... You really are hopeless."
   },
   {
    "id": "sys_08_06#1408",
@@ -11272,7 +11272,7 @@
    "off": 73392,
    "bytes": 40,
    "jp": "つ、ついに@n言葉にしちゃったんですかぁ…",
-   "en": ""
+   "en": "Y-you finally said it out loud..."
   },
   {
    "id": "sys_08_06#1410",
@@ -11288,7 +11288,7 @@
    "off": 73466,
    "bytes": 42,
    "jp": "…ごめんなさい。@n私がしっかりしていれば…",
-   "en": ""
+   "en": "...I'm sorry. If only I'd been more on the ball..."
   },
   {
    "id": "sys_08_06#1412",
@@ -11304,7 +11304,7 @@
    "off": 73542,
    "bytes": 50,
    "jp": "私のせいで、@nあなたに迷惑を@nかけてしまいました…",
-   "en": ""
+   "en": "It's my fault you've been put to all this trouble..."
   },
   {
    "id": "sys_08_06#1414",
@@ -11320,7 +11320,7 @@
    "off": 73673,
    "bytes": 60,
    "jp": "そうですか！！@nもう、ナギお嬢様の家の森に@n入ってましたか！",
-   "en": ""
+   "en": "Really?! We're already in the forest on Nagi-ojousama's estate!"
   },
   {
    "id": "sys_08_06#1416",
@@ -11336,7 +11336,7 @@
    "off": 73767,
    "bytes": 48,
    "jp": "それなら、@nここからは@nすぐ抜け出せますよっ！　",
-   "en": ""
+   "en": "Then we can get out of here in no time! "
   },
   {
    "id": "sys_08_06#1418",
@@ -11352,7 +11352,7 @@
    "off": 73849,
    "bytes": 60,
    "jp": "私、道を知ってますからっ！@nあ、あれ！@n見覚えがありますっ！",
-   "en": ""
+   "en": "I know the way! Oh, that! I recognize that!"
   },
   {
    "id": "sys_08_06#1420",
@@ -11368,7 +11368,7 @@
    "off": 73990,
    "bytes": 66,
    "jp": "ゆっくりするっていっても、@nお弁当も何も@n持ち合わせていませんよ…",
-   "en": ""
+   "en": "Even if we take it easy, we don't have a lunch or anything with us..."
   },
   {
    "id": "sys_08_06#1422",
@@ -11384,7 +11384,7 @@
    "off": 74090,
    "bytes": 40,
    "jp": "だから、ゆっくりしたくても@nできません！",
-   "en": ""
+   "en": "So even if I wanted to relax, I couldn't!"
   },
   {
    "id": "sys_08_06#1424",
@@ -11400,7 +11400,7 @@
    "off": 74164,
    "bytes": 36,
    "jp": "とりあえず、@n建物まで行きましょう！",
-   "en": ""
+   "en": "For now, let's head for the building!"
   },
   {
    "id": "sys_08_06#1426",
@@ -11416,7 +11416,7 @@
    "off": 74351,
    "bytes": 48,
    "jp": "あなたと一緒なら、@n私はいくら迷ってもいいです！",
-   "en": ""
+   "en": "As long as I'm with you, I don't mind how lost we get!"
   },
   {
    "id": "sys_08_06#1428",
@@ -11432,7 +11432,7 @@
    "off": 74433,
    "bytes": 62,
    "jp": "だって、@nそれなら不安になっても@nあなたが助けてくれますから！",
-   "en": ""
+   "en": "Because even if I get scared, you'll help me!"
   },
   {
    "id": "sys_08_06#1430",
@@ -11448,7 +11448,7 @@
    "off": 74529,
    "bytes": 30,
    "jp": "うふふ。@nもっと迷いましょう！",
-   "en": ""
+   "en": "Hehe. Let's get even more lost!"
   },
   {
    "id": "sys_08_06#1432",
@@ -11464,7 +11464,7 @@
    "off": 74640,
    "bytes": 54,
    "jp": "ナギお嬢様の敷地は広すぎて、@nいつも迷ってしまいます…",
-   "en": ""
+   "en": "Nagi-ojousama's grounds are so huge, I always get lost..."
   },
   {
    "id": "sys_08_06#1434",
@@ -11480,7 +11480,7 @@
    "off": 74728,
    "bytes": 64,
    "jp": "私がこの森のような@n広い心を持っていないから、@n迷うんですかね？",
-   "en": ""
+   "en": "Do I get lost because my heart isn't as vast as this forest?"
   },
   {
    "id": "sys_08_06#1436",
@@ -11496,7 +11496,7 @@
    "off": 74826,
    "bytes": 38,
    "jp": "……え？@n関係ない？@n…そうですよね。",
-   "en": ""
+   "en": "...Huh? That has nothing to do with it? ...I suppose not."
   },
   {
    "id": "sys_08_06#1438",
@@ -11512,7 +11512,7 @@
    "off": 74945,
    "bytes": 36,
    "jp": "ゆっくりしても@n何も解決しませんよ。",
-   "en": ""
+   "en": "Taking it easy won't solve anything."
   },
   {
    "id": "sys_08_06#1440",
@@ -11528,7 +11528,7 @@
    "off": 75015,
    "bytes": 36,
    "jp": "しかも@n何してゆっくりするんですか？",
-   "en": ""
+   "en": "Besides, what would we even do to take it easy?"
   },
   {
    "id": "sys_08_06#1442",
@@ -11544,7 +11544,7 @@
    "off": 75085,
    "bytes": 56,
    "jp": "…何もネタがないなら、@n無責任なこと@n言わないで下さい！",
-   "en": ""
+   "en": "...If you've got nothing in mind, please don't say irresponsible things!"
   },
   {
    "id": "sys_08_06#1444",
@@ -11560,7 +11560,7 @@
    "off": 75241,
    "bytes": 52,
    "jp": "ちょっと、@n買いたい物があるから@n荷物持ちに来いよ。",
-   "en": ""
+   "en": "There's some stuff I wanna buy, so come carry my bags."
   },
   {
    "id": "sys_08_06#1446",
@@ -11576,7 +11576,7 @@
    "off": 75401,
    "bytes": 10,
    "jp": "っとと…。",
-   "en": ""
+   "en": "Whoa there..."
   },
   {
    "id": "sys_08_06#1448",
@@ -11592,7 +11592,7 @@
    "off": 75457,
    "bytes": 30,
    "jp": "人が多くて、歩きにくいなぁ…。",
-   "en": ""
+   "en": "So many people, it's hard to walk..."
   },
   {
    "id": "sys_08_06#1450",
@@ -11600,7 +11600,7 @@
    "off": 75513,
    "bytes": 40,
    "jp": "私の後ろを　　　　　　　歩いてください。",
-   "en": ""
+   "en": "Please walk behind me."
   },
   {
    "id": "sys_08_06#1451",
@@ -11608,7 +11608,7 @@
    "off": 75563,
    "bytes": 22,
    "jp": "肩車でもしましょうか？",
-   "en": ""
+   "en": "Shall I carry you on my shoulders?"
   },
   {
    "id": "sys_08_06#1452",
@@ -11616,7 +11616,7 @@
    "off": 75595,
    "bytes": 22,
    "jp": "サッと右手を差しだす。",
-   "en": ""
+   "en": "Smoothly hold out my right hand."
   },
   {
    "id": "sys_08_06#1453",
@@ -11632,7 +11632,7 @@
    "off": 75913,
    "bytes": 30,
    "jp": "え？@n自分が人よけになるって？",
-   "en": ""
+   "en": "Huh? You'll block the crowd for me?"
   },
   {
    "id": "sys_08_06#1455",
@@ -11648,7 +11648,7 @@
    "off": 75997,
    "bytes": 22,
    "jp": "そ、そうか？…悪いな。",
-   "en": ""
+   "en": "R-really? ...Thanks, man."
   },
   {
    "id": "sys_08_06#1457",
@@ -11664,7 +11664,7 @@
    "off": 76073,
    "bytes": 36,
    "jp": "オマエ、@n結構、背中でかいんだな…。",
-   "en": ""
+   "en": "Your back's pretty big, huh..."
   },
   {
    "id": "sys_08_06#1459",
@@ -11680,7 +11680,7 @@
    "off": 76210,
    "bytes": 32,
    "jp": "ばっ…、@nバカじゃねーの！！！！",
-   "en": ""
+   "en": "Wh-- Are you stupid or somethin'?!!!!"
   },
   {
    "id": "sys_08_06#1461",
@@ -11696,7 +11696,7 @@
    "off": 76284,
    "bytes": 34,
    "jp": "そんな恥ずかしいこと@n出来るか！！",
-   "en": ""
+   "en": "Like I could do somethin' that embarrassing!!"
   },
   {
    "id": "sys_08_06#1463",
@@ -11712,7 +11712,7 @@
    "off": 76382,
    "bytes": 54,
    "jp": "こんな人混み…。@n人生の波に比べたら@nどうって事ねぇ！",
-   "en": ""
+   "en": "A crowd like this... It's nothin' compared to the waves of life!"
   },
   {
    "id": "sys_08_06#1465",
@@ -11728,7 +11728,7 @@
    "off": 76537,
    "bytes": 8,
    "jp": "……は？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "sys_08_06#1467",
@@ -11744,7 +11744,7 @@
    "off": 76591,
    "bytes": 40,
    "jp": "つ、掴まれって…@n掴まれるわけねーだろ！",
-   "en": ""
+   "en": "H-hold on to you...? Like I'd ever hold on to you!"
   },
   {
    "id": "sys_08_06#1469",
@@ -11760,7 +11760,7 @@
    "off": 76657,
    "bytes": 22,
    "jp": "子供じゃねーんだし！！",
-   "en": ""
+   "en": "I'm not a little kid!!"
   },
   {
    "id": "sys_08_06#1471",
@@ -11776,7 +11776,7 @@
    "off": 76725,
    "bytes": 48,
    "jp": "ま、まぁ…@nオマエが迷子になったら@n困るしな…。",
-   "en": ""
+   "en": "W-well... It'd be a pain if you got lost..."
   },
   {
    "id": "sys_08_06#1473",
@@ -11792,7 +11792,7 @@
    "off": 76819,
    "bytes": 70,
    "jp": "いいか！？@nオマエが迷子にならないように@nオレが引っ張ってやるんだぞ！",
-   "en": ""
+   "en": "Got it?! I'm only pullin' you along so YOU don't get lost!"
   },
   {
    "id": "sys_08_06#1475",
@@ -11808,7 +11808,7 @@
    "off": 77060,
    "bytes": 16,
    "jp": "お、気が利くな！",
-   "en": ""
+   "en": "Oh, good thinkin'!"
   },
   {
    "id": "sys_08_06#1477",
@@ -11824,7 +11824,7 @@
    "off": 77110,
    "bytes": 34,
    "jp": "身をていして、@n主人を守るとは…。",
-   "en": ""
+   "en": "Shielding your master with your own body..."
   },
   {
    "id": "sys_08_06#1479",
@@ -11840,7 +11840,7 @@
    "off": 77196,
    "bytes": 40,
    "jp": "オマエもだいぶ@n執事らしくなってきたな！",
-   "en": ""
+   "en": "You're really startin' to act like a butler!"
   },
   {
    "id": "sys_08_06#1481",
@@ -11856,7 +11856,7 @@
    "off": 77337,
    "bytes": 22,
    "jp": "バカ、何言ってンだよ。",
-   "en": ""
+   "en": "Idiot, what're you talkin' about?"
   },
   {
    "id": "sys_08_06#1483",
@@ -11872,7 +11872,7 @@
    "off": 77403,
    "bytes": 40,
    "jp": "オレを担げるほど@nオマエ、体力ないだろ？",
-   "en": ""
+   "en": "You ain't got the stamina to carry me, have ya?"
   },
   {
    "id": "sys_08_06#1485",
@@ -11888,7 +11888,7 @@
    "off": 77507,
    "bytes": 64,
    "jp": "無駄に体力使うなよ。@nオマエには荷物持ちが@n待ってるんだからな。",
-   "en": ""
+   "en": "Don't waste your strength. You've got bags to haul waitin' for ya."
   },
   {
    "id": "sys_08_06#1487",
@@ -11904,7 +11904,7 @@
    "off": 77664,
    "bytes": 20,
    "jp": "なんだよ、その手は。",
-   "en": ""
+   "en": "What's with that hand?"
   },
   {
    "id": "sys_08_06#1489",
@@ -11920,7 +11920,7 @@
    "off": 77726,
    "bytes": 50,
    "jp": "あほか！@nガキじゃねーんだし@n誰が手なんか繋ぐか！",
-   "en": ""
+   "en": "Are you dumb?! I ain't a kid! Like I'd hold hands with anybody!"
   },
   {
    "id": "sys_08_06#1491",
@@ -11936,7 +11936,7 @@
    "off": 77822,
    "bytes": 42,
    "jp": "ふんっ、@nこんな人混み@nどうって事ねーよ！",
-   "en": ""
+   "en": "Hmph, a crowd like this is nothin'!"
   },
   {
    "id": "sys_08_06#1493",
@@ -11952,7 +11952,7 @@
    "off": 78015,
    "bytes": 38,
    "jp": "…ほほぅ。@nそれとそれを買うんですか。",
-   "en": ""
+   "en": "...Hmm. So you're buying that and that."
   },
   {
    "id": "sys_08_06#1495",
@@ -11968,7 +11968,7 @@
    "off": 78087,
    "bytes": 42,
    "jp": "あなたは食料品選びのセンスが@nありますね。",
-   "en": ""
+   "en": "You have quite an eye for choosing groceries."
   },
   {
    "id": "sys_08_06#1497",
@@ -11984,7 +11984,7 @@
    "off": 78163,
    "bytes": 54,
    "jp": "私のおばあちゃんと@n同じぐらいのセンスが@nありますわ。",
-   "en": ""
+   "en": "Just as good an eye as my grandmother's!"
   },
   {
    "id": "sys_08_06#1499",
@@ -12000,7 +12000,7 @@
    "off": 78298,
    "bytes": 58,
    "jp": "やっぱりあなたも@nそういう雑誌を@nお読みになるんですね…。",
-   "en": ""
+   "en": "So you read that sort of magazine too, after all..."
   },
   {
    "id": "sys_08_06#1501",
@@ -12016,7 +12016,7 @@
    "off": 78390,
    "bytes": 30,
    "jp": "…い、いえ@n何も言いませんわ。",
-   "en": ""
+   "en": "...N-no, I'll keep my thoughts to myself."
   },
   {
    "id": "sys_08_06#1503",
@@ -12032,7 +12032,7 @@
    "off": 78454,
    "bytes": 42,
    "jp": "ハァ…@nただ、少し@nため息が出ただけです。",
-   "en": ""
+   "en": "Sigh... It's just that a little sigh slipped out, that's all."
   },
   {
    "id": "sys_08_06#1505",
@@ -12048,7 +12048,7 @@
    "off": 78577,
    "bytes": 58,
    "jp": "何をおっしゃるんですか！@n愛は買うものでは@nありませんわ！",
-   "en": ""
+   "en": "What are you saying?! Love isn't something you can buy!"
   },
   {
    "id": "sys_08_06#1507",
@@ -12064,7 +12064,7 @@
    "off": 78669,
    "bytes": 42,
    "jp": "また、無料で貰えるものでも@nありませんわ。",
-   "en": ""
+   "en": "Nor is it something you can get for free."
   },
   {
    "id": "sys_08_06#1509",
@@ -12080,7 +12080,7 @@
    "off": 78745,
    "bytes": 48,
    "jp": "愛は惜しみなく@n好みなのかな？@n与えるものです。",
-   "en": ""
+   "en": "Love is something you give freely and without reserve."
   },
   {
    "id": "sys_08_06#1511",
@@ -12096,7 +12096,7 @@
    "off": 78966,
    "bytes": 12,
    "jp": "お、悪いな。",
-   "en": ""
+   "en": "Oh, thanks."
   },
   {
    "id": "sys_08_06#1513",
@@ -12112,7 +12112,7 @@
    "off": 79042,
    "bytes": 54,
    "jp": "頼りない奴だと思ってたけど…。意外と役に立つなオマエ。",
-   "en": ""
+   "en": "I thought you were kinda unreliable... but you're actually pretty useful."
   },
   {
    "id": "sys_08_06#1515",
@@ -12128,7 +12128,7 @@
    "off": 79138,
    "bytes": 32,
    "jp": "これからも@nその調子で頑張れよ。",
-   "en": ""
+   "en": "Keep it up from here on out."
   },
   {
    "id": "sys_08_06#1517",
@@ -12144,7 +12144,7 @@
    "off": 79271,
    "bytes": 24,
    "jp": "…良策とはいえねーよな？",
-   "en": ""
+   "en": "...You can't really call that a good plan, can ya?"
   },
   {
    "id": "sys_08_06#1519",
@@ -12160,7 +12160,7 @@
    "off": 79339,
    "bytes": 34,
    "jp": "もっとマシな事@n考えらんねーのか？",
-   "en": ""
+   "en": "Can't you think up somethin' better?"
   },
   {
    "id": "sys_08_06#1521",
@@ -12176,7 +12176,7 @@
    "off": 79429,
    "bytes": 68,
    "jp": "え？　裏道？@n…なるほど、遠回りになるけど@nそっちの方が早そうだな。",
-   "en": ""
+   "en": "Huh? A back alley? ...I get it. It's a detour, but that way looks faster."
   },
   {
    "id": "sys_08_06#1523",
@@ -12192,7 +12192,7 @@
    "off": 79551,
    "bytes": 36,
    "jp": "はじめから、@nそっちの案を出せよな。",
-   "en": ""
+   "en": "Shoulda pitched that idea from the start."
   },
   {
    "id": "sys_08_06#1525",
@@ -12208,7 +12208,7 @@
    "off": 79680,
    "bytes": 18,
    "jp": "なんだよ…その手。",
-   "en": ""
+   "en": "What's with... that hand?"
   },
   {
    "id": "sys_08_06#1527",
@@ -12224,7 +12224,7 @@
    "off": 79752,
    "bytes": 24,
    "jp": "ふん。@n子供扱いするな。",
-   "en": ""
+   "en": "Hmph. Don't treat me like a kid."
   },
   {
    "id": "sys_08_06#1529",
@@ -12240,7 +12240,7 @@
    "off": 79834,
    "bytes": 56,
    "jp": "オマエこそ、@nオレとはぐれて、@n迷子にならねーようにな。",
-   "en": ""
+   "en": "You're the one who'd better not get separated from me and lost."
   },
   {
    "id": "sys_08_06#1531",
@@ -12256,7 +12256,7 @@
    "off": 80041,
    "bytes": 44,
    "jp": "コーヒーは@nこっちのブレンドが@n良いですっ！",
-   "en": ""
+   "en": "This blend of coffee is the better one!"
   },
   {
    "id": "sys_08_06#1533",
@@ -12272,7 +12272,7 @@
    "off": 80119,
    "bytes": 44,
    "jp": "お茶はこっちのジャスミン茶も@n欲しいですっ！",
-   "en": ""
+   "en": "And I'd like this jasmine tea too!"
   },
   {
    "id": "sys_08_06#1535",
@@ -12288,7 +12288,7 @@
    "off": 80197,
    "bytes": 62,
    "jp": "…あぁ、@nなんかあなたと食べ物の趣味が@n少しズレているような…",
-   "en": ""
+   "en": "...Oh dear, I feel like our tastes in food are a little out of step..."
   },
   {
    "id": "sys_08_06#1537",
@@ -12304,7 +12304,7 @@
    "off": 80340,
    "bytes": 40,
    "jp": "そんな雑誌買うなんて、@nふ、不良ですっ！",
-   "en": ""
+   "en": "Buying a magazine like that... Y-you delinquent!"
   },
   {
    "id": "sys_08_06#1539",
@@ -12320,7 +12320,7 @@
    "off": 80414,
    "bytes": 22,
    "jp": "あっちに行って下さい！",
-   "en": ""
+   "en": "Please go over there!"
   },
   {
    "id": "sys_08_06#1541",
@@ -12336,7 +12336,7 @@
    "off": 80466,
    "bytes": 32,
    "jp": "少しの間、@n離れていてください！",
-   "en": ""
+   "en": "Please keep away from me for a little while!"
   },
   {
    "id": "sys_08_06#1543",
@@ -12352,7 +12352,7 @@
    "off": 80575,
    "bytes": 50,
    "jp": "愛を買うんですか！？@n愛が買えたら良いですよねっ！",
-   "en": ""
+   "en": "You're buying love?! It would be nice if love could be bought!"
   },
   {
    "id": "sys_08_06#1545",
@@ -12368,7 +12368,7 @@
    "off": 80659,
    "bytes": 48,
    "jp": "好きな人と一緒に愛が買えたら@nすごく幸せです…。",
-   "en": ""
+   "en": "If I could buy love together with someone I like, I'd be so happy..."
   },
   {
    "id": "sys_08_06#1547",
@@ -12384,7 +12384,7 @@
    "off": 80741,
    "bytes": 36,
    "jp": "今とか……@nな、何でもないですわっ！",
-   "en": ""
+   "en": "Like right now... N-never mind!"
   },
   {
    "id": "sys_08_06#1549",
@@ -12400,7 +12400,7 @@
    "off": 80928,
    "bytes": 36,
    "jp": "和菓子とお茶が@n切れてましたよね…。",
-   "en": ""
+   "en": "We were out of Japanese sweets and tea, weren't we..."
   },
   {
    "id": "sys_08_06#1551",
@@ -12416,7 +12416,7 @@
    "off": 80998,
    "bytes": 48,
    "jp": "ハッ！？@nごめんなさい！@n冷蔵庫勝手に見ました！",
-   "en": ""
+   "en": "Eep?! I'm sorry! I looked in your fridge without asking!"
   },
   {
    "id": "sys_08_06#1553",
@@ -12432,7 +12432,7 @@
    "off": 81080,
    "bytes": 86,
    "jp": "罰として、私の嫌いな食べ物を@nたくさん買ってください…@nもう無断で冷蔵庫開けません…。",
-   "en": ""
+   "en": "As punishment, please buy lots of food I hate... I won't open your fridge uninvited again..."
   },
   {
    "id": "sys_08_06#1555",
@@ -12448,7 +12448,7 @@
    "off": 81247,
    "bytes": 60,
    "jp": "私は認めたくないですけど、@nあなたも@n健全な男子なんですね！",
-   "en": ""
+   "en": "I'd rather not admit it, but you're a healthy young man too, aren't you!"
   },
   {
    "id": "sys_08_06#1557",
@@ -12464,7 +12464,7 @@
    "off": 81341,
    "bytes": 80,
    "jp": "執事の仕事が忙しくて、@nこのような雑誌を買う暇が、@nないのかと心配していました。",
-   "en": ""
+   "en": "I was worried that your butler work kept you too busy to buy magazines like this."
   },
   {
    "id": "sys_08_06#1559",
@@ -12480,7 +12480,7 @@
    "off": 81455,
    "bytes": 46,
    "jp": "どうぞ、私のいない場所で、@n読んでくださいね！",
-   "en": ""
+   "en": "Please, do read it somewhere I'm not!"
   },
   {
    "id": "sys_08_06#1561",
@@ -12496,7 +12496,7 @@
    "off": 81582,
    "bytes": 26,
    "jp": "いくらで売ってるんですか？",
-   "en": ""
+   "en": "How much are they selling it for?"
   },
   {
    "id": "sys_08_06#1563",
@@ -12512,7 +12512,7 @@
    "off": 81642,
    "bytes": 36,
    "jp": "……１０円？@nそんな安いんですか！？",
-   "en": ""
+   "en": "...10 yen? That cheap?!"
   },
   {
    "id": "sys_08_06#1565",
@@ -12528,7 +12528,7 @@
    "off": 81712,
    "bytes": 54,
    "jp": "……冗談ですか！？@nそうならそうと@n早く言って下さい！",
-   "en": ""
+   "en": "...Was that a joke?! If it was, please say so sooner!"
   }
  ]
 }

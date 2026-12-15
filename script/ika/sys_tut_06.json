@@ -16,7 +16,7 @@
    "off": 274,
    "bytes": 36,
    "jp": "さあ、土曜日は@nお出かけの日ですよ！",
-   "en": ""
+   "en": "Now, Saturday is our day for going out!"
   },
   {
    "id": "sys_tut_06#0003",
@@ -32,7 +32,7 @@
    "off": 336,
    "bytes": 48,
    "jp": "お嬢様コンテストは、毎週@n日曜日に開催されます。",
-   "en": ""
+   "en": "The Ojousama Contest is held every Sunday."
   },
   {
    "id": "sys_tut_06#0005",
@@ -48,7 +48,7 @@
    "off": 410,
    "bytes": 78,
    "jp": "なので、本日はその準備を@n整えるため、お嬢様と一緒に@n街に行ってみましょうか。",
-   "en": ""
+   "en": "So today, let's go into town with your ojousama to get ready for it."
   },
   {
    "id": "sys_tut_06#0007",
@@ -64,7 +64,7 @@
    "off": 550,
    "bytes": 44,
    "jp": "『街へ』をタッチすると、@n街中に到着します。",
-   "en": ""
+   "en": "Touch 'Go into town' to arrive in the city."
   },
   {
    "id": "sys_tut_06#0009",
@@ -80,7 +80,7 @@
    "off": 662,
    "bytes": 72,
    "jp": "街では、お嬢様コンテストで@n勝つために役立ちそうなものを@n探してみたり、",
-   "en": ""
+   "en": "In town, you can look for things that might help you win the Ojousama Contest,"
   },
   {
    "id": "sys_tut_06#0011",
@@ -96,7 +96,7 @@
    "off": 760,
    "bytes": 50,
    "jp": "情報収集のために、様々な場所を周ると良いでしょう。",
-   "en": ""
+   "en": "and it's a good idea to visit all sorts of places to gather information."
   },
   {
    "id": "sys_tut_06#0013",
@@ -112,7 +112,7 @@
    "off": 836,
    "bytes": 44,
    "jp": "たまには公園でお嬢様と@nデートを楽しんだり、",
-   "en": ""
+   "en": "Now and then, you could enjoy a date with your ojousama in the park,"
   },
   {
    "id": "sys_tut_06#0015",
@@ -128,7 +128,7 @@
    "off": 906,
    "bytes": 76,
    "jp": "ミニゲームをプレイして@n息抜きをしてみるのも@nよろしいのではないでしょうか？",
-   "en": ""
+   "en": "or play a minigame to unwind. Wouldn't that be nice?"
   },
   {
    "id": "sys_tut_06#0017",
@@ -144,7 +144,7 @@
    "off": 1008,
    "bytes": 82,
    "jp": "ただし、１日に許されている@n行動回数は３回までですので@nよく考えて選んで下さいね。",
-   "en": ""
+   "en": "However, you can only take 3 actions a day, so please choose carefully."
   }
  ]
 }

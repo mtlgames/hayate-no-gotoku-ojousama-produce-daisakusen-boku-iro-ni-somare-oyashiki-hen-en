@@ -16,7 +16,7 @@
    "off": 304,
    "bytes": 16,
    "jp": "お疲れ様でした。",
-   "en": ""
+   "en": "Good work today."
   },
   {
    "id": "sys_map_01a#0003",
@@ -32,7 +32,7 @@
    "off": 346,
    "bytes": 64,
    "jp": "レンタルしたビデオは、@n自動的にお嬢様に@nセットアップされます。",
-   "en": ""
+   "en": "The videos you rent are set up on your ojousama automatically."
   },
   {
    "id": "sys_map_01a#0005",
@@ -48,7 +48,7 @@
    "off": 436,
    "bytes": 76,
    "jp": "たくさんビデオを借りた場合、@nコンテストで使うものを@n選ばないといけません。",
-   "en": ""
+   "en": "If you rent a lot of videos, you'll have to choose which ones to use in the contest."
   },
   {
    "id": "sys_map_01a#0007",
@@ -64,7 +64,7 @@
    "off": 564,
    "bytes": 78,
    "jp": "その詳細については@n『アピールセットアップ』の@nところでおいおいお話しします。",
-   "en": ""
+   "en": "I'll tell you more about that when we get to 'Appeal Setup'."
   }
  ]
 }

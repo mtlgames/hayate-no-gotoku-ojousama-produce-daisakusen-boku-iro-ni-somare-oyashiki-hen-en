@@ -16,7 +16,7 @@
    "off": 5122,
    "bytes": 88,
    "jp": "レンタルビデオショップでは@n色んな属性のビデオを借りると@nコンテストで戦いやすいですよ。",
-   "en": ""
+   "en": "At the rental video shop, renting videos of many types makes contests easier."
   },
   {
    "id": "sys_uranai#0003",
@@ -24,7 +24,7 @@
    "off": 5323,
    "bytes": 78,
    "jp": "必殺ビデオアピールの中には@n２つの属性ファンに対して@n同時に効く技があります。",
-   "en": ""
+   "en": "Some Super Video Appeals work on fans of 2 types at the same time."
   },
   {
    "id": "sys_uranai#0004",
@@ -32,7 +32,7 @@
    "off": 5428,
    "bytes": 82,
    "jp": "必殺ビデオアピールの中には@nある属性ファンが相手に行くのを邪魔する技がありますよ。",
-   "en": ""
+   "en": "Some Super Video Appeals stop fans of a certain type from going to your opponent."
   },
   {
    "id": "sys_uranai#0005",
@@ -40,7 +40,7 @@
    "off": 5537,
    "bytes": 86,
    "jp": "お嬢様コンテストのアナウンサー実況は非常に参考になるので@nよく聞いておいてくださいね。",
-   "en": ""
+   "en": "The announcer's commentary at the Ojousama Contest is really useful, so listen closely!"
   },
   {
    "id": "sys_uranai#0006",
@@ -48,7 +48,7 @@
    "off": 5650,
    "bytes": 86,
    "jp": "お嬢様コンテストの無属性ファンに対しては自分の得意な属性@nアピールを出すと良いですよ。",
-   "en": ""
+   "en": "Against Neutral fans in the Ojousama Contest, use an appeal of your best type."
   },
   {
    "id": "sys_uranai#0007",
@@ -56,7 +56,7 @@
    "off": 5763,
    "bytes": 88,
    "jp": "キャラ固有アピールの中には、@nある衣装との組み合わせで、@n威力が倍増する技がありますよ！",
-   "en": ""
+   "en": "Some Signature Appeals double in power when paired with a certain outfit!"
   },
   {
    "id": "sys_uranai#0008",
@@ -64,7 +64,7 @@
    "off": 5898,
    "bytes": 56,
    "jp": "「マヤンビー」は赤くなった@nベルを取ると、高得点ですよ！",
-   "en": ""
+   "en": "In \"Mayanbee\", grab the bells that have turned red for a high score!"
   },
   {
    "id": "sys_uranai#0009",
@@ -72,7 +72,7 @@
    "off": 6001,
    "bytes": 68,
    "jp": "「マヤンビー」は連続で@nベルを取ると、高得点に@n繋がりやすいですよ。",
-   "en": ""
+   "en": "In \"Mayanbee\", grabbing bells in a row makes it easier to rack up a high score."
   },
   {
    "id": "sys_uranai#0010",
@@ -80,7 +80,7 @@
    "off": 6116,
    "bytes": 80,
    "jp": "「三千院★※□●」は@nスライドのスピードを上げるとその分、早くゴールできますよ。",
-   "en": ""
+   "en": "In \"Sanzenin ★※□●\", the faster you slide, the sooner you reach the goal."
   },
   {
    "id": "sys_uranai#0011",
@@ -88,7 +88,7 @@
    "off": 6243,
    "bytes": 76,
    "jp": "「三千院★※□●」は@n確実に横スライドさせると@nスピードが上がりやすいです。",
-   "en": ""
+   "en": "In \"Sanzenin ★※□●\", sliding sideways cleanly makes it easier to build up speed."
   },
   {
    "id": "sys_uranai#0012",
@@ -96,7 +96,7 @@
    "off": 6366,
    "bytes": 80,
    "jp": "「けっきょく難局庭冒険」は@n穴から飛び出たお金を集めると@n高得点に繋がりますよ。",
-   "en": ""
+   "en": "In \"Antarctic Garden Quest\", collect money that pops out of holes for a high score."
   },
   {
    "id": "sys_uranai#0013",
@@ -104,7 +104,7 @@
    "off": 6493,
    "bytes": 78,
    "jp": "「けっきょく難局庭冒険」は@n穴をジャンプする数が増えるだけ高得点になりますよ。",
-   "en": ""
+   "en": "In \"Antarctic Garden Quest\", the more holes you jump over, the higher your score!"
   },
   {
    "id": "sys_uranai#0014",
@@ -112,7 +112,7 @@
    "off": 6618,
    "bytes": 88,
    "jp": "「ロードファイターハヤテ」は@nスピンしたら、再びタッチする@nことで体勢を立て直せますよ。",
-   "en": ""
+   "en": "In \"Road Fighter Hayate\", if you spin out, touch again to regain control."
   },
   {
    "id": "sys_uranai#0015",
@@ -120,7 +120,7 @@
    "off": 6753,
    "bytes": 84,
    "jp": "「ロードファイターハヤテ」は@n青い車の動きをよく見て@n慌てずプレイするのがコツです。",
-   "en": ""
+   "en": "In \"Road Fighter Hayate\", the trick is to watch the blue cars closely and stay calm."
   },
   {
    "id": "sys_uranai#0016",
@@ -128,7 +128,7 @@
    "off": 6884,
    "bytes": 90,
    "jp": "「ハーヤン」は矢を放つパワーを常に満タン状態にして、早い内にタマを撃ち落しておきましょう。",
-   "en": ""
+   "en": "In \"Hayan\", keep your arrow power full at all times, and shoot Tama down early."
   },
   {
    "id": "sys_uranai#0017",
@@ -136,7 +136,7 @@
    "off": 7021,
    "bytes": 74,
    "jp": "「ハーヤン」は１本の矢で@nタマを連続的に撃ち落とすと@n高得点になりますよ！",
-   "en": ""
+   "en": "In \"Hayan\", shoot down several Tamas in a row with one arrow for a high score!"
   },
   {
    "id": "sys_uranai#0018",
@@ -144,7 +144,7 @@
    "off": 7142,
    "bytes": 88,
    "jp": "「イー・アル・バトラー」は@n飛び蹴りよりも、確実に連続技を決める方が高得点を取れますよ！",
-   "en": ""
+   "en": "In \"Yie Ar Butler\", landing combos reliably scores higher than flying kicks!"
   },
   {
    "id": "sys_uranai#0019",
@@ -152,7 +152,7 @@
    "off": 7277,
    "bytes": 68,
    "jp": "「イー・アル・バトラー」は@n飛び蹴りを決めると高得点に@nなりますよ。",
-   "en": ""
+   "en": "In \"Yie Ar Butler\", landing a flying kick gets you a high score."
   },
   {
    "id": "sys_uranai#0020",
@@ -160,7 +160,7 @@
    "off": 7372,
    "bytes": 72,
    "jp": "お嬢様の個性を伸ばした方が@nコンテストで有利に@n戦える…かもしれません。",
-   "en": ""
+   "en": "Bring out your ojousama's personality for an edge in contests... maybe."
   },
   {
    "id": "sys_uranai#0021",
@@ -168,7 +168,7 @@
    "off": 7491,
    "bytes": 66,
    "jp": "対戦相手の@n獲得ファン数を見れば、@nどの属性が強いか分かりますよ。",
-   "en": ""
+   "en": "Look at how many fans your opponent has won, and you'll see which type is strong."
   },
   {
    "id": "sys_uranai#0022",
@@ -176,7 +176,7 @@
    "off": 7604,
    "bytes": 84,
    "jp": "お嬢様コンテストの対戦中は@n画面上部をタッチするとお嬢様を切り替えることができます。",
-   "en": ""
+   "en": "During an Ojousama Contest match, touch the top of the screen to switch ojousama."
   },
   {
    "id": "sys_uranai#0023",
@@ -184,7 +184,7 @@
    "off": 7735,
    "bytes": 82,
    "jp": "必殺ビデオアピールは@n土曜日にちゃんと借りること。@nでないと本番で地獄を見ますよ。",
-   "en": ""
+   "en": "Rent your Super Video Appeals on Saturday without fail. Or the contest will be hell."
   },
   {
    "id": "sys_uranai#0024",
@@ -192,7 +192,7 @@
    "off": 7864,
    "bytes": 72,
    "jp": "キャラ固有アピールには@nお嬢様によってそれぞれ@n特殊な技があるんですよ。",
-   "en": ""
+   "en": "Each ojousama has a unique set of special moves called Signature Appeals."
   },
   {
    "id": "sys_uranai#0025",
@@ -200,7 +200,7 @@
    "off": 7983,
    "bytes": 86,
    "jp": "キャラ固有アピールを使えるのは@nコンテストごとに１回だけです。考えて使ってくださいね。",
-   "en": ""
+   "en": "You can only use a Signature Appeal once per contest. Use it wisely!"
   },
   {
    "id": "sys_uranai#0026",
@@ -208,7 +208,7 @@
    "off": 8116,
    "bytes": 58,
    "jp": "最初から使うことができる@nキャラ固有アピールは@n１つだけ！",
-   "en": ""
+   "en": "At the start, you can only use one Signature Appeal!"
   },
   {
    "id": "sys_uranai#0027",
@@ -216,7 +216,7 @@
    "off": 8221,
    "bytes": 88,
    "jp": "お嬢様コンテストの対戦画面では★マークの数で、相手お嬢様との強さを比べることができます。",
-   "en": ""
+   "en": "On the Ojousama Contest screen, count the ★ marks to see who's stronger!"
   },
   {
    "id": "sys_uranai#0028",
@@ -224,7 +224,7 @@
    "off": 8356,
    "bytes": 80,
    "jp": "お嬢様コンテストで穴に@n落とされた観客の皆さんの事は@nあまり考えてはいけません。",
-   "en": ""
+   "en": "Don't think too hard about the audience dropped into holes at the Ojousama Contest."
   },
   {
    "id": "sys_uranai#0029",
@@ -232,7 +232,7 @@
    "off": 8483,
    "bytes": 88,
    "jp": "お嬢様コンテストで負けると@n少しのパトスしかもらえません。まあ、もらえないよりマシです。",
-   "en": ""
+   "en": "Lose an Ojousama Contest and you only get a little Pathos. Well, it beats nothing."
   },
   {
    "id": "sys_uranai#0030",
@@ -240,7 +240,7 @@
    "off": 8618,
    "bytes": 66,
    "jp": "お嬢様コンテストで勝つと@n多くのパトスと@n幸せな気分が得られます。",
-   "en": ""
+   "en": "Win an Ojousama Contest and you get lots of Pathos, and a happy feeling too."
   },
   {
    "id": "sys_uranai#0031",
@@ -248,7 +248,7 @@
    "off": 8731,
    "bytes": 82,
    "jp": "ミニゲームは成績次第で貴重な@nアイテムをゲットできますよ。@nレッツチャレンジです。",
-   "en": ""
+   "en": "Do well in a minigame and you can get rare items. Let's give it a try!"
   },
   {
    "id": "sys_uranai#0032",
@@ -256,7 +256,7 @@
    "off": 8860,
    "bytes": 80,
    "jp": "属性に合った衣装を着ると、@nコンテストでちょっと有利に！@n馬子にも衣装、ですよ。",
-   "en": ""
+   "en": "An outfit of the right type gives you an edge in contests! Clothes make the man!"
   },
   {
    "id": "sys_uranai#0033",
@@ -264,7 +264,7 @@
    "off": 8987,
    "bytes": 80,
    "jp": "お嬢様コンテストの際に@n必殺ビデオアピールを出すには@nお嬢様ポイントが必要です。",
-   "en": ""
+   "en": "To use a Super Video Appeal in an Ojousama Contest, you need Ojousama Points."
   },
   {
    "id": "sys_uranai#0034",
@@ -272,7 +272,7 @@
    "off": 9114,
    "bytes": 74,
    "jp": "コンテストに出発する前に@n必ずアピールをチェックです。@n執事の基本ですよ。",
-   "en": ""
+   "en": "Always check your appeals before setting off to the contest. That's butler basics!"
   },
   {
    "id": "sys_uranai#0035",
@@ -280,7 +280,7 @@
    "off": 9215,
    "bytes": 42,
    "jp": "人生、逃げるが勝ち@nって時もありますよね。",
-   "en": ""
+   "en": "In life, sometimes running away is how you win, isn't it?"
   },
   {
    "id": "sys_uranai#0036",
@@ -288,7 +288,7 @@
    "off": 9284,
    "bytes": 60,
    "jp": "お休みの時に@n枕元で絵本を読んであげると@nいいと思いますよ。",
-   "en": ""
+   "en": "Why not read your ojousama a picture book at bedtime?"
   },
   {
    "id": "sys_uranai#0037",
@@ -296,7 +296,7 @@
    "off": 9371,
    "bytes": 80,
    "jp": "リンゴをかじって歯茎から血が@n出る前に、歯医者さんに@n連れて行ってあげて下さい。",
-   "en": ""
+   "en": "Please book a dental visit before a bite of apple makes your ojousama's gums bleed!"
   },
   {
    "id": "sys_uranai#0038",
@@ -304,7 +304,7 @@
    "off": 9478,
    "bytes": 58,
    "jp": "人は、いつか@n旅立たなくちゃいけない日が@n来るんです……。",
-   "en": ""
+   "en": "Someday, the day comes when we all must set out on our own journey..."
   },
   {
    "id": "sys_uranai#0039",
@@ -312,7 +312,7 @@
    "off": 9563,
    "bytes": 82,
    "jp": "おやつが３００円までって@n誰が決めたんでしょうね？@nま、僕には関係ないですけど…。",
-   "en": ""
+   "en": "Who decided snacks had a 300-yen limit, anyway? Well, it doesn't matter to me..."
   },
   {
    "id": "sys_uranai#0040",
@@ -320,7 +320,7 @@
    "off": 9672,
    "bytes": 42,
    "jp": "一番風呂って、@nお肌がピリピリしますよね。",
-   "en": ""
+   "en": "When you're first in the tub, the water stings a little, doesn't it?"
   },
   {
    "id": "sys_uranai#0041",
@@ -328,7 +328,7 @@
    "off": 9741,
    "bytes": 50,
    "jp": "走るのが速いと@n何かと便利ですよ。@n逃走用とかに。",
-   "en": ""
+   "en": "Being a fast runner comes in handy. For getting away, for instance."
   },
   {
    "id": "sys_uranai#0042",
@@ -336,7 +336,7 @@
    "off": 9818,
    "bytes": 38,
    "jp": "元気があれば、@nなんだって出来ますよ！",
-   "en": ""
+   "en": "If you've got energy, you can do anything!"
   },
   {
    "id": "sys_uranai#0043",
@@ -344,7 +344,7 @@
    "off": 9883,
    "bytes": 62,
    "jp": "朝、ちゃんと太陽を浴びて、@n体内時計を@nリセットしましょうね。",
-   "en": ""
+   "en": "Soak up the sun properly in the morning to reset your body clock."
   },
   {
    "id": "sys_uranai#0044",
@@ -352,7 +352,7 @@
    "off": 9972,
    "bytes": 46,
    "jp": "ラップ…って、クレープと@nどこか違うんですか？",
-   "en": ""
+   "en": "A wrap... How is that any different from a crepe?"
   },
   {
    "id": "sys_uranai#0045",
@@ -360,7 +360,7 @@
    "off": 10045,
    "bytes": 64,
    "jp": "緑茶も紅茶も、@n元はみんな同じお茶葉なんです。不思議ですよね～。",
-   "en": ""
+   "en": "Green tea and black tea both come from the same tea leaves. Isn't that amazing~?"
   },
   {
    "id": "sys_uranai#0046",
@@ -368,7 +368,7 @@
    "off": 10136,
    "bytes": 76,
    "jp": "たまには起床時間を気にせず@n眠るのもいいですよね。@n…と思ったら夕方でした。",
-   "en": ""
+   "en": "Now and then it's nice to sleep without minding when you wake up. ...Then it's evening."
   },
   {
    "id": "sys_uranai#0047",
@@ -376,7 +376,7 @@
    "off": 10239,
    "bytes": 68,
    "jp": "マジメに地道にコツコツと。@n正直者が最後は勝つんです。@n……たぶん。",
-   "en": ""
+   "en": "Be honest and diligent, step by step. The honest one wins in the end. ...Probably."
   },
   {
    "id": "sys_uranai#0048",
@@ -384,7 +384,7 @@
    "off": 10334,
    "bytes": 54,
    "jp": "豆腐と納豆って、@n名前が逆の方が@nしっくりきませんか？",
-   "en": ""
+   "en": "Tofu uses the kanji for \"rotten beans\"... Shouldn't that be natto?"
   },
   {
    "id": "sys_uranai#0049",
@@ -392,7 +392,7 @@
    "off": 10415,
    "bytes": 66,
    "jp": "たまにはお嬢様と２人で@n観覧車に乗ってみるのも@nいいと思いますよ。",
-   "en": ""
+   "en": "Now and then, why not ride the Ferris wheel with your ojousama, just the two of you?"
   },
   {
    "id": "sys_uranai#0050",
@@ -400,7 +400,7 @@
    "off": 10508,
    "bytes": 72,
    "jp": "ペットっていいですよね。@nトラ以外なら。@n癒やされますよね、トラ以外は。",
-   "en": ""
+   "en": "Pets are great, aren't they? Except tigers. So soothing. Except tigers."
   },
   {
    "id": "sys_uranai#0051",
@@ -408,7 +408,7 @@
    "off": 10607,
    "bytes": 46,
    "jp": "駄目ですよ、噛み終わった@nガムは飲み込んだら。",
-   "en": ""
+   "en": "You mustn't swallow your gum once you're done chewing it."
   },
   {
    "id": "sys_uranai#0052",
@@ -416,7 +416,7 @@
    "off": 10680,
    "bytes": 64,
    "jp": "ドット絵っていいですね。@nどんな表情してても@nバレませんから…。",
-   "en": ""
+   "en": "Pixel art is great. Nobody can tell what face you're making..."
   },
   {
    "id": "sys_uranai#0053",
@@ -424,7 +424,7 @@
    "off": 10771,
    "bytes": 60,
    "jp": "い、いいんですよ！@n普通の執事は@n必殺技なんか持ってなくて！",
-   "en": ""
+   "en": "I-it's fine! Ordinary butlers don't have special moves anyway!"
   },
   {
    "id": "sys_uranai#0054",
@@ -432,7 +432,7 @@
    "off": 10858,
    "bytes": 54,
    "jp": "やっぱり執事は生身じゃなきゃ！ロボットなんて駄目です！",
-   "en": ""
+   "en": "A butler has to be flesh and blood! Robots just won't do!"
   },
   {
    "id": "sys_uranai#0055",
@@ -440,7 +440,7 @@
    "off": 10939,
    "bytes": 76,
    "jp": "いつか宇宙（そら）へ@n飛び立つ日の事を考えて、@n色々準備しておきましょうね。",
-   "en": ""
+   "en": "Let's make sure we're ready for the day we blast off into space!"
   },
   {
    "id": "sys_uranai#0056",
@@ -448,7 +448,7 @@
    "off": 11042,
    "bytes": 72,
    "jp": "たまには世の中の@nしがらみから抜け出して、@nドットで打たれてみませんか？",
-   "en": ""
+   "en": "Why not break free of the world's ties for once and get drawn in pixels?"
   },
   {
    "id": "sys_uranai#0057",
@@ -456,7 +456,7 @@
    "off": 11141,
    "bytes": 78,
    "jp": "今から公園に行って、愛の歌を@nあらん限りの大声で@n歌ってみてはいかがでしょう？",
-   "en": ""
+   "en": "How about going to the park right now and singing a love song as loud as you can?"
   },
   {
    "id": "sys_uranai#0058",
@@ -464,7 +464,7 @@
    "off": 11246,
    "bytes": 70,
    "jp": "マンゴとマンゴスチンって、@n名前は似てるのに@n全く違う果物なんですよ。",
-   "en": ""
+   "en": "Mangoes and mangosteens have similar names, but they're totally different fruits."
   },
   {
    "id": "sys_uranai#0059",
@@ -472,7 +472,7 @@
    "off": 11343,
    "bytes": 42,
    "jp": "マンゴとタンゴって、@n名前が似てますよね。",
-   "en": ""
+   "en": "Mango and tango sound alike, don't they?"
   },
   {
    "id": "sys_uranai#0060",
@@ -480,7 +480,7 @@
    "off": 11412,
    "bytes": 48,
    "jp": "口笛を吹きながら空き地に@n行くのがよさそうです。",
-   "en": ""
+   "en": "Heading to a vacant lot while whistling seems like a good idea."
   },
   {
    "id": "sys_uranai#0061",
@@ -488,7 +488,7 @@
    "off": 11487,
    "bytes": 36,
    "jp": "お茶でも飲んで@n一息入れましょうね。",
-   "en": ""
+   "en": "Let's have some tea and take a breather."
   },
   {
    "id": "sys_uranai#0062",
@@ -496,7 +496,7 @@
    "off": 11550,
    "bytes": 54,
    "jp": "「萌え～」って、誰が最初に@n言い始めたんでしょうね…？",
-   "en": ""
+   "en": "I wonder who first started saying \"Moe~\"...?"
   },
   {
    "id": "sys_uranai#0063",
@@ -504,7 +504,7 @@
    "off": 11631,
    "bytes": 80,
    "jp": "マヨかけない派の人の@nお好み焼きにマヨかけちゃうと色々と取り返しがつきませんよ。",
-   "en": ""
+   "en": "Put mayo on the okonomiyaki of someone who doesn't take mayo, and there's no taking it back."
   },
   {
    "id": "sys_uranai#0064",
@@ -512,7 +512,7 @@
    "off": 11738,
    "bytes": 48,
    "jp": "歯に青海苔がついてないか@nいつもチェックですよ！",
-   "en": ""
+   "en": "Always check for green nori stuck in your teeth!"
   },
   {
    "id": "sys_uranai#0065",
@@ -520,7 +520,7 @@
    "off": 11813,
    "bytes": 60,
    "jp": "お嬢様とは時に@nワガママなものです。@nそこがいいんですけど。",
-   "en": ""
+   "en": "An ojousama can be selfish at times. That's what's great about her, though."
   },
   {
    "id": "sys_uranai#0066",
@@ -528,7 +528,7 @@
    "off": 11900,
    "bytes": 78,
    "jp": "気分転換にドライブにでも@n誘って差し上げましょう。@n自転車でもたぶんＯＫです。",
-   "en": ""
+   "en": "Why not take your ojousama for a drive? A bike ride would probably do, too."
   },
   {
    "id": "sys_uranai#0067",
@@ -536,7 +536,7 @@
    "off": 12005,
    "bytes": 74,
    "jp": "僕に何でも聞いてくださいね！@nこう見えて、あなたよりも@n先輩執事ですから！",
-   "en": ""
+   "en": "Ask me anything! I may not look it, but I'm your senior as a butler!"
   },
   {
    "id": "sys_uranai#0068",
@@ -544,7 +544,7 @@
    "off": 12106,
    "bytes": 70,
    "jp": "大理石の廊下に傷を@nつけてしまったら、@n給料が飛ぶのを覚悟しましょう。",
-   "en": ""
+   "en": "If you scratch the marble hallway, be ready to kiss your pay goodbye."
   },
   {
    "id": "sys_uranai#0069",
@@ -552,7 +552,7 @@
    "off": 12203,
    "bytes": 54,
    "jp": "僕は取扱説明書より@n頼りになるって@n言われてるんです。",
-   "en": ""
+   "en": "People say I'm more reliable than the instruction manual."
   },
   {
    "id": "sys_uranai#0070",
@@ -560,7 +560,7 @@
    "off": 12284,
    "bytes": 74,
    "jp": "知っていますか？@n美味しい紅茶を入れる時は、@n１００度のお湯が最適ですよ。",
-   "en": ""
+   "en": "Did you know? Water at 100 degrees is best for brewing delicious black tea."
   },
   {
    "id": "sys_uranai#0071",
@@ -568,7 +568,7 @@
    "off": 12385,
    "bytes": 56,
    "jp": "執事って人生経験が@n大事だって思うんです。@nなんとなく！",
-   "en": ""
+   "en": "I think life experience matters a lot for a butler. Just a hunch!"
   },
   {
    "id": "sys_uranai#0072",
@@ -576,7 +576,7 @@
    "off": 12468,
    "bytes": 50,
    "jp": "マージャンは運じゃなくて@n度胸とテクニックですよ。",
-   "en": ""
+   "en": "Mahjong isn't luck. It's nerve and technique."
   },
   {
    "id": "sys_uranai#0073",
@@ -584,7 +584,7 @@
    "off": 12545,
    "bytes": 64,
    "jp": "マンガ賞を取りたいなら、@nあなたのお嬢様を@n主人公にしてみては？",
-   "en": ""
+   "en": "Want to win a manga prize? Why not make your ojousama the star?"
   },
   {
    "id": "sys_uranai#0074",
@@ -592,7 +592,7 @@
    "off": 12636,
    "bytes": 48,
    "jp": "あなたも執事なら自転車で@n牛車くらい引けないと。",
-   "en": ""
+   "en": "If you're a butler, you should at least be able to pull an ox cart with your bicycle."
   },
   {
    "id": "sys_uranai#0075",
@@ -600,7 +600,7 @@
    "off": 12711,
    "bytes": 68,
    "jp": "執事に必要なのは@n努力・根性・忍耐です！@n後は頑丈な身体でしょうか。",
-   "en": ""
+   "en": "What a butler needs is effort, guts and endurance! Plus a sturdy body, I suppose."
   },
   {
    "id": "sys_uranai#0076",
@@ -608,7 +608,7 @@
    "off": 12806,
    "bytes": 36,
    "jp": "犯罪はダメです。@n当たり前ですけど。",
-   "en": ""
+   "en": "Crime is a no-no. Obviously."
   },
   {
    "id": "sys_uranai#0077",
@@ -616,7 +616,7 @@
    "off": 12889,
    "bytes": 64,
    "jp": "コンテストで@nお嬢様を見守っていると、@nハラハラしてきますよね！",
-   "en": ""
+   "en": "Watching over your ojousama in a contest gets your heart racing, doesn't it?"
   },
   {
    "id": "sys_uranai#0078",
@@ -624,7 +624,7 @@
    "off": 13000,
    "bytes": 40,
    "jp": "あの実況中継って…@n働き者な方ですよね。",
-   "en": ""
+   "en": "That play-by-play announcer... sure is a hard worker."
   },
   {
    "id": "sys_uranai#0079",
@@ -632,7 +632,7 @@
    "off": 13087,
    "bytes": 72,
    "jp": "コンテストの客席から、@n知り合いの声が聞こえませんか？励まされますよね！",
-   "en": ""
+   "en": "Can't you hear familiar voices from the contest stands? It's encouraging, isn't it?"
   },
   {
    "id": "sys_uranai#0080",
@@ -640,7 +640,7 @@
    "off": 13206,
    "bytes": 68,
    "jp": "コンテスト会場の@nあそこから落ちると…@nあ、いえ、なんでもないです。",
-   "en": ""
+   "en": "If you fall from that spot in the contest hall... Ah, no, never mind."
   },
   {
    "id": "sys_uranai#0081",
@@ -648,7 +648,7 @@
    "off": 13301,
    "bytes": 64,
    "jp": "お嬢様は縦ロールって@nこだわる必要は@nないんじゃないでしょうか。",
-   "en": ""
+   "en": "I don't think an ojousama has to insist on drill curls."
   },
   {
    "id": "sys_uranai#0082",
@@ -656,7 +656,7 @@
    "off": 13392,
    "bytes": 36,
    "jp": "元気が良いのが@nやっぱり一番ですよ！",
-   "en": ""
+   "en": "Being full of pep really is the best!"
   },
   {
    "id": "sys_uranai#0083",
@@ -664,7 +664,7 @@
    "off": 13455,
    "bytes": 42,
    "jp": "やっぱり可憐さが@nお嬢様の醍醐味ですよね！",
-   "en": ""
+   "en": "Gracefulness really is the true charm of an ojousama!"
   },
   {
    "id": "sys_uranai#0084",
@@ -672,7 +672,7 @@
    "off": 13524,
    "bytes": 54,
    "jp": "クールな人が、@n実は情熱的っていうのも@n素敵ですよね。",
-   "en": ""
+   "en": "A cool person who's secretly passionate is lovely too, isn't it?"
   },
   {
    "id": "sys_uranai#0085",
@@ -680,7 +680,7 @@
    "off": 13605,
    "bytes": 44,
    "jp": "萌っていう言葉とは@n縁があるんです…なぜか。",
-   "en": ""
+   "en": "I have some kind of connection with the word \"moe\"... for some reason."
   },
   {
    "id": "sys_uranai#0086",
@@ -688,7 +688,7 @@
    "off": 13676,
    "bytes": 58,
    "jp": "世の中、不思議なこと@nだらけですよね。@nそう思いませんか？",
-   "en": ""
+   "en": "The world is full of mysteries, isn't it? Don't you think so?"
   },
   {
    "id": "sys_uranai#0087",
@@ -696,7 +696,7 @@
    "off": 13781,
    "bytes": 72,
    "jp": "ナギお嬢様の書庫を@n掃除する時には、絶対に@nノートを開いてはいけません。",
-   "en": ""
+   "en": "When you clean Nagi-ojousama's library, never, ever open her notebooks."
   },
   {
    "id": "sys_uranai#0088",
@@ -704,7 +704,7 @@
    "off": 13900,
    "bytes": 64,
    "jp": "マリアさんの秘密の花園で@n今度草むしり大会が@nあるみたいですよ。",
-   "en": ""
+   "en": "I hear there'll be a weeding contest in Maria-san's secret garden soon."
   },
   {
    "id": "sys_uranai#0089",
@@ -712,7 +712,7 @@
    "off": 14011,
    "bytes": 72,
    "jp": "執事人生をまっとうしたければ@nヒナギクさんに@n高いところの話はダメです！",
-   "en": ""
+   "en": "To live out your butler career, never mention high places to Hinagiku-san!"
   },
   {
    "id": "sys_uranai#0090",
@@ -720,7 +720,7 @@
    "off": 14130,
    "bytes": 76,
    "jp": "咲夜さんが来た時は@n窓ガラスが割れる可能性が@n高いです。　注意してください。",
-   "en": ""
+   "en": "When Sakuya-san visits, odds are high a window gets broken. Please be careful."
   },
   {
    "id": "sys_uranai#0091",
@@ -728,7 +728,7 @@
    "off": 14253,
    "bytes": 66,
    "jp": "伊澄さんをお出迎えする時は@n出発前に捕まえるのを@nおすすめします。",
-   "en": ""
+   "en": "When you go to meet Isumi-san, I recommend catching her before she sets out."
   },
   {
    "id": "sys_uranai#0092",
@@ -736,7 +736,7 @@
    "off": 14366,
    "bytes": 72,
    "jp": "サキさんの足元には@n十分注意を払ってくださいね。@nバナナの皮は禁物です。",
-   "en": ""
+   "en": "Pay close attention to where Saki-san steps. Banana peels are strictly off-limits."
   },
   {
    "id": "sys_uranai#0093",
@@ -744,7 +744,7 @@
    "off": 14485,
    "bytes": 80,
    "jp": "ワタル君は難しい年頃です。@nシャイボーイのハートを@n大切にしてあげてくださいね。",
-   "en": ""
+   "en": "Wataru-kun is at a difficult age. Please treat that shy boy's heart with care."
   },
   {
    "id": "sys_uranai#0094",
@@ -752,7 +752,7 @@
    "off": 14612,
    "bytes": 66,
    "jp": "西沢さんって@n普通に面白い人ですよね。@nもちろんいい意味で、です。",
-   "en": ""
+   "en": "Nishizawa-san is a funny person in a normal way, isn't she? In a good way, of course."
   },
   {
    "id": "sys_uranai#0095",
@@ -760,7 +760,7 @@
    "off": 14725,
    "bytes": 66,
    "jp": "瀬川さんって@nつかみ所が無いんですけど、@nやっぱりお嬢様ですよね。",
-   "en": ""
+   "en": "Segawa-san is hard to pin down, but she really is an ojousama, isn't she?"
   },
   {
    "id": "sys_uranai#0096",
@@ -768,7 +768,7 @@
    "off": 14838,
    "bytes": 70,
    "jp": "桂先生がお嬢様か……@n人間、不可能なことに@n挑戦する事も大切ですよね！",
-   "en": ""
+   "en": "Katsura-sensei, an ojousama... Well, people need to take on the impossible sometimes!"
   },
   {
    "id": "sys_uranai#0097",
@@ -776,7 +776,7 @@
    "off": 14955,
    "bytes": 70,
    "jp": "綾崎ハーマイオニー……！？@nぼ、僕は知りませんよ！@nそ、そんな人……。",
-   "en": ""
+   "en": "Hermione Ayasaki...?! I-I don't know anything! N-no one by that name..."
   },
   {
    "id": "sys_uranai#0098",
@@ -784,7 +784,7 @@
    "off": 15052,
    "bytes": 74,
    "jp": "トラの鳴き声が聞こえたら、@n気をつけてください！@n戦闘開始の合図ですよ！！",
-   "en": ""
+   "en": "If you hear a tiger roar, be careful! That's the signal that the fight is on!!"
   },
   {
    "id": "sys_uranai#0099",
@@ -792,7 +792,7 @@
    "off": 15153,
    "bytes": 84,
    "jp": "ロマンスグレーだからって@nなめてちゃいけません。伊達に@n三千院家の執事じゃないです。",
-   "en": ""
+   "en": "Don't take him lightly for his gray hair. He's not the Sanzenin butler for nothing."
   },
   {
    "id": "sys_uranai#0100",
@@ -800,7 +800,7 @@
    "off": 15264,
    "bytes": 90,
    "jp": "…瀬川さんの所の執事の１人が@nちょろちょろしてるようですね…見つけたら叩き出してください。",
-   "en": ""
+   "en": "...A Segawa butler seems to be sneaking around... If you find him, throw him out."
   },
   {
    "id": "sys_uranai#0101",
@@ -808,7 +808,7 @@
    "off": 15381,
    "bytes": 70,
    "jp": "この間、牧村先生の@n彼氏さんが、パスワードが@nどうとか言ってましたね。",
-   "en": ""
+   "en": "Makimura-sensei's boyfriend said something about a password the other day."
   },
   {
    "id": "sys_uranai#0102",
@@ -816,7 +816,7 @@
    "off": 15478,
    "bytes": 80,
    "jp": "花菱さんと朝風さんも@n応援に行くと言っていました。@nなんだかイヤな予感がします。",
-   "en": ""
+   "en": "Hanabishi-san and Asakaze-san said they'd come cheer too. I have a bad feeling..."
   },
   {
    "id": "sys_uranai#0103",
@@ -824,7 +824,7 @@
    "off": 15585,
    "bytes": 68,
    "jp": "そういえば、シラヌイは@nどこに行ったんだろう？@n見かけませんでした？",
-   "en": ""
+   "en": "Come to think of it, where did Shiranui go? Have you seen him?"
   },
   {
    "id": "sys_uranai#0104",
@@ -832,7 +832,7 @@
    "off": 15680,
    "bytes": 62,
    "jp": "最近、クラウスさんとタマが@n不審な動きを@nしているんですよね…",
-   "en": ""
+   "en": "Lately Klaus-san and Tama have been acting suspiciously..."
   },
   {
    "id": "sys_uranai#0105",
@@ -840,7 +840,7 @@
    "off": 15769,
    "bytes": 70,
    "jp": "先日、生徒会室に@nお邪魔したんですが、@nやっぱり眺めの良い場所ですね！",
-   "en": ""
+   "en": "I visited the student council room the other day. The view really is great there!"
   },
   {
    "id": "sys_uranai#0106",
@@ -848,7 +848,7 @@
    "off": 15866,
    "bytes": 66,
    "jp": "往年のコナミゲームって@n何が好きですか？@n僕は全部好きですけどね！",
-   "en": ""
+   "en": "Which classic Konami games do you like? I like all of them, though!"
   },
   {
    "id": "sys_uranai#0107",
@@ -856,7 +856,7 @@
    "off": 15959,
    "bytes": 68,
    "jp": "下田温泉の泉質は、@n単純泉が３つと、@n強アルカリ性単純泉が１つです。",
-   "en": ""
+   "en": "The Shimoda hot springs have three simple springs and one strong alkaline one."
   },
   {
    "id": "sys_uranai#0108",
@@ -864,7 +864,7 @@
    "off": 16054,
    "bytes": 52,
    "jp": "練馬に半分の土地って…@n三千院家ってすごいですよね。",
-   "en": ""
+   "en": "Half the land in Nerima... The Sanzenin family really is something, aren't they?"
   },
   {
    "id": "sys_uranai#0109",
@@ -872,7 +872,7 @@
    "off": 16133,
    "bytes": 54,
    "jp": "神様はいるのかって？@n自称の人なら@n知ってますけど…。",
-   "en": ""
+   "en": "Whether God exists? Well, I know someone who claims to be one..."
   },
   {
    "id": "sys_uranai#0110",
@@ -880,7 +880,7 @@
    "off": 16214,
    "bytes": 76,
    "jp": "迷子になったときは、@nオロオロして体力を消耗するより救助を待つのが得策です。",
-   "en": ""
+   "en": "When you're lost, waiting for rescue beats wearing yourself out by panicking."
   },
   {
    "id": "sys_uranai#0111",
@@ -888,7 +888,7 @@
    "off": 16317,
    "bytes": 48,
    "jp": "ふくろうってまだ日本にも@n生息しているんですよ？",
-   "en": ""
+   "en": "Did you know owls still live in Japan?"
   },
   {
    "id": "sys_uranai#0112",
@@ -896,7 +896,7 @@
    "off": 16392,
    "bytes": 42,
    "jp": "名胃って、どのあたりに@nあるんでしょうね？",
-   "en": ""
+   "en": "I wonder where on earth Nai Station is..."
   },
   {
    "id": "sys_uranai#0113",
@@ -904,7 +904,7 @@
    "off": 16461,
    "bytes": 50,
    "jp": "宇宙船に乗れば、@nペガサス座でも@nひとっ飛びです。",
-   "en": ""
+   "en": "Board a spaceship, and you can zip all the way to the Pegasus constellation."
   },
   {
    "id": "sys_uranai#0114",
@@ -912,7 +912,7 @@
    "off": 16538,
    "bytes": 66,
    "jp": "言われてみれば、@n僕って女顔かもしれません…@n今はドット顔ですが。",
-   "en": ""
+   "en": "Come to think of it, I may have a girlish face... It's a pixel face right now, though."
   },
   {
    "id": "sys_uranai#0115",
@@ -920,7 +920,7 @@
    "off": 16631,
    "bytes": 72,
    "jp": "執事は一日にして成らず。@n辛くてもお屋敷の中で@n涙を見せてはいけません。",
-   "en": ""
+   "en": "A butler isn't made in a day. However hard it gets, never show tears in the mansion."
   },
   {
    "id": "sys_uranai#0116",
@@ -928,7 +928,7 @@
    "off": 16730,
    "bytes": 68,
    "jp": "屋根裏部屋って結構好きです。@n雨露がしのげるだけでも@n天国ですよね。",
-   "en": ""
+   "en": "I'm actually pretty fond of attics. Just keeping the rain off is heaven, isn't it?"
   },
   {
    "id": "sys_uranai#0117",
@@ -936,7 +936,7 @@
    "off": 16825,
    "bytes": 58,
    "jp": "執事と言えば、英国ですよね！@n一度は行ってみたいものです。",
-   "en": ""
+   "en": "When you think of butlers, you think of England! I'd love to go there someday."
   },
   {
    "id": "sys_uranai#0118",
@@ -944,7 +944,7 @@
    "off": 16910,
    "bytes": 60,
    "jp": "あ！@nタイが曲がっていますよ！？@n執事としてそれは失格です。",
-   "en": ""
+   "en": "Ah! Your tie is crooked?! That's unacceptable for a butler."
   },
   {
    "id": "sys_uranai#0119",
@@ -952,7 +952,7 @@
    "off": 16997,
    "bytes": 60,
    "jp": "落ち込む必要はありませんよ。@n誰でも初めは新米執事ですから。",
-   "en": ""
+   "en": "There's no need to feel down. Everyone starts out as a rookie butler."
   },
   {
    "id": "sys_uranai#0120",
@@ -960,7 +960,7 @@
    "off": 17084,
    "bytes": 46,
    "jp": "靴磨きには@n使い込んだマイブラシが@n最高です。",
-   "en": ""
+   "en": "For polishing shoes, nothing beats your own well-worn brush."
   },
   {
    "id": "sys_uranai#0121",
@@ -968,7 +968,7 @@
    "off": 17157,
    "bytes": 56,
    "jp": "忍者は麻を植え、その成長と共に跳躍力を磨いたそうですよ。",
-   "en": ""
+   "en": "They say ninjas planted hemp and honed their jumps as it grew."
   },
   {
    "id": "sys_uranai#0122",
@@ -976,7 +976,7 @@
    "off": 17240,
    "bytes": 48,
    "jp": "水中に潜る時は@n少しずつ息を吐くと@nいいですよ。",
-   "en": ""
+   "en": "When you dive underwater, it helps to breathe out a little at a time."
   },
   {
    "id": "sys_uranai#0123",
@@ -984,7 +984,7 @@
    "off": 17315,
    "bytes": 54,
    "jp": "雪中行軍の時は@n温かい物を空想しながら@n耐えましょう。",
-   "en": ""
+   "en": "When marching through snow, endure it by imagining something warm."
   },
   {
    "id": "sys_uranai#0124",
@@ -992,7 +992,7 @@
    "off": 17396,
    "bytes": 76,
    "jp": "お嬢様にいつでも@n笑顔でいただく事が重要です。@n怒られてばかりはダメですよ。",
-   "en": ""
+   "en": "Keeping your ojousama smiling at all times is key. Getting scolded all the time won't do."
   },
   {
    "id": "sys_uranai#0125",
@@ -1000,7 +1000,7 @@
    "off": 17519,
    "bytes": 50,
    "jp": "すみませんが、今日は忙しいので相談には乗れません。",
-   "en": ""
+   "en": "Sorry, I'm busy today, so I can't give you any advice."
   },
   {
    "id": "sys_uranai#0126",
@@ -1008,7 +1008,7 @@
    "off": 17596,
    "bytes": 56,
    "jp": "失敗は成功の母と言いますが、@n失敗しすぎは解雇の元です。",
-   "en": ""
+   "en": "Failure is the mother of success, they say, but too much of it gets you fired."
   },
   {
    "id": "sys_uranai#0127",
@@ -1016,7 +1016,7 @@
    "off": 17699,
    "bytes": 70,
    "jp": "ひよこってかわいいですよね…@nナギお嬢様って@nひよこっぽくないですか？",
-   "en": ""
+   "en": "Baby chicks are cute, aren't they... Doesn't Nagi-ojousama seem a bit like a chick?"
   },
   {
    "id": "sys_uranai#0128",
@@ -1024,7 +1024,7 @@
    "off": 17816,
    "bytes": 60,
    "jp": "マリアさんって白百合って@n感じですよね！@n高嶺の花というか…",
-   "en": ""
+   "en": "Maria-san is like a white lily, isn't she! A flower on a high peak, out of reach..."
   },
   {
    "id": "sys_uranai#0129",
@@ -1032,7 +1032,7 @@
    "off": 17923,
    "bytes": 64,
    "jp": "ヒナギクって英語だと@nデイジーですよね。@nまあ、関係ないですが。",
-   "en": ""
+   "en": "\"Hinagiku\" is \"daisy\" in English, isn't it? Well, not that it matters."
   },
   {
    "id": "sys_uranai#0130",
@@ -1040,7 +1040,7 @@
    "off": 18034,
    "bytes": 44,
    "jp": "咲夜さんの関西弁、@nたまに怪しい気がします。",
-   "en": ""
+   "en": "Sakuya-san's Kansai dialect sometimes sounds a little suspect to me."
   },
   {
    "id": "sys_uranai#0131",
@@ -1048,7 +1048,7 @@
    "off": 18125,
    "bytes": 48,
    "jp": "伊澄さんの迷子具合は@n特技といってもいいですね。",
-   "en": ""
+   "en": "Isumi-san's knack for getting lost practically counts as a special skill."
   },
   {
    "id": "sys_uranai#0132",
@@ -1056,7 +1056,7 @@
    "off": 18220,
    "bytes": 56,
    "jp": "パッチワークを@n習いたければ、@nサキさんがおすすめです。",
-   "en": ""
+   "en": "If you want to learn patchwork, I recommend Saki-san."
   },
   {
    "id": "sys_uranai#0133",
@@ -1064,7 +1064,7 @@
    "off": 18323,
    "bytes": 68,
    "jp": "ＤＶＤは借りましたか？@nそろそろワタル君の所に@n新作が入る頃ですよ。",
-   "en": ""
+   "en": "Have you rented any DVDs? New releases should be arriving at Wataru-kun's shop soon."
   },
   {
    "id": "sys_uranai#0134",
@@ -1072,7 +1072,7 @@
    "off": 18438,
    "bytes": 62,
    "jp": "西沢さんが@n焼きイモを買っている時は@n声をかけてはいけません。",
-   "en": ""
+   "en": "Never call out to Nishizawa-san while she's buying roasted sweet potatoes."
   },
   {
    "id": "sys_uranai#0135",
@@ -1080,7 +1080,7 @@
    "off": 18547,
    "bytes": 70,
    "jp": "たまに瀬川さんが言っている@nドーナツ軍曹というのが@n気になりませんか？",
-   "en": ""
+   "en": "Aren't you curious about this \"Sergeant Donut\" Segawa-san mentions now and then?"
   },
   {
    "id": "sys_uranai#0136",
@@ -1088,7 +1088,7 @@
    "off": 18664,
    "bytes": 64,
    "jp": "気をつけてください！@nお金を持っていると@n桂先生に襲われますよ！",
-   "en": ""
+   "en": "Watch out! If you're carrying money, Katsura-sensei will come after you!"
   },
   {
    "id": "sys_uranai#0137",
@@ -1096,7 +1096,7 @@
    "off": 18755,
    "bytes": 84,
    "jp": "お困りですか？　お嬢様の@nちからとプライドが高いと、@nツンデレになりやすいんですよ。",
-   "en": ""
+   "en": "Need help? High Strength and Pride tend to make your ojousama Tsundere."
   },
   {
    "id": "sys_uranai#0138",
@@ -1104,7 +1104,7 @@
    "off": 18866,
    "bytes": 78,
    "jp": "お困りですか？　お嬢様の@n体力と爽やかさが高いと、@n元気になりやすいんですよ。",
-   "en": ""
+   "en": "Need help? High Stamina and Freshness tend to make your ojousama Peppy."
   },
   {
    "id": "sys_uranai#0139",
@@ -1112,7 +1112,7 @@
    "off": 18971,
    "bytes": 82,
    "jp": "お困りですか？　お嬢様の@n礼儀作法とやさしさが高いと、@n可憐になりやすいんですよ。",
-   "en": ""
+   "en": "Need help? High Etiquette and Kindness tend to make your ojousama Graceful."
   },
   {
    "id": "sys_uranai#0140",
@@ -1120,7 +1120,7 @@
    "off": 19080,
    "bytes": 84,
    "jp": "お困りですか？　お嬢様の@nかしこさとまじめさが高いと、@nクールになりやすいんですよ。",
-   "en": ""
+   "en": "Need help? High Smarts and Diligence tend to make your ojousama Cool."
   },
   {
    "id": "sys_uranai#0141",
@@ -1128,7 +1128,7 @@
    "off": 19191,
    "bytes": 78,
    "jp": "お困りですか？　お嬢様の@n表現力とあまえが高いと、@n萌えになりやすいんですよ。",
-   "en": ""
+   "en": "Need help? High Expression and Sweetness tend to make your ojousama Moe."
   },
   {
    "id": "sys_uranai#0142",
@@ -1136,7 +1136,7 @@
    "off": 19296,
    "bytes": 82,
    "jp": "お困りですか？　お嬢様の@n想像力とかわいさが高いと、@n不思議になりやすいんですよ。",
-   "en": ""
+   "en": "Need help? High Imagination and Cuteness tend to make your ojousama Mystic."
   },
   {
    "id": "sys_uranai#0143",
@@ -1144,7 +1144,7 @@
    "off": 19405,
    "bytes": 82,
    "jp": "お嬢様をツンデレにしたいのに、他の性格になる時は、@nかしこさも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Tsundere ojousama but she turns another type, raise Smarts too."
   },
   {
    "id": "sys_uranai#0144",
@@ -1152,7 +1152,7 @@
    "off": 19514,
    "bytes": 80,
    "jp": "お嬢様をツンデレにしたいのに、他の性格になる時は、@nあまえも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Tsundere ojousama but she turns another type, raise Sweetness too."
   },
   {
    "id": "sys_uranai#0145",
@@ -1160,7 +1160,7 @@
    "off": 19621,
    "bytes": 78,
    "jp": "お嬢様を元気にしたいのに、@n他の性格になる時は、@nちからも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Peppy ojousama but she turns another type, raise Strength too."
   },
   {
    "id": "sys_uranai#0146",
@@ -1168,7 +1168,7 @@
    "off": 19726,
    "bytes": 80,
    "jp": "お嬢様を元気にしたいのに、@n他の性格になる時は、@nやさしさも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Peppy ojousama but she turns another type, raise Kindness too."
   },
   {
    "id": "sys_uranai#0147",
@@ -1176,7 +1176,7 @@
    "off": 19833,
    "bytes": 80,
    "jp": "お嬢様を可憐にしたいのに、@n他の性格になる時は、@nプライドも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Graceful ojousama but she turns another type, raise Pride too."
   },
   {
    "id": "sys_uranai#0148",
@@ -1184,7 +1184,7 @@
    "off": 19940,
    "bytes": 78,
    "jp": "お嬢様を可憐にしたいのに、@n他の性格になる時は、@n表現力も上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Graceful ojousama but she turns another type, raise Expression too."
   },
   {
    "id": "sys_uranai#0149",
@@ -1192,7 +1192,7 @@
    "off": 20045,
    "bytes": 78,
    "jp": "お嬢様をクールにしたいのに、@n他の性格になる時は、@n体力も上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Cool ojousama but she turns another type, raise Stamina too."
   },
   {
    "id": "sys_uranai#0150",
@@ -1200,7 +1200,7 @@
    "off": 20150,
    "bytes": 80,
    "jp": "お嬢様をクールにしたいのに、@n他の性格になる時は、@n表現力も上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Cool ojousama but she turns another type, raise Expression too."
   },
   {
    "id": "sys_uranai#0151",
@@ -1208,7 +1208,7 @@
    "off": 20257,
    "bytes": 78,
    "jp": "お嬢様を萌えにしたいのに、@n他の性格になる時は、@n想像力も上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Moe ojousama but she turns another type, raise Imagination too."
   },
   {
    "id": "sys_uranai#0152",
@@ -1216,7 +1216,7 @@
    "off": 20362,
    "bytes": 80,
    "jp": "お嬢様を萌えにしたいのに、@n他の性格になる時は、@nかわいさも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Moe ojousama but she turns another type, raise Cuteness too."
   },
   {
    "id": "sys_uranai#0153",
@@ -1224,7 +1224,7 @@
    "off": 20469,
    "bytes": 82,
    "jp": "お嬢様を不思議にしたいのに、@n他の性格になる時は、@n礼儀作法も上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Mystic ojousama but she turns another type, raise Etiquette too."
   },
   {
    "id": "sys_uranai#0154",
@@ -1232,7 +1232,7 @@
    "off": 20578,
    "bytes": 82,
    "jp": "お嬢様を不思議にしたいのに、@n他の性格になる時は、@nまじめさも上げるといいですよ。",
-   "en": ""
+   "en": "If you want a Mystic ojousama but she turns another type, raise Diligence too."
   },
   {
    "id": "sys_uranai#0155",
@@ -1240,7 +1240,7 @@
    "off": 20687,
    "bytes": 76,
    "jp": "お元気ですか？　基本的に@nお嬢様の性格はツンデレに@nなりやすいみたいですよ。",
-   "en": ""
+   "en": "How are you doing? It seems an ojousama tends to turn Tsundere by default."
   },
   {
    "id": "sys_uranai#0156",
@@ -1248,7 +1248,7 @@
    "off": 20790,
    "bytes": 76,
    "jp": "お元気ですか？　基本的に@nお嬢様の性格を不思議に@nするのは大変みたいですよ。",
-   "en": ""
+   "en": "How are you doing? It seems making an ojousama Mystic is pretty hard."
   },
   {
    "id": "sys_uranai#0157",
@@ -1256,7 +1256,7 @@
    "off": 20893,
    "bytes": 88,
    "jp": "えーとですね、お嬢様の能力は@n合計して一定値に達していると@n上がらなくなるみたいですよ。",
-   "en": ""
+   "en": "Let's see... Your ojousama's abilities seem to stop rising at a certain total."
   },
   {
    "id": "sys_uranai#0158",
@@ -1264,7 +1264,7 @@
    "off": 21008,
    "bytes": 72,
    "jp": "プロデュースコマンドには、@n全部で１０段階の@nレベルがあるみたいですよ！",
-   "en": ""
+   "en": "It seems the produce commands have 10 levels in all!"
   },
   {
    "id": "sys_uranai#0159",
@@ -1272,7 +1272,7 @@
    "off": 21107,
    "bytes": 68,
    "jp": "プロデュースコマンドは、@n５回使うごとに@nレベルアップするんですよ！",
-   "en": ""
+   "en": "A produce command levels up every 5 times you use it!"
   },
   {
    "id": "sys_uranai#0160",
@@ -1280,7 +1280,7 @@
    "off": 21202,
    "bytes": 72,
    "jp": "プロデュースコマンドが@nレベルアップすると@n効果が高くなるみたいですよ！",
-   "en": ""
+   "en": "It seems a produce command gets more effective when it levels up!"
   },
   {
    "id": "sys_uranai#0161",
@@ -1288,7 +1288,7 @@
    "off": 21301,
    "bytes": 76,
    "jp": "プロデュースコマンドの@n成功率には、もう一段階@nゴールドがあるみたいですよ。",
-   "en": ""
+   "en": "It seems produce command success rates have one more tier: gold."
   },
   {
    "id": "sys_uranai#0162",
@@ -1296,7 +1296,7 @@
    "off": 21404,
    "bytes": 76,
    "jp": "お嬢様をプロデュースする時は、使うコマンドを絞ったほうが@n良いみたいですよ。",
-   "en": ""
+   "en": "When producing your ojousama, it seems better to narrow down which commands you use."
   },
   {
    "id": "sys_uranai#0163",
@@ -1304,7 +1304,7 @@
    "off": 21507,
    "bytes": 84,
    "jp": "ツンデレは、ちからとプライドのプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "For Tsundere, the Strength and Pride produce commands seem to turn pink more easily."
   },
   {
    "id": "sys_uranai#0164",
@@ -1312,7 +1312,7 @@
    "off": 21618,
    "bytes": 80,
    "jp": "元気は、体力と爽やかさの@nプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "For Peppy, the Stamina and Freshness produce commands seem to turn pink more easily."
   },
   {
    "id": "sys_uranai#0165",
@@ -1320,7 +1320,7 @@
    "off": 21725,
    "bytes": 84,
    "jp": "可憐は、礼儀作法とやさしさの@nプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "For Graceful, the Etiquette and Kindness produce commands seem to turn pink more easily."
   },
   {
    "id": "sys_uranai#0166",
@@ -1328,7 +1328,7 @@
    "off": 21836,
    "bytes": 84,
    "jp": "クールは、かしこさとまじめさのプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "For Cool, the Smarts and Diligence produce commands seem to turn pink more easily."
   },
   {
    "id": "sys_uranai#0167",
@@ -1336,7 +1336,7 @@
    "off": 21947,
    "bytes": 80,
    "jp": "萌えは、表現力とあまえの@nプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "For Moe, the Expression and Sweetness produce commands seem to turn pink more easily."
   },
   {
    "id": "sys_uranai#0168",
@@ -1344,7 +1344,7 @@
    "off": 22054,
    "bytes": 84,
    "jp": "不思議は、想像力とかわいさの@nプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "For Mystic, the Imagination and Cuteness produce commands seem to turn pink more easily."
   },
   {
    "id": "sys_uranai#0169",
@@ -1352,7 +1352,7 @@
    "off": 22165,
    "bytes": 84,
    "jp": "お嬢様の機嫌がいいと、@n全てのプロデュースコマンドが@nピンクになりやすいようですよ。",
-   "en": ""
+   "en": "When your ojousama's in a good mood, every produce command turns pink more easily."
   },
   {
    "id": "sys_uranai#0170",
@@ -1360,7 +1360,7 @@
    "off": 22276,
    "bytes": 68,
    "jp": "お嬢様にタッチしてあげると、@n機嫌が変わることが@nあるみたいですよ。",
-   "en": ""
+   "en": "It seems touching your ojousama can sometimes change her mood."
   },
   {
    "id": "sys_uranai#0171",
@@ -1368,7 +1368,7 @@
    "off": 22371,
    "bytes": 74,
    "jp": "そ…その…、お嬢様の胸を@nタッチするのは、やめたほうが@nいいと思いますよ…",
-   "en": ""
+   "en": "W-well... I think you'd better not touch your ojousama's chest..."
   },
   {
    "id": "sys_uranai#0172",
@@ -1376,7 +1376,7 @@
    "off": 22472,
    "bytes": 82,
    "jp": "お嬢様はタッチする以外に、@nスライドしても、リアクション@nしてくれるみたいですよ。",
-   "en": ""
+   "en": "It seems your ojousama reacts not only to touches, but to slides too."
   },
   {
    "id": "sys_uranai#0173",
@@ -1384,7 +1384,7 @@
    "off": 22581,
    "bytes": 52,
    "jp": "ここだけの話、@nお嬢様に向かって@n息を吹きかけると…",
-   "en": ""
+   "en": "Just between us, if you blow on your ojousama..."
   },
   {
    "id": "sys_uranai#0174",
@@ -1392,7 +1392,7 @@
    "off": 22660,
    "bytes": 80,
    "jp": "お嬢様から信頼されていると@n多少のタッチやスライドは@n許してくれるみたいですね。",
-   "en": ""
+   "en": "It seems if your ojousama trusts you, she'll forgive a few touches and slides."
   },
   {
    "id": "sys_uranai#0175",
@@ -1400,7 +1400,7 @@
    "off": 22767,
    "bytes": 64,
    "jp": "お嬢様に不機嫌で@n困った時には、@nアイテムを使うのが良いですよ。",
-   "en": ""
+   "en": "When your ojousama's bad mood has you stumped, using an item is a good idea."
   },
   {
    "id": "sys_uranai#0176",
@@ -1408,7 +1408,7 @@
    "off": 22878,
    "bytes": 78,
    "jp": "ゲームセンターでミニゲームを@nプレイすると、景品でアイテムがもらえるんですよ。",
-   "en": ""
+   "en": "Play minigames at the arcade and you can win items as prizes."
   },
   {
    "id": "sys_uranai#0177",
@@ -1416,7 +1416,7 @@
    "off": 23003,
    "bytes": 76,
    "jp": "ゲームセンターのミニゲームでは高評価ほど、良いアイテムが@nもらえるんですよ。",
-   "en": ""
+   "en": "In the arcade minigames, the better your rating, the better the item you get."
   },
   {
    "id": "sys_uranai#0178",
@@ -1424,7 +1424,7 @@
    "off": 23106,
    "bytes": 56,
    "jp": "お嬢様との会話は、@nとても大事です。@nさあ勇気を出して！",
-   "en": ""
+   "en": "Talking with your ojousama is very important. Come on, be brave!"
   },
   {
    "id": "sys_uranai#0179",
@@ -1432,7 +1432,7 @@
    "off": 23189,
    "bytes": 66,
    "jp": "執事としては、お嬢様と@n会話をして信頼してもらわないとダメですよ。",
-   "en": ""
+   "en": "As a butler, you have to talk with your ojousama and earn her trust."
   },
   {
    "id": "sys_uranai#0180",
@@ -1440,7 +1440,7 @@
    "off": 23282,
    "bytes": 76,
    "jp": "お呼びですか？@n天気がいいと気持ちいいですね。一緒にお昼寝なんてどうですか。",
-   "en": ""
+   "en": "You called? Nice weather feels great, doesn't it? How about a nap together?"
   },
   {
    "id": "sys_uranai#0181",
@@ -1448,7 +1448,7 @@
    "off": 23385,
    "bytes": 78,
    "jp": "ゲームをする時は、@n画面に近づきすぎないように。@n適度に休憩を取りましょうね。",
-   "en": ""
+   "en": "When you play games, don't sit too close to the screen. Take breaks now and then."
   },
   {
    "id": "sys_uranai#0182",
@@ -1456,7 +1456,7 @@
    "off": 23490,
    "bytes": 78,
    "jp": "空きビンが溜まったら@n酒屋さんに持っていきましょう。千里の道も一歩から…です！",
-   "en": ""
+   "en": "Bottles piling up? Off to the liquor store with them. Every journey starts with one step!"
   },
   {
    "id": "sys_uranai#0183",
@@ -1464,7 +1464,7 @@
    "off": 23595,
    "bytes": 60,
    "jp": "…お疲れ様です。@n気分転換にお茶でも@nいれてもらえませんか？",
-   "en": ""
+   "en": "...Good work. Could you make me some tea, for a change of pace?"
   },
   {
    "id": "sys_uranai#0184",
@@ -1472,7 +1472,7 @@
    "off": 23682,
    "bytes": 56,
    "jp": "働かざる者、食うべからず…@nですよ。頑張ってくださいね！",
-   "en": ""
+   "en": "He who does not work, neither shall he eat... as they say. Do your best!"
   },
   {
    "id": "sys_uranai#0185",
@@ -1480,7 +1480,7 @@
    "off": 23765,
    "bytes": 78,
    "jp": "執事とは…気品を保ち気高く、@n行動は常に、冷静沈着で@nいなくてはなりませんよ。",
-   "en": ""
+   "en": "A butler must stay refined and noble, and always act calm and composed."
   },
   {
    "id": "sys_uranai#0186",
@@ -1488,7 +1488,7 @@
    "off": 23870,
    "bytes": 52,
    "jp": "ストレスが溜まったら@nチョコレートなんてどうですか？",
-   "en": ""
+   "en": "When stress builds up, how about some chocolate?"
   },
   {
    "id": "sys_uranai#0187",
@@ -1496,7 +1496,7 @@
    "off": 23949,
    "bytes": 48,
    "jp": "歩きだす時は@n右足からですか？@n左足からですか？",
-   "en": ""
+   "en": "When you start walking, do you lead with your right foot? Or your left?"
   },
   {
    "id": "sys_uranai#0188",
@@ -1504,7 +1504,7 @@
    "off": 24024,
    "bytes": 56,
    "jp": "僕の事、忘れてませんよね？@nたまには呼んでくださいね…。",
-   "en": ""
+   "en": "You haven't forgotten about me, have you? Call me once in a while..."
   },
   {
    "id": "sys_uranai#0189",
@@ -1512,7 +1512,7 @@
    "off": 24107,
    "bytes": 56,
    "jp": "折角ですから@n一発芸でもみせてください。@n期待してます！",
-   "en": ""
+   "en": "Since we're here, show me a party trick. I'm looking forward to it!"
   },
   {
    "id": "sys_uranai#0190",
@@ -1520,7 +1520,7 @@
    "off": 24190,
    "bytes": 58,
    "jp": "たまには窓の外でも眺めて、@nのんびりするのもいいものです。",
-   "en": ""
+   "en": "Sometimes it's nice to just gaze out the window and relax."
   },
   {
    "id": "sys_uranai#0191",
@@ -1528,7 +1528,7 @@
    "off": 24275,
    "bytes": 74,
    "jp": "どうしても思い出せない事が@nあるとしても、@nどうせ大した事じゃないですよ。",
-   "en": ""
+   "en": "Even if there's something you just can't remember, it's probably nothing important."
   },
   {
    "id": "sys_uranai#0192",
@@ -1536,7 +1536,7 @@
    "off": 24376,
    "bytes": 80,
    "jp": "お茶を切らしてしまうのは@n執事としてなってません。@n超高速で買ってきてください。",
-   "en": ""
+   "en": "Running out of tea is unworthy of a butler. Go buy some at super high speed."
   },
   {
    "id": "sys_uranai#0193",
@@ -1544,7 +1544,7 @@
    "off": 24483,
    "bytes": 56,
    "jp": "たまには趣向を変えて、和装で@n執事…なんてどうでしょう？",
-   "en": ""
+   "en": "How about changing things up for once and being a butler in kimono?"
   },
   {
    "id": "sys_uranai#0194",
@@ -1552,7 +1552,7 @@
    "off": 24566,
    "bytes": 70,
    "jp": "こうやって出てくるの@n結構大変なんですから、@n遊びならやめてください。",
-   "en": ""
+   "en": "Coming out like this is pretty hard work, you know, so please don't call me just for fun."
   },
   {
    "id": "sys_uranai#0195",
@@ -1560,7 +1560,7 @@
    "off": 24663,
    "bytes": 76,
    "jp": "疲れをほぐすには、@nゆっくりとお風呂に入って@n手足を揉みほぐすといいですよ。",
-   "en": ""
+   "en": "To ease your fatigue, take a long, slow bath and massage your arms and legs."
   },
   {
    "id": "sys_uranai#0196",
@@ -1568,7 +1568,7 @@
    "off": 24766,
    "bytes": 84,
    "jp": "リボンタイが曲がってます。@n執事は主の所有物ですよ。@n格好には気をつけてくださいね。",
-   "en": ""
+   "en": "Your ribbon tie is crooked. A butler belongs to his master. Mind your appearance."
   },
   {
    "id": "sys_uranai#0197",
@@ -1576,7 +1576,7 @@
    "off": 24877,
    "bytes": 72,
    "jp": "お嬢様のワガママをきくのも@n仕事のうちです。@n女装の頼みも笑顔でですよ。",
-   "en": ""
+   "en": "Your ojousama's whims come with the job. Smile even if she asks you to cross-dress."
   },
   {
    "id": "sys_uranai#0198",
@@ -1584,7 +1584,7 @@
    "off": 24976,
    "bytes": 66,
    "jp": "新聞紙を身体に巻くと@n体温を逃さないので@n生存の確率が上がります。",
-   "en": ""
+   "en": "Wrapping newspaper around your body keeps in body heat, so your odds of survival go up."
   },
   {
    "id": "sys_uranai#0199",
@@ -1592,7 +1592,7 @@
    "off": 25069,
    "bytes": 90,
    "jp": "人生、楽もあれば苦もあります。深く考えず、毎日を楽しく過ごすのが、きっと１番いいですよね。",
-   "en": ""
+   "en": "Life has its ups and downs. Don't overthink it. Enjoying every day is surely best."
   },
   {
    "id": "sys_uranai#0200",
@@ -1600,7 +1600,7 @@
    "off": 25186,
    "bytes": 84,
    "jp": "朝起きたら、歯磨きを忘れては@nいけません。身奇麗にするのは@n執事のたしなみですから。",
-   "en": ""
+   "en": "When you get up, don't forget to brush your teeth. Keeping neat is a butler's duty."
   },
   {
    "id": "sys_uranai#0201",
@@ -1608,7 +1608,7 @@
    "off": 25297,
    "bytes": 38,
    "jp": "綾崎ハヤテです。@nあ…ご存じでしたか。",
-   "en": ""
+   "en": "I'm Hayate Ayasaki. Oh... you knew already?"
   },
   {
    "id": "sys_uranai#0202",
@@ -1616,7 +1616,7 @@
    "off": 25362,
    "bytes": 76,
    "jp": "今日のラッキーアイテムは@n猫です。あ、世間一般でいう@nところの猫ですからね！",
-   "en": ""
+   "en": "Today's lucky item is a cat. Ah, I mean a cat in the usual sense of the word!"
   },
   {
    "id": "sys_uranai#0203",
@@ -1624,7 +1624,7 @@
    "off": 25465,
    "bytes": 46,
    "jp": "充電切れには@n注意が必要です。@n電気は大切に！",
-   "en": ""
+   "en": "Watch out for dead batteries. Use electricity wisely!"
   },
   {
    "id": "sys_uranai#0204",
@@ -1632,7 +1632,7 @@
    "off": 25538,
    "bytes": 48,
    "jp": "たまにはお嬢様とお散歩して@nみたらどうでしょう。",
-   "en": ""
+   "en": "How about taking a walk with your ojousama now and then?"
   },
   {
    "id": "sys_uranai#0205",
@@ -1640,7 +1640,7 @@
    "off": 25613,
    "bytes": 60,
    "jp": "お困りですね？@nアップルティーを飲むと@n心が落ち着きますよ。",
-   "en": ""
+   "en": "You're in a bind, huh? Drinking apple tea will calm your heart."
   },
   {
    "id": "sys_uranai#0206",
@@ -1648,7 +1648,7 @@
    "off": 25700,
    "bytes": 76,
    "jp": "そうですね…高い所からの@n夜景とか見せてあげると@nいいんじゃないでしょうか？",
-   "en": ""
+   "en": "Let's see... How about showing her a night view from somewhere high?"
   },
   {
    "id": "sys_uranai#0207",
@@ -1656,7 +1656,7 @@
    "off": 25803,
    "bytes": 48,
    "jp": "大丈夫！@n意外とテキトーでも@n何とかなりますよ！",
-   "en": ""
+   "en": "Don't worry! Even winging it works out, surprisingly!"
   },
   {
    "id": "sys_uranai#0208",
@@ -1664,7 +1664,7 @@
    "off": 25878,
    "bytes": 74,
    "jp": "ご機嫌をとるには、やっぱり@n甘いものが基本です。@nバナナも悪くありません。",
-   "en": ""
+   "en": "To get on her good side, sweets are the basics. Bananas aren't bad either."
   },
   {
    "id": "sys_uranai#0209",
@@ -1672,7 +1672,7 @@
    "off": 25979,
    "bytes": 52,
    "jp": "大丈夫です。@nがんばっていれば@nだいたい報われます！",
-   "en": ""
+   "en": "It's OK. If you keep at it, it mostly pays off!"
   },
   {
    "id": "sys_uranai#0210",
@@ -1680,7 +1680,7 @@
    "off": 26058,
    "bytes": 40,
    "jp": "ちょっと取込中なので@n後にしてください。",
-   "en": ""
+   "en": "I'm a little tied up right now, so please come back later."
   },
   {
    "id": "sys_uranai#0211",
@@ -1688,7 +1688,7 @@
    "off": 26145,
    "bytes": 54,
    "jp": "煮詰まってるようですね。@nたまにはお休みも必要ですよ。",
-   "en": ""
+   "en": "Looks like you're at your wit's end. You need a break now and then."
   },
   {
    "id": "sys_uranai#0212",
@@ -1696,7 +1696,7 @@
    "off": 26226,
    "bytes": 48,
    "jp": "笑いの基本は@nやっぱり繰り返しだと@n思うんです。",
-   "en": ""
+   "en": "I think the foundation of comedy is repetition, after all."
   },
   {
    "id": "sys_uranai#0213",
@@ -1704,7 +1704,7 @@
    "off": 26301,
    "bytes": 58,
    "jp": "お呼びでしょうか？@n出番をいただき@nありがとうございます！",
-   "en": ""
+   "en": "You called? Thank you for giving me some screen time!"
   },
   {
    "id": "sys_uranai#0214",
@@ -1712,7 +1712,7 @@
    "off": 26386,
    "bytes": 50,
    "jp": "ハヤテヘルプコールですね？@nお役に立てて光栄です！",
-   "en": ""
+   "en": "This is the Hayate Help Call, right? I'm honored to be of help!"
   },
   {
    "id": "sys_uranai#0215",
@@ -1720,7 +1720,7 @@
    "off": 26463,
    "bytes": 46,
    "jp": "たまにはお嬢様と@nビーチバレーはどうでしょう。",
-   "en": ""
+   "en": "How about some beach volleyball with your ojousama for a change?"
   },
   {
    "id": "sys_uranai#0216",
@@ -1728,7 +1728,7 @@
    "off": 26536,
    "bytes": 58,
    "jp": "執事たるもの体が資本です。@nきちんと栄養をとりましょうね。",
-   "en": ""
+   "en": "A butler's body is his capital. Be sure to eat right."
   },
   {
    "id": "sys_uranai#0217",
@@ -1736,7 +1736,7 @@
    "off": 26621,
    "bytes": 22,
    "jp": "フグには毒があります。",
-   "en": ""
+   "en": "Blowfish are poisonous."
   },
   {
    "id": "sys_uranai#0218",
@@ -1744,7 +1744,7 @@
    "off": 26670,
    "bytes": 42,
    "jp": "正直なだけでは@n世間は渡っていけませんよ？",
-   "en": ""
+   "en": "Honesty alone won't get you through life, you know?"
   },
   {
    "id": "sys_uranai#0219",
@@ -1752,7 +1752,7 @@
    "off": 26739,
    "bytes": 40,
    "jp": "執事って@n早死にしそうな@n職業ですよね？",
-   "en": ""
+   "en": "Being a butler seems like a job that'd get you killed young, doesn't it?"
   },
   {
    "id": "sys_uranai#0220",
@@ -1760,7 +1760,7 @@
    "off": 26806,
    "bytes": 48,
    "jp": "栄養ドリンクの@n連続服用は@nおすすめできません。",
-   "en": ""
+   "en": "I don't recommend chugging energy drinks one after another."
   },
   {
    "id": "sys_uranai#0221",
@@ -1768,7 +1768,7 @@
    "off": 26881,
    "bytes": 22,
    "jp": "僕も花粉は@n嫌いです。",
-   "en": ""
+   "en": "I hate pollen too."
   },
   {
    "id": "sys_uranai#0222",
@@ -1776,7 +1776,7 @@
    "off": 26930,
    "bytes": 38,
    "jp": "ネットの検索には@nコツがあるんですよ。",
-   "en": ""
+   "en": "There's a knack to searching the Net, you know."
   },
   {
    "id": "sys_uranai#0223",
@@ -1784,7 +1784,7 @@
    "off": 26995,
    "bytes": 56,
    "jp": "そんなところに@nシールを貼ると@n後ではがすの大変ですよ？",
-   "en": ""
+   "en": "Put a sticker there and it'll be a pain to peel off later, you know?"
   },
   {
    "id": "sys_uranai#0224",
@@ -1792,7 +1792,7 @@
    "off": 27078,
    "bytes": 34,
    "jp": "水と安全は@nタダじゃないんですよ？",
-   "en": ""
+   "en": "Water and safety aren't free, you know?"
   },
   {
    "id": "sys_uranai#0225",
@@ -1800,7 +1800,7 @@
    "off": 27139,
    "bytes": 50,
    "jp": "いける、いける！@n思い切って@nやっちゃいましょう！",
-   "en": ""
+   "en": "You can do it, you can do it! Go for it!"
   },
   {
    "id": "sys_uranai#0226",
@@ -1808,7 +1808,7 @@
    "off": 27216,
    "bytes": 18,
    "jp": "真実はひとつです！",
-   "en": ""
+   "en": "There is only one truth!"
   },
   {
    "id": "sys_uranai#0227",
@@ -1816,7 +1816,7 @@
    "off": 27261,
    "bytes": 36,
    "jp": "ウソをつく時は@nウマくつけ、ですよ！",
-   "en": ""
+   "en": "If you're going to lie, lie well!"
   },
   {
    "id": "sys_uranai#0228",
@@ -1824,7 +1824,7 @@
    "off": 27324,
    "bytes": 36,
    "jp": "サウナは１回@n１０分程度が目安です。",
-   "en": ""
+   "en": "For a sauna, about 10 minutes at a time is the rule of thumb."
   },
   {
    "id": "sys_uranai#0229",
@@ -1832,7 +1832,7 @@
    "off": 27387,
    "bytes": 28,
    "jp": "干した柿も@n美味しいですよ？",
-   "en": ""
+   "en": "Dried persimmons are tasty too, you know?"
   },
   {
    "id": "sys_uranai#0230",
@@ -1840,7 +1840,7 @@
    "off": 27442,
    "bytes": 46,
    "jp": "落ち着いて！@n落ち着いて@n素数を数えましょう！",
-   "en": ""
+   "en": "Calm down! Calm down and count prime numbers!"
   },
   {
    "id": "sys_uranai#0231",
@@ -1848,7 +1848,7 @@
    "off": 27515,
    "bytes": 30,
    "jp": "グチなら@n聞きたくありません。",
-   "en": ""
+   "en": "I don't want to hear any complaining."
   },
   {
    "id": "sys_uranai#0232",
@@ -1856,7 +1856,7 @@
    "off": 27572,
    "bytes": 24,
    "jp": "当たって砕けろ、ですよ！",
-   "en": ""
+   "en": "Go for broke!"
   },
   {
    "id": "sys_uranai#0233",
@@ -1864,7 +1864,7 @@
    "off": 27623,
    "bytes": 34,
    "jp": "キュウリに蜂蜜で@nメロン味ですよ！",
-   "en": ""
+   "en": "Cucumber with honey tastes like melon!"
   },
   {
    "id": "sys_uranai#0234",
@@ -1872,7 +1872,7 @@
    "off": 27684,
    "bytes": 36,
    "jp": "プリンにしょうゆで@nウニの味ですよ！",
-   "en": ""
+   "en": "Pudding with soy sauce tastes like sea urchin!"
   },
   {
    "id": "sys_uranai#0235",
@@ -1880,7 +1880,7 @@
    "off": 27747,
    "bytes": 40,
    "jp": "すき焼きの基本は@nやっぱり豚肉ですよね。",
-   "en": ""
+   "en": "For sukiyaki, pork is the basic choice, isn't it?"
   }
  ]
 }

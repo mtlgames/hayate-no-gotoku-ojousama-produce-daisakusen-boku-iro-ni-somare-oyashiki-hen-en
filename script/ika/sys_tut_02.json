@@ -16,7 +16,7 @@
    "off": 274,
    "bytes": 80,
    "jp": "ここでは、現在のお嬢様の実力がどれくらいなのかが分かるようになっているんですよ。",
-   "en": ""
+   "en": "Here you can see just how strong your ojousama is right now."
   },
   {
    "id": "sys_tut_02#0003",
@@ -32,7 +32,7 @@
    "off": 434,
    "bytes": 46,
    "jp": "左画面にはお嬢様の属性や@n現在いるファンの数、",
-   "en": ""
+   "en": "The left screen shows your ojousama's type and how many fans she has now,"
   },
   {
    "id": "sys_tut_02#0005",
@@ -48,7 +48,7 @@
    "off": 530,
    "bytes": 84,
    "jp": "右画面にはパラメーターの高さや現在のコーディネイトについての情報が表示されています。",
-   "en": ""
+   "en": "and the right screen shows her parameter levels and current outfit details."
   },
   {
    "id": "sys_tut_02#0007",
@@ -64,7 +64,7 @@
    "off": 640,
    "bytes": 80,
    "jp": "パラメーターは高ければ@n高いほど、コンテストにおいて@n強い力を発揮するでしょう。",
-   "en": ""
+   "en": "The higher her parameters, the more power she'll show in a contest."
   },
   {
    "id": "sys_tut_02#0009",
@@ -80,7 +80,7 @@
    "off": 770,
    "bytes": 54,
    "jp": "コンテストで勝つためには、@n自己管理は徹底的に…です！",
-   "en": ""
+   "en": "To win contests, keep thorough track of her condition...!"
   }
  ]
 }
