@@ -1,0 +1,27 @@
+id	en	src	clear	paper	box	font	xscale	track	align	dy	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+logo_net_cut		Bg/network_bg_m:m	76,25,114,16	0:f															ネットワークメニュー (katakana reading under NETWORK MENU, removed)
+logo_pw_cut		Bg/network_pass_obj_m:c02	42,27,62,13	0															パスワード (katakana reading under PASSWORD, removed)
+logo_pw_ring		Bg/network_pass_obj_m:c02	45,27,53,1	0:2															(regrown ring under the letters)
+logo_pw_shadow		Bg/network_pass_obj_m:c02	46,28,53,2	0:1															(regrown shadow under the letters)
+enter_bg_a		Bg/network_pass_obj_m:c03	4,0,14,25	0															パスワードヲ入カシロ！ (backdrop)
+enter_bg_b		Bg/network_pass_obj_m:c03	18,0,174,17	0															(backdrop above the panel edge)
+enter_bg_c		Bg/network_pass_obj_m:c03	18,17,174,2	0:7															(panel top edge)
+enter_bg_d		Bg/network_pass_obj_m:c03	18,19,174,1	0:4															(panel edge shade)
+enter_bg_e		Bg/network_pass_obj_m:c03	18,20,174,5	0:e															(panel cream)
+enter_text	ENTER PASSWORD!	Bg/network_pass_obj_m:c03			4,3,172,18	LilitaOne-Regular.ttf@18	0.97	1			0:7	0:b,0:b	0:f,0:f,0:2	0:1	0,2				パスワードヲ入カシロ！
+item_c03	Versus Mode	Bg/network_obj_m:c03	0,0,96,32	0	0,6,96,22	LilitaOne-Regular.ttf@16	0.9				3:6	3:a	3:f,3:f,3:2	3:9	0,2				対戦モード
+item_c04	Versus Mode	Bg/network_obj_m:c04	14,2,98,26	under:6	15,3,96,24	LilitaOne-Regular.ttf@16	0.9				3:6	3:a	3:f,3:f,3:2						対戦モード
+item_c05	Manage Data	Bg/network_obj_m:c05	0,0,88,24	0	0,2,88,22	LilitaOne-Regular.ttf@16	0.83				3:3	3:7	3:f,3:f,3:2	3:9	0,2				データ管理
+item_c06	Manage Data	Bg/network_obj_m:c06	18,2,90,26	under:8	19,3,88,24	LilitaOne-Regular.ttf@16	0.83				3:3	3:7	3:f,3:f,3:2						データ管理
+item_c07	Get Data	Bg/network_obj_m:c07	0,0,104,24	0	0,2,104,22	LilitaOne-Regular.ttf@16	1.0				3:5	3:8	3:f,3:f,3:2	3:9	0,2				データゲット
+item_c08	Get Data	Bg/network_obj_m:c08	10,2,106,26	under:8	11,3,104,24	LilitaOne-Regular.ttf@16	1.0				3:5	3:8	3:f,3:f,3:2						データゲット
+item_c11	Enter Password	Bg/network_obj_m:c11	0,0,120,24	0	0,2,120,22	LilitaOne-Regular.ttf@16	0.98				4:7	4:9	4:f,4:f,4:3	4:1	0,2				パスワード入力
+item_c12	Enter Password	Bg/network_obj_m:c12	13,2,122,26	under:10	14,3,120,24	LilitaOne-Regular.ttf@16	0.98				4:7	4:9	4:f,4:f,4:3						パスワード入力
+item_c15	Receive Data	Bg/network_obj_m:c15	0,0,88,24	0	0,2,88,22	LilitaOne-Regular.ttf@16	0.83				4:b	4:d	4:f,4:f,4:3	4:1	0,2				データ受信
+item_c16	Receive Data	Bg/network_obj_m:c16	42,2,90,26	under:8	43,3,88,24	LilitaOne-Regular.ttf@16	0.83				4:b	4:d	4:f,4:f,4:3						データ受信
+back_c17	Back	Bg/network_obj_m:c17	0,0,48,28	under:4	4,3,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				戻る
+back_c18	Back	Bg/network_obj_m:c18	0,0,48,26	under:4	4,2,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				戻る
+back_c19	Back	Bg/network_obj_m:c19	0,0,48,28	under:4	4,3,40,15	button	0.8				1:8	1:4	1:1,1:c	1:d	0,2				戻る
+ok_c20	OK	Bg/network_obj_m:c20	0,0,48,28	under:4	4,3,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
+ok_c21	OK	Bg/network_obj_m:c21	0,0,48,26	under:4	4,2,40,15	button	1				0:8	0:4	0:1,0:c	0:d	0,2				決定
+ok_c22	OK	Bg/network_obj_m:c22	0,0,48,28	under:4	4,3,40,15	button	1				1:8	1:4	1:1,1:c	1:d	0,2				決定

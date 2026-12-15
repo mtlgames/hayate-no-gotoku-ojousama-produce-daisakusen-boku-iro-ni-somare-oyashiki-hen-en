@@ -1,0 +1,81 @@
+id	en	src	clear	paper	box	font	xscale	track	align	dy	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+pill_tsundere	Tsundere	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,66,82,12	1:5	11,67,76,9	TitanOne-Regular.ttf@11	1		l		1:1								ツンデレ
+pill_peppy	Peppy	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,86,82,12	1:c	11,87,76,9	TitanOne-Regular.ttf@11	1		l		1:8								元気
+pill_graceful	Graceful	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,106,82,12	2:4	11,107,76,9	TitanOne-Regular.ttf@11	1		l		2:1								可憐
+pill_cool	Cool	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,126,82,12	2:b	11,127,76,9	TitanOne-Regular.ttf@11	1		l		2:8								クール
+pill_moe	Moe	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,146,82,12	3:4	11,147,76,9	TitanOne-Regular.ttf@11	1		l		3:1								萌え
+pill_mystic	Mystic	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,166,82,12	3:c	11,167,76,9	TitanOne-Regular.ttf@11	1		l		3:8								不思議
+name_bg_8_8		Bg/contest_res_bg_s1:m	8,8,16,1	0:a															名前 (backdrop row)
+name_bg_8_24		Bg/contest_res_bg_s1:m	24,8,17,1	0:c															名前 (backdrop row)
+name_bg_9_8		Bg/contest_res_bg_s1:m	8,9,16,1	0:9															名前 (backdrop row)
+name_bg_9_24		Bg/contest_res_bg_s1:m	24,9,17,1	0:c															名前 (backdrop row)
+name_bg_10_8		Bg/contest_res_bg_s1:m	8,10,16,1	0:9															名前 (backdrop row)
+name_bg_10_24		Bg/contest_res_bg_s1:m	24,10,17,1	0:c															名前 (backdrop row)
+name_bg_11_8		Bg/contest_res_bg_s1:m	8,11,16,1	0:9															名前 (backdrop row)
+name_bg_11_24		Bg/contest_res_bg_s1:m	24,11,17,1	0:c															名前 (backdrop row)
+name_bg_12_8		Bg/contest_res_bg_s1:m	8,12,16,1	0:9															名前 (backdrop row)
+name_bg_12_24		Bg/contest_res_bg_s1:m	24,12,17,1	0:c															名前 (backdrop row)
+name_bg_13_8		Bg/contest_res_bg_s1:m	8,13,16,1	0:5															名前 (backdrop row)
+name_bg_13_24		Bg/contest_res_bg_s1:m	24,13,17,1	0:7															名前 (backdrop row)
+name_bg_14_8		Bg/contest_res_bg_s1:m	8,14,16,1	0:3															名前 (backdrop row)
+name_bg_14_24		Bg/contest_res_bg_s1:m	24,14,17,1	0:3															名前 (backdrop row)
+name_bg_15_8		Bg/contest_res_bg_s1:m	8,15,16,1	0:7															名前 (backdrop row)
+name_bg_15_24		Bg/contest_res_bg_s1:m	24,15,17,1	0:7															名前 (backdrop row)
+name_bg_16_8		Bg/contest_res_bg_s1:m	8,16,16,1	0:b															名前 (backdrop row)
+name_bg_16_24		Bg/contest_res_bg_s1:m	24,16,17,1	0:b															名前 (backdrop row)
+name_bg_17_8		Bg/contest_res_bg_s1:m	8,17,16,1	0:d															名前 (backdrop row)
+name_bg_17_24		Bg/contest_res_bg_s1:m	24,17,17,1	0:d															名前 (backdrop row)
+name_bg_18_8		Bg/contest_res_bg_s1:m	8,18,16,1	0:a															名前 (backdrop row)
+name_bg_18_24		Bg/contest_res_bg_s1:m	24,18,17,1	0:e															名前 (backdrop row)
+name_bg_19_8		Bg/contest_res_bg_s1:m	8,19,16,1	0:9															名前 (backdrop row)
+name_bg_19_24		Bg/contest_res_bg_s1:m	24,19,17,1	0:f															名前 (backdrop row)
+name_bg_20_8		Bg/contest_res_bg_s1:m	8,20,16,1	0:9															名前 (backdrop row)
+name_bg_20_24		Bg/contest_res_bg_s1:m	24,20,17,1	0:f															名前 (backdrop row)
+name_bg_21_8		Bg/contest_res_bg_s1:m	8,21,16,1	0:9															名前 (backdrop row)
+name_bg_21_24		Bg/contest_res_bg_s1:m	24,21,17,1	0:f															名前 (backdrop row)
+name_bg_22_8		Bg/contest_res_bg_s1:m	8,22,16,1	0:9															名前 (backdrop row)
+name_bg_22_24		Bg/contest_res_bg_s1:m	24,22,17,1	0:f															名前 (backdrop row)
+name_bg_23_8		Bg/contest_res_bg_s1:m	8,23,16,1	0:9															名前 (backdrop row)
+name_bg_23_24		Bg/contest_res_bg_s1:m	24,23,17,1	0:f															名前 (backdrop row)
+name_bg_24_8		Bg/contest_res_bg_s1:m	8,24,16,1	0:9															名前 (backdrop row)
+name_bg_24_24		Bg/contest_res_bg_s1:m	24,24,17,1	0:c															名前 (backdrop row)
+name_bg_25_8		Bg/contest_res_bg_s1:m	8,25,16,1	0:9															名前 (backdrop row)
+name_bg_25_24		Bg/contest_res_bg_s1:m	24,25,17,1	0:9															名前 (backdrop row)
+name_bg_26_8		Bg/contest_res_bg_s1:m	8,26,16,1	0:9															名前 (backdrop row)
+name_bg_26_24		Bg/contest_res_bg_s1:m	24,26,17,1	0:9															名前 (backdrop row)
+name_label	Name	Bg/contest_res_bg_s1:m			8,10,33,12	LilitaOne-Regular.ttf@11	1				0:f		0:6,0:6	0:2	0,2				名前
+sub_s1	Contest Result	Bg/contest_res_bg_s1:m	120,21,68,9	0:f	120,21,68,9	LiberationSans-Bold.ttf@10	0.92				0:6	0:9							コンテスト結果
+sub_s3	Contest Results	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s3	85,26,85,9	4:f	85,26,85,9	LiberationSans-Bold.ttf@10	1				4:6	4:a							対戦コンテスト結果
+next_c01	Next	Bg/contest_res_obj_m:c01	0,0,48,30	under:4	4,3,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				進む
+next_c02	Next	Bg/contest_res_obj_m:c02	0,0,48,30	under:4	4,3,40,15	button	0.8				0:8	0:4	0:1,0:c	0:d	0,2				進む
+next_c03	Next	Bg/contest_res_obj_m:c03	0,0,48,30	under:4	4,3,40,15	button	0.8				1:8	1:4	1:1,1:c	1:d	0,2				進む
+round_c04	Rd.	Bg/contest_res_obj_m:c04	0,0,24,24	0	0,5,24,14	LilitaOne-Regular.ttf@14	0.85				6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						第
+round_c05		Bg/contest_res_obj_m:c05	0,0,24,24	0															回 (blank: the round number follows Rd.)
+head_c17	Ojousama Contest	Bg/contest_res_obj_m:c17	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	0.8				6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						お嬢様コンテスト
+head_c18	Free Contest	Bg/contest_res_obj_m:c18	0,0,104,24	0	0,5,104,14	LilitaOne-Regular.ttf@14	1				6:5	6:1,6:1,6:1,6:1,6:2,6:2,6:4,6:4	6:f,6:f,6:3						フリーコンテスト
+name_m_c21	Nagi	Bg/contest_res_obj_m:c21	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						三千院 ナギ
+name_m_c22	Maria	Bg/contest_res_obj_m:c22	0,0,56,24	0	0,7,56,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						マリア
+name_m_c23	Hinagiku	Bg/contest_res_obj_m:c23	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						桂 ヒナギク
+name_m_c24	Sakuya	Bg/contest_res_obj_m:c24	0,0,80,24	0	0,7,80,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						愛沢 咲夜
+name_m_c25	Isumi	Bg/contest_res_obj_m:c25	0,0,96,24	0	0,7,96,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						鷺ノ宮 伊澄
+name_m_c26	Saki	Bg/contest_res_obj_m:c26	0,0,80,24	0	0,7,80,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						貴嶋 サキ
+name_m_c27	Wataru	Bg/contest_res_obj_m:c27	0,0,80,24	0	0,7,80,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						橘 ワタル
+name_m_c28	Ayumu	Bg/contest_res_obj_m:c28	0,0,64,24	0	0,7,64,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						西沢 歩
+name_m_c29	Izumi	Bg/contest_res_obj_m:c29	0,0,64,24	0	0,7,64,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						瀬川 泉
+name_m_c30	Yukiji	Bg/contest_res_obj_m:c30	0,0,64,24	0	0,7,64,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						桂 雪路
+name_m_c31	Hermione	Bg/contest_res_obj_m:c31	0,0,120,24	0	0,7,120,12	LilitaOne-Regular.ttf@16	1				2:1		2:7,2:7						ハーマイオニー
+name_s_c25	Nagi	Bg/contest_res_obj_s:c25	0,0,72,16	0	0,3,72,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						三千院 ナギ
+name_s_c26	Maria	Bg/contest_res_obj_s:c26	0,0,40,16	0	0,3,40,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						マリア
+name_s_c27	Hinagiku	Bg/contest_res_obj_s:c27	0,0,72,16	0	0,3,72,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						桂 ヒナギク
+name_s_c28	Sakuya	Bg/contest_res_obj_s:c28	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						愛沢 咲夜
+name_s_c29	Isumi	Bg/contest_res_obj_s:c29	0,0,72,16	0	0,3,72,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						鷺ノ宮 伊澄
+name_s_c30	Saki	Bg/contest_res_obj_s:c30	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						貴嶋 サキ
+name_s_c31	Wataru	Bg/contest_res_obj_s:c31	0,0,64,16	0	0,3,64,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						橘 ワタル
+name_s_c32	Ayumu	Bg/contest_res_obj_s:c32	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						西沢 歩
+name_s_c33	Izumi	Bg/contest_res_obj_s:c33	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						瀬川 泉
+name_s_c34	Yukiji	Bg/contest_res_obj_s:c34	0,0,48,16	0	0,3,48,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						桂 雪路
+name_s_c35	Hermione	Bg/contest_res_obj_s:c35	0,0,96,16	0	0,3,96,8	LilitaOne-Regular.ttf@12	1				1:1		1:7,1:7						ハーマイオニー
+unit_c12		Bg/contest_res_obj_s:c12	0,0,16,16	0															人
+unit_c24		Bg/contest_res_obj_s:c24	0,0,16,16	0															人
+col_c36	Now	Bg/contest_res_obj_s:c36	0,0,32,16	0	0,3,32,9	LilitaOne-Regular.ttf@12	1				0:f		0:9,0:7	0:4	0,2				今回
+col_c37	Total	Bg/contest_res_obj_s:c37	0,0,32,16	0	0,3,32,9	LilitaOne-Regular.ttf@10	1				0:f		0:7	0:4	0,2				累計

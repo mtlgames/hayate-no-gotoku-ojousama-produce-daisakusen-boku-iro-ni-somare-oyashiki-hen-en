@@ -1,0 +1,16 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	dy
+next_00	NEXT	Bg/contest_place_obj:c00	@-20,-18,40,24	under:4	@-18,-16,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				進む	1
+next_01	NEXT	Bg/contest_place_obj:c01	@-20,-18,40,24	under:4	@-18,-14,36,16	button-s	0.85	1:8	1:6	1:1,1:c	1:d	0,2				進む	1
+next_02	NEXT	Bg/contest_place_obj:c02	@-20,-18,40,24	under:4	@-18,-16,36,16	button-s	0.85	2:8	2:6	2:1,2:c	2:d	0,2				進む	1
+place_03	Contest Venue	Bg/contest_place_obj:c03	0,0,136,32	0	2,2,132,28	TitanOne-Regular.ttf@21	0.75	0:4	0:d,0:b	0:f,0:f,0:1,0:1						コンテスト会場	0
+place_06	Hakuo Academy	Bg/contest_place_obj:c06	0,0,144,40	0	2,2,140,36	TitanOne-Regular.ttf@21	0.75	0:4	0:d,0:b	0:f,0:f,0:1,0:1						白皇学院	0
+place_07	Auditorium	Bg/contest_place_obj:c07	0,0,80,40	0	2,2,76,36	TitanOne-Regular.ttf@14	0.75	0:4	0:d,0:b	0:f,0:f,0:1,0:1						講堂	0
+place_08	Grand Hall	Bg/contest_place_obj:c08	0,0,112,40	0	2,2,108,36	TitanOne-Regular.ttf@24	0.75	0:4	0:d,0:b	0:f,0:f,0:1,0:1						大講堂	0
+place_09	Event	Bg/contest_place_obj:c09	0,0,144,40	0	2,2,140,36	TitanOne-Regular.ttf@33	0.9	0:4	0:d,0:b	0:f,0:f,0:1,0:1						イベント	0
+place_10	Stage	Bg/contest_place_obj:c10	0,0,144,40	0	2,2,140,36	TitanOne-Regular.ttf@33	0.9	0:4	0:d,0:b	0:f,0:f,0:1,0:1						ステージ	0
+place_11	Maya's	Bg/contest_place_obj:c11	0,0,112,40	0	2,2,108,36	TitanOne-Regular.ttf@33	0.8	0:4	0:d,0:b	0:f,0:f,0:1,0:1						マヤの	0
+place_12	Spaceship	Bg/contest_place_obj:c12	0,0,112,40	0	2,2,108,36	TitanOne-Regular.ttf@24	0.75	0:4	0:d,0:b	0:f,0:f,0:1,0:1						宇宙船	0
+place_13	Alexan	Bg/contest_place_obj:c13	0,0,176,40	0	2,2,172,36	TitanOne-Regular.ttf@33	0.9	0:4	0:d,0:b	0:f,0:f,0:1,0:1						アレキサン	0
+place_14	Marco Church	Bg/contest_place_obj:c14	0,0,176,40	0	2,2,172,36	TitanOne-Regular.ttf@30	0.75	0:4	0:d,0:b	0:f,0:f,0:1,0:1						マルコ教会	0
+place_15	NagiNagi	Bg/contest_place_obj:c15	0,0,144,40	0	2,2,140,36	TitanOne-Regular.ttf@33	0.8	0:4	0:d,0:b	0:f,0:f,0:1,0:1						ナギナギ	0
+place_16	Land	Bg/contest_place_obj:c16	0,0,104,40	0	2,2,100,36	TitanOne-Regular.ttf@33	0.9	0:4	0:d,0:b	0:f,0:f,0:1,0:1						ランド	0

@@ -325,6 +325,11 @@ def primary(files, key):
     return Char(key + ".NCGR", g)
 
 
+# Maps that have an NCGR of their own but draw with another bank's tiles; their own "m" view is garbage and unused.
+# shop_bg_s1.NSCR is the dress-shop buy screen, drawn with shop_bg_s0 tiles (its own view overflows 1024 tiles).
+FOREIGN_MAPS = {"Bg/shop_bg_s1": "Bg/shop_bg_s0"}
+
+
 def views_of(files, key):
     """Every view id that draws from ASSET's tiles: all cells of its NCER, its NSCR and borrowed maps."""
     stem = key.split("/")[-1]
@@ -333,12 +338,13 @@ def views_of(files, key):
     if ncer:
         count = struct.unpack_from("<H", ncer, 24)[0]
         out += [f"c{i:02}" for i in range(count)]
-    if key + ".NSCR" in files:
+    if key + ".NSCR" in files and key not in FOREIGN_MAPS:
         out.append("m")
     for name in files:
         if name.endswith(".NSCR") and name[:-5] != key and name[:-5] + ".NCGR" not in files \
                 and borrowed_bank(name[:-5]) == key:
             out.append("m=" + name[:-5])
+    out += ["m=" + m for m, bank in FOREIGN_MAPS.items() if bank == key and m + ".NSCR" in files]
     if not out:
         out.append("t")
     return out
@@ -365,6 +371,8 @@ def borrowed_bank(map_key):
         bank = "contest_vs_bg2"
     elif name.startswith(("end_bg1_", "end_bg2_")):
         bank = name[:-2]
+    elif name in ("contest_main_bg_s11", "contest_main_bg_s12"):
+        bank = "contest_main_bg_s0"  # the strategy panel: no chara11/12 bank exists
     elif name.startswith(("contest_main_bg_s", "network_fight_bg_s")):
         bank = name[:-3] + "chara" + name[-2:]
     return "Bg/" + bank

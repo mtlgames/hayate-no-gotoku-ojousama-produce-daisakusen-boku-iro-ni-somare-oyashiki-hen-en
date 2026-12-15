@@ -1,0 +1,18 @@
+id	en	src	clear	paper	box	font	xscale	track	align	dy	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+fans_m	Fans	Bg/contest_audience_bg_m:m=Bg/contest_audience_bg_m1	121,121,40,10	0:f	121,121,40,10	TitanOne-Regular.ttf@11	1				0:6	0:8							ファン数
+fans_s	Fans	Bg/contest_audience_bg_s:m=Bg/contest_audience_bg_s1	30,121,40,10	0:f	30,121,40,10	TitanOne-Regular.ttf@11	1				0:6	0:8							ファン数
+name_c06	Nagi	Bg/contest_audience_obj:c06	0,0,80,16	0	0,3,80,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						三千院 ナギ
+name_c07	Maria	Bg/contest_audience_obj:c07	0,0,48,16	0	0,3,48,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						マリア
+name_c08	Hinagiku	Bg/contest_audience_obj:c08	0,0,80,16	0	0,3,80,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						桂 ヒナギク
+name_c09	Isumi	Bg/contest_audience_obj:c09	0,0,80,16	0	0,3,80,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						鷺ノ宮 伊澄
+name_c10	Sakuya	Bg/contest_audience_obj:c10	0,0,64,16	0	0,3,64,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						愛沢 咲夜
+name_c11	Wataru	Bg/contest_audience_obj:c11	0,0,64,16	0	0,3,64,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						橘 ワタル
+name_c12	Saki	Bg/contest_audience_obj:c12	0,0,64,16	0	0,3,64,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						貴嶋 サキ
+name_c13	Yukiji	Bg/contest_audience_obj:c13	0,0,48,16	0	0,3,48,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						桂 雪路
+name_c14	Ayumu	Bg/contest_audience_obj:c14	0,0,48,16	0	0,3,48,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						西沢 歩
+name_c15	Izumi	Bg/contest_audience_obj:c15	0,0,48,16	0	0,3,48,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						瀬川 泉
+name_c16	Hermione	Bg/contest_audience_obj:c16	0,0,96,16	0	0,3,96,9	LilitaOne-Regular.ttf@12	1				0:b		0:1,0:1						ハーマイオニー
+unit_c28		Bg/contest_audience_obj:c28	0,0,16,16	0															人
+unit_c40		Bg/contest_audience_obj:c40	0,0,16,16	0															人
+win_l	Ojousama Contest	Bg/contest_audience_obj3:c00	33,31,95,20;3,32,30,17	0	3,33,122,11	LiberationSans-Bold.ttf@12	0.92		r		12:7	12:3,12:3,12:4,12:6	12:f,12:f,12:5	12:1	0,2				お嬢様コンテスト
+win_r	Champion!	Bg/contest_audience_obj3:c01	0,30,96,19	0	10,32,100,11	LiberationSans-Bold.ttf@12	0.92		l		12:7	12:3,12:3,12:4,12:6	12:f,12:f,12:5	12:1	0,2				優勝おめでとう！
