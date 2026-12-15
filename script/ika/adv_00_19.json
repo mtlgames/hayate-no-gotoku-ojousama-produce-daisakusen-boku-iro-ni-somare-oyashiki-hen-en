@@ -16,7 +16,7 @@
    "off": 1144,
    "bytes": 18,
    "jp": "私の実力を見たか！",
-   "en": ""
+   "en": "Behold my true power!"
   },
   {
    "id": "adv_00_19#0003",
@@ -32,7 +32,7 @@
    "off": 1216,
    "bytes": 36,
    "jp": "まさかナギに@n負けてしまうなんて…。",
-   "en": ""
+   "en": "I can't believe I lost to Nagi..."
   },
   {
    "id": "adv_00_19#0005",
@@ -48,7 +48,7 @@
    "off": 1306,
    "bytes": 26,
    "jp": "でも、立派になりましたね。",
-   "en": ""
+   "en": "But you've really grown up."
   },
   {
    "id": "adv_00_19#0007",
@@ -64,7 +64,7 @@
    "off": 1356,
    "bytes": 26,
    "jp": "うん。@nありがとうマリア。",
-   "en": ""
+   "en": "Yeah. Thanks, Maria."
   },
   {
    "id": "adv_00_19#0009",
@@ -80,7 +80,7 @@
    "off": 1459,
    "bytes": 46,
    "jp": "ごめんなさいね、ナギ。@nこれは真剣勝負だから。",
-   "en": ""
+   "en": "I'm sorry, Nagi. This was a serious match, after all."
   },
   {
    "id": "adv_00_19#0011",
@@ -96,7 +96,7 @@
    "off": 1529,
    "bytes": 10,
    "jp": "くっ……！",
-   "en": ""
+   "en": "Ngh...!"
   },
   {
    "id": "adv_00_19#0013",
@@ -112,7 +112,7 @@
    "off": 1593,
    "bytes": 56,
    "jp": "こんな事くらいで泣いてたら@n三千院家の名前が泣きますよ？",
-   "en": ""
+   "en": "If you cry over something like this, the Sanzenin name will weep, you know?"
   },
   {
    "id": "adv_00_19#0015",
@@ -128,7 +128,7 @@
    "off": 1673,
    "bytes": 44,
    "jp": "私は泣いてなどいないし、@n負けてなどいない！",
-   "en": ""
+   "en": "I'm not crying, and I didn't lose!"
   },
   {
    "id": "adv_00_19#0017",
@@ -144,7 +144,7 @@
    "off": 1771,
    "bytes": 30,
    "jp": "まぁ…。@n相変わらずですね…。",
-   "en": ""
+   "en": "My... You never change..."
   },
   {
    "id": "adv_00_19#0019",
@@ -160,7 +160,7 @@
    "off": 1863,
    "bytes": 34,
    "jp": "や、やったぞっ！@nどうだ、見たか！",
-   "en": ""
+   "en": "I-I did it! How about that, huh?!"
   },
   {
    "id": "adv_00_19#0021",
@@ -176,7 +176,7 @@
    "off": 1969,
    "bytes": 16,
    "jp": "負けたわ、ナギ。",
-   "en": ""
+   "en": "I lose, Nagi."
   },
   {
    "id": "adv_00_19#0023",
@@ -192,7 +192,7 @@
    "off": 2015,
    "bytes": 68,
    "jp": "やはり努力は裏切らないのだ。@n継続は力なりとは@n良く言ったものだな。",
-   "en": ""
+   "en": "Hard work never betrays you after all. \"Persistence is power,\" and how true it is."
   },
   {
    "id": "adv_00_19#0025",
@@ -208,7 +208,7 @@
    "off": 2139,
    "bytes": 44,
    "jp": "…ナギが何か継続してる@n努力なんてあったの？",
-   "en": ""
+   "en": "...Is there any effort you've actually kept up, Nagi?"
   },
   {
    "id": "adv_00_19#0027",
@@ -224,7 +224,7 @@
    "off": 2207,
    "bytes": 34,
    "jp": "あ、あるさ！@n…………い、色々と！",
-   "en": ""
+   "en": "Th-there is! ...L-lots of things!"
   },
   {
    "id": "adv_00_19#0029",
@@ -240,7 +240,7 @@
    "off": 2312,
    "bytes": 20,
    "jp": "ふふっ、まだまだね。",
-   "en": ""
+   "en": "Hehe, you've still got a ways to go."
   },
   {
    "id": "adv_00_19#0031",
@@ -256,7 +256,7 @@
    "off": 2356,
    "bytes": 36,
    "jp": "くっそ～…。@nどうして勝てないのだ！",
-   "en": ""
+   "en": "Dammit~... Why can't I win?!"
   },
   {
    "id": "adv_00_19#0033",
@@ -272,7 +272,7 @@
    "off": 2436,
    "bytes": 40,
    "jp": "それは自分で考えないと@n進歩しないわよ？",
-   "en": ""
+   "en": "You won't improve unless you figure that out yourself, you know?"
   },
   {
    "id": "adv_00_19#0035",
@@ -288,7 +288,7 @@
    "off": 2500,
    "bytes": 58,
    "jp": "うぬぬ…。そのうち絶対@nヒナギクを越えて@nみせるからなっ！",
-   "en": ""
+   "en": "Grrr... Someday I'll surpass you for sure, Hinagiku!"
   },
   {
    "id": "adv_00_19#0037",
@@ -304,7 +304,7 @@
    "off": 2648,
    "bytes": 38,
    "jp": "あいったー。@nアカンわ、負けてもうた。",
-   "en": ""
+   "en": "Ow-ow! No good, I went an' lost."
   },
   {
    "id": "adv_00_19#0039",
@@ -320,7 +320,7 @@
    "off": 2710,
    "bytes": 22,
    "jp": "まぁ、当然の結果だな。",
-   "en": ""
+   "en": "Well, it's the obvious result."
   },
   {
    "id": "adv_00_19#0041",
@@ -336,7 +336,7 @@
    "off": 2764,
    "bytes": 56,
    "jp": "やっぱ笑いの勝負やないと@nポテンシャルがポシャってるわ。",
-   "en": ""
+   "en": "Guess my potential goes poof if it ain't a comedy showdown!"
   },
   {
    "id": "adv_00_19#0043",
@@ -352,7 +352,7 @@
    "off": 2844,
    "bytes": 20,
    "jp": "…………なんだそれ？",
-   "en": ""
+   "en": "...What's that supposed to mean?"
   },
   {
    "id": "adv_00_19#0045",
@@ -368,7 +368,7 @@
    "off": 2932,
    "bytes": 66,
    "jp": "うわー。@nそのリアクションはあかんやろ！@nちょっとヒキ過ぎちゃう？",
-   "en": ""
+   "en": "Whoa, tough crowd! Did that one really make ya cringe that hard?"
   },
   {
    "id": "adv_00_19#0047",
@@ -384,7 +384,7 @@
    "off": 3089,
    "bytes": 56,
    "jp": "わははっ！@nまだまだお姉ちゃんには@n敵わんみたいやなっ。",
-   "en": ""
+   "en": "Wahaha! Looks like ya still can't beat yer big sis!"
   },
   {
    "id": "adv_00_19#0049",
@@ -400,7 +400,7 @@
    "off": 3179,
    "bytes": 32,
    "jp": "ち、違うっ！@nこんなはずじゃ…。",
-   "en": ""
+   "en": "Th-that's not it! This wasn't supposed to..."
   },
   {
    "id": "adv_00_19#0051",
@@ -416,7 +416,7 @@
    "off": 3263,
    "bytes": 40,
    "jp": "エエねん、エエねん。@nわかってるがなっ。",
-   "en": ""
+   "en": "It's fine, it's fine. I get it."
   },
   {
    "id": "adv_00_19#0053",
@@ -432,7 +432,7 @@
    "off": 3355,
    "bytes": 44,
    "jp": "お姉ちゃんに気を遣って@nわざと負けたんやろ？",
-   "en": ""
+   "en": "Ya lost on purpose to spare yer big sis's feelings, right?"
   },
   {
    "id": "adv_00_19#0055",
@@ -448,7 +448,7 @@
    "off": 3423,
    "bytes": 26,
    "jp": "…うぅっ。@n覚えてろーっ！",
-   "en": ""
+   "en": "...Ugh. You'll pay for this!"
   },
   {
    "id": "adv_00_19#0057",
@@ -464,7 +464,7 @@
    "off": 3511,
    "bytes": 28,
    "jp": "ふうっ。@n良い勝負だったな。",
-   "en": ""
+   "en": "Whew. That was a good match."
   },
   {
    "id": "adv_00_19#0059",
@@ -480,7 +480,7 @@
    "off": 3591,
    "bytes": 28,
    "jp": "うぅ…負けてしまいました…。",
-   "en": ""
+   "en": "Uuu... I have lost..."
   },
   {
    "id": "adv_00_19#0061",
@@ -496,7 +496,7 @@
    "off": 3667,
    "bytes": 52,
    "jp": "ナギったら、もうちょっと@n加減してくれても良いのに。",
-   "en": ""
+   "en": "Nagi, you could have gone a little easier on me."
   },
   {
    "id": "adv_00_19#0063",
@@ -512,7 +512,7 @@
    "off": 3749,
    "bytes": 38,
    "jp": "いや、これも@nいちおう勝負だからさ…。",
-   "en": ""
+   "en": "Well, this is still a match, sort of..."
   },
   {
    "id": "adv_00_19#0065",
@@ -528,7 +528,7 @@
    "off": 3834,
    "bytes": 38,
    "jp": "そ、そんな…。@n伊澄に負けるなんて…。",
-   "en": ""
+   "en": "N-no way... Losing to Isumi..."
   },
   {
    "id": "adv_00_19#0067",
@@ -544,7 +544,7 @@
    "off": 3924,
    "bytes": 36,
    "jp": "まぁ…。@nそんな言い方しなくても…。",
-   "en": ""
+   "en": "Oh my... There is no need to put it like that..."
   },
   {
    "id": "adv_00_19#0069",
@@ -560,7 +560,7 @@
    "off": 3992,
    "bytes": 48,
    "jp": "何にせよ負けたことに@n変わりはないわけですから。",
-   "en": ""
+   "en": "Either way, the fact remains that you lost."
   },
   {
    "id": "adv_00_19#0071",
@@ -576,7 +576,7 @@
    "off": 4064,
    "bytes": 20,
    "jp": "うっ、うるさーいっ！",
-   "en": ""
+   "en": "Sh-shut uuup!"
   },
   {
    "id": "adv_00_19#0073",
@@ -592,7 +592,7 @@
    "off": 4174,
    "bytes": 26,
    "jp": "ま、負けてしまいました…。",
-   "en": ""
+   "en": "I-I've lost..."
   },
   {
    "id": "adv_00_19#0075",
@@ -608,7 +608,7 @@
    "off": 4256,
    "bytes": 60,
    "jp": "や、やっぱり私じゃ@nお嬢様は務まらないと@nいうことですね…。",
-   "en": ""
+   "en": "S-so I really can't fill the role of an ojousama after all..."
   },
   {
    "id": "adv_00_19#0077",
@@ -624,7 +624,7 @@
    "off": 4368,
    "bytes": 24,
    "jp": "うーん…。@nっていうか、",
-   "en": ""
+   "en": "Hmm... I mean,"
   },
   {
    "id": "adv_00_19#0079",
@@ -640,7 +640,7 @@
    "off": 4416,
    "bytes": 48,
    "jp": "サキさんはやっぱり@nメイドでいてほしいというか。",
-   "en": ""
+   "en": "I'd kind of rather you stayed a maid, Saki-san."
   },
   {
    "id": "adv_00_19#0081",
@@ -656,7 +656,7 @@
    "off": 4539,
    "bytes": 38,
    "jp": "え、え？@n私が勝ってしまったんですか？",
-   "en": ""
+   "en": "Eh, eh? Did I win?"
   },
   {
    "id": "adv_00_19#0083",

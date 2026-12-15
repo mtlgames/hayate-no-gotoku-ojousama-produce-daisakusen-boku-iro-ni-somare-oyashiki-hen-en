@@ -237,3 +237,81 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] adv_02_11#0014 - 「たまにはこんなバカ騒ぎも、悪くなかったかもね。」 Hinagiku reluctantly admits the festivities were fun - The dangling "maybe" weakens her brisk delivery - ...but I suppose a little chaos like this once in a while isn't so bad.
 - [ ] adv_02_13#0002 - 「宇宙船といえばアレだろ？」 Nagi eagerly sets up her science-fiction reference - "When it comes to spaceships, there's that thing" is a stiff setup - ...You know what every spaceship needs, don't you?
 - [ ] adv_02_13#0054 - 「ヒナさんの顔を見ると、何だか安心しちゃいますね。」 Ayumu feels reassured by seeing Hinagiku - "Seeing your face makes me feel relieved" sounds translated - Ehehe, even out here, I feel better just seeing you, Hina-san.
+- [ ] arm9#12bc78 - 「選択出来るお嬢様に『サキ』が追加」 announces Saki's availability - "The selectable ojousama" sounds mechanical - You can now choose 'Saki' as your ojousama.
+- [ ] adv_00_02#0048 - 「私のキャラじゃないし」 means it isn't like her - "Isn't my character" is a calque - But... entering a contest like this? That's just not me...
+- [ ] adv_00_09#0030 - 「酔ってると宇宙船も動かせるんですね」 refers to Yukiji's drunken abilities - Generic "you" makes the subject unnecessarily ambiguous - Hmm... So when she's drunk, she can even fly a spaceship.
+- [ ] adv_00_10#0004 - 「って言うか...なんていうか」 trails off in embarrassment - "How should I put it." sounds stiff and oddly punctuated - W-well, maybe it's because you're here... or... something like that.
+- [ ] adv_00_10#0014 - 「そ...そのなんだ！」 is flustered verbal fumbling - "Th-that is...!" sounds unnaturally formal for Nagi - I-I mean... Oh, I'm going outside for a bit!!
+- [ ] adv_00_11#0006 - 「らしくない顔しちゃってさ～」 teases Nagi about her uncharacteristic expression - "That face isn't like you" is awkward English - What's up, Nagi-chan? That's a look I don't see on you every day!
+- [ ] adv_00_11#0036 - 「執事との信頼関係」 means the mutual trust between Nagi and her butler - "Trusting my butler" makes the relationship one-sided - f-friendship, how my butler and I can trust each other... all sorts of things...
+- [ ] adv_00_13#0006 - 「今日という今日は」 emphasizes determination that today will be the day - "Today of all days" misses that idiomatic force - Wh-whoa! M-Maria! T-today's the day I show you what I can really do!
+- [ ] adv_00_13#0014 - 「な、なんだナギじゃない」 retains Hinagiku's startled stammer - The English recovers too smoothly, weakening the setup for Nagi's teasing - O-oh, it's just you, Nagi. Don't scare me like that!
+- [ ] adv_00_13#0068 - 「次の試合よろしくね」 greets her upcoming opponent - "Next time" sounds like a farewell after a match - Oh, Nagi-chan! We're up next! Let's have a good match!
+- [ ] adv_00_13#0072 - 「狭い小屋の隅じゃないと落ち着かない」 mocks the Hamster's need for cramped quarters - The negative question and "vast space" make the jab cumbersome - All this open space? I thought you only felt safe in the corner of a tiny cage.
+- [ ] adv_00_13#0078 - 「根っからパンピー」 calls Ayumu thoroughly ordinary using slang - "Plebeian" loses the otaku slang and shifts the emphasis toward social class - ...A normie through and through, aren't you?
+- [ ] adv_00_13#0088 - 「猫撫で声で、なんでしょうか？」 suspiciously questions Yukiji's coaxing tone - "What is it, in that sickly sweet voice?" is awkward English - ...What's with the sweet talk? Do you want something?
+- [ ] adv_00_13#0102 - 「何が違うって全てが違う」 escalates a panicked denial into everything being wrong - "Everything isn't" reads like broken English and obscures the punchline - Th-this is all wrong! What's wrong, you ask? Well... everything!
+- [ ] adv_00_14#0008 - 「本場と比べちゃうと」 compares the church with the authentic article - Europe is an unnecessary geographical addition, and "real ones" implies this church is fake - Well, I suppose it does pale a little next to the real thing.
+- [ ] adv_00_14#0026 - 「今日、手を出したらチョコレートやろっ！」 demands chocolate in response to the dog trick joke - "A held-out hand means chocolate" sounds like an explanation instead of a comic retort - Whaddaya think I am, a dog trainer?! I'm holdin' my hand out for chocolate!
+- [ ] adv_00_14#0078 - 「また良からぬ事でも企んでる」 suspects another dubious plan - "Scheming something shady" is unidiomatic - What about you?! You're up to no good again, aren't you?!
+- [ ] adv_00_14#0086 - 「じゃなくて、勝負だ勝負！」 catches herself joining Izumi's greeting and challenges her - "It's a match! A match!" sounds like an announcement - Yoo-hoo♪ ...No, wait! We're here to compete! Come on!
+- [ ] adv_00_14#0094 - 「イキナリだけど、サクサク行っちゃうよっ！」 abruptly urges everyone to get moving - "It's sudden" is a calque that dampens Yukiji's energy - All right, we're diving right in! Let's make it snappy!
+- [ ] adv_00_14#0112 - 「受け取ってやってもいいが」 offers to accept the chocolate as a supposed favor - "I could accept it" loses some of Nagi's haughty cover for her embarrassment - Well... I suppose I could do you the favor of accepting it...
+- [ ] adv_00_15#0026 - 「この祭ももう最後になってしもうた」 wistfully observes that the festivities are ending - "Down to the last one" has no clear referent - Guess the party's just about over, huh?
+- [ ] adv_00_15#0030 - 「でっかい花火で締めようや？」 proposes a spectacular finish - "A big fireworks finale" reads too literally and misses an idiomatic comic opportunity - Whaddaya mean, 'finally'?! C'mon, let's go out with a bang!
+- [ ] adv_00_15#0044 - 「ちゃんと連れてきてくれます」 says her butler reliably gets her there - "Brings me here properly" is a calque - My butler always makes sure I get here.
+- [ ] adv_00_15#0046 - 「カーナビで。」 delivers Isumi's deadpan explanation - "By car navigation" is unnatural and distracts from the punchline - With the car's navigation system.
+- [ ] adv_00_15#0082 - 「全然気にしてなかった」 means she thought nothing of their behavior - "Didn't mind" suggests tolerance instead of obliviousness - They're always like that, so I didn't think twice about it! Ehehe.
+- [ ] adv_00_17#0004 - 「え、あ...あら？ナギに負けちゃいましたね」 expresses Maria's surprised concession - "Eh, ah... Oh my?" sounds mechanical, and addressing Nagi directly reads more naturally - Oh, um... My, my! You beat me, Nagi.
+- [ ] adv_00_17#0006 - 「お嬢様度では私の方が上」 boasts of being the better ojousama - "In ojousama-ness" is cumbersome - Just as I thought! I'm the superior ojousama!
+- [ ] adv_00_17#0018 - 「はぁ～。...私の負け、ね。」 is Hinagiku's resigned sigh - The sing-song tilde clashes with her voice - Sigh... I guess I lost.
+- [ ] adv_00_17#0044 - 「胸と背はちっさいまま」 undercuts Sakuya's praise about growing up - "Chest and height are still teeny" sounds translated and weakens the punchline - ...Though yer still just as flat and just as short.
+- [ ] adv_00_17#0048 - 「ま、次はこうはいかんからな」 promises a different result next time - The literal phrasing loses Sakuya's comic swagger - Well, don't expect to beat me next time, ya hear?
+- [ ] adv_00_17#0050 - 「まだまだお姉ちゃんとしては負けるわけにはいかん」 invokes big-sister pride - Three dialect markers exceed Sakuya's two-per-line guideline - As yer big sis, I can't go losing to ya just yet!
+- [ ] adv_00_17#0052 - 「サ、サクに遅れを取るとは」 expresses disbelief at losing to Saku - "T-to fall behind" is a stiff fragment - Ngh... I lost to S-Saku, of all people...
+- [ ] adv_00_17#0102 - 「く、くっそ～...恥を捨てて勝ってやる」 is Wataru's furious vow - The tilde sounds playful and "throw away my shame" is overly literal - D-dammit... Next time, next time for sure! I'll cast aside all shame and win!
+- [ ] adv_00_17#0104 - 「捨てるなら恥でなく男」 twists Wataru's preceding declaration - Match the revised setup to preserve the verbal callback - Don't you mean cast aside your manhood instead of your shame?
+- [ ] adv_00_17#0170 - 「いかにハヤテでも私に勝とうなどとは片腹痛い」 mocks Hayate's ambition - The opening dangling construction reads awkwardly - You thought you could beat me, Hayate? Even you? Don't make me laugh!
+- [ ] adv_00_17#0180 - 「うぅ...、ひ、ヒドイですよ～」 is Hermione's distressed whimper - "Uuu" and the sing-song tilde obscure his desperation - Sniff... Th-that's so cruel!
+- [ ] adv_00_17#0278 - 「無理して浮かれ過ぎたかな」 admits overdoing the forced celebration - "Forced myself to get a little too giddy" sounds mechanical - W-well, maybe I tried a little too hard to sound excited.
+- [ ] adv_00_18#0004 - 「うぅ...負けちゃいました」 is Maria's disappointed groan - "Uuu" reads like an untranslated vocalization - Oh dear... I lost.
+- [ ] adv_00_18#0040 - サク相手だから means precisely because the opponent was Saku - The literal construction makes Nagi's dismissive comeback cumbersome - I beat you, Saku. How excited did you expect me to be?
+- [ ] adv_00_18#0124 - 私の心は絶対に負けない means her spirit will never be defeated - "My heart will never lose" sounds unnatural - You'll never break my spirit!
+- [ ] adv_00_18#0126 - 私の欲望が私を支えてる means her own selfish desires sustain her - "My desires" sounds oddly abstract for Yukiji's shameless punchline - That's right! It's sheer greed that keeps me going!
+- [ ] adv_00_18#0138 - さすがはハヤテ expresses grudging admiration - "As expected of Hayate" is a calque - Ngh... That's Hayate for you...
+- [ ] adv_00_18#0174 - 三千院家の名前にかけて invokes the family honor - "On the Sanzenin name" is an unnatural oath - The Sanzenin name is at stake! I will not lose, no matter how small the contest!
+- [ ] adv_00_18#0182 - 努力は裏切らない means hard work pays off - "Hard work really doesn't betray you" is a literal rendering of a Japanese idiom - Hard work really does pay off, huh?
+- [ ] adv_00_18#0198 - こう楽だと逆に面白みが足りない asks whether easy victories spoil the fun - The negative construction is unnecessarily cumbersome - Still, where's the fun in winning if it's this easy?
+- [ ] adv_00_18#0244 - 怖いほどのポテンシャルだ is Nagi boasting about her frightening potential - "Scary potential!" sounds clipped and weakens her self-aggrandizing delivery - Hate to brag, but I'm this strong and still growing! My potential is terrifying!
+- [ ] adv_00_19#0024 - 努力は裏切らない and 継続は力なり are paired maxims about effort and perseverance - Both English maxims sound translated literally - Hard work pays off! How right they were to say that persistence builds strength!
+- [ ] adv_00_19#0026 - 何か継続してる努力なんてあったの？ questions whether Nagi has ever sustained any effort - "Any effort you've actually kept up" is awkward - ...And what exactly have you stuck with, Nagi?
+- [ ] adv_00_19#0028 - あ、あるさ！......い、色々と！ is Nagi scrambling to answer Hinagiku - Adjust the reply to follow the revised question naturally - I-I've stuck with... l-lots of things!
+- [ ] adv_00_19#0032 - くっそ～ expresses drawn-out frustration - The tilde gives Nagi an inappropriate sing-song delivery - Daaammit... Why can't I win?!
+- [ ] adv_00_19#0082 - え、え？私が勝ってしまったんですか？ expresses Saki's flustered disbelief - "Eh, eh?" sounds like untranslated Japanese interjections - W-wait, what? Did I really win?
+- [ ] adv_02_18#0160 - 「他人事みたいな顔してる」 means acting as though it doesn't concern him - "making a face like" is cumbersome - Hey, hold on! Why are you acting like this has nothing to do with you?
+- [ ] adv_02_18#0176 - 「傾向と対策を練らなくちゃ」 means analyzing patterns and planning accordingly - "work out trends and a strategy" sounds mechanical - I need to study this contest's results and plan my strategy for the next one.
+- [ ] adv_02_18#0182 - 「見てないで、あなたも手伝ってよ」 is a brisk demand for help - Comma splice and redundant "too" - Don't just stand there! Give me a hand.
+- [ ] adv_02_18#0200 - 「あんなに追い込まれていたのに」 means they were in serious trouble - "cornered so badly" is awkward - I mean, we had our backs against the wall, and we still won!
+- [ ] adv_02_19#0022 - 「チョコを渡したい方って」 introduces Maria's teasing question - "about someone to give your Valentine's chocolate to" is a clumsy lead-in - By the way, Hinagiku-san, is there anyone you'd like to give chocolate to...
+- [ ] adv_02_19#0024 - 「そろそろ、出来たんじゃないですか～？」 playfully suggests she has found someone by now - Complete the preceding question naturally while retaining Maria's teasing - ...this Valentine's Day? Surely someone comes to mind by now~?
+- [ ] adv_02_19#0042 - 「こんなことぐらいで、落ちこまへんよ」 is breezy reassurance - The English stacks more dialect markers than Sakuya's voice guide allows - Just kiddin'. I ain't about to let a little thing like that get me down.
+- [ ] adv_02_19#0046 - 「それ以上に、楽しかったからええねん」 means the fun outweighed the disappointment - "more fun than that" has an unclear comparison and little comic warmth - But I had so much fun I don't even mind! Good match, huh?
+- [ ] adv_02_19#0132 - 「いろんなヒナちゃん」 means the different sides of Hinagiku - "all kinds of Hina-chans" reads like multiple people - It was so much fun seeing all those different sides of Hina-chan!
+- [ ] adv_02_19#0156 - 「すごく、頑張ったのね」 is a tender realization - The tag question needs a question mark - Sis, you really worked hard, didn't you?
+- [ ] adv_02_19#0172 - 「ずいぶん重症になっちゃったわね」 jokingly treats Hayate's enthusiasm for being a bride as a worsening condition - The clinical wording and filler make Hinagiku's retort less snappy - Hayate-kun... you've really got it bad, haven't you?
+- [ ] adv_02_19#0210 - 「あなたのためだって思ったら」 is a shy admission that he motivated her - "for your sake" and "work hard at all sorts of things" sound stiff together - Knowing I was doing it for you made me want to give everything my all.
+- [ ] adv_02_19#0234 - 「私なら当然ですって？」 echoes the player's confidence in her victory - "it's only natural for me" leaves the thought awkwardly incomplete - You knew I'd win? No, it wasn't a sure thing at all!
+- [ ] adv_02_19#0240 - 「お嬢様の頂点に立っちゃった」 means becoming the very best among all the ojousama - "standing at the top as an ojousama" is a literal calque - And yet... here I am, the number one ojousama!
+- [ ] adv_02_19#0252 - 「つねるなら、自分のほっぺにしてくれって？」 pinch your own cheek if you must - The English switches awkwardly from a conditional to an imperative - Huh? If I have to pinch a cheek, I should pinch my own?
+- [ ] adv_02_22#0004 - 「私だけじゃなく、あなたもレベルアップするべき」 both of them need to improve - "To win the contest, it's not just me" is an awkward fragment - If we're going to win the contest, you need to level up just as much as I do.
+- [ ] adv_02_22#0012 - 「とりあえず、こういう時はランニングかしら？」 suggests starting with running - "Running is the thing at times like this" is a conspicuous calque for brisk Hinagiku - How about we start with a run?
+- [ ] adv_02_23#0002 - 「毎年思うんだけど、バレンタインって言うのは、たしか......。」 recalls what Valentine's Day is supposed to be - The stacked qualifications make the lead-in cumbersome - I wonder about this every year... If I remember right, isn't Valentine's Day...
+- [ ] adv_02_23#0035 - 「まったくもお............バカ！」 exasperated, embarrassed rebuke - The consecutive ellipses interrupt the punchline and conflict with the punctuation guidance - Honestly... Idiot!
+- [ ] adv_02_23#0055 - 「ちゃ、ちゃんと受け取ってよね......」 flustered insistence that he accept her gift - "Accept it properly" sounds like an etiquette instruction - So... y-you'd better take it, okay...?
+- [ ] adv_02_24#0025 - 「ちょっと嬉しいかも」 shy admission that she would enjoy his singing - "I might be a little happy" reads literally and stiffly - ...But I guess I'd kind of like it if you sang for me...
+- [ ] adv_02_24#0036 - 「相手に喜んでもらいたいって、そういう気持ちさえあれば...」 simply wanting to make someone happy - "Have the wish to make the other person happy" is unnecessarily formal - As long as you really want to make someone happy...
+- [ ] adv_02_24#0054 - 「来年のお誕生日も、こうやって幸せな気持ちで、迎えられますように。」 wishes to be equally happy on her next birthday - "Greet next year's birthday" is a calque - I hope I feel just as happy on my next birthday, too.
+- [ ] adv_02_25#0010 - 「自分で努力して、叶えるものだし」 wishes come true through one's own efforts - The nested construction sounds labored - Besides, you're supposed to work to make your own wishes come true.
+- [ ] adv_02_25#0032 - 「ずいぶん言いたい事いってくれたわね！」 angry accusation that the Tree has gone too far - "You've really said whatever you liked" lacks the force of Hinagiku's retort - You've got some nerve talking to me like that!
+- [ ] adv_02_25b#0004 - 「悔しくないのか、ですって？」 echoes the player's question about losing - "Aren't I frustrated, you ask?" sounds unusually literary for Hinagiku - Huh? You want to know if I'm upset we lost?
+- [ ] adv_02_25b#0024 - 「負けっ放しなのはやっぱりしゃくよね」 she hates leaving things on a defeat - "Leaving it at a loss" sounds unnatural and understates her competitiveness - Still, I hate ending on a loss.

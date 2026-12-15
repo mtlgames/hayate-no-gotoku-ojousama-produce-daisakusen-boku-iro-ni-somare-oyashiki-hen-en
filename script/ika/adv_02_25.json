@@ -16,7 +16,7 @@
    "off": 363,
    "bytes": 26,
    "jp": "さぁ…願い事を言うがいい。",
-   "en": ""
+   "en": "Now... speak thy wish."
   },
   {
    "id": "adv_02_25#0003",
@@ -32,7 +32,7 @@
    "off": 433,
    "bytes": 18,
    "jp": "……願い事…ねえ。",
-   "en": ""
+   "en": "...A wish, huh."
   },
   {
    "id": "adv_02_25#0005",
@@ -48,7 +48,7 @@
    "off": 495,
    "bytes": 56,
    "jp": "とくに困ってることもないし、@n別に願い事なんていいわよ。",
-   "en": ""
+   "en": "There's nothing in particular bothering me, so I don't really need a wish."
   },
   {
    "id": "adv_02_25#0007",
@@ -64,7 +64,7 @@
    "off": 595,
    "bytes": 80,
    "jp": "これであなたも立派な執事だ@nって胸を張れるでしょ。@nだったらそれでいいじゃない。",
-   "en": ""
+   "en": "Now you can proudly call yourself a fine butler, right? Then that's enough."
   },
   {
    "id": "adv_02_25#0009",
@@ -80,7 +80,7 @@
    "off": 711,
    "bytes": 72,
    "jp": "それにほら願い事って言うのは@nそもそも自分で努力して、@n叶えるものだし。",
-   "en": ""
+   "en": "Besides, a wish is something you're supposed to make come true with your own effort."
   },
   {
    "id": "adv_02_25#0011",
@@ -96,7 +96,7 @@
    "off": 831,
    "bytes": 66,
    "jp": "でも、強いて言うなら@n…えっと……その…@n……成長が遅いというか…",
-   "en": ""
+   "en": "But if I had to say... um... well... some things are slow to grow..."
   },
   {
    "id": "adv_02_25#0013",
@@ -112,7 +112,7 @@
    "off": 925,
    "bytes": 34,
    "jp": "……娘よ。@n正直になったらどうだ？",
-   "en": ""
+   "en": "...Maiden. Why not be honest?"
   },
   {
    "id": "adv_02_25#0015",
@@ -128,7 +128,7 @@
    "off": 1031,
    "bytes": 4,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "adv_02_25#0017",
@@ -144,7 +144,7 @@
    "off": 1081,
    "bytes": 74,
    "jp": "正直に言えばいい。@nどっちが胸でどっちが背中か@nわかるようにして欲しいと。",
-   "en": ""
+   "en": "Admit it. Thou wishest for a chest people can tell from thy back."
   },
   {
    "id": "adv_02_25#0019",
@@ -176,7 +176,7 @@
    "off": 1277,
    "bytes": 30,
    "jp": "さあ、恥ずかしがることはない。",
-   "en": ""
+   "en": "Come now, there is no need to be shy."
   },
   {
    "id": "adv_02_25#0023",
@@ -208,7 +208,7 @@
    "off": 1455,
    "bytes": 24,
    "jp": "……言いたいことは……。",
-   "en": ""
+   "en": "...Is that... all..."
   },
   {
    "id": "adv_02_25#0027",
@@ -224,7 +224,7 @@
    "off": 1553,
    "bytes": 16,
    "jp": "それだけかしら？",
-   "en": ""
+   "en": "...you have to say?"
   },
   {
    "id": "adv_02_25#0029",
@@ -256,7 +256,7 @@
    "off": 1645,
    "bytes": 40,
    "jp": "ずいぶん@n言いたい事@nいってくれたわね！",
-   "en": ""
+   "en": "You've really said whatever you liked, haven't you?!"
   },
   {
    "id": "adv_02_25#0033",
@@ -272,7 +272,7 @@
    "off": 1713,
    "bytes": 60,
    "jp": "えっと！　待て！@nそ、そなたの願い事は@nかなえる必要はない！",
-   "en": ""
+   "en": "Er! Wait! Th-thy wish need not be granted!"
   },
   {
    "id": "adv_02_25#0035",
@@ -288,7 +288,7 @@
    "off": 1801,
    "bytes": 50,
    "jp": "十分！　いまのままで@n十分魅力的ですから！@nはい！",
-   "en": ""
+   "en": "You're fine! You're plenty attractive just as you are! Yes, ma'am!"
   },
   {
    "id": "adv_02_25#0037",
@@ -304,7 +304,7 @@
    "off": 1879,
    "bytes": 24,
    "jp": "そ、それではさらばだ！！",
-   "en": ""
+   "en": "Th-then farewell!!"
   },
   {
    "id": "adv_02_25#0039",
@@ -320,7 +320,7 @@
    "off": 1963,
    "bytes": 58,
    "jp": "ちょ…！　さらばって！@nちょっと待ちなさいよっ！@nこらっ！",
-   "en": ""
+   "en": "Wha...! \"Farewell\"?! Hold it right there! Hey!"
   },
   {
    "id": "adv_02_25#0041",
@@ -336,7 +336,7 @@
    "off": 2107,
    "bytes": 40,
    "jp": "なによあれっ！@n結局願い事は却下なの！？",
-   "en": ""
+   "en": "What was that?! So my wish just got rejected?!"
   },
   {
    "id": "adv_02_25#0043",
@@ -352,7 +352,7 @@
    "off": 2191,
    "bytes": 58,
    "jp": "たしか、どんな願いも叶うって@n触れ込みじゃなかったかしら？",
-   "en": ""
+   "en": "Wasn't the whole pitch that it grants any wish?"
   },
   {
    "id": "adv_02_25#0045",
@@ -368,7 +368,7 @@
    "off": 2331,
    "bytes": 34,
    "jp": "え？　なに？@nこれでよかったって？",
-   "en": ""
+   "en": "Huh? What? This was for the best?"
   },
   {
    "id": "adv_02_25#0047",
@@ -384,7 +384,7 @@
    "off": 2427,
    "bytes": 32,
    "jp": "……今のままの、@n私でいいって？",
-   "en": ""
+   "en": "...That I'm fine just as I am?"
   },
   {
    "id": "adv_02_25#0049",
@@ -416,7 +416,7 @@
    "off": 2553,
    "bytes": 32,
    "jp": "………もお！@nまたからかって！！",
-   "en": ""
+   "en": "...Oh, come on! You're teasing me again!!"
   },
   {
    "id": "adv_02_25#0053",
@@ -448,7 +448,7 @@
    "off": 2721,
    "bytes": 22,
    "jp": "……でも、ありがとう。",
-   "en": ""
+   "en": "...But thank you."
   }
  ]
 }

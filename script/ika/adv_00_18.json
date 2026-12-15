@@ -16,7 +16,7 @@
    "off": 1144,
    "bytes": 20,
    "jp": "よーしっ、見たかっ！",
-   "en": ""
+   "en": "All right! How do you like that!"
   },
   {
    "id": "adv_00_18#0003",
@@ -32,7 +32,7 @@
    "off": 1218,
    "bytes": 24,
    "jp": "うぅ…負けちゃいました。",
-   "en": ""
+   "en": "Uuu... I lost."
   },
   {
    "id": "adv_00_18#0005",
@@ -48,7 +48,7 @@
    "off": 1266,
    "bytes": 40,
    "jp": "ついに私もマリアを@n超える日が来るとは。",
-   "en": ""
+   "en": "To think the day would come when I'd surpass Maria."
   },
   {
    "id": "adv_00_18#0007",
@@ -64,7 +64,7 @@
    "off": 1330,
    "bytes": 44,
    "jp": "師を超えるとは、@nこんなにも虚しいものか…。",
-   "en": ""
+   "en": "So surpassing one's master feels this empty..."
   },
   {
    "id": "adv_00_18#0009",
@@ -80,7 +80,7 @@
    "off": 1454,
    "bytes": 54,
    "jp": "あのー…。@nお嬢様度で負けただけ@nなんですけれども…。",
-   "en": ""
+   "en": "Um... You only beat me at being an ojousama, you know..."
   },
   {
    "id": "adv_00_18#0011",
@@ -96,7 +96,7 @@
    "off": 1591,
    "bytes": 32,
    "jp": "うふふっ。@nやっぱりまだまだね。",
-   "en": ""
+   "en": "Hehe. You've still got a long way to go."
   },
   {
    "id": "adv_00_18#0013",
@@ -112,7 +112,7 @@
    "off": 1647,
    "bytes": 30,
    "jp": "く、くっそー！@nどうしてだっ！",
-   "en": ""
+   "en": "D-dammit! Why?!"
   },
   {
    "id": "adv_00_18#0015",
@@ -128,7 +128,7 @@
    "off": 1701,
    "bytes": 28,
    "jp": "何が私に足りないと言うんだ！",
-   "en": ""
+   "en": "What is it I'm lacking?!"
   },
   {
    "id": "adv_00_18#0017",
@@ -144,7 +144,7 @@
    "off": 1799,
    "bytes": 40,
    "jp": "足りてるものの方が@n少ないと思いますよ？",
-   "en": ""
+   "en": "I think the list of things you're NOT lacking is shorter, don't you?"
   },
   {
    "id": "adv_00_18#0019",
@@ -160,7 +160,7 @@
    "off": 1907,
    "bytes": 24,
    "jp": "よしっ、私の勝ちだなっ！",
-   "en": ""
+   "en": "All right, I win!"
   },
   {
    "id": "adv_00_18#0021",
@@ -176,7 +176,7 @@
    "off": 1987,
    "bytes": 24,
    "jp": "くっ……！@nで、でもっ！",
-   "en": ""
+   "en": "Ngh...! B-but!"
   },
   {
    "id": "adv_00_18#0023",
@@ -192,7 +192,7 @@
    "off": 2067,
    "bytes": 68,
    "jp": "ここで負けたからって、@n勝負は最後までまだ@n分からないんだからねっ！",
-   "en": ""
+   "en": "Just because I lost here doesn't mean it's decided! It's not over till the end!"
   },
   {
    "id": "adv_00_18#0025",
@@ -208,7 +208,7 @@
    "off": 2206,
    "bytes": 24,
    "jp": "ふふ、ナギもまだまだね。",
-   "en": ""
+   "en": "Hehe, you've still got a ways to go, Nagi."
   },
   {
    "id": "adv_00_18#0027",
@@ -224,7 +224,7 @@
    "off": 2254,
    "bytes": 16,
    "jp": "う、うるさいっ！",
-   "en": ""
+   "en": "Sh-shut up!"
   },
   {
    "id": "adv_00_18#0029",
@@ -240,7 +240,7 @@
    "off": 2302,
    "bytes": 60,
    "jp": "ここで負けたからって、@n優勝出来ないわけじゃ@nないからなっ！",
-   "en": ""
+   "en": "Just because I lost here doesn't mean I can't win the whole thing!"
   },
   {
    "id": "adv_00_18#0031",
@@ -256,7 +256,7 @@
    "off": 2386,
    "bytes": 18,
    "jp": "次を見ていろよっ！",
-   "en": ""
+   "en": "Just watch me next time!"
   },
   {
    "id": "adv_00_18#0033",
@@ -272,7 +272,7 @@
    "off": 2466,
    "bytes": 28,
    "jp": "うん、まぁ…こんなもんだろ。",
-   "en": ""
+   "en": "Yeah, well... I guess that's about right."
   },
   {
    "id": "adv_00_18#0035",
@@ -288,7 +288,7 @@
    "off": 2562,
    "bytes": 30,
    "jp": "なんやその中途半端な反応はっ。",
-   "en": ""
+   "en": "What's with that half-baked reaction?"
   },
   {
    "id": "adv_00_18#0037",
@@ -304,7 +304,7 @@
    "off": 2638,
    "bytes": 54,
    "jp": "このウチに勝ったんやから、@nもっと喜んでええトコやろ？",
-   "en": ""
+   "en": "Ya beat ME, so shouldn't ya be way happier about it?"
   },
   {
    "id": "adv_00_18#0039",
@@ -320,7 +320,7 @@
    "off": 2716,
    "bytes": 52,
    "jp": "いや、サク相手だから、@nこんなリアクションなんだろ。",
-   "en": ""
+   "en": "No, it's because it's you, Saku, that I'm reacting like this."
   },
   {
    "id": "adv_00_18#0041",
@@ -336,7 +336,7 @@
    "off": 2808,
    "bytes": 16,
    "jp": "なんやとーー！！",
-   "en": ""
+   "en": "Whaddaya mean by that?!"
   },
   {
    "id": "adv_00_18#0043",
@@ -352,7 +352,7 @@
    "off": 2909,
    "bytes": 38,
    "jp": "見よったか！？@nこれがウチの実力や！！",
-   "en": ""
+   "en": "Didja see that?! That's my real skill!!"
   },
   {
    "id": "adv_00_18#0045",
@@ -368,7 +368,7 @@
    "off": 2989,
    "bytes": 8,
    "jp": "くっ…。",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "adv_00_18#0047",
@@ -384,7 +384,7 @@
    "off": 3021,
    "bytes": 50,
    "jp": "サクに負けるなんて…。@n採点ミスじゃないのかっ！？",
-   "en": ""
+   "en": "Losing to Saku... Wasn't that a scoring error?!"
   },
   {
    "id": "adv_00_18#0049",
@@ -400,7 +400,7 @@
    "off": 3133,
    "bytes": 22,
    "jp": "よしっ、私の勝ちだな！",
-   "en": ""
+   "en": "All right, I win!"
   },
   {
    "id": "adv_00_18#0051",
@@ -416,7 +416,7 @@
    "off": 3223,
    "bytes": 16,
    "jp": "私の負けですね。",
-   "en": ""
+   "en": "I have lost."
   },
   {
    "id": "adv_00_18#0053",
@@ -432,7 +432,7 @@
    "off": 3269,
    "bytes": 38,
    "jp": "でも良い勝負だったな。@n楽しかったぞ。",
-   "en": ""
+   "en": "But it was a good match. It was fun."
   },
   {
    "id": "adv_00_18#0055",
@@ -448,7 +448,7 @@
    "off": 3359,
    "bytes": 44,
    "jp": "そうですね。@nでも、次はこうは行きませんよ？",
-   "en": ""
+   "en": "Indeed. But next time will not go like this."
   },
   {
    "id": "adv_00_18#0057",
@@ -464,7 +464,7 @@
    "off": 3478,
    "bytes": 34,
    "jp": "ふうっ。@n何とか勝てたようですね。",
-   "en": ""
+   "en": "Whew. It seems I managed to win."
   },
   {
    "id": "adv_00_18#0059",
@@ -480,7 +480,7 @@
    "off": 3536,
    "bytes": 30,
    "jp": "くそーっ！@n伊澄に負けたー！！",
-   "en": ""
+   "en": "Dammit! I lost to Isumi!!"
   },
   {
    "id": "adv_00_18#0061",
@@ -496,7 +496,7 @@
    "off": 3618,
    "bytes": 48,
    "jp": "あんまり油断していては、@n足元をすくわれますよ？",
-   "en": ""
+   "en": "If you let your guard down too much, you will be tripped up."
   },
   {
    "id": "adv_00_18#0063",
@@ -512,7 +512,7 @@
    "off": 3690,
    "bytes": 32,
    "jp": "ふんっ。@n次は負けないからなっ。",
-   "en": ""
+   "en": "Hmph. I won't lose next time."
   },
   {
    "id": "adv_00_18#0065",
@@ -528,7 +528,7 @@
    "off": 3806,
    "bytes": 50,
    "jp": "ふふっ、サキさんも@nお嬢様としては@nまだまだだな。",
-   "en": ""
+   "en": "Heh, Saki-san, you've still got a long way to go as an ojousama."
   },
   {
    "id": "adv_00_18#0067",
@@ -544,7 +544,7 @@
    "off": 3918,
    "bytes": 10,
    "jp": "う～っ…。",
-   "en": ""
+   "en": "Uuu..."
   },
   {
    "id": "adv_00_18#0069",
@@ -560,7 +560,7 @@
    "off": 3984,
    "bytes": 36,
    "jp": "あんなに一生懸命に@n特訓したのに…。",
-   "en": ""
+   "en": "And I trained so hard, too..."
   },
   {
    "id": "adv_00_18#0071",
@@ -576,7 +576,7 @@
    "off": 4050,
    "bytes": 34,
    "jp": "お嬢様は一日にしてならず、@nだぞ。",
-   "en": ""
+   "en": "An ojousama isn't built in a day, you know."
   },
   {
    "id": "adv_00_18#0073",
@@ -592,7 +592,7 @@
    "off": 4159,
    "bytes": 38,
    "jp": "や、やったーっ！@n私の勝ちですよっ！？",
-   "en": ""
+   "en": "Y-yay! I won! Did I really win?!"
   },
   {
    "id": "adv_00_18#0075",
@@ -608,7 +608,7 @@
    "off": 4221,
    "bytes": 10,
    "jp": "ぐっ……。",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "adv_00_18#0077",
@@ -624,7 +624,7 @@
    "off": 4287,
    "bytes": 64,
    "jp": "お掃除もお繕い物もせずに@nお嬢様特訓をした甲斐が@nありましたっ！",
-   "en": ""
+   "en": "Skipping the cleaning and mending for ojousama training really paid off!"
   },
   {
    "id": "adv_00_18#0079",
@@ -640,7 +640,7 @@
    "off": 4431,
    "bytes": 66,
    "jp": "甘い、甘すぎるぞワタルっ！@nそんなザマでは@n橘家の名がなくぞっ！！",
-   "en": ""
+   "en": "Naive, far too naive, Wataru! At this rate, you'll disgrace the Tachibana name!!"
   },
   {
    "id": "adv_00_18#0081",
@@ -656,7 +656,7 @@
    "off": 4539,
    "bytes": 58,
    "jp": "くっ……。@nやはり怒りのパワーでは@n勝てないと言うのか…！",
-   "en": ""
+   "en": "Ngh... So the power of rage alone can't win, huh...!"
   },
   {
    "id": "adv_00_18#0083",
@@ -672,7 +672,7 @@
    "off": 4674,
    "bytes": 42,
    "jp": "出てこなければ…、@nやられなかったのにっ！",
-   "en": ""
+   "en": "If you hadn't come out here... you wouldn't have been beaten!"
   },
   {
    "id": "adv_00_18#0085",
@@ -688,7 +688,7 @@
    "off": 4758,
    "bytes": 20,
    "jp": "私を愚弄する気かっ！",
-   "en": ""
+   "en": "Are you trying to mock me?!"
   },
   {
    "id": "adv_00_18#0087",
@@ -704,7 +704,7 @@
    "off": 4802,
    "bytes": 34,
    "jp": "…まぁいい。@n今回は見逃してやる！",
-   "en": ""
+   "en": "...Fine. I'll let it slide this time!"
   },
   {
    "id": "adv_00_18#0089",
@@ -720,7 +720,7 @@
    "off": 4910,
    "bytes": 38,
    "jp": "ふんっ。@n自分の力のなさを恨むんだな。",
-   "en": ""
+   "en": "Hmph. Curse your own lack of power."
   },
   {
    "id": "adv_00_18#0091",
@@ -736,7 +736,7 @@
    "off": 4986,
    "bytes": 36,
    "jp": "うぅ…。@n全然ダメだった……がーん。",
-   "en": ""
+   "en": "Uuu... I was no good at all... I'm crushed."
   },
   {
    "id": "adv_00_18#0093",
@@ -752,7 +752,7 @@
    "off": 5098,
    "bytes": 56,
    "jp": "勉強といい、@nどうして私はこんなに@n集中力がないのかな。",
-   "en": ""
+   "en": "Just like with studying, why can't I ever concentrate?"
   },
   {
    "id": "adv_00_18#0095",
@@ -768,7 +768,7 @@
    "off": 5233,
    "bytes": 32,
    "jp": "う、うそっ。@n私が勝っちゃった？",
-   "en": ""
+   "en": "N-no way. Did I win?"
   },
   {
    "id": "adv_00_18#0097",
@@ -784,7 +784,7 @@
    "off": 5289,
    "bytes": 26,
    "jp": "っ……！@n負けは負けだ…。",
-   "en": ""
+   "en": "Ngh...! A loss is a loss..."
   },
   {
    "id": "adv_00_18#0099",
@@ -800,7 +800,7 @@
    "off": 5391,
    "bytes": 56,
    "jp": "そうよね！@nやっぱり私ってば@nやれば出来る子だったんだ！",
-   "en": ""
+   "en": "Right?! I knew I could do it if I really tried!"
   },
   {
    "id": "adv_00_18#0101",
@@ -816,7 +816,7 @@
    "off": 5527,
    "bytes": 36,
    "jp": "まだまだ、@n私の相手では無かったな。",
-   "en": ""
+   "en": "You were nowhere near my level."
   },
   {
    "id": "adv_00_18#0103",
@@ -832,7 +832,7 @@
    "off": 5611,
    "bytes": 24,
    "jp": "あーん、負けちゃったー。",
-   "en": ""
+   "en": "Aww, I lost~."
   },
   {
    "id": "adv_00_18#0105",
@@ -848,7 +848,7 @@
    "off": 5711,
    "bytes": 58,
    "jp": "でもきっとヒナちゃんが@nカタキを取ってくれるから@n大丈夫♪",
-   "en": ""
+   "en": "But Hina-chan will avenge me for sure, so it's okay♪"
   },
   {
    "id": "adv_00_18#0107",
@@ -864,7 +864,7 @@
    "off": 5823,
    "bytes": 48,
    "jp": "いや、コンテストだし、@nカタキとかじゃないだろ。",
-   "en": ""
+   "en": "No, it's a contest. It's not about revenge."
   },
   {
    "id": "adv_00_18#0109",
@@ -880,7 +880,7 @@
    "off": 5950,
    "bytes": 34,
    "jp": "よぉ～しっ！@nこの調子で行こうっ！",
-   "en": ""
+   "en": "Allll right! Let's keep this up!"
   },
   {
    "id": "adv_00_18#0111",
@@ -896,7 +896,7 @@
    "off": 6008,
    "bytes": 34,
    "jp": "くっ…。@n敵の実力を見誤ったか…。",
-   "en": ""
+   "en": "Ngh... Did I misjudge my enemy's strength...?"
   },
   {
    "id": "adv_00_18#0113",
@@ -912,7 +912,7 @@
    "off": 6118,
    "bytes": 54,
    "jp": "ふっふっふっ。@nいいんちょさんを@nナメちゃダメだよっ♪",
-   "en": ""
+   "en": "Hee hee hee! Never underestimate the class representative♪"
   },
   {
    "id": "adv_00_18#0115",
@@ -928,7 +928,7 @@
    "off": 6252,
    "bytes": 30,
    "jp": "ふむ。@n負ける要素などないな。",
-   "en": ""
+   "en": "Hmm. There was no way I'd lose."
   },
   {
    "id": "adv_00_18#0117",
@@ -944,7 +944,7 @@
    "off": 6322,
    "bytes": 8,
    "jp": "うぅ…。",
-   "en": ""
+   "en": "Uuu..."
   },
   {
    "id": "adv_00_18#0119",
@@ -960,7 +960,7 @@
    "off": 6398,
    "bytes": 78,
    "jp": "へーんだっ、ヘーんだっ！！@n今度からナギちゃんの@n出欠厳しくしてやるからねー！",
-   "en": ""
+   "en": "Hmph! Hmph!! From now on I'm gonna be super strict about your attendance, Nagi-chan!"
   },
   {
    "id": "adv_00_18#0121",
@@ -976,7 +976,7 @@
    "off": 6506,
    "bytes": 36,
    "jp": "………なんでこの人が@n先生なんだか。",
-   "en": ""
+   "en": "...How is this person a teacher?"
   },
   {
    "id": "adv_00_18#0123",
@@ -992,7 +992,7 @@
    "off": 6617,
    "bytes": 28,
    "jp": "私の心は絶対に負けないわっ！",
-   "en": ""
+   "en": "My heart will never lose!"
   },
   {
    "id": "adv_00_18#0125",
@@ -1008,7 +1008,7 @@
    "off": 6701,
    "bytes": 38,
    "jp": "そうっ！@n私の欲望が私を支えてるのっ！",
-   "en": ""
+   "en": "That's right! My desires keep me going!"
   },
   {
    "id": "adv_00_18#0127",
@@ -1024,7 +1024,7 @@
    "off": 6769,
    "bytes": 26,
    "jp": "……教師の発言じゃないな。",
-   "en": ""
+   "en": "...Not something a teacher should say."
   },
   {
    "id": "adv_00_18#0129",
@@ -1040,7 +1040,7 @@
    "off": 6869,
    "bytes": 34,
    "jp": "よしっ！@nハヤテを討ち取ったぞっ！",
-   "en": ""
+   "en": "All right! Hayate has fallen!"
   },
   {
    "id": "adv_00_18#0131",
@@ -1056,7 +1056,7 @@
    "off": 6969,
    "bytes": 28,
    "jp": "うぅ、負けてしまいました…。",
-   "en": ""
+   "en": "Uuu, I lost..."
   },
   {
    "id": "adv_00_18#0133",
@@ -1072,7 +1072,7 @@
    "off": 7057,
    "bytes": 10,
    "jp": "でも……。",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "adv_00_18#0135",
@@ -1088,7 +1088,7 @@
    "off": 7129,
    "bytes": 64,
    "jp": "こんなに立派になった@nお嬢様を見られて、@nちょっと嬉しいかも…。",
-   "en": ""
+   "en": "Seeing you grow into such a fine ojousama makes me a little happy..."
   },
   {
    "id": "adv_00_18#0137",
@@ -1104,7 +1104,7 @@
    "off": 7240,
    "bytes": 24,
    "jp": "くっ、さすがはハヤテ…。",
-   "en": ""
+   "en": "Ngh, as expected of Hayate..."
   },
   {
    "id": "adv_00_18#0139",
@@ -1120,7 +1120,7 @@
    "off": 7342,
    "bytes": 76,
    "jp": "だ、大丈夫ですかお嬢様！？@n僕、ちょっと大人気@n無かったんじゃないかと……。",
-   "en": ""
+   "en": "A-are you all right, Ojousama?! I wasn't very grown-up about that, was I..."
   },
   {
    "id": "adv_00_18#0141",
@@ -1136,7 +1136,7 @@
    "off": 7448,
    "bytes": 44,
    "jp": "な、なんだとーっ！@n私を子供扱いするなーっ！",
-   "en": ""
+   "en": "Wh-what?! Don't treat me like a child!"
   },
   {
    "id": "adv_00_18#0143",
@@ -1152,7 +1152,7 @@
    "off": 7538,
    "bytes": 48,
    "jp": "ハヤテが相手とはいえ@n次は絶対勝ってやるからな！",
-   "en": ""
+   "en": "Even if you're my opponent, Hayate, I'll definitely win next time!"
   },
   {
    "id": "adv_00_18#0145",
@@ -1168,7 +1168,7 @@
    "off": 8007,
    "bytes": 6,
    "jp": "むっ？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "adv_00_18#0147",
@@ -1184,7 +1184,7 @@
    "off": 8065,
    "bytes": 40,
    "jp": "…お前、@n思いっきりタイが曲がってるぞ。",
-   "en": ""
+   "en": "...Your tie is terribly crooked."
   },
   {
    "id": "adv_00_18#0149",
@@ -1200,7 +1200,7 @@
    "off": 8145,
    "bytes": 54,
    "jp": "…主である私の晴れ舞台に、@n執事がそのザマでどうする？",
-   "en": ""
+   "en": "...What's a butler doing looking like that on his master's big day?"
   },
   {
    "id": "adv_00_18#0151",
@@ -1216,7 +1216,7 @@
    "off": 8243,
    "bytes": 26,
    "jp": "まったく、仕方のない奴だ。",
-   "en": ""
+   "en": "Honestly, you're hopeless."
   },
   {
    "id": "adv_00_18#0153",
@@ -1232,7 +1232,7 @@
    "off": 8321,
    "bytes": 6,
    "jp": "よっ。",
-   "en": ""
+   "en": "Hup."
   },
   {
    "id": "adv_00_18#0155",
@@ -1264,7 +1264,7 @@
    "off": 8413,
    "bytes": 36,
    "jp": "ち、ちょっとは@n気を利かせないかっ！",
-   "en": ""
+   "en": "C-can't you take a hint?!"
   },
   {
    "id": "adv_00_18#0159",
@@ -1280,7 +1280,7 @@
    "off": 8481,
    "bytes": 52,
    "jp": "ほら、少しかがめっ！@n私の手がタイに@n届かないだろ！",
-   "en": ""
+   "en": "Come on, bend down a little! My hands can't reach your tie!"
   },
   {
    "id": "adv_00_18#0161",
@@ -1296,7 +1296,7 @@
    "off": 8631,
    "bytes": 20,
    "jp": "…ん、これでよしっ。",
-   "en": ""
+   "en": "...There, that's better."
   },
   {
    "id": "adv_00_18#0163",
@@ -1312,7 +1312,7 @@
    "off": 8695,
    "bytes": 58,
    "jp": "ほらっ。@nこれで格好良くなったぞ。@nこれから気をつけろよ？",
-   "en": ""
+   "en": "See? Now you look sharp. Be careful from now on, okay?"
   },
   {
    "id": "adv_00_18#0165",
@@ -1328,7 +1328,7 @@
    "off": 8823,
    "bytes": 24,
    "jp": "やったなっ、勝利だぞっ！",
-   "en": ""
+   "en": "We did it, it's a win!"
   },
   {
    "id": "adv_00_18#0167",
@@ -1344,7 +1344,7 @@
    "off": 8891,
    "bytes": 4,
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "adv_00_18#0169",
@@ -1360,7 +1360,7 @@
    "off": 8963,
    "bytes": 56,
    "jp": "勝ってそんなに元気なのは、@n私が負けず嫌いな証拠だって？",
-   "en": ""
+   "en": "You're saying I'm this fired up over a win because I hate losing?"
   },
   {
    "id": "adv_00_18#0171",
@@ -1376,7 +1376,7 @@
    "off": 9077,
    "bytes": 10,
    "jp": "違ーーう！",
-   "en": ""
+   "en": "WROOONG!"
   },
   {
    "id": "adv_00_18#0173",
@@ -1392,7 +1392,7 @@
    "off": 9135,
    "bytes": 68,
    "jp": "どんなに小さな勝負事も@n三千院家の名前にかけて@n敗北は許されんのだ！",
-   "en": ""
+   "en": "On the Sanzenin name, defeat is unacceptable in even the smallest contest!"
   },
   {
    "id": "adv_00_18#0175",
@@ -1408,7 +1408,7 @@
    "off": 9249,
    "bytes": 36,
    "jp": "それは三千院家に仕える@nお前も同じ！",
-   "en": ""
+   "en": "And that goes for you too, since you serve the Sanzenin family!"
   },
   {
    "id": "adv_00_18#0177",
@@ -1424,7 +1424,7 @@
    "off": 9337,
    "bytes": 52,
    "jp": "私の名に恥じる様な事は@nしないよう気をつけるんだぞ。",
-   "en": ""
+   "en": "Be careful never to do anything that would shame my name."
   },
   {
    "id": "adv_00_18#0179",
@@ -1440,7 +1440,7 @@
    "off": 9459,
    "bytes": 24,
    "jp": "いやぁ、何と言うかさ…。",
-   "en": ""
+   "en": "Well, how should I put it..."
   },
   {
    "id": "adv_00_18#0181",
@@ -1456,7 +1456,7 @@
    "off": 9515,
    "bytes": 34,
    "jp": "やっぱり努力は@n裏切らないんだな。",
-   "en": ""
+   "en": "Hard work really doesn't betray you, huh."
   },
   {
    "id": "adv_00_18#0183",
@@ -1472,7 +1472,7 @@
    "off": 9611,
    "bytes": 44,
    "jp": "あ、いやガラにも無いのは@n分かってるんだが。",
-   "en": ""
+   "en": "Ah, well, I know that's not like me to say."
   },
   {
    "id": "adv_00_18#0185",
@@ -1488,7 +1488,7 @@
    "off": 9725,
    "bytes": 62,
    "jp": "自分で手に入れたと思うと@nこんな賞品でも、@n意外に嬉しいよな。",
-   "en": ""
+   "en": "When I think I earned it myself, even a prize like this makes me surprisingly happy."
   },
   {
    "id": "adv_00_18#0187",
@@ -1520,7 +1520,7 @@
    "off": 9879,
    "bytes": 46,
    "jp": "おまえがいてくれる@nおかげで、勝てたのかもな。",
-   "en": ""
+   "en": "Maybe it's thanks to you being here that I won."
   },
   {
    "id": "adv_00_18#0191",
@@ -1536,7 +1536,7 @@
    "off": 9973,
    "bytes": 12,
    "jp": "ありがとな！",
-   "en": ""
+   "en": "Thanks!"
   },
   {
    "id": "adv_00_18#0193",
@@ -1552,7 +1552,7 @@
    "off": 10055,
    "bytes": 48,
    "jp": "さすがにここまでくると@n要領も得て来て楽勝だな。",
-   "en": ""
+   "en": "Now that we've come this far, I've got the hang of it. Easy win."
   },
   {
    "id": "adv_00_18#0195",
@@ -1568,7 +1568,7 @@
    "off": 10155,
    "bytes": 54,
    "jp": "こんなもので勝てるなら、@n今後もバッサバッサと行くぞ！",
-   "en": ""
+   "en": "If winning's this easy, I'll keep cutting them down left and right!"
   },
   {
    "id": "adv_00_18#0197",
@@ -1584,7 +1584,7 @@
    "off": 10261,
    "bytes": 58,
    "jp": "しかしだな。@nこう楽だと逆に@n面白みが足りないと思わんか？",
-   "en": ""
+   "en": "But you know. When it's this easy, don't you think it's not interesting enough?"
   },
   {
    "id": "adv_00_18#0199",
@@ -1600,7 +1600,7 @@
    "off": 10373,
    "bytes": 74,
    "jp": "こう、追い詰められる私が、@nパーンと弾けるような@nシーンが欲しいと言うか。",
-   "en": ""
+   "en": "I want a scene where I'm backed into a corner and then... POW! I cut loose!"
   },
   {
    "id": "adv_00_18#0201",
@@ -1616,7 +1616,7 @@
    "off": 10509,
    "bytes": 64,
    "jp": "…やはりここは、@nアイツみたいに@n技術を横流ししてやる必要が…。",
-   "en": ""
+   "en": "...Maybe I should leak my technology to the enemy, like that guy did..."
   },
   {
    "id": "adv_00_18#0203",
@@ -1632,7 +1632,7 @@
    "off": 10633,
    "bytes": 4,
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "adv_00_18#0205",
@@ -1648,7 +1648,7 @@
    "off": 10695,
    "bytes": 50,
    "jp": "大丈夫だ、安心しろ。@n私は負けるつもりはないから。",
-   "en": ""
+   "en": "Relax, don't worry. I have no intention of losing."
   },
   {
    "id": "adv_00_18#0207",
@@ -1664,7 +1664,7 @@
    "off": 10789,
    "bytes": 50,
    "jp": "執事であるおまえに@n恥をかかすわけにもいかないし…",
-   "en": ""
+   "en": "I can't embarrass you, my butler, after all..."
   },
   {
    "id": "adv_00_18#0209",
@@ -1680,7 +1680,7 @@
    "off": 10907,
    "bytes": 28,
    "jp": "まぁ今後も油断せずにやるさ。",
-   "en": ""
+   "en": "Well, I'll stay on my guard from here on out."
   },
   {
    "id": "adv_00_18#0211",
@@ -1696,7 +1696,7 @@
    "off": 11011,
    "bytes": 36,
    "jp": "やっぱり勝負事は@n勝たないとだよな！",
-   "en": ""
+   "en": "Contests really are about winning, huh!"
   },
   {
    "id": "adv_00_18#0213",
@@ -1712,7 +1712,7 @@
    "off": 11091,
    "bytes": 38,
    "jp": "それもおまえが@n頑張ってくれたお陰だ。",
-   "en": ""
+   "en": "And that's thanks to all your hard work."
   },
   {
    "id": "adv_00_18#0215",
@@ -1728,7 +1728,7 @@
    "off": 11197,
    "bytes": 34,
    "jp": "そうだ。@n何か褒美をやらないとな。",
-   "en": ""
+   "en": "That's right. I should give you some kind of reward."
   },
   {
    "id": "adv_00_18#0217",
@@ -1744,7 +1744,7 @@
    "off": 11289,
    "bytes": 26,
    "jp": "うーん、何がいいかな……。",
-   "en": ""
+   "en": "Hmm, what would be good..."
   },
   {
    "id": "adv_00_18#0219",
@@ -1760,7 +1760,7 @@
    "off": 11367,
    "bytes": 56,
    "jp": "そうだな…。@nこういう時はやっぱり@nア、ア、アレか…！？",
-   "en": ""
+   "en": "Let's see... At a time like this, it'd have to be th-th-that...?!"
   },
   {
    "id": "adv_00_18#0221",
@@ -1776,7 +1776,7 @@
    "off": 11467,
    "bytes": 30,
    "jp": "ほ、ほら……@nアレだよ、アレ！",
-   "en": ""
+   "en": "Y-you know... THAT! That thing!"
   },
   {
    "id": "adv_00_18#0223",
@@ -1792,7 +1792,7 @@
    "off": 11565,
    "bytes": 24,
    "jp": "キ……、キ…スとか……。",
-   "en": ""
+   "en": "A k... ki... kiss or something..."
   },
   {
    "id": "adv_00_18#0225",
@@ -1824,7 +1824,7 @@
    "off": 11725,
    "bytes": 22,
    "jp": "は？@n今は水温が低い？",
-   "en": ""
+   "en": "Huh? The water's too cold right now?"
   },
   {
    "id": "adv_00_18#0229",
@@ -1840,7 +1840,7 @@
    "off": 11797,
    "bytes": 48,
    "jp": "キスは夏じゃないと@n…釣れないし、美味しくない？",
-   "en": ""
+   "en": "Kisu, the fish, won't bite and doesn't taste good unless it's summer?"
   },
   {
    "id": "adv_00_18#0231",
@@ -1872,7 +1872,7 @@
    "off": 11969,
    "bytes": 24,
    "jp": "こ、この……バカ執事！！",
-   "en": ""
+   "en": "Y-you... you idiot butler!!"
   },
   {
    "id": "adv_00_18#0235",
@@ -1888,7 +1888,7 @@
    "off": 12049,
    "bytes": 48,
    "jp": "うっさい！！@nおまえにご褒美など@nなーーーい！！",
-   "en": ""
+   "en": "Shut up!! There's NO reward for you!!"
   },
   {
    "id": "adv_00_18#0237",
@@ -1904,7 +1904,7 @@
    "off": 12177,
    "bytes": 24,
    "jp": "あぁ…勝ってしまったな。",
-   "en": ""
+   "en": "Ahh... I went and won."
   },
   {
    "id": "adv_00_18#0239",
@@ -1920,7 +1920,7 @@
    "off": 12271,
    "bytes": 32,
    "jp": "え？@nなんで喜んでないのかって？",
-   "en": ""
+   "en": "Huh? Why am I not happy?"
   },
   {
    "id": "adv_00_18#0241",
@@ -1936,7 +1936,7 @@
    "off": 12361,
    "bytes": 38,
    "jp": "……いや、我ながら@n怖くなってきてな。",
-   "en": ""
+   "en": "...Well, I'm starting to scare myself."
   },
   {
    "id": "adv_00_18#0243",
@@ -1952,7 +1952,7 @@
    "off": 12439,
    "bytes": 76,
    "jp": "自分で言うのも何だが、@nまだ成長途中でこの強さ。@n怖いほどのポテンシャルだ！",
-   "en": ""
+   "en": "If I say so myself, I'm still growing and already this strong. Scary potential!"
   },
   {
    "id": "adv_00_18#0245",
@@ -1968,7 +1968,7 @@
    "off": 12575,
    "bytes": 8,
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "adv_00_18#0247",
@@ -1984,7 +1984,7 @@
    "off": 12621,
    "bytes": 56,
    "jp": "私は今が成長期なんだから、@nそのうちに膨らんで来るって？",
-   "en": ""
+   "en": "I'm in my growth spurt now, so they'll fill out eventually?"
   },
   {
    "id": "adv_00_18#0249",
@@ -2016,7 +2016,7 @@
    "off": 12791,
    "bytes": 12,
    "jp": "このバカ！！",
-   "en": ""
+   "en": "You idiot!!"
   },
   {
    "id": "adv_00_18#0253",
@@ -2032,7 +2032,7 @@
    "off": 12849,
    "bytes": 26,
    "jp": "誰が胸の事を言ってるか！！",
-   "en": ""
+   "en": "Who said anything about my chest?!"
   },
   {
    "id": "adv_00_18#0255",
@@ -2048,7 +2048,7 @@
    "off": 12925,
    "bytes": 18,
    "jp": "もういい！@n帰る！",
-   "en": ""
+   "en": "Forget it! I'm going home!"
   },
   {
    "id": "adv_00_18#0257",
@@ -2064,7 +2064,7 @@
    "off": 13009,
    "bytes": 42,
    "jp": "ついてくんな、@nこのバカ！バカ！バーカ！！",
-   "en": ""
+   "en": "Don't follow me, you idiot! Idiot! IDIOOOT!!"
   }
  ]
 }

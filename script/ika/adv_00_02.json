@@ -16,7 +16,7 @@
    "off": 322,
    "bytes": 50,
    "jp": "この「あったか～い」と@nいうのが飲みたいんだが…。",
-   "en": ""
+   "en": "I want to drink this \"Warm~\" thing..."
   },
   {
    "id": "adv_00_02#0003",
@@ -32,7 +32,7 @@
    "off": 464,
    "bytes": 4,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "adv_00_02#0005",
@@ -48,7 +48,7 @@
    "off": 526,
    "bytes": 46,
    "jp": "カードは使えない？@nじゃあ何で買えばいいんだ？",
-   "en": ""
+   "en": "It doesn't take cards? Then what am I supposed to buy it with?"
   },
   {
    "id": "adv_00_02#0007",
@@ -64,7 +64,7 @@
    "off": 628,
    "bytes": 34,
    "jp": "これが金？@n庶民の金というやつだな",
-   "en": ""
+   "en": "This is money? So this is what commoners call money."
   },
   {
    "id": "adv_00_02#0009",
@@ -80,7 +80,7 @@
    "off": 794,
    "bytes": 22,
    "jp": "いいのか？@nありがとう",
-   "en": ""
+   "en": "You're sure? ...Thanks."
   },
   {
    "id": "adv_00_02#0011",
@@ -96,7 +96,7 @@
    "off": 890,
    "bytes": 50,
    "jp": "…何か礼がしたいな。@n何でもいいぞ？@n言ってみろ。",
-   "en": ""
+   "en": "...I'd like to repay you somehow. Anything's fine. Name it."
   },
   {
    "id": "adv_00_02#0013",
@@ -112,7 +112,7 @@
    "off": 1008,
    "bytes": 20,
    "jp": "何も思い浮かばない？",
-   "en": ""
+   "en": "You can't think of anything?"
   },
   {
    "id": "adv_00_02#0015",
@@ -128,7 +128,7 @@
    "off": 1066,
    "bytes": 38,
    "jp": "欲の無いやつだ…。@nでも、気に入った。",
-   "en": ""
+   "en": "You really don't want anything, do you... But I like that."
   },
   {
    "id": "adv_00_02#0017",
@@ -144,7 +144,7 @@
    "off": 1156,
    "bytes": 4,
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "adv_00_02#0019",
@@ -160,7 +160,7 @@
    "off": 1200,
    "bytes": 32,
    "jp": "おまえが@n私の新しい執事なのか？",
-   "en": ""
+   "en": "YOU'RE my new butler?"
   },
   {
    "id": "adv_00_02#0021",
@@ -176,7 +176,7 @@
    "off": 1432,
    "bytes": 24,
    "jp": "おまえか。@n何の用だー？",
-   "en": ""
+   "en": "Oh, it's you. What do you want?"
   },
   {
    "id": "adv_00_02#0023",
@@ -192,7 +192,7 @@
    "off": 1500,
    "bytes": 24,
    "jp": "へ？@nお嬢様コンテスト？",
-   "en": ""
+   "en": "Huh? The Ojousama Contest?"
   },
   {
    "id": "adv_00_02#0025",
@@ -208,7 +208,7 @@
    "off": 1588,
    "bytes": 22,
    "jp": "うーん、興味ないなあ。",
-   "en": ""
+   "en": "Hmm, not interested."
   },
   {
    "id": "adv_00_02#0027",
@@ -224,7 +224,7 @@
    "off": 1642,
    "bytes": 46,
    "jp": "それに、私にはそんな@nひまな時間はないからな。",
-   "en": ""
+   "en": "Besides, I don't have that kind of free time."
   },
   {
    "id": "adv_00_02#0029",
@@ -240,7 +240,7 @@
    "off": 1754,
    "bytes": 22,
    "jp": "え？　ひまそうだって？",
-   "en": ""
+   "en": "What? I look like I've got plenty of free time?"
   },
   {
    "id": "adv_00_02#0031",
@@ -256,7 +256,7 @@
    "off": 1840,
    "bytes": 52,
    "jp": "そ、それは私にだって色々ある！おまえには関係なーい！",
-   "en": ""
+   "en": "I-I have all sorts of things going on! It's none of your business!"
   },
   {
    "id": "adv_00_02#0033",
@@ -272,7 +272,7 @@
    "off": 1966,
    "bytes": 34,
    "jp": "もういいから、@n出て行っていいぞ。",
-   "en": ""
+   "en": "Enough already. You may leave."
   },
   {
    "id": "adv_00_02#0035",
@@ -288,7 +288,7 @@
    "off": 2050,
    "bytes": 10,
    "jp": "……なに？",
-   "en": ""
+   "en": "...What?"
   },
   {
    "id": "adv_00_02#0037",
@@ -304,7 +304,7 @@
    "off": 2092,
    "bytes": 74,
    "jp": "私がうんと言わないと、@nいきなりクビになる…って@nクラウスに言われたのか？",
-   "en": ""
+   "en": "Klaus told you you'd be fired on the spot... unless I say yes?"
   },
   {
    "id": "adv_00_02#0039",
@@ -320,7 +320,7 @@
    "off": 2218,
    "bytes": 50,
    "jp": "何をバカなこと言ってるんだ。@nそんなわけ無いだろ。",
-   "en": ""
+   "en": "What nonsense is this? As if that could be true."
   },
   {
    "id": "adv_00_02#0041",
@@ -336,7 +336,7 @@
    "off": 2328,
    "bytes": 42,
    "jp": "……って！　ちょっ！@nなに泣いているのだ！",
-   "en": ""
+   "en": "...Hey! Wait! Why are you crying?!"
   },
   {
    "id": "adv_00_02#0043",
@@ -352,7 +352,7 @@
    "off": 2428,
    "bytes": 50,
    "jp": "なになに、クビになりたくない？執事がやりたいって？",
-   "en": ""
+   "en": "What's that? You don't want to be fired? You want to be a butler?"
   },
   {
    "id": "adv_00_02#0045",
@@ -384,7 +384,7 @@
    "off": 2568,
    "bytes": 60,
    "jp": "だけど……@nコンテストに出るなんて、@n私のキャラじゃないし…",
-   "en": ""
+   "en": "But... entering a contest just isn't my character..."
   },
   {
    "id": "adv_00_02#0049",
@@ -400,7 +400,7 @@
    "off": 2684,
    "bytes": 8,
    "jp": "……へ？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "adv_00_02#0051",
@@ -416,7 +416,7 @@
    "off": 2732,
    "bytes": 22,
    "jp": "私に自信がないから…？",
-   "en": ""
+   "en": "Because I'm not confident...?"
   },
   {
    "id": "adv_00_02#0053",
@@ -432,7 +432,7 @@
    "off": 2798,
    "bytes": 18,
    "jp": "…何を言っている！",
-   "en": ""
+   "en": "...What are you saying!"
   },
   {
    "id": "adv_00_02#0055",
@@ -448,7 +448,7 @@
    "off": 2882,
    "bytes": 8,
    "jp": "は…！？",
-   "en": ""
+   "en": "Wha...?!"
   },
   {
    "id": "adv_00_02#0057",
@@ -464,7 +464,7 @@
    "off": 2948,
    "bytes": 24,
    "jp": "咲夜や伊澄も出るのか！？",
-   "en": ""
+   "en": "Sakuya and Isumi are entering too?!"
   },
   {
    "id": "adv_00_02#0059",
@@ -480,7 +480,7 @@
    "off": 3012,
    "bytes": 64,
    "jp": "……で、私があいつらに@n勝てないから@nビビって逃げるのか？　と？",
-   "en": ""
+   "en": "...So I'm running away scared because I can't beat them? Is that it?"
   },
   {
    "id": "adv_00_02#0061",
@@ -496,7 +496,7 @@
    "off": 3128,
    "bytes": 20,
    "jp": "そう言いたいのだな？",
-   "en": ""
+   "en": "That's what you're trying to say, isn't it?"
   },
   {
    "id": "adv_00_02#0063",
@@ -512,7 +512,7 @@
    "off": 3204,
    "bytes": 12,
    "jp": "……ふんっ！",
-   "en": ""
+   "en": "...Hmph!"
   },
   {
    "id": "adv_00_02#0065",
@@ -528,7 +528,7 @@
    "off": 3278,
    "bytes": 48,
    "jp": "そんな安い挑発に@n私が乗るとでも思っているのか？",
-   "en": ""
+   "en": "You think I'd fall for such cheap provocation?"
   },
   {
    "id": "adv_00_02#0067",
@@ -544,7 +544,7 @@
    "off": 3386,
    "bytes": 10,
    "jp": "……なに？",
-   "en": ""
+   "en": "...What?"
   },
   {
    "id": "adv_00_02#0069",
@@ -560,7 +560,7 @@
    "off": 3470,
    "bytes": 48,
    "jp": "ハムスターやワタル、桂先生まで@n出場するのか！？",
-   "en": ""
+   "en": "The Hamster, Wataru, and even Katsura-sensei are entering?!"
   },
   {
    "id": "adv_00_02#0071",
@@ -576,7 +576,7 @@
    "off": 3562,
    "bytes": 10,
    "jp": "いや待て。",
-   "en": ""
+   "en": "No, wait."
   },
   {
    "id": "adv_00_02#0073",
@@ -592,7 +592,7 @@
    "off": 3612,
    "bytes": 70,
    "jp": "…その連中は、@nお嬢様コンテストという点に@n何の疑問も感じないのか…？",
-   "en": ""
+   "en": "...Do none of them see anything odd about it being an OJOUSAMA contest...?"
   },
   {
    "id": "adv_00_02#0075",
@@ -608,7 +608,7 @@
    "off": 3714,
    "bytes": 82,
    "jp": "……で、私が連中にすら@n尻尾を巻いて逃げるのか？と、@nおまえはそう言いたいわけか？",
-   "en": ""
+   "en": "...And you're saying I'd turn tail and run even from THEM? Is that it?"
   },
   {
    "id": "adv_00_02#0077",
@@ -640,7 +640,7 @@
    "off": 3898,
    "bytes": 46,
    "jp": "バカものっ！！@n誰がハムスターに負けるかっ！！",
-   "en": ""
+   "en": "You fool!! As if I'd ever lose to the Hamster!!"
   },
   {
    "id": "adv_00_02#0081",
@@ -656,7 +656,7 @@
    "off": 3982,
    "bytes": 42,
    "jp": "ワタルに関しては@n女ですらないのだぞっ！？",
-   "en": ""
+   "en": "And Wataru isn't even a GIRL, for crying out loud!"
   },
   {
    "id": "adv_00_02#0083",
@@ -672,7 +672,7 @@
    "off": 4068,
    "bytes": 60,
    "jp": "なっ……@n真のお嬢様というものが@nどんなものか見せてくれ…？",
-   "en": ""
+   "en": "Wha... \"Show me what a true ojousama looks like\"...?"
   },
   {
    "id": "adv_00_02#0085",
@@ -688,7 +688,7 @@
    "off": 4172,
    "bytes": 66,
    "jp": "……確かに、@n私が出たら誰が勝利するかは@n火を見るより明らかだな。",
-   "en": ""
+   "en": "...True, if I entered, it's plain as day who would win."
   },
   {
    "id": "adv_00_02#0087",
@@ -704,7 +704,7 @@
    "off": 4282,
    "bytes": 46,
    "jp": "……は？@n「あったか～い」の礼は@nこれでいい？",
-   "en": ""
+   "en": "...Huh? This will do as thanks for the \"Warm~\"?"
   },
   {
    "id": "adv_00_02#0089",
@@ -720,7 +720,7 @@
    "off": 4380,
    "bytes": 42,
    "jp": "……おまえ……。@nもう１週間前の話だぞ…？",
-   "en": ""
+   "en": "...You... That was a whole week ago, you know...?"
   },
   {
    "id": "adv_00_02#0091",
@@ -736,7 +736,7 @@
    "off": 4466,
    "bytes": 10,
    "jp": "まあいい。",
-   "en": ""
+   "en": "Oh, fine."
   },
   {
    "id": "adv_00_02#0093",
@@ -752,7 +752,7 @@
    "off": 4528,
    "bytes": 70,
    "jp": "…じゃあ出てやるか。@nそして、誰がお嬢様かと@n言うことを教えてやろう。",
-   "en": ""
+   "en": "...Then I'll enter. And I'll show them all who the real ojousama is."
   },
   {
    "id": "adv_00_02#0095",
@@ -768,7 +768,7 @@
    "off": 4642,
    "bytes": 20,
    "jp": "でも、一回だけだぞ？",
-   "en": ""
+   "en": "But just this once, got it?"
   },
   {
    "id": "adv_00_02#0097",
@@ -800,7 +800,7 @@
    "off": 4770,
    "bytes": 32,
    "jp": "いやいや！@nだから泣くなって！！",
-   "en": ""
+   "en": "No, no! I said stop crying!!"
   },
   {
    "id": "adv_00_02#0101",
@@ -816,7 +816,7 @@
    "off": 4860,
    "bytes": 58,
    "jp": "…まったく！@n気が向いたら続けてやるよ。@nそれでいいだろ？",
-   "en": ""
+   "en": "...Honestly! I'll keep going if I feel like it. Happy now?"
   }
  ]
 }

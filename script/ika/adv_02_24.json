@@ -16,7 +16,7 @@
    "off": 359,
    "bytes": 8,
    "jp": "ねえ……",
-   "en": ""
+   "en": "Hey..."
   },
   {
    "id": "adv_02_24#0003",
@@ -32,7 +32,7 @@
    "off": 423,
    "bytes": 36,
    "jp": "あの、@n今日が何の日だか@n知ってる？",
-   "en": ""
+   "en": "Um, do you know what day it is today?"
   },
   {
    "id": "adv_02_24#0005",
@@ -48,7 +48,7 @@
    "off": 523,
    "bytes": 40,
    "jp": "え？　耳の日？@n３が耳の形に似てるから？",
-   "en": ""
+   "en": "Huh? Ear Day? Because a 3 looks like an ear?"
   },
   {
    "id": "adv_02_24#0007",
@@ -64,7 +64,7 @@
    "off": 625,
    "bytes": 64,
    "jp": "……まあ、そういう日@nなのかもしれないけど、@nそうじゃなくて……",
-   "en": ""
+   "en": "...Well, maybe it is that kind of day, but that's not what I meant..."
   },
   {
    "id": "adv_02_24#0009",
@@ -80,7 +80,7 @@
    "off": 745,
    "bytes": 4,
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "adv_02_24#0011",
@@ -96,7 +96,7 @@
    "off": 813,
    "bytes": 22,
    "jp": "………私にプレゼント？",
-   "en": ""
+   "en": "...A present for me?"
   },
   {
    "id": "adv_02_24#0013",
@@ -112,7 +112,7 @@
    "off": 913,
    "bytes": 48,
    "jp": "なによ！@n私の誕生日だって@n知ってたんじゃない！",
-   "en": ""
+   "en": "What?! So you did know it was my birthday!"
   },
   {
    "id": "adv_02_24#0015",
@@ -128,7 +128,7 @@
    "off": 1011,
    "bytes": 20,
    "jp": "……まったく、もお。",
-   "en": ""
+   "en": "...Honestly, you."
   },
   {
    "id": "adv_02_24#0017",
@@ -144,7 +144,7 @@
    "off": 1097,
    "bytes": 22,
    "jp": "……でも、ありがとう。",
-   "en": ""
+   "en": "...But thank you."
   },
   {
    "id": "adv_02_24#0019",
@@ -152,7 +152,7 @@
    "off": 1155,
    "bytes": 42,
    "jp": "じゃあ更に歌でも　　　　サービスしますか！",
-   "en": ""
+   "en": "Then how about I throw in a song too!"
   },
   {
    "id": "adv_02_24#0020",
@@ -160,7 +160,7 @@
    "off": 1207,
    "bytes": 22,
    "jp": "喜んでもらいたくて……",
-   "en": ""
+   "en": "I just wanted to make you happy..."
   },
   {
    "id": "adv_02_24#0021",
@@ -168,7 +168,7 @@
    "off": 1239,
    "bytes": 38,
    "jp": "君のためなら　　　　　　何でもできる！",
-   "en": ""
+   "en": "For you, I can do anything!"
   },
   {
    "id": "adv_02_24#0022",
@@ -184,7 +184,7 @@
    "off": 1435,
    "bytes": 26,
    "jp": "え？　そんな、@nいいわよ！",
-   "en": ""
+   "en": "Huh? Oh, you don't have to!"
   },
   {
    "id": "adv_02_24#0024",
@@ -200,7 +200,7 @@
    "off": 1527,
    "bytes": 60,
    "jp": "……でも、@n私のために歌ってくれるなら@nちょっと嬉しいかも…",
-   "en": ""
+   "en": "...But if you'd sing for me, I might be a little happy..."
   },
   {
    "id": "adv_02_24#0026",
@@ -208,7 +208,7 @@
    "off": 1611,
    "bytes": 28,
    "jp": "　＜よろしければ一曲どうぞ＞",
-   "en": ""
+   "en": " <Sing a song, if you'd like>"
   },
   {
    "id": "adv_02_24#0027",
@@ -224,7 +224,7 @@
    "off": 1719,
    "bytes": 32,
    "jp": "うん……。@nえっと……まあ………",
-   "en": ""
+   "en": "Yeah... Um... well..."
   },
   {
    "id": "adv_02_24#0029",
@@ -240,7 +240,7 @@
    "off": 1825,
    "bytes": 18,
    "jp": "い…@nいい歌よね！",
-   "en": ""
+   "en": "Th-that was a nice song!"
   },
   {
    "id": "adv_02_24#0031",
@@ -256,7 +256,7 @@
    "off": 1932,
    "bytes": 38,
    "jp": "そう。@n……うん。@nすごく、うれしい。",
-   "en": ""
+   "en": "I see. ...Yeah. I'm really happy."
   },
   {
    "id": "adv_02_24#0033",
@@ -288,7 +288,7 @@
    "off": 2106,
    "bytes": 56,
    "jp": "相手に喜んでもらいたいって、@nそういう気持ちさえあれば…",
-   "en": ""
+   "en": "As long as you have the wish to make the other person happy..."
   },
   {
    "id": "adv_02_24#0037",
@@ -304,7 +304,7 @@
    "off": 2206,
    "bytes": 46,
    "jp": "どんな誕生日もきっと@n幸せな誕生日、なのよね。",
-   "en": ""
+   "en": "Then any birthday is sure to be a happy birthday, right?"
   },
   {
    "id": "adv_02_24#0039",
@@ -320,7 +320,7 @@
    "off": 2296,
    "bytes": 66,
    "jp": "……何の話かって？@nそうね、今日は本当に、@n最高の誕生日なのにね。",
-   "en": ""
+   "en": "...What am I going on about? And here I am having the best birthday ever..."
   },
   {
    "id": "adv_02_24#0041",
@@ -336,7 +336,7 @@
    "off": 2427,
    "bytes": 12,
    "jp": "……えっと。",
-   "en": ""
+   "en": "...Um."
   },
   {
    "id": "adv_02_24#0043",
@@ -352,7 +352,7 @@
    "off": 2497,
    "bytes": 56,
    "jp": "そういうこと@n無責任に言ってると、@nきっと後悔するわよ。",
-   "en": ""
+   "en": "If you go around saying things like that so carelessly, you'll regret it."
   },
   {
    "id": "adv_02_24#0045",
@@ -368,7 +368,7 @@
    "off": 2656,
    "bytes": 36,
    "jp": "え？　ケーキまで@n用意してくれたの？",
-   "en": ""
+   "en": "Huh? You even got a cake ready?"
   },
   {
    "id": "adv_02_24#0047",
@@ -384,7 +384,7 @@
    "off": 2802,
    "bytes": 36,
    "jp": "じゃあ、ロウソクを@n消せばいいのね。",
-   "en": ""
+   "en": "So I just blow out the candles, right?"
   },
   {
    "id": "adv_02_24#0049",
@@ -400,7 +400,7 @@
    "off": 2866,
    "bytes": 80,
    "jp": "お誕生日の願い事か。@nそうね……本格的な願いは、@n伝説の樹に叶えてもらうとして。",
-   "en": ""
+   "en": "A birthday wish, huh. Well... I'll leave the serious wish to the Legendary Tree."
   },
   {
    "id": "adv_02_24#0051",
@@ -416,7 +416,7 @@
    "off": 2974,
    "bytes": 44,
    "jp": "今願うのなら、そうね。@nやっぱり、うん……。",
-   "en": ""
+   "en": "If I wish for something now, then... yeah, I guess..."
   },
   {
    "id": "adv_02_24#0053",
@@ -432,7 +432,7 @@
    "off": 3046,
    "bytes": 68,
    "jp": "来年のお誕生日も、@nこうやって幸せな気持ちで、@n迎えられますように。",
-   "en": ""
+   "en": "I hope I can greet next year's birthday feeling this happy, too."
   },
   {
    "id": "adv_02_24#0055",
@@ -448,7 +448,7 @@
    "off": 3142,
    "bytes": 6,
    "jp": "ふー。",
-   "en": ""
+   "en": "Fooo."
   },
   {
    "id": "adv_02_24#0057",
@@ -464,7 +464,7 @@
    "off": 3230,
    "bytes": 14,
    "jp": "……ありがと。",
-   "en": ""
+   "en": "...Thanks."
   }
  ]
 }

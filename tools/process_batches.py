@@ -56,6 +56,8 @@ def main(argv):
             rc, out = run("tools/batches.py", "fix", str(single), "--dry")
             if rc:
                 print(f"{b}: fix rejected: {out.splitlines()[-1] if out else ''} :: {r}")
+                with (ROOT / "work/review/rejected.tsv").open("a", encoding="utf-8", newline="\n") as f:
+                    f.write(f"{r}\t{out.splitlines()[-1] if out else ''}\n")  # redo by hand: id, suggestion, why
             else:
                 good.append(r)
         fix.write_text("".join(r + "\n" for r in good), encoding="utf-8", newline="\n")

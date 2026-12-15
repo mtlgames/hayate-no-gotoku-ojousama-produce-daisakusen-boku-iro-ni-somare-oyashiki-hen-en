@@ -1,0 +1,21 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+new_game_sel	NEW GAME	Bg/title_obj_m:c05	@-64,-20,128,40	0	@-56,-13,112,16	button	1	5:d	5:7	5:1,5:e	5:f	0,2				ニューゲーム
+load_game_sel	LOAD GAME	Bg/title_obj_m:c06	@-64,-20,128,40	0	@-56,-13,112,16	button	1	5:8	5:6	5:1,5:e	5:f	0,2				ロードゲーム
+network_sel	NETWORK	Bg/title_obj_m:c07	@-64,-20,128,40	0	@-56,-13,112,16	button	1	3:c	3:8	3:1,3:e	3:f	0,2				ネットワーク
+config_sel	CONFIG	Bg/title_obj_m:c08	@-64,-20,128,40	0	@-56,-13,112,16	button	1	3:9	3:7	3:1,3:e	3:f	0,2				コンフィグ
+extras_sel	EXTRAS	Bg/title_obj_m:c09	@-64,-20,128,40	0	@-36,-13,72,16	button	0.9	3:a	3:6	3:1,3:e	3:f	0,2				オマケ
+new_game_off	NEW GAME	Bg/title_obj_m:c10	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	6:d	6:7	6:1,6:e	6:f	0,2				ニューゲーム
+load_game_off	LOAD GAME	Bg/title_obj_m:c11	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	6:8	6:6	6:1,6:e	6:f	0,2				ロードゲーム
+network_off	NETWORK	Bg/title_obj_m:c12	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	4:c	4:8	4:1,4:e	4:f	0,2				ネットワーク
+config_off	CONFIG	Bg/title_obj_m:c13	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	4:9	4:7	4:1,4:e	4:f	0,2				コンフィグ
+extras_off	EXTRAS	Bg/title_obj_m:c14	@-64,-20,128,40	under:2	@-36,-13,72,16	button	0.9	4:a	4:6	4:1,4:e	4:f	0,2				オマケ
+new_game	NEW GAME	Bg/title_obj_m:c15	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	5:d	5:7	5:1,5:e							ニューゲーム
+load_game	LOAD GAME	Bg/title_obj_m:c16	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	5:8	5:6	5:1,5:e							ロードゲーム
+network	NETWORK	Bg/title_obj_m:c17	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	3:c	3:8	3:1,3:e							ネットワーク
+config	CONFIG	Bg/title_obj_m:c18	@-64,-20,128,40	under:3	@-56,-13,112,16	button	1	3:9	3:7	3:1,3:e							コンフィグ
+extras	EXTRAS	Bg/title_obj_m:c19	@-64,-20,128,40	under:3	@-36,-13,72,16	button	0.9	3:a	3:6	3:1,3:e							オマケ
+ok	OK	Bg/title_obj_m:c20	0,0,48,29	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+ok_off	OK	Bg/title_obj_m:c21	0,0,48,29	under:4	4,3,40,15	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定
+ok_down	OK	Bg/title_obj_m:c22	0,0,48,27	under:4	4,3,40,15	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+badge_cut		Bg/title_obj_m:c24	36,23,92,17;33,24,3,16	0													タイトルメニュー
+badge_seal		Bg/title_obj_m:c24	36,20,92,20	0								0,2	0:1,0:c	0:e	0:3,0:4,0:6,0:7,0:8	(close MENU's letter bottoms)

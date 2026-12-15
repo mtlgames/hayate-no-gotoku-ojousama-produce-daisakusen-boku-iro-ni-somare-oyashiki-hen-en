@@ -1,0 +1,7 @@
+class	file	size	track	use
+button	LilitaOne-Regular.ttf	20	0	Title menu buttons and other big lettered buttons (outlined, 13-14 px caps)
+button-s	LilitaOne-Regular.ttf	16	0	Smaller lettered buttons (10-11 px caps)
+display	TitanOne-Regular.ttf	16	0	Chunky rounded headings and logos in the game's TITLE MENU style (12+ px caps)
+plain	LiberationSans-Bold.ttf	12	0	Plain bold labels at 9-12 px, no outline
+pixel	Silkscreen-Regular.ttf	8	0	Tiny pixel text at its native 8 px (whole multiples only)
+pixel-b	Silkscreen-Bold.ttf	8	0	Tiny bold pixel text at its native 8 px

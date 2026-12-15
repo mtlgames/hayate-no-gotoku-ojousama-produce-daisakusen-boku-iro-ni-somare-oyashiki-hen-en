@@ -14616,7 +14616,7 @@
    "off": 1225860,
    "bytes": 35,
    "jp": "データを削除します{br}よろしいですか？",
-   "en": ""
+   "en": "This data will be deleted.{br}Are you sure?"
   },
   {
    "id": "arm9#12b4a8",
@@ -14624,7 +14624,7 @@
    "off": 1225896,
    "bytes": 41,
    "jp": "ゲームを終了し{br}タイトル画面に戻りますか？",
-   "en": ""
+   "en": "Quit the game and return{br}to the title screen?"
   },
   {
    "id": "arm9#12b4d4",
@@ -14632,7 +14632,7 @@
    "off": 1225940,
    "bytes": 41,
    "jp": "対戦データを保存しません{br}よろしいですか？",
-   "en": ""
+   "en": "Versus data will not be saved.{br}Is that OK?"
   },
   {
    "id": "arm9#12b500",
@@ -14640,7 +14640,7 @@
    "off": 1225984,
    "bytes": 43,
    "jp": "データが壊れています{br}データを削除しますか？",
-   "en": ""
+   "en": "The data is corrupted.{br}Delete the data?"
   },
   {
    "id": "arm9#12b5a4",
@@ -14648,7 +14648,7 @@
    "off": 1226148,
    "bytes": 47,
    "jp": "クリアデータを保存していません{br}よろしいですか？",
-   "en": ""
+   "en": "Clear data has not been saved.{br}Is that OK?"
   },
   {
    "id": "arm9#12b5d4",
@@ -14656,7 +14656,7 @@
    "off": 1226196,
    "bytes": 56,
    "jp": "削除中{br}{br}電源を切ったり、{br}カードを抜いたり{br}しないで下さい",
-   "en": ""
+   "en": "Deleting...{br}{br}Do not turn off the power or remove the Game Card."
   },
   {
    "id": "arm9#12b610",
@@ -14664,7 +14664,7 @@
    "off": 1226256,
    "bytes": 58,
    "jp": "セーブ中{br}{br}電源を切ったり、{br}カードを抜いたり{br}しないで下さい",
-   "en": ""
+   "en": "Saving...{br}{br}Do not turn off the power or remove the Game Card."
   },
   {
    "id": "arm9#12b64c",
@@ -14672,7 +14672,7 @@
    "off": 1226316,
    "bytes": 58,
    "jp": "ロード中{br}{br}電源を切ったり、{br}カードを抜いたり{br}しないで下さい",
-   "en": ""
+   "en": "Loading...{br}{br}Do not turn off the power or remove the Game Card."
   },
   {
    "id": "arm9#12b688",
@@ -14680,7 +14680,7 @@
    "off": 1226376,
    "bytes": 63,
    "jp": "セーブをしていません{br}{br}ゲームを終了し{br}タイトル画面に戻りますか？",
-   "en": ""
+   "en": "You have not saved.{br}{br}Quit the game and return to the title screen?"
   },
   {
    "id": "arm9#12b6c8",
@@ -14688,7 +14688,7 @@
    "off": 1226440,
    "bytes": 65,
    "jp": "ロードに失敗しました{br}{br}一度電源を切って、カードを{br}さし直して下さい",
-   "en": ""
+   "en": "Loading failed.{br}{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12b70c",
@@ -14696,7 +14696,7 @@
    "off": 1226508,
    "bytes": 65,
    "jp": "セーブに失敗しました{br}{br}一度電源を切って、カードを{br}さし直して下さい",
-   "en": ""
+   "en": "Saving failed.{br}{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12b7dc",
@@ -14704,7 +14704,7 @@
    "off": 1226716,
    "bytes": 25,
    "jp": "操作方法を{br}選んで下さい。",
-   "en": ""
+   "en": "Choose a control style."
   },
   {
    "id": "arm9#12b7f8",
@@ -14712,7 +14712,7 @@
    "off": 1226744,
    "bytes": 8,
    "jp": "削除終了",
-   "en": ""
+   "en": "Deletion complete."
   },
   {
    "id": "arm9#12b804",
@@ -14720,7 +14720,7 @@
    "off": 1226756,
    "bytes": 10,
    "jp": "セーブ終了",
-   "en": ""
+   "en": "Save complete."
   },
   {
    "id": "arm9#12b828",
@@ -14728,7 +14728,7 @@
    "off": 1226792,
    "bytes": 28,
    "jp": "対戦用データを保存しますか？",
-   "en": ""
+   "en": "Save versus data?"
   },
   {
    "id": "arm9#12b848",
@@ -14736,7 +14736,7 @@
    "off": 1226824,
    "bytes": 28,
    "jp": "対戦用データを削除しますか？",
-   "en": ""
+   "en": "Delete versus data?"
   },
   {
    "id": "arm9#12b868",
@@ -14744,7 +14744,7 @@
    "off": 1226856,
    "bytes": 41,
    "jp": "対戦用データを削除します{br}よろしいですか？",
-   "en": ""
+   "en": "Versus data will be deleted.{br}Are you sure?"
   },
   {
    "id": "arm9#12b894",
@@ -14752,7 +14752,7 @@
    "off": 1226900,
    "bytes": 43,
    "jp": "対戦用データを上書きします{br}よろしいですか？",
-   "en": ""
+   "en": "Versus data will be overwritten.{br}Are you sure?"
   },
   {
    "id": "arm9#12b91c",
@@ -14760,7 +14760,7 @@
    "off": 1227036,
    "bytes": 47,
    "jp": "対戦用データを保存していません{br}よろしいですか？",
-   "en": ""
+   "en": "Versus data has not been saved.{br}Is that OK?"
   },
   {
    "id": "arm9#12b94c",
@@ -14768,7 +14768,7 @@
    "off": 1227084,
    "bytes": 54,
    "jp": "削除中{br}電源を切ったり、{br}カードを抜いたりしないで下さい",
-   "en": ""
+   "en": "Deleting...{br}Do not turn off the power or remove the Game Card."
   },
   {
    "id": "arm9#12b984",
@@ -14776,7 +14776,7 @@
    "off": 1227140,
    "bytes": 56,
    "jp": "セーブ中{br}電源を切ったり、{br}カードを抜いたりしないで下さい",
-   "en": ""
+   "en": "Saving...{br}Do not turn off the power or remove the Game Card."
   },
   {
    "id": "arm9#12b9c0",
@@ -14784,7 +14784,7 @@
    "off": 1227200,
    "bytes": 62,
    "jp": "削除に失敗しました{br}一度電源を切って、{br}カードを差し直して下さい",
-   "en": ""
+   "en": "Deletion failed.{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12ba00",
@@ -14792,7 +14792,7 @@
    "off": 1227264,
    "bytes": 64,
    "jp": "セーブに失敗しました{br}一度電源を切って、{br}カードを差し直して下さい",
-   "en": ""
+   "en": "Saving failed.{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12ba68",
@@ -14800,7 +14800,7 @@
    "off": 1227368,
    "bytes": 61,
    "jp": "削除に失敗しました{br}{br}一度電源を切って{br}カードをさし直して下さい",
-   "en": ""
+   "en": "Deletion failed.{br}{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12baa8",
@@ -14808,7 +14808,7 @@
    "off": 1227432,
    "bytes": 63,
    "jp": "ロードに失敗しました{br}{br}一度電源を切って{br}カードをさし直して下さい",
-   "en": ""
+   "en": "Loading failed.{br}{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12bae8",
@@ -14816,7 +14816,7 @@
    "off": 1227496,
    "bytes": 63,
    "jp": "セーブに失敗しました{br}{br}一度電源を切って{br}カードをさし直して下さい",
-   "en": ""
+   "en": "Saving failed.{br}{br}Turn the power off and reinsert the Game Card."
   },
   {
    "id": "arm9#12bc78",
@@ -14824,7 +14824,7 @@
    "off": 1227896,
    "bytes": 44,
    "jp": "選択出来るお嬢様に{br}『サキ』が{br}追加されました",
-   "en": ""
+   "en": "'Saki' has been added to the selectable ojousama."
   },
   {
    "id": "arm9#12bca8",
@@ -14832,7 +14832,7 @@
    "off": 1227944,
    "bytes": 45,
    "jp": "おまけモードに閲覧できるＣＧが{br}追加されました",
-   "en": ""
+   "en": "New CGs are now viewable in Extras mode."
   }
  ]
 }

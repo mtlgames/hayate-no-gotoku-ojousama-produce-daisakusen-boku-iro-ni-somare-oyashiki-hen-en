@@ -22,6 +22,9 @@ def build(orig: bytes, *, identity: bool = False, marker: bool = False) -> bytes
     if marker and not identity:
         import marker_build
         marker_build.apply(rom)
+    if not marker and not identity:
+        import gfx  # redrawn graphics text from gfx/out/*/ (English build only), after the other edits
+        gfx.apply(rom)
     return ndsrom.save(rom, orig)
 
 

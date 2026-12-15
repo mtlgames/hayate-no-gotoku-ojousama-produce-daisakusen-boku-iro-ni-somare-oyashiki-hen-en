@@ -97,3 +97,94 @@ Move IDs in decimal, with leading zeros in filenames, are 002, 004, 005, 007, 00
   any continuation banner with warps. No distinct continuation or game-over tile bank
   was identified. Confirm source by poisoning a copy before editing. The banner title in
   the DS launcher is UTF-16LE, separate from these images.
+
+## Graphics pipeline
+
+`tools/gfx.py` (run `--help`) does all three steps. `build.py` calls `gfx.apply(rom)` in the English build
+only, after the other edits. `--identity` and `--marker` builds never touch graphics. Tests are in
+`tests/test_gfx.py`. The pilot is `gfx/title_menu.tsv`, rendered to `gfx/out/title_menu/`.
+
+**Views and PNGs.** A view is one picture drawn from a tile family. A family is the NCGR plus its NCBR
+twin when the twin has the same pixel count, plus any byte-identical copy (`Bg/titile_obj_m.NCGR` =
+`Bg/title_obj_m.NCGR`). View ids look like `Bg/title_obj_m:c05`, where `cNN` is a cell of
+`Cell/<stem>.NCER`. `m` is the asset's own NSCR, `m=Bg/other` is a borrowed map (the alias rules from
+recon_art), and `t` is the bare tile sheet. The PNG name is the view id with `/` written as `__` and `:`
+as `.`. PNGs are mode P, shown upright (the stored art rotated 90 degrees), with the NCLR as the palette.
+A pixel value is palette*16+colour for 4bpp art (the OBJ attr2 or map-entry palette) and the colour
+itself for 8bpp. Colour 0 is transparent. `extract ASSET` writes every distinct view to
+`work/gfx/src/<stem>/`, plus `views.txt`. Each line there gives the upright size and the OAM origin, and
+for each OBJ its upright rect `x,y,w,h`, the same rect relative to the origin (`@x,y`), its palette and its
+first tile. OBJ order is drawing priority, first on top.
+
+**render GROUP** reads `gfx/GROUP.tsv` (UTF-8, tab-separated, `#` in `id` comments a row out). It starts
+from the retail view, applies the rows for each `src` in order, and writes `gfx/out/GROUP/`. Stale PNGs
+there are deleted. Columns:
+
+| Column | Meaning |
+|---|---|
+| `id`, `jp`, `en` | Row name, the Japanese, the English (empty `en` means clear only) |
+| `src` | View id |
+| `clear` | `x,y,w,h;...` upright rects. A leading `@` makes one rect relative to the cell's OAM origin, so states drawn at different canvas offsets line up |
+| `paper` | What a cleared pixel becomes. A palette index (`0` is transparent), or `under:N`: the cell drawn without its first N OBJs. Use `under:N` when the text OBJs sit over a separate button OBJ |
+| `keep` | Indices a clear leaves alone |
+| `box` | Text box `x,y,w,h` (or `@`). The text is centred, or set by `align` `l`/`c`/`r`, with the cap height centred vertically; `dy` nudges it |
+| `font` | A class from `gfx/fonts.tsv` (`button` is Lilita One 20, `display`, `plain`, `pixel`) or `File.ttf@size` from `fonts/`. Glyphs are drawn without antialiasing |
+| `xscale`, `track` | Horizontal condense (4x supersample, then threshold) and extra letter spacing |
+| `ink`, `top` | Fill index. `top` lists the indices for the 1st, 2nd and later pixel rows from the top of every stroke (the game's highlight) |
+| `rings` | 1-px outlines, inside out (`5:1,5:e` = white, then dark orange) |
+| `shadow`, `shoff` | Drop shadow index and offset `dx,dy` (default `0,2`). It is the outermost ring shape, drawn first |
+| `seal`, `sealshadow` | After a clear, regrow rings (and a shadow) from the art left outside, inside the clear rects only. This closes letters the clear cut open (the badge's MENU after its katakana was removed) |
+
+Indices are written `pal:colour`, with the colour in hex (`5:d` = 93), or as plain numbers. Each state of
+a label uses its own palette's indices but the same colour numbers. Because the tiles are shared, this
+keeps them in place.
+
+**import** (dry run: `python -X utf8 tools/gfx.py import [--group G]`). Every map entry and every OBJ of
+every view of an edited family is a consumer. It demands pixels: from the PNG if one exists, from the
+original picture otherwise. For OBJ, each changed pixel goes to the OBJ beneath that already holds that
+colour (used for revealing a button), else to the visible OBJ, else to the topmost OBJ in the PNG
+pixel's palette. A transparent pixel clears every OBJ there. Compatible demands are written in place. A
+consumer whose demand clashes on a shared tile gets a fresh copy at the end of the file:
+
+- a BG map entry first reuses an identical existing tile;
+- an OBJ gets a fresh run aligned to the NCER mapping.
+
+Its NSCR entry or attr2 tile number is then repointed, with flips and palette kept. Both twins get the
+same edit (the NCBR row-major per OBJ for OBJ sheets, per bitmap row for BG). Afterwards it re-decodes
+every view through every file of the family. Edited views must equal their PNGs and the rest must not
+change, or the build fails. Unchanged PNGs re-import byte-identically: `roundtrip ASSET` passed for all
+584 tile files in the ROM.
+
+**Limits found.**
+- `Bg/title_obj_m` is 1018 of 1024 OBJ tiles (1D 32K mapping). Redrawing one state of a label without
+  the other states that share its tiles needs about 56 new tiles, and the import refuses. Draw every state
+  (selected c05-09, disabled c10-14 share tiles; normal c15-19 have their own). Each file's ceiling is
+  `1024 << mapping` 32-byte units, and the BG tile index stops at 1024.
+- New tiles make a file longer. For BG, the extra bytes could overrun whatever VRAM follows the char
+  block, so check the screen in the emulator whenever the import reports `new tiles`. A family with a
+  linear BG twin pads to a full row of tiles. The pilot needed no new tiles.
+- The game loads the OBJ linear twins (`title_obj_m`, `map1_obj_m`, `map2_obj_m` `.NCBR`; ARM9 names
+  only those three NCBRs) and the BG NCGRs, but both files are written anyway. `Bg/map1_obj_m.NCGR` (1284
+  tiles) is stale against its 1376-tile NCBR, so it is left alone.
+- Cells and maps whose bank has no namesake (`Cell/config_obj_m`, `old_map1_obj_m`, the 22 unpaired
+  maps) are not views. If one is live, its tiles may be shared and the import can't see it: check the
+  screen.
+- Text OBJs cover only part of a cell. Drawing outside them is an error. Read `views.txt` and keep the box
+  inside the OBJs of the text layer (`EXTRAS` has 72 px, hence `xscale 0.9`).
+
+**Recipe for a group agent** (writes only `gfx/<group>.tsv` and `gfx/out/<group>/`):
+1. `python -X utf8 tools/gfx.py extract Bg/<asset>` for each asset in the group. Read the PNGs zoomed
+   (`sheet.py PNG --zoom 4`) and read `views.txt`. Find every state that shares tiles: same `t` numbers
+   with another palette.
+2. Pick the indices from the PNG palette for fill, highlight, outlines and shadow (dump the indices
+   used by the Japanese). Choose one font class and size per label class and fit the longest label first.
+3. Write one row per view and label. Use `@` boxes and rects so all states of a label line up. Use `paper`
+   `0` for floating text, `under:N` over a separate button OBJ, or `keep`/`seal` for art drawn into the
+   same tiles.
+4. Run `python -X utf8 tools/gfx.py render <group>`, then
+   `python -X utf8 tools/gfx.py import --group <group>`. It must report 0 moved, or only moves the tile
+   budget allows, and no error. Compare each PNG with its original (`sheet.py --compare`). If a row needs
+   it, run `rectcover.py ORIG.png RECTS --new EN.png`.
+5. Report the rows, the import line and any terms the main thread should add to the glossary. The main
+   thread builds, warps to the screen (`tools/debug/scenes.tsv`), and checks a 3x zoom of
+   `sheet.py final.png --rotate 270 --crop 0,192,256,192` (bottom screen) or `--crop 0,0,256,192` (top).
