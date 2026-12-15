@@ -1,0 +1,69 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	align	mode
+g0_back_c51	Back	Bg/game0_obj_m:c51	0,0,48,30	under:4	4,3,40,15	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				戻る		
+g0_back_c52	Back	Bg/game0_obj_m:c52	0,0,48,30	under:4	4,3,40,15	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				戻る		
+g0_back_c53	Back	Bg/game0_obj_m:c53	0,0,48,30	under:4	4,3,40,15	button	0.8	10:8	10:4	10:1,10:c	10:d	0,2				戻る		
+g1_back_c42	Back	Bg/game1_obj_m:c42	0,0,48,30	under:4	4,3,40,15	button	0.8	4:8	4:4	4:1,4:c	4:d	0,2				戻る		
+g1_back_c43	Back	Bg/game1_obj_m:c43	0,0,48,30	under:4	4,3,40,15	button	0.8	4:8	4:4	4:1,4:c	4:d	0,2				戻る		
+g1_back_c44	Back	Bg/game1_obj_m:c44	0,0,48,30	under:4	4,3,40,15	button	0.8	5:8	5:4	5:1,5:c	5:d	0,2				戻る		
+g2_back_c43	Back	Bg/game2_obj_m:c43	0,0,48,30	under:4	4,3,40,15	button	0.8	6:8	6:4	6:1,6:c	6:d	0,2				戻る		
+g2_back_c44	Back	Bg/game2_obj_m:c44	0,0,48,30	under:4	4,3,40,15	button	0.8	6:8	6:4	6:1,6:c	6:d	0,2				戻る		
+g2_back_c45	Back	Bg/game2_obj_m:c45	0,0,48,30	under:4	4,3,40,15	button	0.8	7:8	7:4	7:1,7:c	7:d	0,2				戻る		
+g3_back_c50	Back	Bg/game3_obj_m:c50	0,0,48,30	under:4	4,3,40,15	button	0.8	8:8	8:4	8:1,8:c	8:d	0,2				戻る		
+g3_back_c51	Back	Bg/game3_obj_m:c51	0,0,48,30	under:4	4,3,40,15	button	0.8	8:8	8:4	8:1,8:c	8:d	0,2				戻る		
+g3_back_c52	Back	Bg/game3_obj_m:c52	0,0,48,30	under:4	4,3,40,15	button	0.8	9:8	9:4	9:1,9:c	9:d	0,2				戻る		
+g4_back_c73	Back	Bg/game4_obj_m:c73	0,0,48,30	under:4	4,3,40,15	button	0.8	4:8	4:4	4:1,4:c	4:d	0,2				戻る		
+g4_back_c74	Back	Bg/game4_obj_m:c74	0,0,48,30	under:4	4,3,40,15	button	0.8	4:8	4:4	4:1,4:c	4:d	0,2				戻る		
+g4_back_c75	Back	Bg/game4_obj_m:c75	0,0,48,30	under:4	4,3,40,15	button	0.8	5:8	5:4	5:1,5:c	5:d	0,2				戻る		
+g5_back_c42	Back	Bg/game5_obj_m:c42	0,0,48,30	under:4	4,3,40,15	button	0.8	5:8	5:4	5:1,5:c	5:d	0,2				戻る		
+g5_back_c43	Back	Bg/game5_obj_m:c43	0,0,48,30	under:4	4,3,40,15	button	0.8	5:8	5:4	5:1,5:c	5:d	0,2				戻る		
+g5_back_c44	Back	Bg/game5_obj_m:c44	0,0,48,30	under:4	4,3,40,15	button	0.8	6:8	6:4	6:1,6:c	6:d	0,2				戻る		
+g0_title	Rules	Bg/game0_bg_s:m	57,80,79,17	0:a	57,80,79,17	button-s	1	0:f								ルール説明		
+g0_desc1	Shoot the cloud bells with the UFO!	Bg/game0_bg_s:m	10,106,172,11	11:f	10,106,172,11	LiberationSans-Bold.ttf@10	1	11:b								謎のUFOで、雲の中のベルを撃て！	l	
+g0_desc2	Get the red Tsundere Bell!	Bg/game0_bg_s:m	10,117,172,11	11:f	10,117,172,11	LiberationSans-Bold.ttf@10	1	11:b								赤いツンデレベルをゲットせよ！	l	
+g0_cap1	Touch the UFO to fire.	Bg/game0_bg_s:m	10,192,172,11	11:f	10,192,172,11	LiberationSans-Bold.ttf@10	1	11:e								UFOをタッチして弾を発射、	r	
+g0_cap2	Touch the sides to move!	Bg/game0_bg_s:m	10,203,172,11	11:f	10,203,172,11	LiberationSans-Bold.ttf@10	1	11:e								横をタッチすると左右移動！	r	
+g0_play	1 Play	Bg/game0_bg_s:m	46,237,48,12	0:a	46,237,48,12	LiberationSans-Bold.ttf@11	1	0:f								1プレイ	l	
+g1_title	Rules	Bg/game1_bg_s:m	57,80,79,17	0:a	57,80,79,17	button-s	1	0:f								ルール説明		
+g1_desc1	Hayate vs. Tama in a deadly dash!	Bg/game1_bg_s:m	10,106,172,11	7:f	10,106,172,11	LiberationSans-Bold.ttf@10	1	7:9								命がけの徒競走だ、ハヤテVSタマ！	l	
+g1_desc2	Beat Tama to the goal!	Bg/game1_bg_s:m	10,117,172,11	7:f	10,117,172,11	LiberationSans-Bold.ttf@10	1	7:9								追いつかれる前にゴールせよ！	l	
+g1_cap1	Slide left and right to sprint.	Bg/game1_bg_s:m	10,192,172,11	7:f	10,192,172,11	LiberationSans-Bold.ttf@10	1	7:e								左右スライドで猛ダッシュ。	r	
+g1_cap2	Outrun Tama and head for the goal!	Bg/game1_bg_s:m	10,203,172,11	7:f	10,203,172,11	LiberationSans-Bold.ttf@10	1	7:e								タマを振り切ってゴールを目指せ！	r	
+g1_play	1 Play	Bg/game1_bg_s:m	46,237,48,12	0:a	46,237,48,12	LiberationSans-Bold.ttf@11	1	0:f								1プレイ	l	
+g2_title	Rules	Bg/game2_bg_s:m	57,80,79,17	1:c	57,80,79,17	button-s	1	1:f								ルール説明		
+g2_desc1	Make it from the Sanzenin garden	Bg/game2_bg_s:m	10,105,172,11	8:a	10,105,172,11	LiberationSans-Bold.ttf@10	1	8:b								三千院家の庭から屋敷に	l	
+g2_desc2	back to the mansion, Hermione!	Bg/game2_bg_s:m	10,116,172,11	8:a	10,116,172,11	LiberationSans-Bold.ttf@10	1	8:b								帰還せよ、ハーマイオニー！	l	
+g2_cap1	Touch the screen twice	Bg/game2_bg_s:m	10,182,172,11	8:a	10,182,172,11	LiberationSans-Bold.ttf@10	1	8:f								画面を２回タッチで	r	
+g2_cap2	to jump over holes!	Bg/game2_bg_s:m	10,193,172,11	8:a	10,193,172,11	LiberationSans-Bold.ttf@10	1	8:f								穴を飛び越えろ！	r	
+g2_cap3	Touch a side to move!	Bg/game2_bg_s:m	10,204,172,11	8:a	10,204,172,11	LiberationSans-Bold.ttf@10	1	8:f								横をタッチすると左右移動！	r	
+g2_play	1 Play	Bg/game2_bg_s:m	46,237,48,12	1:c	46,237,48,12	LiberationSans-Bold.ttf@11	1	1:f								1プレイ	l	
+g3_title	Rules	Bg/game3_bg_s:m	57,80,79,17	1:b	57,80,79,17	button-s	1	1:f								ルール説明		
+g3_desc1	Dodge the cars on your cabin bike	Bg/game3_bg_s:m	10,105,172,11	1:b	10,105,172,11	LiberationSans-Bold.ttf@10	1	1:9								屋形自転車で車の間をすり抜け	l	
+g3_desc2	and race down the road, Hayate!	Bg/game3_bg_s:m	10,116,172,11	1:b	10,116,172,11	LiberationSans-Bold.ttf@10	1	1:9								道路を駆け抜けろ、ハヤテ！	l	
+g3_cap1	Touch the bike to speed up,	Bg/game3_bg_s:m	10,180,172,11	1:b	10,180,172,11	LiberationSans-Bold.ttf@10	1	1:f								屋形自転車をタッチで	r	
+g3_cap2	then slide it left or right	Bg/game3_bg_s:m	10,191,172,11	1:b	10,191,172,11	LiberationSans-Bold.ttf@10	1	1:f								スピードアップ、そのまま	r	
+g3_cap3	to dodge the cars!	Bg/game3_bg_s:m	10,202,172,11	1:b	10,202,172,11	LiberationSans-Bold.ttf@10	1	1:f								スライドで車を左右に避けろ！	r	
+g3_play	1 Play	Bg/game3_bg_s:m	46,237,48,12	1:b	46,237,48,12	LiberationSans-Bold.ttf@11	1	1:f								1プレイ	l	
+g4_title	Rules	Bg/game4_bg_s:m	57,80,79,17	6:a	57,80,79,17	button-s	1	6:f								ルール説明		
+g4_desc1	Shoot down Tama's army as they	Bg/game4_bg_s:m	10,106,172,11	7:f	10,106,172,11	LiberationSans-Bold.ttf@10	1	7:b								風船に乗って襲い来る、	l	
+g4_desc2	attack on balloons, with your bow!	Bg/game4_bg_s:m	10,117,172,11	7:f	10,117,172,11	LiberationSans-Bold.ttf@10	1	7:b								タマ軍団を弓矢で撃ち落とせ！	l	
+g4_cap1	Touch Hermione to build power!	Bg/game4_bg_s:m	10,183,172,11	7:f	10,183,172,11	LiberationSans-Bold.ttf@10	1	7:e								ハーマイオニーをタッチして	r	
+g4_cap2	Lift the stylus to	Bg/game4_bg_s:m	10,194,172,11	7:f	10,194,172,11	LiberationSans-Bold.ttf@10	1	7:e								パワーを溜める！タッチペンを	r	
+g4_cap3	fire an arrow!	Bg/game4_bg_s:m	10,205,172,11	7:f	10,205,172,11	LiberationSans-Bold.ttf@10	1	7:e								放すと、矢を発射するぞ！	r	
+g4_play	1 Play	Bg/game4_bg_s:m	46,237,48,12	6:a	46,237,48,12	LiberationSans-Bold.ttf@11	1	6:f								1プレイ	l	
+g5_title	Rules	Bg/game5_bg_s:m	57,80,79,17	8:a	57,80,79,17	button-s	1	8:f								ルール説明		
+g5_desc1	Touch the flying dishes and	Bg/game5_bg_s:m	10,106,172,11	9:f	10,106,172,11	LiberationSans-Bold.ttf@10	1	9:a								空中を飛ぶ料理をタッチして、	l	
+g5_desc2	gobble them all up!	Bg/game5_bg_s:m	10,117,172,11	9:f	10,117,172,11	LiberationSans-Bold.ttf@10	1	9:a								全てたいらげろ！	l	
+g5_cap1	Touch the dishes	Bg/game5_bg_s:m	96,183,87,11	9:f	96,183,87,11	LiberationSans-Bold.ttf@10	1	9:e								空中の料理を	r	
+g5_cap2	to score points!	Bg/game5_bg_s:m	10,194,172,11	9:f	10,194,172,11	LiberationSans-Bold.ttf@10	1	9:e								タッチすると得点になるぞ！	r	
+g5_cap3	Chain hits for a high score!	Bg/game5_bg_s:m	10,205,172,11	9:f	10,205,172,11	LiberationSans-Bold.ttf@10	1	9:e								連続で成功すると高得点！	r	
+g5_play	1 Play	Bg/game5_bg_s:m	46,237,48,12	8:a	46,237,48,12	LiberationSans-Bold.ttf@11	1	8:f								1プレイ	l	
+res_next_c21	Next	Bg/gameresult_obj_m:c21	0,0,48,28	under:4	4,2,40,15	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				進む		
+res_next_c22	Next	Bg/gameresult_obj_m:c22	0,0,48,28	under:4	4,2,40,15	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				進む		
+res_next_c23	Next	Bg/gameresult_obj_m:c23	0,0,48,28	under:4	4,2,40,15	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				進む		
+res_items_fill		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0	14,141,92,14															row
+res_items_top		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0	14,136,92,5	0														
+res_items	Prizes	Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0			14,139,92,15	button-s	1	4:f		4:7	4:3	0,2				入手アイテム	l	
+paint_Bg_game1_bg_m0		Bg/game1_bg_m:m=Bg/game1_bg_m0																
+paint_Bg_game2_bg_m0		Bg/game2_bg_m:m=Bg/game2_bg_m0																
+paint_Bg_game5_bg_m2		Bg/game5_bg_m:m=Bg/game5_bg_m2																
+paint_Bg_gameresult_bg_m1		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m1																

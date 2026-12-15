@@ -1,0 +1,66 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp	mode
+m1_academy	Academy	Bg/map1_obj_m:c12	5,7,53,15		8,8,49,13	LilitaOne-Regular.ttf@11	0.95	9:5	9:3	9:f,9:e						白皇学院	row
+m1_academy_off	Academy	Bg/map1_obj_m:c13	5,7,53,15		8,8,49,13	LilitaOne-Regular.ttf@11	0.95	10:5	10:3	10:f,10:e						白皇学院	row
+m1_shops	Shopping	Bg/map1_obj_m:c14	6,7,44,15		8,8,43,13	LilitaOne-Regular.ttf@11	0.9	9:5	9:3	9:f,9:e						商店街	row
+m1_shops_off	Shopping	Bg/map1_obj_m:c15	6,7,44,15		8,8,43,13	LilitaOne-Regular.ttf@11	0.9	10:5	10:3	10:f,10:e						商店街	row
+m1_park	Loser Dog Park	Bg/map1_obj_m:c16	4,7,64,15		8,8,57,13	LilitaOne-Regular.ttf@11	0.75	9:5	9:3	9:f,9:e						負け犬公園	row
+m1_park_off	Loser Dog Park	Bg/map1_obj_m:c17	4,7,64,15		8,8,57,13	LilitaOne-Regular.ttf@11	0.75	10:5	10:3	10:f,10:e						負け犬公園	row
+m1_arcade	Arcade	Bg/map1_obj_m:c20	4,7,73,15		8,8,65,13	LilitaOne-Regular.ttf@11	1	9:5	9:3	9:f,9:e						ゲームセンター	row
+m1_arcade_off	Arcade	Bg/map1_obj_m:c21	4,7,73,15		8,8,65,13	LilitaOne-Regular.ttf@11	1	10:5	10:3	10:f,10:e						ゲームセンター	row
+m1_rental1	Rental Shop	Bg/map1_obj_m:c18	5,4,75,17		8,4,72,9	LilitaOne-Regular.ttf@10	1	9:5	9:3	9:f,9:e						レンタルショップ	row
+m1_rental2	Tachibana	Bg/map1_obj_m:c18			8,12,72,9	LilitaOne-Regular.ttf@10	1	9:5	9:3	9:f,9:e						タチバナ	
+m1_rental1_off	Rental Shop	Bg/map1_obj_m:c19	5,4,75,17		8,4,72,9	LilitaOne-Regular.ttf@10	1	10:5	10:3	10:f,10:e						レンタルショップ	row
+m1_rental2_off	Tachibana	Bg/map1_obj_m:c19			8,12,72,9	LilitaOne-Regular.ttf@10	1	10:5	10:3	10:f,10:e						タチバナ	
+m1_actions	Actions Left:	Bg/map1_obj_m:c01	9,9,85,15		10,9,84,14	LiberationSans-Bold.ttf@12	1	0:1								残り行動回数:	row=dfec
+m1_ok	OK	Bg/map1_obj_m:c32	@-19,-18,40,24	under:4	@-19,-15,40,15	button	1	6:8	6:4	6:1,6:c	6:d	0,2				決定	
+m1_ok_b	OK	Bg/map1_obj_m:c33	@-19,-17,40,24	under:4	@-19,-14,40,15	button	1	6:8	6:4	6:1,6:c	6:d	0,2				決定	
+m1_ok_off	OK	Bg/map1_obj_m:c34	@-19,-18,40,24	under:4	@-19,-15,40,15	button	1	7:8	7:4	7:1,7:c	7:d	0,2				決定	
+m1_yes	YES	Bg/map1_obj_m:c38	@-20,-17,40,24	under:4	@-20,-14,40,15	button	1	6:8	6:4	6:1,6:c	6:d	0,2				はい	
+m1_no	NO	Bg/map1_obj_m:c39	@-24,-18,48,24	under:4	@-24,-15,48,15	button	1	6:8	6:4	6:1,6:c	6:d	0,2				いいえ	
+m1_yes_b	YES	Bg/map1_obj_m:c40	@-20,-16,40,24	under:4	@-20,-13,40,15	button	1	6:8	6:4	6:1,6:c	6:d	0,2				はい	
+m1_no_b	NO	Bg/map1_obj_m:c41	@-24,-16,48,24	under:4	@-24,-13,48,15	button	1	6:8	6:4	6:1,6:c	6:d	0,2				いいえ	
+m1_next	NEXT DAY	Bg/map1_obj_m:c42	@-27,-16,56,24	under:6	@-27,-13,56,15	LilitaOne-Regular.ttf@14	0.8	6:8	6:4	6:1,6:c	6:d	0,2				次の日へ	
+m1_next_b	NEXT DAY	Bg/map1_obj_m:c43	@-27,-15,56,24	under:6	@-27,-12,56,15	LilitaOne-Regular.ttf@14	0.8	6:8	6:4	6:1,6:c	6:d	0,2				次の日へ	
+m1_next_off	NEXT DAY	Bg/map1_obj_m:c44	@-27,-16,56,24	under:6	@-27,-13,56,15	LilitaOne-Regular.ttf@14	0.8	7:8	7:4	7:1,7:c	7:d	0,2				次の日へ	
+m2_ok	OK	Bg/map2_obj_m:c24	@-20,-18,40,24	under:4	@-20,-15,40,15	button	1	8:8	8:4	8:1,8:c	8:d	0,2				決定	
+m2_back	BACK	Bg/map2_obj_m:c25	@-21,-18,40,24	under:4	@-21,-15,40,15	button	0.75	8:8	8:4	8:1,8:c	8:d	0,2				戻る	
+m2_ok_b	OK	Bg/map2_obj_m:c26	@-20,-17,40,24	under:4	@-20,-14,40,15	button	1	8:8	8:4	8:1,8:c	8:d	0,2				決定	
+m2_back_b	BACK	Bg/map2_obj_m:c27	@-21,-17,40,24	under:4	@-21,-14,40,15	button	0.75	8:8	8:4	8:1,8:c	8:d	0,2				戻る	
+m2_ok_off	OK	Bg/map2_obj_m:c28	@-20,-18,40,24	under:4	@-20,-15,40,15	button	1	9:8	9:4	9:1,9:c	9:d	0,2				決定	
+m2_back_off	BACK	Bg/map2_obj_m:c29	@-21,-17,40,24	under:4	@-21,-14,40,15	button	0.75	9:8	9:4	9:1,9:c	9:d	0,2				戻る	
+m2_yes	YES	Bg/map2_obj_m:c31	@-21,-18,40,24	under:4	@-21,-15,40,15	button	1	8:8	8:4	8:1,8:c	8:d	0,2				はい	
+m2_no	NO	Bg/map2_obj_m:c32	@-24,-19,48,24	under:4	@-24,-16,48,15	button	1	8:8	8:4	8:1,8:c	8:d	0,2				いいえ	
+m2_yes_b	YES	Bg/map2_obj_m:c33	@-21,-18,40,24	under:4	@-21,-15,40,15	button	1	8:8	8:4	8:1,8:c	8:d	0,2				はい	
+m2_no_b	NO	Bg/map2_obj_m:c34	@-24,-19,48,24	under:4	@-24,-16,48,15	button	1	8:8	8:4	8:1,8:c	8:d	0,2				いいえ	
+m2_c02	Gate	Bg/map2_obj_m:c02	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	0:6	0:3	0:f,0:e						正門	row
+m2_c02_off	Gate	Bg/map2_obj_m:c35	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	11:6	11:3	11:f,11:e						正門	row
+m2_c03	Court	Bg/map2_obj_m:c03	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	0:6	0:3	0:f,0:e						中庭	row
+m2_c03_off	Court	Bg/map2_obj_m:c36	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	11:6	11:3	11:f,11:e						中庭	row
+m2_c04	Tower	Bg/map2_obj_m:c04	6,6,45,15		6,7,45,13	LilitaOne-Regular.ttf@11	1	0:6	0:3	0:f,0:e						時計塔	row
+m2_c04_off	Tower	Bg/map2_obj_m:c37	6,6,45,15		6,7,45,13	LilitaOne-Regular.ttf@11	1	11:6	11:3	11:f,11:e						時計塔	row
+m2_c05	Class	Bg/map2_obj_m:c05	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	0:6	0:3	0:f,0:e						教室	row
+m2_c05_off	Class	Bg/map2_obj_m:c38	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	11:6	11:3	11:f,11:e						教室	row
+m2_c06	Hall	Bg/map2_obj_m:c06	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	0:6	0:3	0:f,0:e						講堂	row
+m2_c06_off	Hall	Bg/map2_obj_m:c39	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	1	11:6	11:3	11:f,11:e						講堂	row
+m2_c07	Council Room	Bg/map2_obj_m:c07	6,6,61,15		6,7,61,13	LilitaOne-Regular.ttf@11	0.9	0:6	0:3	0:f,0:e						生徒会室	row
+m2_c07_off	Council Room	Bg/map2_obj_m:c40	6,6,61,15		6,7,61,13	LilitaOne-Regular.ttf@11	0.9	11:6	11:3	11:f,11:e						生徒会室	row
+m2_c08	Forest	Bg/map2_obj_m:c08	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	0.95	0:6	0:3	0:f,0:e						森	row
+m2_c08_off	Forest	Bg/map2_obj_m:c41	6,6,37,15		6,7,37,13	LilitaOne-Regular.ttf@11	0.95	11:6	11:3	11:f,11:e						森	row
+m2_inside	Hakuo Academy	Bg/map2_obj_m:c01	14,8,68,16		14,9,68,14	LiberationSans-Bold.ttf@12	0.7	0:1								白皇学院内	row=dfec
+s_academy	Academy	Bg/map1_obj_s:c00	0,0,72,24	0	4,4,64,18	LilitaOne-Regular.ttf@15	0.95	0:f	0:d	0:3,0:3						白皇学院	
+s_shops	Shopping	Bg/map1_obj_s:c01	0,0,56,24	0	4,4,48,18	LilitaOne-Regular.ttf@13	0.85	0:f	0:d	0:3,0:3						商店街	
+s_park	Loser Dog Park	Bg/map1_obj_s:c02	0,0,88,24	0	4,4,80,18	LilitaOne-Regular.ttf@14	0.85	0:f	0:d	0:3,0:3						負け犬公園	
+s_rental1	Rental Shop	Bg/map1_obj_s:c03	0,0,88,32	0	4,2,78,15	LilitaOne-Regular.ttf@11	1	0:f	0:d	0:3,0:3						レンタルショップ	
+s_rental2	Tachibana	Bg/map1_obj_s:c03			10,15,68,15	LilitaOne-Regular.ttf@11	1	0:f	0:d	0:3,0:3						タチバナ	
+s_arcade	Arcade	Bg/map1_obj_s:c04	0,0,104,16	0	4,1,96,14	LilitaOne-Regular.ttf@14	1	0:f	0:d	0:3,0:3						ゲームセンター	
+s_gate	Gate	Bg/map1_obj_s:c05	0,0,40,24	0	3,4,34,18	LilitaOne-Regular.ttf@15	0.95	0:f	0:d	0:3,0:3						正門	
+s_court	Court	Bg/map1_obj_s:c06	0,0,40,24	0	3,4,34,18	LilitaOne-Regular.ttf@15	0.85	0:f	0:d	0:3,0:3						中庭	
+s_tower	Tower	Bg/map1_obj_s:c07	0,0,56,24	0	3,4,50,18	LilitaOne-Regular.ttf@15	1	0:f	0:d	0:3,0:3						時計塔	
+s_class	Class	Bg/map1_obj_s:c08	0,0,40,24	0	3,4,34,18	LilitaOne-Regular.ttf@15	0.9	0:f	0:d	0:3,0:3						教室	
+s_hall	Hall	Bg/map1_obj_s:c09	0,0,40,24	0	3,4,34,18	LilitaOne-Regular.ttf@15	1	0:f	0:d	0:3,0:3						講堂	
+s_council	Council Room	Bg/map1_obj_s:c10	0,0,72,24	0	3,4,66,18	LilitaOne-Regular.ttf@13	0.85	0:f	0:d	0:3,0:3						生徒会室	
+s_wood	Wood	Bg/map1_obj_s:c11	0,0,24,24	0	0,4,24,18	LilitaOne-Regular.ttf@10	0.85	0:f	0:d	0:3,0:3						森	
+s_details	Info	Bg/map1_obj_s:c12	0,0,32,16	0	3,1,26,14	LilitaOne-Regular.ttf@14	0.85	0:f	0:d	0:3,0:3						詳細	
+bg_map1_s1		Bg/map1_bg_s1:m														MAP マップ (kana gloss removed) (painted by tools/gfx_maps.py)	
+bg_map1_s01_4		Bg/map1_bg_s01_4:m														ビデオレンタル タチバナ sign (painted by tools/gfx_maps.py)	
+bg_map2_s01		Bg/map2_bg_s01:m														白皇學院 gate plate (painted by tools/gfx_maps.py)	
