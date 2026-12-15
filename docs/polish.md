@@ -2549,3 +2549,25 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [ ] `arm9#11f0f0, #11f190, #11f384, #11f53c, #11f578, #11f76c, #11f7f8` - Detective parody at Bonnou Temple - Changing the temple's name in the gallery obscures the callback to #1025bc. - `The Culprit's at Bonnou Temple`
 - [ ] `arm9#1220b8` - Hesitant opening of the mouth for a bite - The added stutter makes the feeding sound less recognizable. - `"...Aaah..."`
 - [ ] `arm9#122138` - Wataru quietly thanks the player for the video - The neutral wording loses some of his boyish informality. - `"...Thanks for the tape, man."`
+- [ ] `adv_00_02#0048` - Entering contests is out of character - “Isn't my character” sounds translated and recurs later - `But... entering a contest just isn't me...`
+- [ ] `adv_00_13#0068` - Ayumu greets her upcoming opponent - “Next time” suggests a later meeting instead of their imminent match - `Oh, Nagi-chan! Let's have a good match!`
+- [ ] `adv_00_17#0102` - Wataru vows to abandon his embarrassment and win - The sing-song tilde softens his frustrated bluster - `D-dammit... Next time, I swear I'll throw away my shame and win!`
+- [ ] `adv_00_17#0282` - Nagi accidentally slips back into internet slang - Moving “mah best” to the end makes her delayed correction at #0286 land better - `Next contest, I'll do mah best!`
+- [ ] `adv_00_18#0114` - Izumi playfully boasts about being Class Rep - The formal “class representative” loses her established nickname and childish delivery - `Hee hee hee! Don't underestimate the Class Rep♪`
+- [ ] `adv_00_19#0220` - Nagi repeats her recruitment excuse about being out of character - Match the revised opening line to preserve the callback - `...That's just not me.`
+- [ ] `adv_00_22#0067` - Nagi eagerly discovers that her critic actually enjoyed the manga - “As a work it's interesting” sounds detached at the emotional turning point - `Details aside, you liked it?`
+- [ ] `adv_00_26#0008` - Nagi nervously asks about the player's future after the contest - Make the completed contest explicit to match #0024 - `So... um... now the contest's over, what will you do...?`
+- [ ] `adv_00_30#0050` - Nagi dismisses her own dramatic sports-anime impersonation - The recurring “isn't my character” phrasing weakens the retort - `That's out of character, right? I'm no sports anime hero.`
+- [ ] `adv_00_31#0036` - Nagi calls the player a fool for overlooking Shiranui's tactical advantage - “Silly” sounds unusually cutesy for her - `You fool. One look at cute little Shiranui and they'll drop their guard.`
+- [ ] arm9#102114 - Chinese Tenshin Burst Fist - “Tianjin” conflicts with the six recurring voice-gallery labels - `Chinese Tenshin Burst Fist`
+- [ ] arm9#11e71c - Chinese Tenshin Burst Fist - Same move changes names within the gallery - `Chinese Tenshin Burst Fist`
+- [ ] arm9#102260 - Instakill Ghost Wave - The appeal has three different English names across gameplay and Extras - `Supreme Instakill Ghost Wave`
+- [ ] arm9#11ef9c - Instakill Ghost Wave - This gallery entry diverges from the other six recordings - `Supreme Instakill Ghost Wave`
+- [ ] arm9#1025bc - The culprit is at Bonnou Temple - The detective parody changes its location name across all seven gallery recordings - `The Perp's at Temptation Temple`
+- [ ] arm9#102920 - A decidedly underwhelming campfire - “So-So Campfire” loses the gallery's temperature joke - `A Lukewarm Campfire`
+- [ ] arm9#102bc0 - Mystery transformation - “Metamorphose” breaks continuity with the seven gallery labels - `Mystery Metamorphosis`
+- [ ] arm9#1143cc - Gym outfit without bike shorts - “No Shorts!” obscures the specific bike-shorts gag repeated at #11a624 and #1026f8 - `Gym: No Bike Shorts!`
+- [ ] arm9#11a570 - Suit belonging to a very kind wealthy person - “Rich man” unnecessarily assigns a gender to the Mask the Money disguise - `A very kind tycoon's suit{br}Boosts Tsundere appeal power!`
+- [ ] arm9#122354 - The road forms behind me - “I carve my own path” smooths Wataru's boast into a familiar motivational slogan and loses the backwards image - `"The road follows ME!!"`
+- [ ] arm9#122484 - Finally here, you secretary - The uninterrupted exclamation loses Wataru's characteristic pause before the affectionate insult - `"About time... Secretary Boy!"`
+- [ ] arm9#122538 - See? Our fortune is rosy - Restore Sakuya's teasing invitation to agree while retaining the roses callback - `"See? We're comin' up roses!"`
