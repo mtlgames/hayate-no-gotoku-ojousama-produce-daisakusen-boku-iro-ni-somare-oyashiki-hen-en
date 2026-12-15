@@ -1,0 +1,80 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+dg_spots	Nearby Spots	Bg/network_dataget_obj_s:c01	0,0,160,24	0	2,3,156,15	button	1	2:f	2:e	2:9,2:8	2:3	0,2				受信可能なスポット
+dg_players	Nearby Players	Bg/network_dataget_obj_s:c02	0,0,128,24	0	2,3,124,15	button	0.9	2:f	2:e	2:9,2:8	2:3	0,2				受信可能な相手
+dg_recv	Receive	Bg/network_dataget_obj_s:c13	29,7,58,16	2:f	30,7,56,17	button-s	1	2:1								受信する
+dg_recv_dn	Receive	Bg/network_dataget_obj_s:c14	29,10,58,16	2:f	30,10,56,17	button-s	1	2:1								受信する
+dg_recv_off	Receive	Bg/network_dataget_obj_s:c15	29,7,58,16	3:d	30,7,56,17	button-s	1	3:1								受信する
+dg_back	Back	Bg/network_dataget_obj_s:c16	0,0,48,28	under:4	5,3,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				戻る
+dg_back_dn	Back	Bg/network_dataget_obj_s:c17	0,0,48,26	under:4	5,1,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				戻る
+dg_back_off	Back	Bg/network_dataget_obj_s:c18	0,0,48,28	under:4	5,3,40,16	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				戻る
+dg_ok	OK	Bg/network_dataget_obj_s:c19	0,0,48,28	under:4	5,3,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+dg_ok_dn	OK	Bg/network_dataget_obj_s:c20	0,0,48,26	under:4	5,1,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+dg_ok_off	OK	Bg/network_dataget_obj_s:c21	0,0,48,28	under:4	5,3,40,16	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定
+dg_yes	Yes	Bg/network_dataget_obj_s:c23	0,0,48,27	under:4	3,3,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい
+dg_yes_dn	Yes	Bg/network_dataget_obj_s:c24	0,0,48,25	under:4	3,1,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい
+dg_no	No	Bg/network_dataget_obj_s:c25	0,0,48,28	under:4	0,3,44,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ
+dg_no_dn	No	Bg/network_dataget_obj_s:c26	0,0,48,26	under:4	0,1,44,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ
+dm_h_manage	Manage Data	Bg/network_datamanagement_obj_s:c03	0,0,88,24	0	0,2,88,15	button	0.72	5:a	5:b	5:f,5:f,5:2	5:2	0,2				データ管理
+dm_b_manage	Manage Data	Bg/network_datamanagement_obj_s:c04	22,5,88,24	under:8	26,7,80,16	LilitaOne-Regular.ttf@19	0.68	5:a	5:b	5:f,5:f,5:2						データ管理
+dm_h_send	Send Data	Bg/network_datamanagement_obj_s:c07	0,0,88,24	0	0,2,88,15	button	0.8	5:6	5:8	5:f,5:f,5:2	5:2	0,2				データ送信
+dm_b_send	Send Data	Bg/network_datamanagement_obj_s:c08	34,4,80,24	under:7	34,8,80,15	button	0.75	5:6	5:8	5:f,5:f,5:2						データ送信
+dm_h_recv	Receive Data	Bg/network_datamanagement_obj_s:c09	0,0,88,24	0	0,2,88,15	button	0.66	5:4	5:7	5:f,5:f,5:2	5:2	0,2				データ受信
+dm_b_recv	Receive Data	Bg/network_datamanagement_obj_s:c10	33,4,88,24	under:9	33,8,86,15	button	0.7	5:4	5:7	5:f,5:f,5:2						データ受信
+dm_del	Delete	Bg/network_datamanagement_obj_s:c11	30,3,57,16	3:e	30,3,56,13	button-s	1	3:3								削除する
+dm_del_dn	Delete	Bg/network_datamanagement_obj_s:c12	30,6,57,16	3:e	30,6,56,13	button-s	1	3:3								削除する
+dm_del_off	Delete	Bg/network_datamanagement_obj_s:c13	30,3,57,16	4:e	30,3,56,13	button-s	1	4:3								削除する
+dm_send	Send	Bg/network_datamanagement_obj_s:c14	30,4,57,16	3:e	30,4,56,13	button-s	1	3:3								送信する
+dm_send_dn	Send	Bg/network_datamanagement_obj_s:c15	30,7,57,16	3:e	30,7,56,13	button-s	1	3:3								送信する
+dm_send_off	Send	Bg/network_datamanagement_obj_s:c16	30,4,57,16	4:e	30,4,56,13	button-s	1	4:3								送信する
+dm_h_list	Versus Data List	Bg/network_datamanagement_obj_s:c19	0,0,96,24	0	2,3,92,15	button-s	0.76	6:f	6:c	6:4,6:4	6:6	0,2				対戦用データ一覧
+dm_h_sendsel	Send Data Select	Bg/network_datamanagement_obj_s:c20	0,0,112,24	0	2,3,108,15	button-s	0.8	6:f	6:c	6:4,6:4	6:6	0,2				送信データセレクト
+dm_h_vssel	Versus Data Select	Bg/network_datamanagement_obj_s:c21	0,0,120,24	0	2,3,116,15	button-s	0.8	6:f	6:c	6:4,6:4	6:6	0,2				対戦用データセレクト
+dm_h_save	Versus Data Save	Bg/network_datamanagement_obj_s:c67	0,0,112,24	0	2,3,108,15	button-s	0.8	6:f	6:c	6:4,6:4	6:6	0,2				対戦用データセーブ
+dm_back	Back	Bg/network_datamanagement_obj_s:c52	0,0,48,28	under:4	5,3,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				戻る
+dm_back_dn	Back	Bg/network_datamanagement_obj_s:c53	0,0,48,26	under:4	5,1,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				戻る
+dm_back_off	Back	Bg/network_datamanagement_obj_s:c54	0,0,48,28	under:4	5,3,40,16	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				戻る
+dm_ok	OK	Bg/network_datamanagement_obj_s:c55	0,0,48,28	under:4	5,3,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+dm_ok_dn	OK	Bg/network_datamanagement_obj_s:c56	0,0,48,26	under:4	5,1,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+dm_ok_off	OK	Bg/network_datamanagement_obj_s:c57	0,0,48,28	under:4	5,3,40,16	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定
+dm_yes	Yes	Bg/network_datamanagement_obj_s:c59	0,0,48,28	under:4	3,3,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい
+dm_yes_dn	Yes	Bg/network_datamanagement_obj_s:c60	0,0,48,25	under:4	3,1,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい
+dm_no	No	Bg/network_datamanagement_obj_s:c61	0,0,48,27	under:4	0,3,44,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ
+dm_no_dn	No	Bg/network_datamanagement_obj_s:c62	0,0,48,25	under:4	0,1,44,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ
+dm_t_all	Go All Out!	Bg/network_datamanagement_obj_s:c68	0,0,128,16	0	2,1,124,14	TitanOne-Regular.ttf@14	0.9	14:a		14:f,14:8						とにかくぜんりょく！
+dm_t_all_off	Go All Out!	Bg/network_datamanagement_obj_s:c69	0,0,128,16	0	2,1,124,14	TitanOne-Regular.ttf@14	0.9	15:a		15:f,15:8						とにかくぜんりょく！
+dm_t_def	Defense First!	Bg/network_datamanagement_obj_s:c70	0,0,112,16	0	2,1,108,14	TitanOne-Regular.ttf@14	0.9	14:3		14:f,14:8						ぼうぎょがだいじ！
+dm_t_def_off	Defense First!	Bg/network_datamanagement_obj_s:c71	0,0,112,16	0	2,1,108,14	TitanOne-Regular.ttf@14	0.9	15:3		15:f,15:8						ぼうぎょがだいじ！
+dm_t_bal	Stay Balanced!	Bg/network_datamanagement_obj_s:c72	0,0,128,16	0	2,1,124,14	TitanOne-Regular.ttf@14	0.9	14:1		14:f,14:8						バランスじゅうしで！
+dm_t_bal_off	Stay Balanced!	Bg/network_datamanagement_obj_s:c73	0,0,128,16	0	2,1,124,14	TitanOne-Regular.ttf@14	0.9	15:1		15:f,15:8						バランスじゅうしで！
+dm_t_style	Show Your Style!	Bg/network_datamanagement_obj_s:c74	0,0,120,16	0	2,1,116,14	TitanOne-Regular.ttf@14	0.84	14:7		14:f,14:8						こせいをいかして！
+dm_t_style_off	Show Your Style!	Bg/network_datamanagement_obj_s:c75	0,0,120,16	0	2,1,116,14	TitanOne-Regular.ttf@14	0.84	15:7		15:f,15:8						こせいをいかして！
+badge_c04		Bg/network_datamanagement_obj_m:c04	0,0,1,1	0												ツンデレ
+badge_c05		Bg/network_datamanagement_obj_m:c05	0,0,1,1	0												元気
+badge_c06		Bg/network_datamanagement_obj_m:c06	0,0,1,1	0												萌え
+badge_c07		Bg/network_datamanagement_obj_m:c07	0,0,1,1	0												可憐
+badge_c08		Bg/network_datamanagement_obj_m:c08	0,0,1,1	0												クール
+badge_c09		Bg/network_datamanagement_obj_m:c09	0,0,1,1	0												不思議
+bg_m3		Bg/network_datamanagement_bg_m3:m	255,255,1,1	0												パラメータ名とファン数
+bg_dm_s		Bg/network_datamanagement_bg_s:m	255,255,1,1	0												データ管理
+bg_dm_s2		Bg/network_datamanagement_bg_s2:m	255,255,1,1	0												データ一覧
+bg_dm_s5		Bg/network_datamanagement_bg_s2:m=Bg/network_datamanagement_bg_s5	255,255,1,1	0												データ送信
+bg_dm_s3		Bg/network_datamanagement_bg_s3:m	255,255,1,1	0												対戦データ選択
+bg_dm_s6		Bg/network_datamanagement_bg_s4:m=Bg/network_datamanagement_bg_s6	255,255,1,1	0												戦術コマンド
+bg_dg_s		Bg/network_dataget_bg_s:m	255,255,1,1	0												データ受信
+bg_dg_s4		Bg/network_dataget_bg_s:m=Bg/network_dataget_bg_s4	255,255,1,1	0												データ受信
+bg_dg_s2		Bg/network_dataget_bg_s2:m	255,255,1,1	0												データ受信
+dm_n_nagi	Nagi	Bg/network_datamanagement_obj_m:c10	0,0,72,16	0	0,1,72,14	plain	1	1:f		1:1,1:1						三千院ナギ
+dm_n_maria	Maria	Bg/network_datamanagement_obj_m:c11	0,0,40,16	0	0,1,40,14	plain	1	1:f		1:1,1:1						マリア
+dm_n_hinagiku	Hinagiku	Bg/network_datamanagement_obj_m:c12	0,0,72,16	0	0,1,72,14	plain	1	1:f		1:1,1:1						桂ヒナギク
+dm_n_isumi	Isumi	Bg/network_datamanagement_obj_m:c13	0,0,72,16	0	0,1,72,14	plain	1	1:f		1:1,1:1						鷺ノ宮伊澄
+dm_n_sakuya	Sakuya	Bg/network_datamanagement_obj_m:c14	0,0,64,16	0	0,1,64,14	plain	1	1:f		1:1,1:1						愛沢咲夜
+dm_n_wataru	Wataru	Bg/network_datamanagement_obj_m:c15	0,0,64,16	0	0,1,64,14	plain	1	1:f		1:1,1:1						橘ワタル
+dm_n_saki	Saki	Bg/network_datamanagement_obj_m:c16	0,0,56,16	0	0,1,56,14	plain	1	1:f		1:1,1:1						貴嶋サキ
+dm_n_yukiji	Yukiji	Bg/network_datamanagement_obj_m:c17	0,0,48,16	0	0,1,48,14	plain	1	1:f		1:1,1:1						桂雪路
+dm_n_ayumu	Ayumu	Bg/network_datamanagement_obj_m:c18	0,0,48,16	0	0,1,48,14	plain	1	1:f		1:1,1:1						西沢歩
+dm_n_izumi	Izumi	Bg/network_datamanagement_obj_m:c19	0,0,48,16	0	0,1,48,14	plain	1	1:f		1:1,1:1						瀬川泉
+dm_n_hermione	Hermione	Bg/network_datamanagement_obj_m:c20	0,0,88,16	0	0,1,88,14	plain	1	1:f		1:1,1:1						ハーマイオニー
+dm_m_all	Go All Out!	Bg/network_datamanagement_obj_m:c42	0,0,104,16	0	0,1,104,14	TitanOne-Regular.ttf@13	0.9	2:3		2:f,2:f						とにかくぜんりょく！
+dm_m_def	Defense First!	Bg/network_datamanagement_obj_m:c43	0,0,96,16	0	0,1,96,14	TitanOne-Regular.ttf@13	0.9	3:5		3:f,3:f						ぼうぎょがだいじ！
+dm_m_bal	Stay Balanced!	Bg/network_datamanagement_obj_m:c44	0,0,104,16	0	0,1,104,14	TitanOne-Regular.ttf@13	0.9	2:2		2:f,2:f						バランスじゅうしで！
+dm_m_style	Show Your Style!	Bg/network_datamanagement_obj_m:c45	0,0,96,16	0	0,1,96,14	TitanOne-Regular.ttf@13	0.76	3:7		3:f,3:f						こせいをいかして！

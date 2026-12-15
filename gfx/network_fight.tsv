@@ -1,0 +1,30 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+nf_n_nagi	Nagi	Bg/network_fight_obj_s:c00	0,0,80,16	0	0,1,80,14	plain	1	6:1		6:7,6:7						三千院ナギ
+nf_n_maria	Maria	Bg/network_fight_obj_s:c01	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						マリア
+nf_n_hinagiku	Hinagiku	Bg/network_fight_obj_s:c02	0,0,80,16	0	0,1,80,14	plain	1	6:1		6:7,6:7						桂ヒナギク
+nf_n_sakuya	Sakuya	Bg/network_fight_obj_s:c03	0,0,64,16	0	0,1,64,14	plain	1	6:1		6:7,6:7						愛沢咲夜
+nf_n_isumi	Isumi	Bg/network_fight_obj_s:c04	0,0,80,16	0	0,1,80,14	plain	1	6:1		6:7,6:7						鷺ノ宮伊澄
+nf_n_saki	Saki	Bg/network_fight_obj_s:c05	0,0,64,16	0	0,1,64,14	plain	1	6:1		6:7,6:7						貴嶋サキ
+nf_n_wataru	Wataru	Bg/network_fight_obj_s:c06	0,0,64,16	0	0,1,64,14	plain	1	6:1		6:7,6:7						橘ワタル
+nf_n_ayumu	Ayumu	Bg/network_fight_obj_s:c07	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						西沢歩
+nf_n_izumi	Izumi	Bg/network_fight_obj_s:c08	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						瀬川泉
+nf_n_yukiji	Yukiji	Bg/network_fight_obj_s:c09	0,0,48,16	0	0,1,48,14	plain	1	6:1		6:7,6:7						桂雪路
+nf_n_hermione	Hermione	Bg/network_fight_obj_s:c10	0,0,96,16	0	0,1,96,14	plain	1	6:1		6:7,6:7						ハーマイオニー
+nf_unit		Bg/network_fight_obj_s:c22	0,0,16,16	0												人
+nf_ok	OK	Bg/network_fight_obj_m:c09	0,0,48,28	under:4	5,3,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+nf_ok_dn	OK	Bg/network_fight_obj_m:c10	0,0,48,25	under:4	5,0,40,17	button	1	0:8	0:4	0:1,0:c	0:d	0,2				決定
+nf_ok_off	OK	Bg/network_fight_obj_m:c11	0,0,48,28	under:4	5,3,40,16	button	1	1:8	1:4	1:1,1:c	1:d	0,2				決定
+nf_back	Back	Bg/network_fight_obj_m:c12	0,0,48,28	under:4	5,3,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				戻る
+nf_back_dn	Back	Bg/network_fight_obj_m:c13	0,0,48,25	under:4	5,0,40,17	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				戻る
+nf_back_off	Back	Bg/network_fight_obj_m:c14	0,0,48,28	under:4	5,3,40,16	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				戻る
+nf_yes	Yes	Bg/network_fight_obj_m:c16	0,0,48,28	under:4	3,3,40,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい
+nf_yes_dn	Yes	Bg/network_fight_obj_m:c17	0,0,48,25	under:4	3,0,40,17	button	1	0:8	0:4	0:1,0:c	0:d	0,2				はい
+nf_no	No	Bg/network_fight_obj_m:c18	0,0,48,27	under:4	0,2,44,16	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ
+nf_no_dn	No	Bg/network_fight_obj_m:c19	0,0,48,25	under:4	0,0,44,17	button	1	0:8	0:4	0:1,0:c	0:d	0,2				いいえ
+nf_manual		Bg/network_fight_obj_m:c03	255,255,1,1	0												マニュアル
+nf_manual_sel		Bg/network_fight_obj_m:c04	255,255,1,1	0												マニュアル
+nf_manual_off		Bg/network_fight_obj_m:c05	255,255,1,1	0												マニュアル
+nf_auto		Bg/network_fight_obj_m:c06	255,255,1,1	0												オート
+nf_auto_sel		Bg/network_fight_obj_m:c07	255,255,1,1	0												オート
+nf_auto_off		Bg/network_fight_obj_m:c08	255,255,1,1	0												オート
+nf_bg_m		Bg/network_fight_bg_m:m	255,255,1,1	0												操作選択

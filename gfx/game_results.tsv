@@ -1,0 +1,6 @@
+id	en	src	clear	paper	box	font	xscale	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
+next_n	Next	Bg/gameresult_obj_m:c21	0,0,48,28	under:4	5,3,40,16	button	0.8	0:b	0:7	0:4,0:9	0:1	0,2				進む
+next_down	Next	Bg/gameresult_obj_m:c22	0,0,48,28	under:4	5,2,40,16	button	0.8	0:b	0:7	0:4,0:9	0:1	0,2				進む
+next_off	Next	Bg/gameresult_obj_m:c23	0,0,48,28	under:4	5,3,40,16	button	0.8	1:b	1:7	1:4,1:9	1:1	0,2				進む
+bg_m0		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m0	255,255,1,1	0												入手アイテム
+bg_m1		Bg/gameresult_bg_m:m=Bg/gameresult_bg_m1	255,255,1,1	0												結果発表
