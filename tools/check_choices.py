@@ -107,7 +107,11 @@ def check(item, frames):
                 problems.append(f"option {i+1}: no ink")
                 continue
             # First glyphs differ in side bearing (kana, quotes): the text origin is the same within 4 px.
-            if j and abs(e[0] - j[0]) > 4:
+            # A full-width "（" inks only the right half of its cell; such an option has the right origin when it
+            # lines up with a sibling option that does match the original.
+            aligned = any(k != i and o and jo and abs(o[0] - jo[0]) <= 4 and abs(e[0] - o[0]) <= 1
+                          for k, (o, jo) in enumerate(zip(en[:options], jp)))
+            if j and abs(e[0] - j[0]) > 4 and not aligned:
                 problems.append(f"option {i+1}: left margin {e[0]} vs original {j[0]}")
             if e[1] < 2:
                 problems.append(f"option {i+1}: right margin {e[1]}")
