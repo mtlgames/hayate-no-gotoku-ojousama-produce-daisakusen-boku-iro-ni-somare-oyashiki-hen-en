@@ -69,7 +69,8 @@ def test_full_rom_verification_and_counts(built):
     assert stats["scra"] == 176
     # 421 + phase 8 round 3: the shop "How many?" prompt sheet (Bg/shop_bg_s1) and the day-screen logo (Bg/today_bg)
     # + D15: the latin9 stat labels add one tile to Bg/SLG_sel_bg_s, so its .NSCR changes too
-    assert stats["gfx"] == 424
+    # - the unbroken-word move titles: vtr_079's new layout needs no tile repoint, so its .NCER stays retail
+    assert stats["gfx"] == 423
     assert stats["tex"] == 14
     assert stats["arm9_verified"] > 0
 

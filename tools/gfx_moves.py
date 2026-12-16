@@ -356,6 +356,8 @@ def solve_line(text, size, xs, base, U, gink, R, centre, E=16, minbase=None):
 
 XLO, XHI = -125, 125
 GAPS = ((-1, 2.0), (0, 0.0), (1, 0.8), (2, 2.0), (3, 4.0), (4, 7.0))
+TIGHT = GAPS[:4]   # 3 px or more between two letters reads as a word space ("Medallio n")
+KEEP_SIZE = 0.55  # a tight layout wins unless it shrinks the letters below this share of the loose one
 
 
 def draw_line(plane, text, size, xs, xk, base, es, xshift=None):
@@ -432,7 +434,20 @@ def fit(en, U, jp_n):
     return best
 
 
-def nudge(best, U, frames, budget=2):
+def fit_words(en, U, jp_n):
+    """fit() without word-breaking gaps, unless only they keep the title readably large."""
+    global GAPS
+    loose_gaps = GAPS
+    loose = fit(en, U, jp_n)
+    GAPS = TIGHT
+    tight = fit(en, U, jp_n)
+    GAPS = loose_gaps
+    if tight and (loose is None or tight[2] * tight[3] >= KEEP_SIZE * loose[2] * loose[3]):
+        return tight
+    return loose
+
+
+def nudge(best, U, frames, budget=1):
     """Per letter extra x shift (0..budget, cumulative along the line) that leaves fewer letters cut by a reveal
     step. Shifts stay inside the cover."""
     score, lines, size, xs, R, sols, cap, wob = best
@@ -566,7 +581,7 @@ def one(tid):
     U = region(v[final]["rects"])
     frames = [region(v[c]["rects"]) for c in cells[1:-1]]
     jp_n = jp_line_count(v)
-    best = fit(en, U, jp_n)
+    best = fit_words(en, U, jp_n)
     if best is None:
         return f"{tid}: NO FIT {en!r}"
     shifts = nudge(best, U, frames)
