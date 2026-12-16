@@ -8,42 +8,30 @@ exec_m_off	Go	Bg/SLG_sel_obj_m:c06	@-24,-16,48,28	under:4	@-19,-13,40,16	button	
 erase_m	Erase	Bg/SLG_sel_obj_m:c07	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				消す				
 erase_m_dn	Erase	Bg/SLG_sel_obj_m:c08	@-24,-15,48,27	under:4	@-19,-12,40,16	button	0.8	0:8	0:4	0:1,0:c	0:d	0,2				消す				
 erase_m_off	Erase	Bg/SLG_sel_obj_m:c09	@-24,-16,48,28	under:4	@-19,-13,40,16	button	0.8	1:8	1:4	1:1,1:c	1:d	0,2				消す				
-stat_m00	Strength	Bg/SLG_sel_obj_m:c30	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	8:1								ちから				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m01	Pride	Bg/SLG_sel_obj_m:c31	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	8:1								プライド				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m02	Stamina	Bg/SLG_sel_obj_m:c32	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	9:1								体力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m03	Freshness	Bg/SLG_sel_obj_m:c33	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	9:1								爽やかさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m04	Etiquette	Bg/SLG_sel_obj_m:c34	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	10:1								礼儀作法				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m05	Kindness	Bg/SLG_sel_obj_m:c35	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	10:1								やさしさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m06	Smarts	Bg/SLG_sel_obj_m:c36	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	11:1								かしこさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m07	Diligence	Bg/SLG_sel_obj_m:c37	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	11:1								まじめさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m08	Expression	Bg/SLG_sel_obj_m:c38	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	0.95	12:1								表現力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m09	Sweetness	Bg/SLG_sel_obj_m:c39	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	0.95	12:1								あまえ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m10	Imagination	Bg/SLG_sel_obj_m:c40	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	0.9	13:1								想像力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_m11	Cuteness	Bg/SLG_sel_obj_m:c41	22,4,61,17	mode	22,4,61,17	LiberationSans-Bold.ttf@12	1.0	13:1								かわいさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
-stat_s00_cap		Bg/SLG_sel_obj_s:c41	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s00	Strength	Bg/SLG_sel_obj_s:c41	20,9,68,12	mode	19,7,47,14	latin9	1.0	0:1								ちから				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s01_cap		Bg/SLG_sel_obj_s:c42	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s01	Pride	Bg/SLG_sel_obj_s:c42	20,9,68,12	mode	19,7,47,14	latin9	1.0	0:1								プライド				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s02_cap		Bg/SLG_sel_obj_s:c43	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s02	Stamina	Bg/SLG_sel_obj_s:c43	20,9,68,12	mode	19,7,47,14	latin9	1.0	1:1								体力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s03_cap		Bg/SLG_sel_obj_s:c44	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s03	Freshness	Bg/SLG_sel_obj_s:c44	20,9,68,12	mode	19,7,47,14	latin9	1.0	1:1								爽やかさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s04_cap		Bg/SLG_sel_obj_s:c45	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s04	Etiquette	Bg/SLG_sel_obj_s:c45	20,9,68,12	mode	19,7,47,14	latin9	1.0	2:1								礼儀作法				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s05_cap		Bg/SLG_sel_obj_s:c46	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s05	Kindness	Bg/SLG_sel_obj_s:c46	20,9,68,12	mode	19,7,47,14	latin9	1.0	2:1								やさしさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s06_cap		Bg/SLG_sel_obj_s:c47	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s06	Smarts	Bg/SLG_sel_obj_s:c47	20,9,68,12	mode	19,7,47,14	latin9	1.0	3:1								かしこさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s07_cap		Bg/SLG_sel_obj_s:c48	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s07	Diligence	Bg/SLG_sel_obj_s:c48	20,9,68,12	mode	19,7,47,14	latin9	1.0	3:1								まじめさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s08_cap		Bg/SLG_sel_obj_s:c49	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s08	Expression	Bg/SLG_sel_obj_s:c49	20,9,68,12	mode	19,7,47,14	latin9	1.0	4:1								表現力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s09_cap		Bg/SLG_sel_obj_s:c50	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s09	Sweetness	Bg/SLG_sel_obj_s:c50	20,9,68,12	mode	19,7,47,14	latin9	1.0	4:1								あまえ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s10_cap		Bg/SLG_sel_obj_s:c51	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s10	Imagination	Bg/SLG_sel_obj_s:c51	20,9,68,12	mode	19,7,47,14	latin9	1.0	5:1								想像力				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
-stat_s11_cap		Bg/SLG_sel_obj_s:c52	20,1,60,8;80,2,8,7	mode												(caption)				up
-stat_s11	Cuteness	Bg/SLG_sel_obj_s:c52	20,9,68,12	mode	19,7,47,14	latin9	1.0	5:1								かわいさ				c41@20,9;c42@20,9;c43@20,9;c44@20,9;c45@20,9;c46@20,9;c47@20,9;c48@20,9;c49@20,9;c50@20,9;c51@20,9;c52@20,9|0,12,68,3;44,0,22,12
+stat_m00	Strength	Bg/SLG_sel_obj_m:c30	22,4,61,17	mode	22,4,61,17	latin9	1.0	8:1								ちから				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m01	Pride	Bg/SLG_sel_obj_m:c31	22,4,61,17	mode	22,4,61,17	latin9	1.0	8:1								プライド				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m02	Stamina	Bg/SLG_sel_obj_m:c32	22,4,61,17	mode	22,4,61,17	latin9	1.0	9:1								体力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m03	Freshness	Bg/SLG_sel_obj_m:c33	22,4,61,17	mode	22,4,61,17	latin9	1.0	9:1								爽やかさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m04	Etiquette	Bg/SLG_sel_obj_m:c34	22,4,61,17	mode	22,4,61,17	latin9	1.0	10:1								礼儀作法				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m05	Kindness	Bg/SLG_sel_obj_m:c35	22,4,61,17	mode	22,4,61,17	latin9	1.0	10:1								やさしさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m06	Smarts	Bg/SLG_sel_obj_m:c36	22,4,61,17	mode	22,4,61,17	latin9	1.0	11:1								かしこさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m07	Diligence	Bg/SLG_sel_obj_m:c37	22,4,61,17	mode	22,4,61,17	latin9	1.0	11:1								まじめさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m08	Expression	Bg/SLG_sel_obj_m:c38	22,4,61,17	mode	22,4,61,17	latin9	1.0	12:1								表現力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m09	Sweetness	Bg/SLG_sel_obj_m:c39	22,4,61,17	mode	22,4,61,17	latin9	1.0	12:1								あまえ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m10	Imagination	Bg/SLG_sel_obj_m:c40	22,4,61,17	mode	22,4,61,17	latin9	1.0	13:1								想像力				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_m11	Cuteness	Bg/SLG_sel_obj_m:c41	22,4,61,17	mode	22,4,61,17	latin9	1.0	13:1								かわいさ				c30@22,4;c31@22,4;c32@22,4;c33@22,4;c34@22,4;c35@22,4;c36@22,4;c37@22,4;c38@22,4;c39@22,4;c40@22,4;c41@22,4|0,-1,61,2;0,16,61,1;54,1,8,15
+stat_s00	Strength	Bg/SLG_sel_obj_s:c41	20,9,68,12	mode	19,7,47,14	latin9	1.0	0:1								ちから				strokes
+stat_s01	Pride	Bg/SLG_sel_obj_s:c42	20,9,68,12	mode	19,7,47,14	latin9	1.0	0:1								プライド				strokes
+stat_s02	Stamina	Bg/SLG_sel_obj_s:c43	20,9,68,12	mode	19,7,47,14	latin9	1.0	1:1								体力				strokes
+stat_s03	Freshness	Bg/SLG_sel_obj_s:c44	20,9,68,12	mode	19,7,47,14	latin9	1.0	1:1								爽やかさ				strokes
+stat_s04	Etiquette	Bg/SLG_sel_obj_s:c45	20,9,68,12	mode	19,7,47,14	latin9	1.0	2:1								礼儀作法				strokes
+stat_s05	Kindness	Bg/SLG_sel_obj_s:c46	20,9,68,12	mode	19,7,47,14	latin9	1.0	2:1								やさしさ				strokes
+stat_s06	Smarts	Bg/SLG_sel_obj_s:c47	20,9,68,12	mode	19,7,47,14	latin9	1.0	3:1								かしこさ				strokes
+stat_s07	Diligence	Bg/SLG_sel_obj_s:c48	20,9,68,12	mode	19,7,47,14	latin9	1.0	3:1								まじめさ				strokes
+stat_s08	Expression	Bg/SLG_sel_obj_s:c49	20,9,68,12	mode	19,7,47,14	latin9	1.0	4:1								表現力				strokes
+stat_s09	Sweetness	Bg/SLG_sel_obj_s:c50	20,9,68,12	mode	19,7,47,14	latin9	1.0	4:1								あまえ				strokes
+stat_s10	Imagination	Bg/SLG_sel_obj_s:c51	20,9,68,12	mode	19,7,47,14	latin9	1.0	5:1								想像力				strokes
+stat_s11	Cuteness	Bg/SLG_sel_obj_s:c52	20,9,68,12	mode	19,7,47,14	latin9	1.0	5:1								かわいさ				strokes
 name_c01	Nagi Sanzenin	Bg/SLG_sel_obj_s:c01	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	1.0	6:1		6:7						三千院ナギ				
 name_c02	Maria	Bg/SLG_sel_obj_s:c02	0,0,48,16	0	0,0,48,16	LiberationSans-Bold.ttf@11	1.0	6:1		6:7						マリア				
 name_c03	Hinagiku Katsura	Bg/SLG_sel_obj_s:c03	0,0,80,16	0	0,0,80,16	LiberationSans-Bold.ttf@11	0.85	6:1		6:7						桂ヒナギク				
@@ -113,30 +101,18 @@ type_c58_cap	MYSTIC	Bg/SLG_sel_obj_s:c58	44,26,44,6	13:b	44,26,43,6	pixel-b	0.8	
 bg_name	Name	Bg/SLG_sel_bg_s:m	6,25,38,24	mode	8,26,31,20	TitanOne-Regular.ttf@12	0.75	47		38,39	33	0,2				名前				near
 bg_status	Status	Bg/SLG_sel_bg_s:m	0,74,92,24	mode	2,75,88,22	TitanOne-Regular.ttf@22	1.0	47		38,39	33	0,2				ステータス				near
 bg_ruby		Bg/SLG_sel_bg_s:m	117,26,71,13	31												プロデュース				
-bgstat00_cap		Bg/SLG_sel_bg_s:m	21,104,60,8;81,105,8,7	mode												(caption)				up
-bgstat00	Strength	Bg/SLG_sel_bg_s:m	21,112,68,12	mode	20,110,47,14	latin9	1.0	49								ちから				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat01_cap		Bg/SLG_sel_bg_s:m	116,104,60,8;176,105,8,7	mode												(caption)				up
-bgstat01	Pride	Bg/SLG_sel_bg_s:m	116,112,68,12	mode	115,110,47,14	latin9	1.0	49								プライド				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat02_cap		Bg/SLG_sel_bg_s:m	21,129,60,8;81,130,8,7	mode												(caption)				up
-bgstat02	Stamina	Bg/SLG_sel_bg_s:m	21,137,68,12	mode	20,135,47,14	latin9	1.0	65								体力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat03_cap		Bg/SLG_sel_bg_s:m	116,129,60,8;176,130,8,7	mode												(caption)				up
-bgstat03	Freshness	Bg/SLG_sel_bg_s:m	116,137,68,12	mode	115,135,47,14	latin9	1.0	65								爽やかさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat04_cap		Bg/SLG_sel_bg_s:m	21,154,60,8;81,155,8,7	mode												(caption)				up
-bgstat04	Etiquette	Bg/SLG_sel_bg_s:m	21,162,68,12	mode	20,160,47,14	latin9	1.0	81								礼儀作法				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat05_cap		Bg/SLG_sel_bg_s:m	116,154,60,8;176,155,8,7	mode												(caption)				up
-bgstat05	Kindness	Bg/SLG_sel_bg_s:m	116,162,68,12	mode	115,160,47,14	latin9	1.0	81								やさしさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat06_cap		Bg/SLG_sel_bg_s:m	21,179,60,8;81,180,8,7	mode												(caption)				up
-bgstat06	Smarts	Bg/SLG_sel_bg_s:m	21,187,68,12	mode	20,185,47,14	latin9	1.0	98								かしこさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat07_cap		Bg/SLG_sel_bg_s:m	116,179,60,8;176,180,8,7	mode												(caption)				up
-bgstat07	Diligence	Bg/SLG_sel_bg_s:m	116,187,68,12	mode	115,185,47,14	latin9	1.0	97								まじめさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat08_cap		Bg/SLG_sel_bg_s:m	21,204,60,8;81,205,8,7	mode												(caption)				up
-bgstat08	Expression	Bg/SLG_sel_bg_s:m	21,212,68,12	mode	20,210,47,14	latin9	1.0	113								表現力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat09_cap		Bg/SLG_sel_bg_s:m	116,204,60,8;176,205,8,7	mode												(caption)				up
-bgstat09	Sweetness	Bg/SLG_sel_bg_s:m	116,212,68,12	mode	115,210,47,14	latin9	1.0	113								あまえ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat10_cap		Bg/SLG_sel_bg_s:m	21,229,60,8;81,230,8,7	mode												(caption)				up
-bgstat10	Imagination	Bg/SLG_sel_bg_s:m	21,237,68,12	mode	20,235,47,14	latin9	1.0	129								想像力				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
-bgstat11_cap		Bg/SLG_sel_bg_s:m	116,229,60,8;176,230,8,7	mode												(caption)				up
-bgstat11	Cuteness	Bg/SLG_sel_bg_s:m	116,237,68,12	mode	115,235,47,14	latin9	1.0	129								かわいさ				@21,112;@116,112;@21,137;@116,137;@21,162;@116,162;@21,187;@116,187;@21,212;@116,212;@21,237;@116,237|0,12,68,2;44,0,22,12
+bgstat00	Strength	Bg/SLG_sel_bg_s:m	21,112,68,12	mode	20,110,47,14	latin9	1.0	49								ちから				strokes
+bgstat01	Pride	Bg/SLG_sel_bg_s:m	116,112,68,12	mode	115,110,47,14	latin9	1.0	49								プライド				strokes
+bgstat02	Stamina	Bg/SLG_sel_bg_s:m	21,137,68,12	mode	20,135,47,14	latin9	1.0	65								体力				strokes
+bgstat03	Freshness	Bg/SLG_sel_bg_s:m	116,137,68,12	mode	115,135,47,14	latin9	1.0	65								爽やかさ				strokes
+bgstat04	Etiquette	Bg/SLG_sel_bg_s:m	21,162,68,12	mode	20,160,47,14	latin9	1.0	81								礼儀作法				strokes
+bgstat05	Kindness	Bg/SLG_sel_bg_s:m	116,162,68,12	mode	115,160,47,14	latin9	1.0	81								やさしさ				strokes
+bgstat06	Smarts	Bg/SLG_sel_bg_s:m	21,187,68,12	mode	20,185,47,14	latin9	1.0	98								かしこさ				strokes
+bgstat07	Diligence	Bg/SLG_sel_bg_s:m	116,187,68,12	mode	115,185,47,14	latin9	1.0	97								まじめさ				strokes
+bgstat08	Expression	Bg/SLG_sel_bg_s:m	21,212,68,12	mode	20,210,47,14	latin9	1.0	113								表現力				strokes
+bgstat09	Sweetness	Bg/SLG_sel_bg_s:m	116,212,68,12	mode	115,210,47,14	latin9	1.0	113								あまえ				strokes
+bgstat10	Imagination	Bg/SLG_sel_bg_s:m	21,237,68,12	mode	20,235,47,14	latin9	1.0	129								想像力				strokes
+bgstat11	Cuteness	Bg/SLG_sel_bg_s:m	116,237,68,12	mode	115,235,47,14	latin9	1.0	129								かわいさ				strokes
 conf_head	Schedule	Bg/SLG_conf_bg_m:m	6,42,82,22	mode	9,43,76,16	LilitaOne-Regular.ttf@14	1.0	31		22,21	18	0,2				スケジュール				near
 conf_msg1	Is this schedule	Bg/SLG_conf_bg_m:m	34,64,126,41	mode	36,66,122,20	LilitaOne-Regular.ttf@20	0.9	33		47,45		0,0				このスケジュールで				up
 conf_msg2	okay?	Bg/SLG_conf_bg_m:m		mode	36,87,122,19	LilitaOne-Regular.ttf@20	1.0	33		47,45		0,0				よろしいですか？				

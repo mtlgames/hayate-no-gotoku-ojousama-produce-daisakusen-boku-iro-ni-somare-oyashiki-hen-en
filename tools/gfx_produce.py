@@ -14,6 +14,10 @@
                         colour seen only in lettering maps to nothing). Each pixel takes the most common mapped
                         colour; a pixel no window can answer copies the nearest repainted pixel on its row.
   up                    every cleared pixel copies the pixel just above its clear rect (flat bands).
+  strokes[:DARKEST[:GROW]]
+                        only the dark lettering pixels (shades 1..DARKEST of their palette row, default 4) and GROW
+                        px around them (default 1) take a neighbour's colour, for Japanese drawn over art that must
+                        stay (the English watermark on the stat cells).
 Several rows may share a view: each clears its own rects, only a row with `en` draws text.
 """
 import sys
@@ -125,9 +129,23 @@ def _windows(img, row, view):
             px[rx + dx, ry + dy] = (pal << 4 | v) if (v and four) else v
 
 
+def _strokes(img, rects, darkest=4, grow=1):
+    """Repaint only the dark lettering (shades 1..darkest of each 16-colour palette row) and `grow` px around it,
+    so art behind it stays."""
+    px = img.load()
+    inside = {(x, y) for x0, y0, w, h in rects for x in range(x0, x0 + w) for y in range(y0, y0 + h)}
+    ink = {p for p in inside if 1 <= px[p] & 15 <= darkest}
+    for _ in range(grow):
+        ink |= {(x + dx, y + dy) for x, y in ink for dx in (-1, 0, 1) for dy in (-1, 0, 1)} & inside
+    _near(img, [(x, y, 1, 1) for x, y in ink])
+
+
 def _inpaint(img, row, view):
     mode = row["mode"].strip()
-    if mode == "near":
+    if mode.startswith("strokes"):
+        _strokes(img, gfx.rects(row["clear"], view.origin if view is not None else (0, 0)),
+                 *(int(v) for v in mode.split(":")[1:]))
+    elif mode == "near":
         _near(img, gfx.rects(row["clear"], view.origin if view is not None else (0, 0)))
     elif mode == "up":
         px = img.load()
