@@ -25,36 +25,36 @@ bgm_name	Name	Bg/status_bg_m:m	2,40,42,26	mode	4,42,40,20	TitanOne-Regular.ttf@1
 bgm_mood	Mood	Bg/status_bg_m:m	2,80,38,24	mode	4,82,34,20	TitanOne-Regular.ttf@13	0.85	238		119,92	27	0,2				機嫌				near
 bgm_fans	Current Fans	Bg/status_bg_m:m	2,146,88,24	mode	4,148,84,20	LilitaOne-Regular.ttf@17	0.85	238		119,92	27	0,2				現在ファン数				near
 bgm_unit		Bg/status_bg_m:m	164,231,19,18	mode												人				near
-bgm_plate_tsundere	Tsundere	Bg/status_bg_m:m	10,178,80,12	189	14,177,33,14	LiberationSans-Bold.ttf@9	0.8	38								ツンデレ	l			
-bgm_plate_cool	Cool	Bg/status_bg_m:m	102,178,80,12	80	106,177,29,14	LiberationSans-Bold.ttf@9	1.0	1								クール	l			
-bgm_plate_peppy	Peppy	Bg/status_bg_m:m	10,196,80,12	126	14,195,25,14	LiberationSans-Bold.ttf@9	0.95	16								元気	l			
-bgm_plate_moe	Moe	Bg/status_bg_m:m	102,196,80,12	132	106,195,21,14	LiberationSans-Bold.ttf@9	1.0	8								萌え	l			
-bgm_plate_graceful	Graceful	Bg/status_bg_m:m	10,214,80,12	110	14,213,25,14	LiberationSans-Bold.ttf@9	0.7	9								可憐	l			
-bgm_plate_mystic	Mystic	Bg/status_bg_m:m	102,214,80,12	115	106,213,29,14	LiberationSans-Bold.ttf@9	1.0	5								不思議	l			
+bgm_plate_tsundere	Tsundere	Bg/status_bg_m:m	10,178,80,12	189	10,177,38,14	latin9	1.0	38								ツンデレ	l			
+bgm_plate_cool	Cool	Bg/status_bg_m:m	102,178,80,12	80	104,177,32,14	latin9	1.0	1								クール	l			
+bgm_plate_peppy	Peppy	Bg/status_bg_m:m	10,196,80,12	126	10,195,38,14	latin9	1.0	16								元気	l			
+bgm_plate_moe	Moe	Bg/status_bg_m:m	102,196,80,12	132	104,195,32,14	latin9	1.0	8								萌え	l			
+bgm_plate_graceful	Graceful	Bg/status_bg_m:m	10,214,80,12	110	8,213,32,14	latin9	1.0	9								可憐	l		-1	
+bgm_plate_mystic	Mystic	Bg/status_bg_m:m	102,214,80,12	115	104,213,32,14	latin9	1.0	5								不思議	l			
 bgs_stat00_hi		Bg/status_bg_s:m	25,27,63,9	189												(band)				
-bgs_stat00	Strength	Bg/status_bg_s:m	25,36,63,5	222	28,27,43,13	LiberationSans-Bold.ttf@10	1.0	38								ちから				
+bgs_stat00	Strength	Bg/status_bg_s:m	25,36,63,5	222	25,27,48,13	latin9	1.0	38								ちから				
 bgs_stat01_hi		Bg/status_bg_s:m	119,27,63,9	189												(band)				
-bgs_stat01	Pride	Bg/status_bg_s:m	119,36,63,5	222	122,27,42,13	LiberationSans-Bold.ttf@10	1.0	38								プライド				
+bgs_stat01	Pride	Bg/status_bg_s:m	119,36,63,5	222	122,27,42,13	latin9	1.0	38								プライド				
 bgs_stat02_hi		Bg/status_bg_s:m	25,48,63,9	126												(band)				
-bgs_stat02	Stamina	Bg/status_bg_s:m	25,57,63,5	196	28,48,43,15	LiberationSans-Bold.ttf@10	1.0	16								体力				
+bgs_stat02	Stamina	Bg/status_bg_s:m	25,57,63,5	196	25,48,48,15	latin9	1.0	16								体力				
 bgs_stat03_hi		Bg/status_bg_s:m	119,48,63,9	126												(band)				
-bgs_stat03	Freshness	Bg/status_bg_s:m	119,57,63,5	196	122,48,42,15	LiberationSans-Bold.ttf@10	0.85	16								爽やかさ				
+bgs_stat03	Freshness	Bg/status_bg_s:m	119,57,63,5	196	122,48,42,15	latin9	1.0	16								爽やかさ				
 bgs_stat04_hi		Bg/status_bg_s:m	25,69,63,9	110												(band)				
-bgs_stat04	Etiquette	Bg/status_bg_s:m	25,78,63,5	163	28,68,43,15	LiberationSans-Bold.ttf@10	1.0	9								礼儀作法				
+bgs_stat04	Etiquette	Bg/status_bg_s:m	25,78,63,5	163	25,68,48,15	latin9	1.0	9								礼儀作法				
 bgs_stat05_hi		Bg/status_bg_s:m	119,69,63,9	110												(band)				
-bgs_stat05	Kindness	Bg/status_bg_s:m	119,78,63,5	163	122,69,42,14	LiberationSans-Bold.ttf@10	0.95	9								やさしさ				
+bgs_stat05	Kindness	Bg/status_bg_s:m	119,78,63,5	163	122,69,42,14	latin9	1.0	9								やさしさ				
 bgs_stat06_hi		Bg/status_bg_s:m	25,90,63,9	80												(band)				
-bgs_stat06	Smarts	Bg/status_bg_s:m	25,99,63,5	154	28,90,43,14	LiberationSans-Bold.ttf@10	1.0	1								かしこさ				
+bgs_stat06	Smarts	Bg/status_bg_s:m	25,99,63,5	154	25,90,48,14	latin9	1.0	1								かしこさ				
 bgs_stat07_hi		Bg/status_bg_s:m	119,90,63,9	80												(band)				
-bgs_stat07	Diligence	Bg/status_bg_s:m	119,99,63,5	154	122,90,42,14	LiberationSans-Bold.ttf@10	0.95	1								まじめさ				
+bgs_stat07	Diligence	Bg/status_bg_s:m	119,99,63,5	154	122,90,42,14	latin9	1.0	1								まじめさ				
 bgs_stat08_hi		Bg/status_bg_s:m	25,111,63,9	132												(band)				
-bgs_stat08	Expression	Bg/status_bg_s:m	25,120,63,5	188	28,111,43,14	LiberationSans-Bold.ttf@10	0.8	13								表現力				
+bgs_stat08	Expression	Bg/status_bg_s:m	25,120,63,5	188	25,111,48,14	latin9	1.0	13								表現力				
 bgs_stat09_hi		Bg/status_bg_s:m	119,111,63,9	132												(band)				
-bgs_stat09	Sweetness	Bg/status_bg_s:m	119,120,63,5	188	122,111,42,14	LiberationSans-Bold.ttf@10	0.85	13								あまえ				
+bgs_stat09	Sweetness	Bg/status_bg_s:m	119,120,63,5	188	122,111,42,14	latin9	1.0	13								あまえ				
 bgs_stat10_hi		Bg/status_bg_s:m	25,132,63,9	115												(band)				
-bgs_stat10	Imagination	Bg/status_bg_s:m	25,141,63,5	173	28,132,43,13	LiberationSans-Bold.ttf@10	0.8	7								想像力				
+bgs_stat10	Imagination	Bg/status_bg_s:m	25,141,63,5	173	25,132,48,13	latin9	1.0	7								想像力				
 bgs_stat11_hi		Bg/status_bg_s:m	119,132,63,9	115												(band)				
-bgs_stat11	Cuteness	Bg/status_bg_s:m	119,141,63,5	173	122,132,42,13	LiberationSans-Bold.ttf@10	0.95	7								かわいさ				
+bgs_stat11	Cuteness	Bg/status_bg_s:m	119,141,63,5	173	122,132,42,13	latin9	1.0	7								かわいさ				
 bgs_wearing	Wearing	Bg/status_bg_s:m	6,148,72,24	mode	8,150,64,16	LilitaOne-Regular.ttf@14	1.0	238		119,92	27	0,2				着ている服				near
 bgs_details	Details	Bg/status_bg_s:m	5,175,32,22	mode	6,177,40,16	LilitaOne-Regular.ttf@14	0.85	238		119,92	27	0,2				詳細				near
 bgm_type_sheet		Bg/status_bg_m:t														(TYPE badges)				

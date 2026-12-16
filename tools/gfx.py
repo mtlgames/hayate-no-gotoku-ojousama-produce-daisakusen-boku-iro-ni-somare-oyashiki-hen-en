@@ -706,8 +706,35 @@ def font_spec(spec):
     return path, size, track
 
 
+def latin9_mask(text, track=None):
+    """text_mask for font `latin9`: the in-game glyphs (fonts/latin9.txt), 1 px apart, never scaled.
+    A negative `track` also closes the gap between letters whose facing columns do not touch (a tight fit)."""
+    import vwf  # tools/ is on sys.path for every gfx entry point
+
+    glyphs = vwf.load()
+    img = Image.new("L", (sum(vwf.advance(glyphs[ord(c)]) for c in text), 9), 0)
+    x, left = 0, set()  # rows lit in the previous glyph's last column
+    for c in text:
+        rows = glyphs[ord(c)]
+        first = {y for y, row in enumerate(rows) if row[0] == "#"}
+        if (track or 0) < 0 and left and not any(abs(a - b) <= 1 for a in left for b in first):
+            x -= 1
+        for y, row in enumerate(rows):
+            for dx, bit in enumerate(row):
+                if bit == "#":
+                    img.putpixel((x + dx, y), 255)
+        x += vwf.advance(rows)
+        left = {y for y, row in enumerate(rows) if row[-1] == "#"}
+    box = img.getbbox()
+    if not box:
+        raise GfxError(f"empty text {text!r}")
+    return img.crop((box[0], 0, box[2], 9)), 0, 7
+
+
 def text_mask(text, spec, xscale=1.0, track=None):
     """1-bit text mask (L image, 0/255) cropped to ink horizontally, and the cap top/baseline rows in it."""
+    if spec == "latin9":
+        return latin9_mask(text, track)
     path, size, ftrack = font_spec(spec)
     track = ftrack if track is None else track
     ss = 1 if xscale == 1 else 4
