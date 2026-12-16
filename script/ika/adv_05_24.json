@@ -136,7 +136,7 @@
    "off": 1122,
    "bytes": 70,
    "jp": "……は、はい！？@n食事の時にはあなたにア～ンを@nしてもらうんですか！？",
-   "en": "...Wh-what?! At meals, you'll feed me, \"Say aah~\"?!"
+   "en": "...Wh-what?! You'll feed me at mealtimes and tell me to say \"Aah~\"?!"
   },
   {
    "id": "adv_05_24#0018",
@@ -184,7 +184,7 @@
    "off": 1428,
    "bytes": 56,
    "jp": "…は、はい。@nそれぐらいの心持ちで、@nということですね。",
-   "en": "...Y-yes. You mean I should have about that attitude, right?"
+   "en": "...Y-yes. You mean that's the spirit I should aim for, right?"
   },
   {
    "id": "adv_05_24#0024",
@@ -200,7 +200,7 @@
    "off": 1561,
    "bytes": 54,
    "jp": "わ、わがままですか！？@nへ？　試しにひとつ言ってみろ？",
-   "en": "S-selfish?! Huh? Try saying one selfish thing?"
+   "en": "S-selfish?! Huh? You want me to try making a selfish demand?"
   },
   {
    "id": "adv_05_24#0026",
@@ -264,7 +264,7 @@
    "off": 1863,
    "bytes": 28,
    "jp": "わがまま＠お嬢様サキでポン！",
-   "en": "Selfish Ojousama Saki de Pon!"
+   "en": "Selfish @ Ojousama Saki, pon!"
   },
   {
    "id": "adv_05_24#0034",
@@ -296,7 +296,7 @@
    "off": 2001,
    "bytes": 18,
    "jp": "………すみません。",
-   "en": ".........I'm sorry."
+   "en": "...I'm sorry."
   },
   {
    "id": "adv_05_24#0038",
@@ -408,7 +408,7 @@
    "off": 2588,
    "bytes": 40,
    "jp": "………って、@nこんな感じでどうでしょう？",
-   "en": "......So, how was that?"
+   "en": "...So, how was that?"
   },
   {
    "id": "adv_05_24#0052",
@@ -456,7 +456,7 @@
    "off": 2898,
    "bytes": 26,
    "jp": "…………。@nおいしいです。",
-   "en": "............It's delicious."
+   "en": "...It's delicious."
   },
   {
    "id": "adv_05_24#0058",
@@ -472,7 +472,7 @@
    "off": 2948,
    "bytes": 40,
    "jp": "自分で用意したものも@nおいしいですけど、",
-   "en": "Things I prepare myself taste good too, but"
+   "en": "My own cooking tastes good too, but"
   },
   {
    "id": "adv_05_24#0060",
@@ -488,7 +488,7 @@
    "off": 3012,
    "bytes": 52,
    "jp": "人に用意してもらったものは@nもっとおいしく感じます。",
-   "en": "things someone else prepares for you taste even better."
+   "en": "food tastes even better when someone else makes it for you."
   },
   {
    "id": "adv_05_24#0062",

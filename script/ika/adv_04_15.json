@@ -64,7 +64,7 @@
    "off": 1398,
    "bytes": 14,
    "jp": "………ですね。",
-   "en": ".........Indeed."
+   "en": "...Indeed."
   },
   {
    "id": "adv_04_15#0009",
@@ -96,7 +96,7 @@
    "off": 1540,
    "bytes": 16,
    "jp": "………ばっちり。",
-   "en": ".........Perfect."
+   "en": "...Perfect."
   },
   {
    "id": "adv_04_15#0013",
@@ -128,7 +128,7 @@
    "off": 1688,
    "bytes": 24,
    "jp": "はい。お楽しみに…です。",
-   "en": "Yes. Please look forward... to it."
+   "en": "Yes. Do look forward to it... please."
   },
   {
    "id": "adv_04_15#0017",
@@ -304,7 +304,7 @@
    "off": 2752,
    "bytes": 40,
    "jp": "……あの、@n聞いてましたか？@n今の話……",
-   "en": "......Um, were you listening? To what I just said......"
+   "en": "...Um, were you listening to what I just said...?"
   },
   {
    "id": "adv_04_15#0039",
@@ -352,7 +352,7 @@
    "off": 2994,
    "bytes": 68,
    "jp": "あの…このコンテストに@nボクが勝ったら、大事な話が@nあるんだけど……",
-   "en": "Um... if I win this contest, there's something important I want to tell you......"
+   "en": "Um... if I win this contest, there's something important I want to tell you..."
   },
   {
    "id": "adv_04_15#0045",
@@ -384,7 +384,7 @@
    "off": 3186,
    "bytes": 14,
    "jp": "………ぽーっ。",
-   "en": ".........Dazed..."
+   "en": "...Spacing out."
   },
   {
    "id": "adv_04_15#0049",
@@ -448,7 +448,7 @@
    "off": 3548,
    "bytes": 12,
    "jp": "………はい？",
-   "en": ".........Pardon?"
+   "en": "...Pardon?"
   },
   {
    "id": "adv_04_15#0057",
@@ -512,7 +512,7 @@
    "off": 3874,
    "bytes": 12,
    "jp": "………だぁ。",
-   "en": ".........on."
+   "en": "...Ooon."
   },
   {
    "id": "adv_04_15#0065",
@@ -576,7 +576,7 @@
    "off": 4238,
    "bytes": 20,
    "jp": "………なんでしょう？",
-   "en": ".........What might that be?"
+   "en": "...What might that be?"
   },
   {
    "id": "adv_04_15#0073",
@@ -608,7 +608,7 @@
    "off": 4428,
    "bytes": 42,
    "jp": "……そろそろ始めても@nよろしいでしょうか？",
-   "en": "......May we begin now?"
+   "en": "...May we begin now?"
   },
   {
    "id": "adv_04_15#0077",
@@ -640,7 +640,7 @@
    "off": 4628,
    "bytes": 16,
    "jp": "………ほがらか。",
-   "en": ".........So cheerful."
+   "en": "...So cheerful."
   },
   {
    "id": "adv_04_15#0081",
@@ -656,7 +656,7 @@
    "off": 4706,
    "bytes": 74,
    "jp": "もうこの格好も、吹っ切れた@nというか、元気ださないと@nしょうがないですし！",
-   "en": "I've sort of made peace with this outfit. If I don't cheer up, what else can I do?!"
+   "en": "I've made peace with this outfit... Well, I might as well smile about it!"
   },
   {
    "id": "adv_04_15#0083",
@@ -672,7 +672,7 @@
    "off": 4804,
    "bytes": 16,
    "jp": "………あきらめ。",
-   "en": ".........Resignation."
+   "en": "...Resignation."
   }
  ]
 }

@@ -96,7 +96,7 @@
    "off": 873,
    "bytes": 46,
    "jp": "………えっと…@nどうして固まっているのですか？",
-   "en": ".........Um... why have you frozen up?"
+   "en": "...Um... why have you frozen up?"
   },
   {
    "id": "adv_04_23#0013",
@@ -112,7 +112,7 @@
    "off": 957,
    "bytes": 38,
    "jp": "う、受け取って@n欲しいのですけど……。",
-   "en": "I-I would like you to accept it......"
+   "en": "I-I would like you to accept it..."
   },
   {
    "id": "adv_04_23#0015",
@@ -128,7 +128,7 @@
    "off": 1047,
    "bytes": 28,
    "jp": "あの…私、何か変な事を……？",
-   "en": "Um... did I say something strange......?"
+   "en": "Um... did I do something strange...?"
   },
   {
    "id": "adv_04_23#0017",
@@ -144,7 +144,7 @@
    "off": 1115,
    "bytes": 60,
    "jp": "その…バレンタイン、についてはよくわかっていないもので……。",
-   "en": "Well... I do not know much about this \"Valentine's\"......"
+   "en": "Well... I do not know much about this \"Valentine's Day\"..."
   },
   {
    "id": "adv_04_23#0019",
@@ -184,7 +184,7 @@
    "off": 1345,
    "bytes": 22,
    "jp": "障子の前でひたすら謝る",
-   "en": "Apologize at the shoji over and over"
+   "en": "Keep apologizing outside the shoji"
   },
   {
    "id": "adv_04_23#0024",
@@ -264,7 +264,7 @@
    "off": 1770,
    "bytes": 40,
    "jp": "……あの、@n覗きは立派な犯罪行為ですよ。",
-   "en": "......Um, peeping is a genuine criminal act, you know."
+   "en": "...Um, peeping is a crime, you know."
   },
   {
    "id": "adv_04_23#0034",
@@ -280,7 +280,7 @@
    "off": 1856,
    "bytes": 38,
    "jp": "ば、バレンタインも知らない@n私には……",
-   "en": "S-someone like me... who does not even know about Valentine's......"
+   "en": "I-I do not even know what Valentine's Day is..."
   },
   {
    "id": "adv_04_23#0036",
@@ -424,7 +424,7 @@
    "off": 2416,
    "bytes": 46,
    "jp": "でも、受け取っては@nいただけませんでした……。",
-   "en": "But you did not accept it......"
+   "en": "But you did not accept it..."
   },
   {
    "id": "adv_04_23#0054",
@@ -440,7 +440,7 @@
    "off": 2588,
    "bytes": 40,
    "jp": "…これは…作った私が…@n処分しようと…。",
-   "en": "...So I, who made it... was going to dispose of it..."
+   "en": "...Since I made it... I thought I should dispose of it myself..."
   },
   {
    "id": "adv_04_23#0056",
@@ -584,7 +584,7 @@
    "off": 3072,
    "bytes": 42,
    "jp": "本当は知ってます、@nバレンタインの事……。",
-   "en": "Actually, I do know... about Valentine's......"
+   "en": "Actually, I do know... about Valentine's Day..."
   },
   {
    "id": "adv_04_23#0074",
@@ -600,7 +600,7 @@
    "off": 3138,
    "bytes": 28,
    "jp": "……私も、@n女の子ですから。",
-   "en": "......I am a girl too, after all."
+   "en": "...I am a girl too, after all."
   },
   {
    "id": "adv_04_23#0076",

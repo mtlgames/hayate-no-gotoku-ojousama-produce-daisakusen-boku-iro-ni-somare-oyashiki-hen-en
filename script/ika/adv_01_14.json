@@ -208,7 +208,7 @@
    "off": 2236,
    "bytes": 36,
    "jp": "はぁ…今日は一段と@n冷え込みますね？",
-   "en": "Hah... It's especially cold today, isn't it?"
+   "en": "Sigh... Did it just get colder in here?"
   },
   {
    "id": "adv_01_14#0027",
@@ -304,7 +304,7 @@
    "off": 2682,
    "bytes": 24,
    "jp": "へ？　な、何がですか…？",
-   "en": "Huh? Wh-what is...?"
+   "en": "Huh? Wh-what do you mean...?"
   },
   {
    "id": "adv_01_14#0039",
@@ -560,7 +560,7 @@
    "off": 4070,
    "bytes": 66,
    "jp": "あなたの愛が必ずや@n世界を…そして私を……@n救ってくれるでしょう。",
-   "en": "Your love shall surely save the world... and me......"
+   "en": "Your love shall surely save the world... and me..."
   },
   {
    "id": "adv_01_14#0071",
@@ -576,7 +576,7 @@
    "off": 4174,
    "bytes": 22,
    "jp": "……飲んでるのかしら？",
-   "en": "......Has she been drinking?"
+   "en": "...Has she been drinking?"
   },
   {
    "id": "adv_01_14#0073",
@@ -640,7 +640,7 @@
    "off": 4586,
    "bytes": 40,
    "jp": "魔法で戦ったりとか@n僕、しませんから～！",
-   "en": "I don't fight with magic or anything~!"
+   "en": "I don't fight with magic or anything like that!"
   }
  ]
 }

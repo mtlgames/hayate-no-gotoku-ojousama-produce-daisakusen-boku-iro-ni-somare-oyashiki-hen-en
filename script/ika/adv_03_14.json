@@ -48,7 +48,7 @@
    "off": 1300,
    "bytes": 68,
    "jp": "誰が弱い犬やねん。@nいくら幼なじみとはいえ@n容赦はせんからな、ナギ！",
-   "en": "Who're you callin' a weak dog? Childhood friend or not, I ain't goin' easy on ya, Nagi!"
+   "en": "Who're ya callin' a weak dog? Childhood friends or not, no mercy, Nagi!"
   },
   {
    "id": "adv_03_14#0007",
@@ -64,7 +64,7 @@
    "off": 1420,
    "bytes": 56,
    "jp": "今日の友は明日の敵を@n地でいく展開だな。@n行くぞ、サク！",
-   "en": "Today's friend is tomorrow's enemy, played out for real. Here I come, Saku!"
+   "en": "Today's friend is tomorrow's enemy. Just like the saying goes! Let's go, Saku!"
   },
   {
    "id": "adv_03_14#0009",
@@ -96,7 +96,7 @@
    "off": 1642,
    "bytes": 52,
    "jp": "あらあら。@n随分とはりきってるんですね。@nうふふっ。",
-   "en": "My, my. You're certainly raring to go. Ufufu."
+   "en": "My, my. You're certainly raring to go. Hehe."
   },
   {
    "id": "adv_03_14#0013",
@@ -160,7 +160,7 @@
    "off": 1978,
    "bytes": 50,
    "jp": "これが事実上の最強の座を@nかけた一戦ってわけやな！",
-   "en": "So this one's for all the marbles! Let's see who's the strongest!"
+   "en": "So this is pretty much the showdown to see who's the strongest!"
   },
   {
    "id": "adv_03_14#0021",
@@ -192,7 +192,7 @@
    "off": 2182,
    "bytes": 46,
    "jp": "遅いで、伊澄さん！@nいつまで待たせる気やねん！",
-   "en": "Yer late, Isumi-san! How long were ya gonna keep me waitin'?!"
+   "en": "You're late, Isumi-san! How long were ya gonna keep me waiting?!"
   },
   {
    "id": "adv_03_14#0025",
@@ -256,7 +256,7 @@
    "off": 2516,
    "bytes": 34,
    "jp": "あの…あんまり@n私で遊ばないで……",
-   "en": "Um... please do not toy with me so much..."
+   "en": "Um... please do not tease me quite so much..."
   },
   {
    "id": "adv_03_14#0033",
@@ -352,7 +352,7 @@
    "off": 3154,
    "bytes": 62,
    "jp": "ちっ！ってなんや！@n相変わらずかわいげの@nかけらもあらへんな。",
-   "en": "What's with the \"tch\"?! Ya ain't got a shred of cuteness, same as ever."
+   "en": "What's with the \"tch\"?! Still as charming as ever, I see!"
   },
   {
    "id": "adv_03_14#0045",
@@ -432,7 +432,7 @@
    "off": 3622,
    "bytes": 58,
    "jp": "むむむ！　こうなったら@n公立高校の意地を@n見せてあげるわ！",
-   "en": "Hmph! In that case, I'll show you the pride of a public high school!"
+   "en": "Hmph! I'll show you some public school pride!"
   },
   {
    "id": "adv_03_14#0055",
@@ -512,7 +512,7 @@
    "off": 4238,
    "bytes": 28,
    "jp": "むむ、出よったな@nダメ大人！",
-   "en": "Hmph, so the useless grown-up shows up!"
+   "en": "Well, if it ain't the world's most useless grown-up!"
   },
   {
    "id": "adv_03_14#0065",
@@ -672,7 +672,7 @@
    "off": 5256,
    "bytes": 70,
    "jp": "…しかもこれ、@nプロレスとかじゃないのに@nハリセンはひどいですよーっ！",
-   "en": "...Besides, this isn't pro wrestling! Using a paper fan is just cruel!"
+   "en": "...This isn't pro wrestling! Did you have to whack me with a paper fan?!"
   }
  ]
 }

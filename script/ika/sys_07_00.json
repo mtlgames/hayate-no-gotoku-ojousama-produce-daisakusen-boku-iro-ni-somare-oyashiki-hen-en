@@ -160,7 +160,7 @@
    "off": 2514,
    "bytes": 50,
    "jp": "うふふっ。@nそれじゃあ対戦を@n楽しみにしてますわ。",
-   "en": "Hehe. I look forward to our match."
+   "en": "Hehe. Then I look forward to our match."
   },
   {
    "id": "sys_07_00#0021",
@@ -176,7 +176,7 @@
    "off": 2664,
    "bytes": 44,
    "jp": "あら、ナギ。@nこんなところで@nどうかしたの？",
-   "en": "Oh, Nagi. Is something the matter, being out here?"
+   "en": "Oh, Nagi. What brings you out here? Is something wrong?"
   },
   {
    "id": "sys_07_00#0023",
@@ -208,7 +208,7 @@
    "off": 2814,
    "bytes": 44,
    "jp": "ふふっ。@nどうせ偵察にでも@n来たんですよね？",
-   "en": "Hehe. You came to spy on me, didn't you?"
+   "en": "Hehe. Here to spy on me, aren't you?"
   },
   {
    "id": "sys_07_00#0027",
@@ -240,7 +240,7 @@
    "off": 2956,
    "bytes": 62,
    "jp": "うふふふ。@nどうであれ手を抜きませんので、@n頑張って下さいね？",
-   "en": "Either way, I won't hold back. Do your best, all right?"
+   "en": "Hehehe. Either way, I won't hold back, so do your best, all right?"
   },
   {
    "id": "sys_07_00#0031",
@@ -400,7 +400,7 @@
    "off": 4152,
    "bytes": 62,
    "jp": "しかし勝てない気はしない、@n力はお互い拮抗してるの@nかもな…。",
-   "en": "But I don't feel like I can't win. Maybe we're evenly matched..."
+   "en": "Still, I think I can beat her. Maybe we're evenly matched..."
   },
   {
    "id": "sys_07_00#0051",
@@ -432,7 +432,7 @@
    "off": 4442,
    "bytes": 50,
    "jp": "ナギっ、そんなところで@n何を好き勝手言ってるのよ？",
-   "en": "Nagi, what are you saying about me over there?"
+   "en": "Nagi! Who said you could stand over there passing judgment on me?"
   },
   {
    "id": "sys_07_00#0055",
@@ -880,7 +880,7 @@
    "off": 7226,
    "bytes": 44,
    "jp": "ふふっ。@nなんだか最近は@n調子が良いんです。",
-   "en": "Fufu. Somehow... I have been in good form lately."
+   "en": "Hehe. Somehow... I have been in good form lately."
   },
   {
    "id": "sys_07_00#0111",
@@ -896,7 +896,7 @@
    "off": 7294,
    "bytes": 54,
    "jp": "なるほど。だが@n私も調子の良さでは@n負けてはいないぞ。",
-   "en": "I see. But I'm not losing to you when it comes to good form."
+   "en": "I see. But I'm in just as good form as you are!"
   },
   {
    "id": "sys_07_00#0113",
@@ -976,7 +976,7 @@
    "off": 7734,
    "bytes": 70,
    "jp": "うふふっ。@n今、ものすごく調子が良くて@n思わずイタズラしちゃいました。",
-   "en": "Ufufu. I am in such wonderful form right now... I could not help playing a prank."
+   "en": "Hehe. I am in such wonderful form right now... I could not resist a little prank."
   },
   {
    "id": "sys_07_00#0123",
@@ -1184,7 +1184,7 @@
    "off": 9118,
    "bytes": 48,
    "jp": "あ、ナギお嬢様。@nよくいらっしゃ……。@nあっ…！",
-   "en": "Oh, Nagi-ojousama. Welcome, please come i... Ah...!"
+   "en": "Oh, Nagi-ojousama! How nice of you to... Ah...!"
   },
   {
    "id": "sys_07_00#0149",
@@ -1216,7 +1216,7 @@
    "off": 9340,
    "bytes": 80,
    "jp": "え、ええ、すみません。@n調子自体はすごく良いのですが、いつものドジも絶好調で…。",
-   "en": "Y-yes, sorry. My form is great, but so is my usual clumsiness..."
+   "en": "Y-yes, sorry. I'm in top form today... and so is my usual clumsiness..."
   },
   {
    "id": "sys_07_00#0153",
@@ -1280,7 +1280,7 @@
    "off": 9848,
    "bytes": 50,
    "jp": "というか、もう明日なんだな。@n例のコンテストもさ。",
-   "en": "Anyway, it's already tomorrow, huh? That contest thing."
+   "en": "Man, that contest's tomorrow already, huh?"
   },
   {
    "id": "sys_07_00#0161",
@@ -1552,7 +1552,7 @@
    "off": 11624,
    "bytes": 54,
    "jp": "なんだ聞こえてたのか？@n流石はハムスター、@n耳がいい。",
-   "en": "Oh, you heard that? As expected of the Hamster. Good ears."
+   "en": "Oh, you heard that? Sharp ears, just as I'd expect from a Hamster."
   },
   {
    "id": "sys_07_00#0195",
@@ -1584,7 +1584,7 @@
    "off": 11916,
    "bytes": 62,
    "jp": "あれっ？@nナギちゃんじゃない。@nこんなとこで何やってるのかな？",
-   "en": "Huh? Isn't that Nagi-chan? What are you doing here, I wonder?"
+   "en": "Huh? Nagi-chan! What are you doing here?"
   },
   {
    "id": "sys_07_00#0199",
@@ -2000,7 +2000,7 @@
    "off": 14686,
    "bytes": 82,
    "jp": "あら、ナギちゃんじゃない。@nはっ！？　もしや姑息にも@n私のことを偵察に来たのねっ！",
-   "en": "Oh, if it isn't Nagi-chan. Wha--?! Don't tell me you sneakily came to spy on me!"
+   "en": "Oh, if it isn't Nagi-chan. Wha--?! You little sneak! Here to spy on me?!"
   },
   {
    "id": "sys_07_00#0251",
@@ -2048,7 +2048,7 @@
    "off": 15044,
    "bytes": 88,
    "jp": "でも諭吉さんに説得されたら@nさすがの私も有ること無いこと@n色々と話しちゃうかもだけどっ！",
-   "en": "But if some 10,000-yen notes persuaded me, I might spill all sorts, true or not!"
+   "en": "Then again, flash a few 10,000-yen notes and I might spill all sorts, true or not!"
   },
   {
    "id": "sys_07_00#0257",
@@ -2080,7 +2080,7 @@
    "off": 15256,
    "bytes": 40,
    "jp": "…桂先生でも@n不調の時とかあるんですか？",
-   "en": "...Do even you have off days, Katsura-sensei?"
+   "en": "...Even you have off days, Katsura-sensei?"
   },
   {
    "id": "sys_07_00#0261",
@@ -2224,7 +2224,7 @@
    "off": 16142,
    "bytes": 42,
    "jp": "…もういいですから、@n早く行ってください。",
-   "en": "...That's enough, just go already."
+   "en": "...That's quite enough. Please hurry along."
   },
   {
    "id": "sys_07_00#0279",
@@ -2384,7 +2384,7 @@
    "off": 17384,
    "bytes": 58,
    "jp": "そうですね。@n調子はまぁまぁです。@n明日は楽しめそうです。",
-   "en": "Yes. My form is so-so. I think I'll enjoy tomorrow."
+   "en": "Yes, I'm doing fairly well. I think I'll enjoy tomorrow."
   },
   {
    "id": "sys_07_00#0299",

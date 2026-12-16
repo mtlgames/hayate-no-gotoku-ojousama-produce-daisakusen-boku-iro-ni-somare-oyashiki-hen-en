@@ -304,7 +304,7 @@
    "off": 3268,
    "bytes": 34,
    "jp": "さすがです…@n伊達に人生経験を……",
-   "en": "How admirable... Your years of life experience are not... for nothing..."
+   "en": "How admirable... I suppose with all those years of experience..."
   },
   {
    "id": "sys_07_04#0039",
@@ -512,7 +512,7 @@
    "off": 4542,
    "bytes": 80,
    "jp": "だって調子悪いし…@n悔しいけど、次当たったら@n鷺ノ宮さんには勝てそうもないわね。",
-   "en": "I'm off my game... Annoyingly, if we meet next I doubt I'd beat you, Saginomiya-san."
+   "en": "Hate to admit it, but I'm off my game... I doubt I can beat you, Saginomiya-san."
   },
   {
    "id": "sys_07_04#0065",
@@ -672,7 +672,7 @@
    "off": 5518,
    "bytes": 52,
    "jp": "…そうなんだ。@nだったらもっと近くで@n見ていいわよ。",
-   "en": "...I see. Then you can come watch closer, you know."
+   "en": "...I see. Well, come closer if you want a better look."
   },
   {
    "id": "sys_07_04#0085",
@@ -688,7 +688,7 @@
    "off": 5594,
    "bytes": 20,
    "jp": "………よ、余裕です。",
-   "en": ".........Sh-she is so composed."
+   "en": "...Sh-she certainly is confident."
   },
   {
    "id": "sys_07_04#0087",
@@ -768,7 +768,7 @@
    "off": 6058,
    "bytes": 80,
    "jp": "なにを言うとんのや！@nウチみたいな弱者をスパイなぞ@nお嬢様の風上にもおけへんわ！",
-   "en": "Whaddaya mean? Spyin' on a weakling like me ain't fit for an ojousama!"
+   "en": "Whaddaya mean?! What kinda ojousama spies on a weakling like me?!"
   },
   {
    "id": "sys_07_04#0097",
@@ -864,7 +864,7 @@
    "off": 6608,
    "bytes": 52,
    "jp": "伊澄さんやないか～。@n試合前に出歩くとは@n余裕やな。",
-   "en": "Well, if it ain't Isumi-san~. Wanderin' around before a match? Ya sure are relaxed."
+   "en": "Well, if it ain't Isumi-san~. Out for a stroll before a match? Feelin' confident?"
   },
   {
    "id": "sys_07_04#0109",
@@ -880,7 +880,7 @@
    "off": 6712,
    "bytes": 52,
    "jp": "こっちはそんな余裕@nあらへんからな。@nずっと練習や。",
-   "en": "I ain't got that kinda slack. I'm practicin' nonstop."
+   "en": "I can't take it easy. I'm practicin' nonstop!"
   },
   {
    "id": "sys_07_04#0111",
@@ -912,7 +912,7 @@
    "off": 6880,
    "bytes": 66,
    "jp": "そないなこと言うてて@n大丈夫かいな？　実力は@nウチとかわらんやろ？",
-   "en": "Ya sure ya should talk like that? Yer skills ain't no different from mine, right?"
+   "en": "Ya sure you can afford to say that? We're pretty evenly matched, ain't we?"
   },
   {
    "id": "sys_07_04#0115",
@@ -1008,7 +1008,7 @@
    "off": 7426,
    "bytes": 48,
    "jp": "あ、でもウチが相手の時は@nがんばらんでええから。",
-   "en": "Oh, but when yer up against me, ya don't gotta try."
+   "en": "Oh, but feel free to take it easy when you're up against me!"
   },
   {
    "id": "sys_07_04#0127",
@@ -1088,7 +1088,7 @@
    "off": 8032,
    "bytes": 66,
    "jp": "つ、次までには@n頑張っておきますので、@n今日の所はお引き取りを！！",
-   "en": "I-I'll work hard on them by next time, so please, go home for today!!"
+   "en": "I-I'll have them ready next time! Please let me off for today!!"
   },
   {
    "id": "sys_07_04#0137",
@@ -1184,7 +1184,7 @@
    "off": 8520,
    "bytes": 40,
    "jp": "私とサキさん、@n……どっちが勝ちますか？",
-   "en": "Between you and me, Saki-san... ...who will win?"
+   "en": "Between you and me, Saki-san... who will win?"
   },
   {
    "id": "sys_07_04#0149",
@@ -1360,7 +1360,7 @@
    "off": 9652,
    "bytes": 24,
    "jp": "さ、サービスするからさ！",
-   "en": "I-I'll give you the VIP treatment!"
+   "en": "I-I'll give you the royal treatment!"
   },
   {
    "id": "sys_07_04#0171",
@@ -1728,7 +1728,7 @@
    "off": 11914,
    "bytes": 24,
    "jp": "………おじゃましまーす。",
-   "en": ".........Pardon me for intruding."
+   "en": "...Pardon me for intruding."
   },
   {
    "id": "sys_07_04#0217",
@@ -1744,7 +1744,7 @@
    "off": 12004,
    "bytes": 48,
    "jp": "え…？　鷺ノ宮さん？@nも、もしや偵察なのかなっ？",
-   "en": "Huh...? Saginomiya-san? C-could this be scouting?"
+   "en": "Huh...? Saginomiya-san? A-are you here to scout me?"
   },
   {
    "id": "sys_07_04#0219",
@@ -1776,7 +1776,7 @@
    "off": 12138,
    "bytes": 82,
    "jp": "に、逃げも隠れもしないけど…@nなんだか私ばっかり見られて@n不公平なんじゃないかな？",
-   "en": "I-I'm not running or hiding, but... isn't it kind of unfair that only I'm being watched?"
+   "en": "I-I won't run or hide, but... isn't it a little unfair if only you get to watch?"
   },
   {
    "id": "sys_07_04#0223",
@@ -1904,7 +1904,7 @@
    "off": 12844,
    "bytes": 34,
    "jp": "こ…これも毎日の@n努力のたまもの！",
-   "en": "Th-this is the fruit of all my daily effort!"
+   "en": "Th-this is all that daily practice paying off!"
   },
   {
    "id": "sys_07_04#0239",
@@ -2000,7 +2000,7 @@
    "off": 13484,
    "bytes": 66,
    "jp": "このいいんちょさんの目は@nごまかされないのだ！@nずばり次の勝負……",
-   "en": "Nobody fools this class representative! My prediction for the next match..."
+   "en": "You can't fool this Class Rep! I predict the next match will go to..."
   },
   {
    "id": "sys_07_04#0251",
@@ -2016,7 +2016,7 @@
    "off": 13600,
    "bytes": 20,
    "jp": "勝つのはキミだっ！！",
-   "en": "The winner is YOU!!"
+   "en": "YOU!!"
   },
   {
    "id": "sys_07_04#0253",
@@ -2208,7 +2208,7 @@
    "off": 14670,
    "bytes": 24,
    "jp": "………ぱちぱちぱちぱち。",
-   "en": ".........Clap clap clap clap."
+   "en": "...Clap clap clap clap."
   },
   {
    "id": "sys_07_04#0277",
@@ -2224,7 +2224,7 @@
    "off": 14754,
    "bytes": 16,
    "jp": "………強敵です。",
-   "en": ".........A formidable foe."
+   "en": "...A formidable foe."
   },
   {
    "id": "sys_07_04#0279",
@@ -2320,7 +2320,7 @@
    "off": 15248,
    "bytes": 10,
    "jp": "………え？",
-   "en": ".........Pardon?"
+   "en": "...Pardon?"
   },
   {
    "id": "sys_07_04#0291",
@@ -2352,7 +2352,7 @@
    "off": 15444,
    "bytes": 18,
    "jp": "…………ダメ大人。",
-   "en": "............A hopeless adult."
+   "en": "...What a poor excuse for an adult."
   },
   {
    "id": "sys_07_04#0295",
@@ -2464,7 +2464,7 @@
    "off": 16134,
    "bytes": 72,
    "jp": "はっはっは、素直でよろしい！@nでは私の必殺技でも@n見せちゃおっかなー！！",
-   "en": "Hahaha, honest, I like that! Maybe I'll show you my special move!!"
+   "en": "Hahaha! I like your honesty! Maybe I'll show you my special move!!"
   },
   {
    "id": "sys_07_04#0309",
@@ -2560,7 +2560,7 @@
    "off": 16696,
    "bytes": 16,
    "jp": "…………どーん！",
-   "en": "............Boom!"
+   "en": "...Boom!"
   },
   {
    "id": "sys_07_04#0321",
@@ -2640,7 +2640,7 @@
    "off": 17116,
    "bytes": 16,
    "jp": "………心配です。",
-   "en": ".........I am worried."
+   "en": "...I am worried."
   },
   {
    "id": "sys_07_04#0331",
@@ -2688,7 +2688,7 @@
    "off": 17414,
    "bytes": 78,
    "jp": "………いや、本当は@n次負けちゃったらどうしようって@n………胃が痛いんですけど。",
-   "en": "......Actually, I'm scared of what happens if I lose next... My stomach hurts..."
+   "en": "...Actually, I'm so worried about losing the next match... my stomach hurts."
   },
   {
    "id": "sys_07_04#0337",
@@ -2800,7 +2800,7 @@
    "off": 18140,
    "bytes": 64,
    "jp": "…………だって僕、@n……お嬢様から一番@n遠い存在な気がするし…。",
-   "en": "............I mean, I feel like I'm... the furthest thing from an ojousama..."
+   "en": "...I mean, I feel like I'm... the furthest thing from an ojousama..."
   },
   {
    "id": "sys_07_04#0351",

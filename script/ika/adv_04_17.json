@@ -160,7 +160,7 @@
    "off": 1927,
    "bytes": 52,
    "jp": "そうですよ、@n伊澄さんの勝ち、ですね。@n参りました♪",
-   "en": "That's right, it's your win, Isumi-san. I concede♪"
+   "en": "That's right, Isumi-san. You won. I concede♪"
   },
   {
    "id": "adv_04_17#0021",
@@ -208,7 +208,7 @@
    "off": 2142,
    "bytes": 18,
    "jp": "私の…@n負け……。",
-   "en": "I have... lost......"
+   "en": "I have... lost..."
   },
   {
    "id": "adv_04_17#0027",
@@ -304,7 +304,7 @@
    "off": 2629,
    "bytes": 28,
    "jp": "あ、負けてしまいました……。",
-   "en": "Oh, I have lost......"
+   "en": "Oh, I have lost..."
   },
   {
    "id": "adv_04_17#0039",
@@ -384,7 +384,7 @@
    "off": 3049,
    "bytes": 76,
    "jp": "せやせや、伊澄さんの勝ち。@nそんな念押しせんといてー。@n落ち込むわホンマに。",
-   "en": "Yeah, yeah, ya won, Isumi-san. No need to rub it in. Yer really bummin' me out."
+   "en": "Yeah, yeah, ya won, Isumi-san. Don't rub it in. It's really gettin' me down."
   },
   {
    "id": "adv_04_17#0049",
@@ -400,7 +400,7 @@
    "off": 3169,
    "bytes": 26,
    "jp": "…ご…@n…ごめんなさい…。",
-   "en": "...I... ...I am sorry..."
+   "en": "...I... I am sorry..."
   },
   {
    "id": "adv_04_17#0051",
@@ -432,7 +432,7 @@
    "off": 3360,
    "bytes": 18,
    "jp": "…あ…@n…負け…。",
-   "en": "...Oh... ...I lost..."
+   "en": "...Oh... I lost..."
   },
   {
    "id": "adv_04_17#0055",
@@ -496,7 +496,7 @@
    "off": 3730,
    "bytes": 26,
    "jp": "…あ…@n…勝ちました……。",
-   "en": "...Oh... ...I have won......"
+   "en": "...Oh... I have won..."
   },
   {
    "id": "adv_04_17#0063",
@@ -528,7 +528,7 @@
    "off": 3876,
    "bytes": 12,
    "jp": "………はい。",
-   "en": ".........Yes."
+   "en": "...Yes."
   },
   {
    "id": "adv_04_17#0067",
@@ -576,7 +576,7 @@
    "off": 4169,
    "bytes": 28,
    "jp": "か、勝っちゃいましたね。私。",
-   "en": "I-I won, didn't I. Me."
+   "en": "I-I actually won, didn't I? Me..."
   },
   {
    "id": "adv_04_17#0073",
@@ -800,7 +800,7 @@
    "off": 5306,
    "bytes": 56,
    "jp": "ど、どーせ私は…@n量産型ポジション…、@nどーせ私は……。",
-   "en": "I-I'm just... the mass-production model... that's all I am......"
+   "en": "I-I'm just... another mass-produced model... That's all I am..."
   },
   {
    "id": "adv_04_17#0101",
@@ -816,7 +816,7 @@
    "off": 5408,
    "bytes": 10,
    "jp": "……あの？",
-   "en": "......Um?"
+   "en": "...Um?"
   },
   {
    "id": "adv_04_17#0103",
@@ -832,7 +832,7 @@
    "off": 5475,
    "bytes": 22,
    "jp": "…私の…@n…負けです。",
-   "en": "...It is... ...my loss."
+   "en": "...It is... my loss."
   },
   {
    "id": "adv_04_17#0105",
@@ -864,7 +864,7 @@
    "off": 5675,
    "bytes": 18,
    "jp": "………しょんぼり。",
-   "en": ".........Droop."
+   "en": "...Droop."
   },
   {
    "id": "adv_04_17#0109",
@@ -880,7 +880,7 @@
    "off": 5755,
    "bytes": 18,
    "jp": "私の@n勝ちですね。",
-   "en": "It is... my win."
+   "en": "I have won... it seems."
   },
   {
    "id": "adv_04_17#0111",
@@ -944,7 +944,7 @@
    "off": 6064,
    "bytes": 24,
    "jp": "……負けてしまいました。",
-   "en": "......I have lost."
+   "en": "...I have lost."
   },
   {
    "id": "adv_04_17#0119",
@@ -1024,7 +1024,7 @@
    "off": 6438,
    "bytes": 16,
    "jp": "………ふぁいと！",
-   "en": ".........Fight on!"
+   "en": "...Hang in there!"
   },
   {
    "id": "adv_04_17#0129",
@@ -1040,7 +1040,7 @@
    "off": 6524,
    "bytes": 72,
    "jp": "な、慰めないでっ！@nよ、余計に傷つくじゃない！@nうっ、うっ…うわーーん！",
-   "en": "D-don't comfort me! Th-that just hurts more! Sob... Waaaaah!"
+   "en": "D-don't try to cheer me up! Th-that just makes it worse! Sob, sob... Waaaah!"
   },
   {
    "id": "adv_04_17#0131",
@@ -1136,7 +1136,7 @@
    "off": 7135,
    "bytes": 18,
    "jp": "…私の勝ちですね。",
-   "en": "...It is my win."
+   "en": "...It seems I have won."
   },
   {
    "id": "adv_04_17#0143",
@@ -1168,7 +1168,7 @@
    "off": 7301,
    "bytes": 28,
    "jp": "…でも…@n…素敵でしたよ…。",
-   "en": "...But... you were wonderful..."
+   "en": "...But... that was wonderful..."
   },
   {
    "id": "adv_04_17#0147",
@@ -1360,7 +1360,7 @@
    "off": 8679,
    "bytes": 30,
    "jp": "…あなたの@n応援があれば……。",
-   "en": "...as long as you cheer me on......"
+   "en": "...as long as you cheer me on..."
   },
   {
    "id": "adv_04_17#0171",
@@ -1424,7 +1424,7 @@
    "off": 8997,
    "bytes": 28,
    "jp": "賞品まで@nいただけるなんて…",
-   "en": "but we even receive a prize..."
+   "en": "but we even got a prize..."
   },
   {
    "id": "adv_04_17#0179",
@@ -1472,7 +1472,7 @@
    "off": 9229,
    "bytes": 24,
    "jp": "………@n…良かったです。",
-   "en": ".........I am... so glad."
+   "en": "...I am so glad."
   },
   {
    "id": "adv_04_17#0185",
@@ -1504,7 +1504,7 @@
    "off": 9371,
    "bytes": 58,
    "jp": "私、試合になると@n緊張しすぎちゃって…@nダメかもって……。",
-   "en": "In a match, I get far too nervous... I thought it might be hopeless......"
+   "en": "I get so nervous in matches... I thought I might not make it..."
   },
   {
    "id": "adv_04_17#0189",
@@ -1536,7 +1536,7 @@
    "off": 9535,
    "bytes": 22,
    "jp": "………@n…良かった…。",
-   "en": ".........I am... so glad..."
+   "en": "...I am so glad..."
   },
   {
    "id": "adv_04_17#0193",
@@ -1568,7 +1568,7 @@
    "off": 9699,
    "bytes": 30,
    "jp": "もっと簡単に@nできるかと……。",
-   "en": "I thought it would be... much easier......"
+   "en": "I thought it would be... much easier..."
   },
   {
    "id": "adv_04_17#0197",
@@ -1632,7 +1632,7 @@
    "off": 10029,
    "bytes": 26,
    "jp": "なんだか@n緊張の糸が……。",
-   "en": "Somehow, the tension within me......"
+   "en": "I can feel all that tension..."
   },
   {
    "id": "adv_04_17#0205",
@@ -1648,7 +1648,7 @@
    "off": 10087,
    "bytes": 50,
    "jp": "帯をスルスルと@n緩めるように@n解けていきます……。",
-   "en": "is slipping loose... like an obi being unwound......"
+   "en": "unwinding... like an obi being gently loosened..."
   },
   {
    "id": "adv_04_17#0207",
@@ -1664,7 +1664,7 @@
    "off": 10201,
    "bytes": 14,
    "jp": "……あ～れ～。",
-   "en": "......Ahh~ nooo~!"
+   "en": "...Ohhh, stooop~!"
   },
   {
    "id": "adv_04_17#0209",
@@ -1728,7 +1728,7 @@
    "off": 10459,
    "bytes": 50,
    "jp": "値札が…。@nしかも…ずいぶんと@nリーズナブル……。",
-   "en": "It still has its price tag... And it is... rather reasonable......"
+   "en": "It still has its price tag... And it is... surprisingly affordable..."
   },
   {
    "id": "adv_04_17#0217",
@@ -1744,7 +1744,7 @@
    "off": 10549,
    "bytes": 22,
    "jp": "こ、こんなに安いと……",
-   "en": "S-so cheap......"
+   "en": "A-at a price like this..."
   },
   {
    "id": "adv_04_17#0219",
@@ -1760,7 +1760,7 @@
    "off": 10623,
    "bytes": 26,
    "jp": "………とってもお得ですね。",
-   "en": ".........What a wonderful bargain."
+   "en": "...What a wonderful bargain."
   }
  ]
 }

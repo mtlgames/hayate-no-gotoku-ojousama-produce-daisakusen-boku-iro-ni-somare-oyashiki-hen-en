@@ -16,7 +16,7 @@
    "off": 580,
    "bytes": 28,
    "jp": "？@nなんや、こんなとこ来て。",
-   "en": "? What's this, comin' all the way out here?"
+   "en": "Huh? What brings ya all the way out here?"
   },
   {
    "id": "sys_08_03#0003",
@@ -456,7 +456,7 @@
    "off": 3622,
    "bytes": 12,
    "jp": "ほめ殺しか？",
-   "en": "Tryin' to butter me up to death?"
+   "en": "Tryin' to drown me in praise?"
   },
   {
    "id": "sys_08_03#0058",
@@ -552,7 +552,7 @@
    "off": 4259,
    "bytes": 24,
    "jp": "さすが、言われてもな…。",
-   "en": "Even if ya call me \"splendid\"..."
+   "en": "What's a girl supposed to say to \"splendid\"...?"
   },
   {
    "id": "sys_08_03#0070",
@@ -616,7 +616,7 @@
    "off": 4504,
    "bytes": 20,
    "jp": "ツッコミ入れたるわ！",
-   "en": "Lemme hit ya with a retort!"
+   "en": "My turn for a comeback!"
   },
   {
    "id": "sys_08_03#0078",
@@ -712,7 +712,7 @@
    "off": 5069,
    "bytes": 44,
    "jp": "今、変なもんが@nウチの視界をよこぎったわ…。",
-   "en": "Somethin' weird just crossed my field of vision..."
+   "en": "Somethin' weird just went past my eyes..."
   },
   {
    "id": "sys_08_03#0090",
@@ -760,7 +760,7 @@
    "off": 5329,
    "bytes": 30,
    "jp": "せっかくの機会やから聞くけど。",
-   "en": "Since we got the chance, lemme ask ya somethin'."
+   "en": "While I've got the chance, lemme ask ya something."
   },
   {
    "id": "sys_08_03#0096",
@@ -816,7 +816,7 @@
    "off": 5901,
    "bytes": 44,
    "jp": "は、恥ずかしげもなく@nそないなこと、言うな！",
-   "en": "D-don't say stuff like that without a shred of shame!"
+   "en": "D-don't go sayin' things like that without even blushing!"
   },
   {
    "id": "sys_08_03#0103",
@@ -864,7 +864,7 @@
    "off": 6226,
    "bytes": 30,
    "jp": "アホ！@n自分の命は大切にせえ。",
-   "en": "Idiot! Your life matters too!"
+   "en": "Idiot! Your own life's precious too!"
   },
   {
    "id": "sys_08_03#0109",
@@ -912,7 +912,7 @@
    "off": 6517,
    "bytes": 66,
    "jp": "ほな、@nレポート用紙２０枚にまとめて@n明日朝９時に提出のこと、や！",
-   "en": "Then sum it up on 20 sheets of report paper and hand it in tomorrow at 9 a.m. sharp!"
+   "en": "All right! I want a 20-page report on my desk by nine tomorrow morning!"
   },
   {
    "id": "sys_08_03#0115",
@@ -960,7 +960,7 @@
    "off": 6900,
    "bytes": 22,
    "jp": "百点満点の回答やで～。",
-   "en": "That's a perfect-score answer~."
+   "en": "That answer gets a hundred out of a hundred~!"
   },
   {
    "id": "sys_08_03#0121",
@@ -1200,7 +1200,7 @@
    "off": 8243,
    "bytes": 26,
    "jp": "おもろないこと言いおって。",
-   "en": "Sayin' somethin' so unfunny."
+   "en": "Some joke that was."
   },
   {
    "id": "sys_08_03#0151",
@@ -1408,7 +1408,7 @@
    "off": 9573,
    "bytes": 24,
    "jp": "自分、目マジやから……。",
-   "en": "Your eyes are dead serious..."
+   "en": "That look in your eyes... Ya really mean it..."
   },
   {
    "id": "sys_08_03#0177",
@@ -1456,7 +1456,7 @@
    "off": 9782,
    "bytes": 62,
    "jp": "なんやその、@n誠意のひとかけらもないような@n白々しいセリフは！",
-   "en": "What's with that hollow line without a shred of sincerity?!"
+   "en": "Could ya sound any less sincere if ya tried?!"
   },
   {
    "id": "sys_08_03#0183",
@@ -1848,7 +1848,7 @@
    "off": 12138,
    "bytes": 46,
    "jp": "執事やったら、@nご主人様とツーカーのはずやぞ。",
-   "en": "A butler's supposed to read his master without a word bein' said."
+   "en": "A butler and his master oughta be on the same wavelength!"
   },
   {
    "id": "sys_08_03#0232",
@@ -2216,7 +2216,7 @@
    "off": 14527,
    "bytes": 48,
    "jp": "それだけウチの質問が、@n高度やったってことやな。",
-   "en": "Means my question was that advanced, huh."
+   "en": "Guess my question was just that tough, huh?"
   },
   {
    "id": "sys_08_03#0278",
@@ -2440,7 +2440,7 @@
    "off": 16092,
    "bytes": 64,
    "jp": "主の気持ちの機微を@nつかまへんと、@n立派な執事にはなられへんで。",
-   "en": "If ya can't read the fine points of your master's mood, ya won't make a proper butler."
+   "en": "A good butler's gotta pick up on every little change in his master's mood."
   },
   {
    "id": "sys_08_03#0306",
@@ -2544,7 +2544,7 @@
    "off": 16735,
    "bytes": 18,
    "jp": "どちらかと言えば…",
-   "en": "If anything, I'd say..."
+   "en": "Well, maybe..."
   },
   {
    "id": "sys_08_03#0319",
@@ -2640,7 +2640,7 @@
    "off": 17538,
    "bytes": 36,
    "jp": "ウチはおべっかなんぞ@n求めてへんで？",
-   "en": "I ain't lookin' for flattery, y'know?"
+   "en": "I ain't looking for flattery, y'know?"
   },
   {
    "id": "sys_08_03#0331",
@@ -2784,7 +2784,7 @@
    "off": 18589,
    "bytes": 36,
    "jp": "とりあえず…笑っとこか？@nはははは！",
-   "en": "For now... let's just laugh? Hahaha!"
+   "en": "Guess I oughta laugh here, huh? Hahaha!"
   },
   {
    "id": "sys_08_03#0349",
@@ -2880,7 +2880,7 @@
    "off": 19254,
    "bytes": 60,
    "jp": "自分も賛成してくれるんか。@nなんか、嬉しゅうなってきたわ～。",
-   "en": "You agree with me too? Somehow that makes me happy~."
+   "en": "You're with me too? That sure makes me happy~"
   },
   {
    "id": "sys_08_03#0361",
@@ -2912,7 +2912,7 @@
    "off": 19404,
    "bytes": 70,
    "jp": "ほな、さらなる執事強化を目指し@n今晩からウチの考えた@n特別メニューを…",
-   "en": "Then, to make ya an even stronger butler, startin' tonight, my special regimen..."
+   "en": "Time to beef up my butler! Tonight we start my special trainin' plan..."
   },
   {
    "id": "sys_08_03#0365",
@@ -3120,7 +3120,7 @@
    "off": 20570,
    "bytes": 68,
    "jp": "アホ！　逃げるな！@nちょっとぐらいええやないか！！@n減るもんやなし！",
-   "en": "Idiot! Don't run! What's the harm in a little peek?! It ain't like it'll wear out!"
+   "en": "Idiot! Don't run! One little peek ain't gonna shrink those muscles!!"
   },
   {
    "id": "sys_08_03#0391",
@@ -3136,7 +3136,7 @@
    "off": 20787,
    "bytes": 38,
    "jp": "で、自分はどうなん？@n当然強いやろな？",
-   "en": "So, what about you? You're strong, naturally?"
+   "en": "So what about you? You're plenty strong too, right?"
   },
   {
    "id": "sys_08_03#0393",
@@ -3184,7 +3184,7 @@
    "off": 21020,
    "bytes": 28,
    "jp": "…自分との、距離を感じるわ。",
-   "en": "...I feel a distance between us."
+   "en": "...Feels like there's a wall between us."
   },
   {
    "id": "sys_08_03#0399",
@@ -3408,7 +3408,7 @@
    "off": 22218,
    "bytes": 72,
    "jp": "お嬢様コンテストより、@nやっぱりウチは、@nお笑いコンテストの方がええわ。",
-   "en": "Instead of the Ojousama Contest, I'd rather do a comedy contest after all."
+   "en": "I'd still rather enter a comedy contest than the Ojousama Contest."
   },
   {
    "id": "sys_08_03#0427",
@@ -3480,7 +3480,7 @@
    "off": 22932,
    "bytes": 52,
    "jp": "…い、言っとくけど、@nウチの特訓はスパルタやからな。",
-   "en": "...J-just so ya know, my trainin' is Spartan."
+   "en": "...J-just so ya know, I train 'em hard!"
   },
   {
    "id": "sys_08_03#0436",
@@ -3528,7 +3528,7 @@
    "off": 23245,
    "bytes": 54,
    "jp": "…べ、別に@nウチは引き止めへんで！@nこ、後悔するなや！",
-   "en": "...I-it ain't like I'm gonna stop ya! D-don't come cryin' to me later!"
+   "en": "...I-it ain't like I'll stop ya! D-don't come crying to me later!"
   },
   {
    "id": "sys_08_03#0442",
@@ -3608,7 +3608,7 @@
    "off": 23825,
    "bytes": 26,
    "jp": "一緒に笑いの道を一直線や！",
-   "en": "Straight down the road of comedy together!"
+   "en": "We're goin' all in on comedy together!"
   },
   {
    "id": "sys_08_03#0452",
@@ -3928,7 +3928,7 @@
    "off": 25811,
    "bytes": 28,
    "jp": "自分、ナイスアイディアやん。",
-   "en": "Nice idea, you!"
+   "en": "Nice one!"
   },
   {
    "id": "sys_08_03#0492",
@@ -4088,7 +4088,7 @@
    "off": 26791,
    "bytes": 24,
    "jp": "笑いの道に妥協はナシや。",
-   "en": "No compromises on the road of comedy."
+   "en": "When it comes to comedy, we don't cut corners."
   },
   {
    "id": "sys_08_03#0512",
@@ -4232,7 +4232,7 @@
    "off": 27499,
    "bytes": 42,
    "jp": "伝説の樹の願いか？@nとーぜん決まってるで！",
-   "en": "My wish for the Legendary Tree? Obviously I got one decided!"
+   "en": "My wish for the Legendary Tree? 'Course I know!"
   },
   {
    "id": "sys_08_03#0530",
@@ -4288,7 +4288,7 @@
    "off": 28029,
    "bytes": 42,
    "jp": "自分、ウチの心、@n見透かしとるんやな……。",
-   "en": "You see right through my heart..."
+   "en": "It's like ya can read my mind..."
   },
   {
    "id": "sys_08_03#0537",
@@ -4352,7 +4352,7 @@
    "off": 28432,
    "bytes": 48,
    "jp": "…ウチの気持ちもしらんと！@n早く大人になりいな。",
-   "en": "...Without even knowin' how I feel! Grow up already."
+   "en": "...Ya don't even know how I feel! Grow up already."
   },
   {
    "id": "sys_08_03#0545",
@@ -4384,7 +4384,7 @@
    "off": 28643,
    "bytes": 28,
    "jp": "どこまでスケールでかいねん。",
-   "en": "How big a scale are ya goin' for?"
+   "en": "Think ya could aim any higher?!"
   },
   {
    "id": "sys_08_03#0549",
@@ -4480,7 +4480,7 @@
    "off": 29309,
    "bytes": 28,
    "jp": "…っちゅうことは、@nあれか？",
-   "en": "...Which means, what?"
+   "en": "...Hang on. Does that mean...?"
   },
   {
    "id": "sys_08_03#0561",
@@ -4704,7 +4704,7 @@
    "off": 30668,
    "bytes": 52,
    "jp": "誰にでも才能はある。@nそれを伸ばす努力が大事なんや。",
-   "en": "Everybody's got talent. What matters is the effort to grow it."
+   "en": "Everybody's got talent. What counts is how hard ya work to develop it."
   },
   {
    "id": "sys_08_03#0589",
@@ -4720,7 +4720,7 @@
    "off": 30774,
    "bytes": 52,
    "jp": "お願いひとつでもらった@n才能なんて、むなしいもんや。",
-   "en": "Talent ya got from one wish is an empty thing."
+   "en": "Talent ya get just by wishin' for it feels kinda hollow."
   },
   {
    "id": "sys_08_03#0591",
@@ -4800,7 +4800,7 @@
    "off": 31324,
    "bytes": 20,
    "jp": "地球の次は宇宙やで！",
-   "en": "After Earth comes space!"
+   "en": "First Earth, then the whole universe!"
   },
   {
    "id": "sys_08_03#0601",
@@ -5120,7 +5120,7 @@
    "off": 33106,
    "bytes": 54,
    "jp": "そやな～。自分のおかげで、@nおもろなってきたと思うで。",
-   "en": "Lemme see~. Thanks to you, I think it's gotten fun."
+   "en": "Well~ Thanks to you, it's startin' to get pretty fun!"
   },
   {
    "id": "sys_08_03#0641",
@@ -5144,7 +5144,7 @@
    "off": 33262,
    "bytes": 36,
    "jp": "感動のあまり、　　　　　言葉が出ない",
-   "en": "I'm too moved for words"
+   "en": "Too moved to speak"
   },
   {
    "id": "sys_08_03#0644",
@@ -5192,7 +5192,7 @@
    "off": 33782,
    "bytes": 36,
    "jp": "こ、これからも@nウチにつくすんやで。",
-   "en": "Y-ya better keep devotin' yerself to me from here on out, got it?"
+   "en": "Y-ya better keep devotin' yourself to me, got it?"
   },
   {
    "id": "sys_08_03#0650",
@@ -5304,7 +5304,7 @@
    "off": 34559,
    "bytes": 36,
    "jp": "嬉しいこと、@n言ってくれるやないか。",
-   "en": "Well, ain't you sayin' nice things."
+   "en": "Well, ain't that sweet of ya!"
   },
   {
    "id": "sys_08_03#0664",
@@ -5368,7 +5368,7 @@
    "off": 35009,
    "bytes": 22,
    "jp": "だんまりはよくないで。",
-   "en": "Clammin' up ain't good, ya know."
+   "en": "Clammin' up ain't good."
   },
   {
    "id": "sys_08_03#0672",
@@ -5416,7 +5416,7 @@
    "off": 35322,
    "bytes": 28,
    "jp": "嬉しいこと言ってくれるやん。",
-   "en": "Ain't you sayin' nice things."
+   "en": "Aw, you sure know how to make a girl happy!"
   },
   {
    "id": "sys_08_03#0678",
@@ -5480,7 +5480,7 @@
    "off": 35657,
    "bytes": 24,
    "jp": "ウチら、ええコンビやな！",
-   "en": "We make a great duo, don'tcha think!"
+   "en": "We make a great duo, don'tcha think?!"
   },
   {
    "id": "sys_08_03#0686",
@@ -5968,7 +5968,7 @@
    "off": 38381,
    "bytes": 10,
    "jp": "一発ギャグ",
-   "en": "A one-shot gag"
+   "en": "A quick gag"
   },
   {
    "id": "sys_08_03#0747",
@@ -6032,7 +6032,7 @@
    "off": 38986,
    "bytes": 42,
    "jp": "ウチが料理得意なのを知ってての宣戦布告か？",
-   "en": "Is that a declaration of war, knowin' full well I'm a great cook?"
+   "en": "Ya know I'm a great cook, and you're declarin' war on me?"
   },
   {
    "id": "sys_08_03#0755",
@@ -6336,7 +6336,7 @@
    "off": 40896,
    "bytes": 28,
    "jp": "そんなご褒美なら@n大歓迎や！",
-   "en": "A reward like that, I'm all for!"
+   "en": "Now that's my kinda reward!"
   },
   {
    "id": "sys_08_03#0793",
@@ -6368,7 +6368,7 @@
    "off": 41059,
    "bytes": 30,
    "jp": "…それ、なんて罰ゲームやねん。",
-   "en": "...What kinda punishment game is that?"
+   "en": "...What kinda punishment is that supposed to be?"
   },
   {
    "id": "sys_08_03#0797",
@@ -6656,7 +6656,7 @@
    "off": 43018,
    "bytes": 24,
    "jp": "しなやか、かつ優しくや。",
-   "en": "Supple, yet gentle."
+   "en": "Nice and smooth. Gentle, too."
   },
   {
    "id": "sys_08_03#0833",
@@ -6704,7 +6704,7 @@
    "off": 43243,
    "bytes": 48,
    "jp": "シャレや、シャレ。@nほんまは楽しみにしとるから。",
-   "en": "Just kiddin', just kiddin'. I'm really lookin' forward to it."
+   "en": "Kidding, kidding! I'm really lookin' forward to it."
   },
   {
    "id": "sys_08_03#0839",
@@ -6920,7 +6920,7 @@
    "off": 44717,
    "bytes": 18,
    "jp": "………しょーもな。",
-   "en": ".........Lame."
+   "en": "...Lame."
   },
   {
    "id": "sys_08_03#0866",
@@ -7256,7 +7256,7 @@
    "off": 46877,
    "bytes": 34,
    "jp": "せやけど、@nウチに秘密は許さへん。",
-   "en": "But I don't allow secrets from me."
+   "en": "But no keepin' secrets from me."
   },
   {
    "id": "sys_08_03#0908",
@@ -7272,7 +7272,7 @@
    "off": 46955,
    "bytes": 64,
    "jp": "素直に白状せえへんときは、@nそれなりの@n手段をとらせてもらうで。",
-   "en": "If ya don't confess nice and honest, I'll have to take certain measures."
+   "en": "If ya don't come clean, I'll have to take certain measures."
   },
   {
    "id": "sys_08_03#0910",
@@ -7576,7 +7576,7 @@
    "off": 48809,
    "bytes": 24,
    "jp": "……自分、人間ちゃうん？",
-   "en": "......Wait, are you not human?"
+   "en": "...Wait, ya ain't human?"
   },
   {
    "id": "sys_08_03#0948",
@@ -7608,7 +7608,7 @@
    "off": 48962,
    "bytes": 52,
    "jp": "だいたい、自分の技ぐらい@n自分で考えろっちゅーねん。",
-   "en": "Besides, think up yer own skills yerself, geez."
+   "en": "Besides, come up with yer own moves, for cryin' out loud!"
   },
   {
    "id": "sys_08_03#0952",
@@ -7776,7 +7776,7 @@
    "off": 50197,
    "bytes": 64,
    "jp": "暗いところに連れ込んで、@n変なこと考えてるんと@nちゃうやろなー？",
-   "en": "Ya ain't plannin' to drag me somewhere dark and get funny ideas, are ya?"
+   "en": "You ain't draggin' me somewhere dark to try anything funny, are you?"
   },
   {
    "id": "sys_08_03#0973",
@@ -7792,7 +7792,7 @@
    "off": 50305,
    "bytes": 48,
    "jp": "………なんやその顔、@nまさか図星やないやろな…。",
-   "en": ".........What's that face? Don't tell me I hit the nail on the head..."
+   "en": "...What's that look? Don't tell me I guessed right..."
   },
   {
    "id": "sys_08_03#0975",
@@ -7872,7 +7872,7 @@
    "off": 50931,
    "bytes": 28,
    "jp": "趣味が合うんやなー、ウチら！",
-   "en": "Our tastes really match, huh!"
+   "en": "We've got the same taste, huh!"
   },
   {
    "id": "sys_08_03#0985",
@@ -7960,7 +7960,7 @@
    "off": 51575,
    "bytes": 16,
    "jp": "…………ぐるぐる",
-   "en": "............Round and round"
+   "en": "...Round and round"
   },
   {
    "id": "sys_08_03#0996",
@@ -7968,7 +7968,7 @@
    "off": 51633,
    "bytes": 16,
    "jp": "…………ぐるぐる",
-   "en": "............Round and round"
+   "en": "...Round and round"
   },
   {
    "id": "sys_08_03#0997",
@@ -8032,7 +8032,7 @@
    "off": 52062,
    "bytes": 52,
    "jp": "…辞世の句とかあるんやったら@n聞いてやってもええで。",
-   "en": "...If ya got a death poem, I'll hear it out."
+   "en": "...Got a death poem? Let's hear it, then."
   },
   {
    "id": "sys_08_03#1005",
@@ -8664,7 +8664,7 @@
    "off": 56094,
    "bytes": 34,
    "jp": "やましいことでも、@n考えてたんか？",
-   "en": "Were ya thinkin' somethin' dirty?"
+   "en": "Were ya thinkin' dirty thoughts?"
   },
   {
    "id": "sys_08_03#1084",
@@ -8680,7 +8680,7 @@
    "off": 56237,
    "bytes": 44,
    "jp": "ウチに着てほしいんか？@nなら、叶わぬ夢やで。",
-   "en": "Ya want me to wear one? Then it's an impossible dream."
+   "en": "Ya want me to wear one? Dream on!"
   },
   {
    "id": "sys_08_03#1086",
@@ -8744,7 +8744,7 @@
    "off": 56710,
    "bytes": 28,
    "jp": "一回着たい、@n思うてたんや！",
-   "en": "I always wanted to wear one once!"
+   "en": "I've always wanted to try one on!"
   },
   {
    "id": "sys_08_03#1094",
@@ -8776,7 +8776,7 @@
    "off": 56913,
    "bytes": 40,
    "jp": "やっぱブレザーやな！@nブレザーが基本や。",
-   "en": "Blazers for sure! Blazers are the basics."
+   "en": "Blazers for sure! Can't go wrong with a blazer!"
   },
   {
    "id": "sys_08_03#1098",
@@ -8984,7 +8984,7 @@
    "off": 57997,
    "bytes": 20,
    "jp": "………おもろないで。",
-   "en": ".........Not funny."
+   "en": "...Not funny."
   },
   {
    "id": "sys_08_03#1124",
@@ -9016,7 +9016,7 @@
    "off": 58244,
    "bytes": 22,
    "jp": "自分、おじんくさない？",
-   "en": "Ain't that kinda old-man of ya?"
+   "en": "What are ya, some old geezer?"
   },
   {
    "id": "sys_08_03#1128",
@@ -9048,7 +9048,7 @@
    "off": 58473,
    "bytes": 44,
    "jp": "…なんやウチの好感度が@n下がった音がしたで。",
-   "en": "...I think I just heard my affection for ya drop."
+   "en": "...Was that the sound of my affection meter droppin'?"
   },
   {
    "id": "sys_08_03#1132",
@@ -9176,7 +9176,7 @@
    "off": 59302,
    "bytes": 14,
    "jp": "……そうなん？",
-   "en": "......Really?"
+   "en": "...Really?"
   },
   {
    "id": "sys_08_03#1148",
@@ -9224,7 +9224,7 @@
    "off": 59499,
    "bytes": 40,
    "jp": "まさかウチに着せたいとか@n言わへんよな？",
-   "en": "Ya ain't gonna say ya want me to wear one, are ya?"
+   "en": "Don't tell me ya want me to wear one..."
   },
   {
    "id": "sys_08_03#1154",
@@ -9352,7 +9352,7 @@
    "off": 60224,
    "bytes": 12,
    "jp": "ふぅ～……。",
-   "en": "Phew~..."
+   "en": "Sigh..."
   },
   {
    "id": "sys_08_03#1170",
@@ -9504,7 +9504,7 @@
    "off": 61422,
    "bytes": 54,
    "jp": "今日だけは、@n自分の趣味につき合うて@nやっとるんやで？",
-   "en": "Just for today, I'm goin' along with your taste, got it?"
+   "en": "Just for today, I'm goin' along with ya, got it?"
   },
   {
    "id": "sys_08_03#1189",
@@ -9568,7 +9568,7 @@
    "off": 61890,
    "bytes": 38,
    "jp": "…ほんまは@n新喜劇がよかったんやけど。",
-   "en": "...Though I really wanted Shinkigeki."
+   "en": "...Though I really wanted to watch a Shinkigeki comedy show."
   },
   {
    "id": "sys_08_03#1197",
@@ -9600,7 +9600,7 @@
    "off": 62195,
    "bytes": 30,
    "jp": "なんや、ウチと好みが合うな～！",
-   "en": "Hey, our tastes match~!"
+   "en": "Hey, we like the same stuff~!"
   },
   {
    "id": "sys_08_03#1201",
@@ -9888,7 +9888,7 @@
    "off": 64137,
    "bytes": 24,
    "jp": "やっぱ笑えるのが一番や！",
-   "en": "Somethin' funny's the best after all!"
+   "en": "Nothin' beats a good laugh!"
   },
   {
    "id": "sys_08_03#1237",
@@ -10176,7 +10176,7 @@
    "off": 65635,
    "bytes": 24,
    "jp": "………もちろん嫌味やで。",
-   "en": ".........That was sarcasm, obviously."
+   "en": "...I was bein' sarcastic, obviously."
   },
   {
    "id": "sys_08_03#1273",
@@ -10192,7 +10192,7 @@
    "off": 65738,
    "bytes": 38,
    "jp": "他人の恋愛より、@nじ、自分はどうなん？",
-   "en": "Forget other people's love lives, wh-what about yours?"
+   "en": "Forget other people's love lives. Wh-what about yours?"
   },
   {
    "id": "sys_08_03#1275",
@@ -10208,7 +10208,7 @@
    "off": 65808,
    "bytes": 32,
    "jp": "……な、なに顔赤くしとんねん！！",
-   "en": "......Wh-why's yer face turnin' red?!"
+   "en": "...Wh-why's yer face turnin' red?!"
   },
   {
    "id": "sys_08_03#1277",
@@ -10224,7 +10224,7 @@
    "off": 65872,
    "bytes": 36,
    "jp": "ウチまで恥ずかしいやないか…@nもぉ…",
-   "en": "Now yer makin' ME embarrassed... geez..."
+   "en": "Now yer makin' ME blush too... geez..."
   },
   {
    "id": "sys_08_03#1279",
@@ -10240,7 +10240,7 @@
    "off": 65987,
    "bytes": 40,
    "jp": "それより、@n自分が体はって笑わせてみい。",
-   "en": "Never mind that, put yer body on the line and make me laugh."
+   "en": "Forget that. Let's see ya do some slapstick and make me laugh!"
   },
   {
    "id": "sys_08_03#1281",
@@ -10256,7 +10256,7 @@
    "off": 66059,
    "bytes": 40,
    "jp": "ウチを笑かすまで、@nここから帰れへんで！",
-   "en": "Ya ain't leavin' here till ya make me laugh!"
+   "en": "You ain't leavin' till you make me laugh!"
   },
   {
    "id": "sys_08_03#1283",

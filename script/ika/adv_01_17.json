@@ -48,7 +48,7 @@
    "off": 1286,
    "bytes": 48,
    "jp": "あら、もしかしなくても@n落ち込んじゃいましたか？",
-   "en": "Oh my, don't tell me... you're feeling down, are you?"
+   "en": "Oh my, are you feeling down? Well, I hardly need to ask, do I?"
   },
   {
    "id": "adv_01_17#0007",
@@ -176,7 +176,7 @@
    "off": 2025,
    "bytes": 46,
    "jp": "今日のところは@n素直に負けを認めないとですね。",
-   "en": "For today, I'll just have to admit defeat honestly."
+   "en": "I guess I'll have to admit you beat me fair and square today."
   },
   {
    "id": "adv_01_17#0023",
@@ -256,7 +256,7 @@
    "off": 2458,
    "bytes": 64,
    "jp": "……もお、マリアさんったら。@nでも今日はありがとうございました。",
-   "en": "......Honestly, Maria-san. But thank you for today."
+   "en": "...Honestly, Maria-san. But thank you for today."
   },
   {
    "id": "adv_01_17#0033",
@@ -320,7 +320,7 @@
    "off": 2836,
    "bytes": 44,
    "jp": "ん、もう途中からは@n勝てる気がせんかったわ。",
-   "en": "Yeah, halfway through I didn't feel like I could win at all."
+   "en": "Yeah, halfway through I knew I didn't stand a chance against ya."
   },
   {
    "id": "adv_01_17#0041",
@@ -384,7 +384,7 @@
    "off": 3215,
    "bytes": 56,
    "jp": "あんなって……。@n…いや、まあそれは@n否定はせんけどな。",
-   "en": "\"Like that\"......? ...Well, I ain't gonna deny it, but still."
+   "en": "\"Like that\"...? Well, I ain't gonna deny it, but still."
   },
   {
    "id": "adv_01_17#0049",
@@ -464,7 +464,7 @@
    "off": 3626,
    "bytes": 16,
    "jp": "負けました…ね。",
-   "en": "I... lost, didn't I."
+   "en": "I... lost, didn't I?"
   },
   {
    "id": "adv_01_17#0059",
@@ -512,7 +512,7 @@
    "off": 3898,
    "bytes": 24,
    "jp": "ふぅ…終わりましたわね。",
-   "en": "Phew... It's over, isn't it."
+   "en": "Phew... It's over, isn't it?"
   },
   {
    "id": "adv_01_17#0065",
@@ -800,7 +800,7 @@
    "off": 5710,
    "bytes": 20,
    "jp": "いえ、私の完敗です！",
-   "en": "No, it was a total defeat for me!"
+   "en": "No, you beat me fair and square!"
   },
   {
    "id": "adv_01_17#0101",
@@ -880,7 +880,7 @@
    "off": 6065,
    "bytes": 48,
    "jp": "んー、そういうわけではない@n…と思うんですけど。",
-   "en": "Hmm, I don't think that's it... I think."
+   "en": "Hmm, no, I'm feeling fine... I think."
   },
   {
    "id": "adv_01_17#0111",
@@ -1024,7 +1024,7 @@
    "off": 6858,
    "bytes": 16,
    "jp": "い！一攫千金が！",
-   "en": "Wha--! My big jackpot!"
+   "en": "M-my chance to strike it rich!"
   },
   {
    "id": "adv_01_17#0129",
@@ -1176,7 +1176,7 @@
    "off": 7697,
    "bytes": 30,
    "jp": "手加減くらいしてくださいよ～。",
-   "en": "You could at least go easy on me~."
+   "en": "Couldn't you at least go easy on me?!"
   },
   {
    "id": "adv_01_17#0148",
@@ -1288,7 +1288,7 @@
    "off": 8675,
    "bytes": 52,
    "jp": "何がって…厳しい勝負に@n勝って帰ってきたわけですよ？",
-   "en": "\"How was what\"? I just came back after winning a tough match, you know?"
+   "en": "\"How was what?\"... I just won a tough match, you know!"
   },
   {
    "id": "adv_01_17#0162",
@@ -1304,7 +1304,7 @@
    "off": 8801,
    "bytes": 54,
    "jp": "べ、別に褒めてほしいわけじゃ@nないですけど…その……。",
-   "en": "N-not that I want you to praise me or anything... It's just... well......"
+   "en": "N-not that I want you to praise me or anything... It's just... well..."
   },
   {
    "id": "adv_01_17#0164",
@@ -1432,7 +1432,7 @@
    "off": 9759,
    "bytes": 40,
    "jp": "あなたもちゃんと@n見ていてくれましたか？",
-   "en": "Were you watching properly, too?"
+   "en": "You were watching me too, weren't you?"
   },
   {
    "id": "adv_01_17#0180",
@@ -1672,7 +1672,7 @@
    "off": 11139,
    "bytes": 54,
    "jp": "せっかくいただいたんですもの@n素直に喜んでおきますね？",
-   "en": "Since I've been given it, I'll just be happy about it, okay?"
+   "en": "Well, they did give me this lovely prize. I should let myself enjoy it, right?"
   },
   {
    "id": "adv_01_17#0210",
@@ -1768,7 +1768,7 @@
    "off": 11693,
    "bytes": 50,
    "jp": "それなら、次も上手くいくとは@n限りませんからね…？",
-   "en": "And if so, there's no guarantee it'll go well next time either..."
+   "en": "In that case, there's no guarantee we'll do as well next time..."
   },
   {
    "id": "adv_01_17#0222",
@@ -1976,7 +1976,7 @@
    "off": 12907,
    "bytes": 28,
    "jp": "ふぁ～…。@nあ、すみません。",
-   "en": "Yawn... Oh, excuse me."
+   "en": "Yaaawn... Oh, excuse me."
   },
   {
    "id": "adv_01_17#0248",
@@ -2104,7 +2104,7 @@
    "off": 13673,
    "bytes": 54,
    "jp": "あ、えーと…すみません……。@n今度からは気をつけます。",
-   "en": "Oh, um... I'm sorry...... I'll be more careful from now on."
+   "en": "Oh, um... I'm sorry... I'll be more careful from now on."
   }
  ]
 }

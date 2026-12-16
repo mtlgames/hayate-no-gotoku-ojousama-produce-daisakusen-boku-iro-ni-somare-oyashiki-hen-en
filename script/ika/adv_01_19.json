@@ -96,7 +96,7 @@
    "off": 1559,
    "bytes": 46,
    "jp": "まさか。ちゃ～んと@nあなたの実力ですよ、ナギ。",
-   "en": "Of course not. That was all your own strength, Nagi."
+   "en": "Of course not. You earned that win fair and square, Nagi."
   },
   {
    "id": "adv_01_19#0013",
@@ -224,7 +224,7 @@
    "off": 2222,
    "bytes": 40,
    "jp": "そうですか…これが@n人気の差なんですね？",
-   "en": "I see... So this is the difference in popularity?"
+   "en": "I see... So that's how much more popular you are than I am?"
   },
   {
    "id": "adv_01_19#0029",
@@ -240,7 +240,7 @@
    "off": 2318,
    "bytes": 40,
    "jp": "あ、あの…マリアさん？@n何を言って……。",
-   "en": "U-um... Maria-san? What are you saying......"
+   "en": "U-um... Maria-san? What are you saying..."
   },
   {
    "id": "adv_01_19#0031",
@@ -448,7 +448,7 @@
    "off": 3579,
    "bytes": 44,
    "jp": "いえ、こちらこそ。@nありがとうございました。",
-   "en": "No, thank you as well."
+   "en": "Oh, I should be thanking you."
   },
   {
    "id": "adv_01_19#0057",
@@ -704,7 +704,7 @@
    "off": 5135,
    "bytes": 56,
    "jp": "ふふっ…やっぱり男の子ですね。@nこれからが楽しみですよ。",
-   "en": "Hehe... You really are a boy. I can't wait to see how you grow."
+   "en": "Hehe... You're such a boy. I look forward to seeing how far you'll go."
   },
   {
    "id": "adv_01_19#0089",
@@ -736,7 +736,7 @@
    "off": 5306,
    "bytes": 28,
    "jp": "これはもう、気合負けですね。",
-   "en": "Well, your fighting spirit simply beat mine."
+   "en": "Well, you had me beat on sheer determination."
   },
   {
    "id": "adv_01_19#0093",
@@ -832,7 +832,7 @@
    "off": 5846,
    "bytes": 46,
    "jp": "ええ、そうですよ…@n自分を褒めてあげましょう。",
-   "en": "Yes, that's right... You should give yourself some praise."
+   "en": "Yes, that's right... You should give yourself a pat on the back."
   },
   {
    "id": "adv_01_19#0105",
@@ -1088,7 +1088,7 @@
    "off": 7190,
    "bytes": 54,
    "jp": "…そうね、そうするわ。@nだからほら、軍資金ちょーだい！",
-   "en": "...You're right, I'll do that. So come on, gimme some funding!"
+   "en": "...You're right, I'll do that. So come on, gimme some spending money!"
   },
   {
    "id": "adv_01_19#0137",
@@ -1104,7 +1104,7 @@
    "off": 7325,
    "bytes": 62,
    "jp": "所詮、人間は欲のカタマリ…@n強ければ生き、@n弱ければ死ぬのよ！",
-   "en": "In the end, humans are just lumps of greed... The strong live, and the weak die!"
+   "en": "In the end, we're all greed incarnate... The strong live and the weak die!"
   },
   {
    "id": "adv_01_19#0139",
@@ -1168,7 +1168,7 @@
    "off": 7717,
    "bytes": 18,
    "jp": "ぐすっ…ぐすっ…。",
-   "en": "Sniff... sniff..."
+   "en": "Sniff... Sniff..."
   },
   {
    "id": "adv_01_19#0147",
@@ -1232,7 +1232,7 @@
    "off": 8062,
    "bytes": 44,
    "jp": "す、すみません…@n最後なのに勝ってしまって！",
-   "en": "I-I'm sorry... for winning, when it was the last one!"
+   "en": "I-I'm sorry... I went and won the very last match!"
   },
   {
    "id": "adv_01_19#0155",
@@ -1536,7 +1536,7 @@
    "off": 10211,
    "bytes": 50,
    "jp": "今日まで、よく頑張りましたね。私も…あなたも……。",
-   "en": "We both worked so hard to get here, didn't we? Me... and you......"
+   "en": "We both worked so hard to get here, didn't we? Me... and you..."
   },
   {
    "id": "adv_01_19#0193",
@@ -1872,7 +1872,7 @@
    "off": 12091,
    "bytes": 26,
    "jp": "なんだか記憶も曖昧です…。",
-   "en": "My memory's a bit hazy, even..."
+   "en": "Even my memory of it is a little hazy..."
   },
   {
    "id": "adv_01_19#0235",
@@ -2112,7 +2112,7 @@
    "off": 13481,
    "bytes": 52,
    "jp": "一緒に歌いながら歩くのも@n悪くないと…思いませんか？",
-   "en": "...don't you think walking along and singing it together wouldn't be so bad?"
+   "en": "...wouldn't it be nice to sing it together as we walk?"
   }
  ]
 }

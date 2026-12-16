@@ -64,7 +64,7 @@
    "off": 550,
    "bytes": 44,
    "jp": "『街へ』をタッチすると、@n街中に到着します。",
-   "en": "Touch 'Go into town' to arrive in the city."
+   "en": "Touch 'Go into town' to head there."
   },
   {
    "id": "sys_tut_06#0009",

@@ -176,7 +176,7 @@
    "off": 1476,
    "bytes": 28,
    "jp": "やはり必殺技というからには…",
-   "en": "If it's going to be a special move, after all..."
+   "en": "After all, if it's to be my special move..."
   },
   {
    "id": "adv_01_30#0023",
@@ -192,7 +192,7 @@
    "off": 1538,
    "bytes": 48,
    "jp": "１７歳の女の子らしいものが@n望ましいですよね～。",
-   "en": "...something befitting a seventeen-year-old girl would be best~."
+   "en": "...it ought to suit a girl of seventeen, don't you think?"
   },
   {
    "id": "adv_01_30#0025",
@@ -592,7 +592,7 @@
    "off": 3990,
    "bytes": 30,
    "jp": "私は負けず嫌いだと思いますよ。",
-   "en": "I think I hate to lose, yes."
+   "en": "I'd say I'm the sort who hates to lose."
   },
   {
    "id": "adv_01_30#0075",
@@ -608,7 +608,7 @@
    "off": 4054,
    "bytes": 30,
    "jp": "だって、負けるの嫌いですから。",
-   "en": "After all, I don't like losing."
+   "en": "Well, because I hate losing."
   },
   {
    "id": "adv_01_30#0077",
@@ -768,7 +768,7 @@
    "off": 4817,
    "bytes": 72,
    "jp": "私よりも年上のお二人には@nみなさんを気遣っている余裕も@nなさそうですし…",
-   "en": "The two who are older than me don't seem to have room to look out for everyone..."
+   "en": "The two who are older than I am seem too busy to look after everyone else..."
   },
   {
    "id": "adv_01_30#0097",
@@ -832,7 +832,7 @@
    "off": 5236,
    "bytes": 42,
    "jp": "あの、不快な視線を@n感じるんですが…何か？",
-   "en": "Um, I'm sensing an unpleasant gaze... Is something the matter?"
+   "en": "Um... I don't much care for that look you're giving me. Is something wrong?"
   },
   {
    "id": "adv_01_30#0105",
@@ -1136,7 +1136,7 @@
    "off": 6984,
    "bytes": 50,
    "jp": "顔を見る度に言うようですが@n私はピチピチなんです。",
-   "en": "I know I say it every time, but I'm in the bloom of youth."
+   "en": "I know I say this every time we meet, but I'm still in the flower of youth."
   },
   {
    "id": "adv_01_30#0143",
@@ -1200,7 +1200,7 @@
    "off": 7344,
    "bytes": 58,
    "jp": "さ、それはもう真剣に…@n感情を込めて@n言ってみてください。",
-   "en": "Now, try saying it... with all seriousness and feeling."
+   "en": "Now, say it like you mean it... with feeling, please."
   }
  ]
 }

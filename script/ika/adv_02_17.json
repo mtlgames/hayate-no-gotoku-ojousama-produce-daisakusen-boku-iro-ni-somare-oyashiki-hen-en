@@ -384,7 +384,7 @@
    "off": 3085,
    "bytes": 48,
    "jp": "宇宙では、@n一瞬の油断が、@n命取りになるもんや。",
-   "en": "In space, one moment of carelessness can be fatal."
+   "en": "In space, one slip and yer a goner."
   },
   {
    "id": "adv_02_17#0049",
@@ -672,7 +672,7 @@
    "off": 4625,
    "bytes": 23,
    "jp": "えっと…3つ子だったの？",
-   "en": "Um... you were triplets?"
+   "en": "Um... you're a triplet?"
   },
   {
    "id": "adv_02_17#0085",
@@ -800,7 +800,7 @@
    "off": 5306,
    "bytes": 50,
    "jp": "まぐれじゃないわ。@nあなたの実力よ。@nおめでとう。",
-   "en": "It wasn't a fluke. That was your real ability. Congratulations."
+   "en": "It wasn't a fluke. You earned that win. Congratulations."
   },
   {
    "id": "adv_02_17#0101",
@@ -1008,7 +1008,7 @@
    "off": 6489,
    "bytes": 50,
    "jp": "そんなことより、@n私の貸したお金、@n早く返してね。",
-   "en": "More importantly, pay back the money I lent you soon, okay?"
+   "en": "More importantly, hurry up and pay me back, okay?"
   },
   {
    "id": "adv_02_17#0127",
@@ -1056,7 +1056,7 @@
    "off": 6786,
    "bytes": 68,
    "jp": "……今まで年の数以外で、@nお姉ちゃんに負けたことなんて、@nないのに！",
-   "en": "...Until now, I'd never lost to you at anything except age!"
+   "en": "...Until now, the only thing you had on me was a few years, Sis!"
   },
   {
    "id": "adv_02_17#0133",
@@ -1104,7 +1104,7 @@
    "off": 7158,
    "bytes": 40,
    "jp": "ヒナギクさんに倒されるなら、@n本望です。",
-   "en": "If I must be defeated, being beaten by you, Hinagiku-san, is all I could ask for."
+   "en": "If I must lose, Hinagiku-san, I couldn't ask for a better opponent."
   },
   {
    "id": "adv_02_17#0139",
@@ -1360,7 +1360,7 @@
    "off": 9064,
    "bytes": 58,
    "jp": "まあ、@n少しは逆境があったほうが、@n勝負は燃えるものだし。",
-   "en": "Well, a match is more exciting with a little adversity."
+   "en": "Well, a little challenge always gets me fired up!"
   },
   {
    "id": "adv_02_17#0171",
@@ -1456,7 +1456,7 @@
    "off": 9664,
    "bytes": 44,
    "jp": "あなたも一緒に、@n頑張ってくれるなら……ね。",
-   "en": "As long as you'll do your best with me... okay?"
+   "en": "As long as you're right there giving it your all with me... okay?"
   },
   {
    "id": "adv_02_17#0183",
@@ -1536,7 +1536,7 @@
    "off": 10150,
    "bytes": 54,
    "jp": "心配してもらうのって、@nちょっとだけ、@nうれしいかも。",
-   "en": "Having someone worry about me... makes me a little happy, maybe."
+   "en": "I guess... it's kind of nice having you worry about me."
   },
   {
    "id": "adv_02_17#0193",
@@ -1696,7 +1696,7 @@
    "off": 11098,
    "bytes": 26,
    "jp": "ねえ、私、頑張ったわよね。",
-   "en": "Hey, I did my best, didn't I?"
+   "en": "Hey, I did a good job, right?"
   },
   {
    "id": "adv_02_17#0213",
@@ -1856,7 +1856,7 @@
    "off": 11968,
    "bytes": 30,
    "jp": "でも……、@nどうなのかしらね。",
-   "en": "But... I wonder about it."
+   "en": "But... you know what I wonder?"
   },
   {
    "id": "adv_02_17#0233",
@@ -1984,7 +1984,7 @@
    "off": 12704,
    "bytes": 62,
    "jp": "……なんて考えると、@nちょっとは涼しく@nなるかな、と思って…。",
-   "en": "...I thought thinking about that might cool you off a little..."
+   "en": "...I just thought a little scare might cool you off..."
   }
  ]
 }

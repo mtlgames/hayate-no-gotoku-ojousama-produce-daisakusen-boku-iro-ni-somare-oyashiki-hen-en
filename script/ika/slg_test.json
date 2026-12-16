@@ -96,7 +96,7 @@
    "off": 1788,
    "bytes": 46,
    "jp": "私にこんなことをさせる方が@n間違っているのだ！",
-   "en": "Whoever makes me do this is the one in the wrong!"
+   "en": "You're the one at fault for making me do this!"
   },
   {
    "id": "slg_test#0013",
@@ -144,7 +144,7 @@
    "off": 2176,
    "bytes": 28,
    "jp": "あーあ…仕方ない@n次だ、次！",
-   "en": "Oh well... Can't be helped. Next time, next time!"
+   "en": "Oh well... Can't be helped. Next! Come on!"
   },
   {
    "id": "slg_test#0019",
@@ -400,7 +400,7 @@
    "off": 3883,
    "bytes": 22,
    "jp": "ううっ…。そんなぁ～。",
-   "en": "Ugh... No way~."
+   "en": "Ugh... No way..."
   },
   {
    "id": "slg_test#0051",
@@ -528,7 +528,7 @@
    "off": 4750,
    "bytes": 22,
    "jp": "認めたくないものだな。",
-   "en": "Not something I care to admit."
+   "en": "I hate to admit it..."
   },
   {
    "id": "slg_test#0067",
@@ -544,7 +544,7 @@
    "off": 4827,
    "bytes": 48,
    "jp": "弘法も筆の誤りというか、@n河童の川流れというか。",
-   "en": "Even Kobo slips with the brush, as they say. Even a kappa gets swept downstream."
+   "en": "Even Kobo slips with the brush. Even a kappa gets swept downstream."
   },
   {
    "id": "slg_test#0069",
@@ -576,7 +576,7 @@
    "off": 5009,
    "bytes": 46,
    "jp": "この結果は、執事に@n問題があるんじゃないのか？",
-   "en": "Isn't the butler the real problem behind this result?"
+   "en": "Isn't my butler to blame for this result?"
   },
   {
    "id": "slg_test#0073",
@@ -800,7 +800,7 @@
    "off": 6756,
    "bytes": 46,
    "jp": "おまえの期待にそえるよう@n次はもっと頑張るよ。",
-   "en": "I'll try harder next time to live up to your hopes."
+   "en": "I'll try harder next time to live up to your expectations."
   },
   {
    "id": "slg_test#0101",
@@ -1024,7 +1024,7 @@
    "off": 8312,
    "bytes": 42,
    "jp": "ま、これくらいの出来栄えなら@n…いいよな？",
-   "en": "Well, if it turned out about this well... that's fine, right?"
+   "en": "Well, this is good enough... right?"
   },
   {
    "id": "slg_test#0129",
@@ -1184,7 +1184,7 @@
    "off": 9607,
    "bytes": 24,
    "jp": "今日は腕試しだったのだ。",
-   "en": "Today was just testing my skills."
+   "en": "I was just testing my skills."
   },
   {
    "id": "slg_test#0149",
@@ -1456,7 +1456,7 @@
    "off": 11447,
    "bytes": 40,
    "jp": "まあ、これくらいは@n出来て当たり前だな。",
-   "en": "Well, doing this much is only natural."
+   "en": "Well, of course I can manage this much."
   },
   {
    "id": "slg_test#0183",
@@ -1552,7 +1552,7 @@
    "off": 12113,
    "bytes": 12,
    "jp": "余裕、余裕♪",
-   "en": "Easy, easy♪"
+   "en": "Too easy, too easy♪"
   },
   {
    "id": "slg_test#0195",
@@ -1680,7 +1680,7 @@
    "off": 12921,
    "bytes": 60,
    "jp": "どうだ？@n実はおまえの見ていないところで@n練習していたのだ。",
-   "en": "How's that? Actually, I was practicing where you couldn't see."
+   "en": "How's that? I've been practicing when you weren't looking."
   },
   {
    "id": "slg_test#0211",
@@ -1744,7 +1744,7 @@
    "off": 13603,
    "bytes": 28,
    "jp": "これくらいは当然の結果だな。",
-   "en": "This much is the obvious result."
+   "en": "Naturally, I'd expect at least this much."
   },
   {
    "id": "slg_test#0219",
@@ -1760,7 +1760,7 @@
    "off": 13687,
    "bytes": 22,
    "jp": "私のこと、見直したか？",
-   "en": "Has your opinion of me gone up?"
+   "en": "Think more highly of me now?"
   },
   {
    "id": "slg_test#0221",
@@ -1920,7 +1920,7 @@
    "off": 14715,
    "bytes": 34,
    "jp": "満足、満足♪@nおまえも満足だよな？",
-   "en": "Satisfied, satisfied♪ You're satisfied too, right?"
+   "en": "Quite happy, quite happy♪ You're happy too, right?"
   },
   {
    "id": "slg_test#0241",
@@ -2096,7 +2096,7 @@
    "off": 15921,
    "bytes": 30,
    "jp": "私の活躍、ちゃんと見ていたか？",
-   "en": "Were you properly watching me shine?"
+   "en": "Were you paying attention when I showed off my skills?"
   },
   {
    "id": "slg_test#0263",
@@ -2128,7 +2128,7 @@
    "off": 16233,
    "bytes": 20,
    "jp": "ふふっ。驚いたかー？",
-   "en": "Heh heh. Surprised~?"
+   "en": "Heh heh. Surprised?"
   },
   {
    "id": "slg_test#0267",
@@ -2176,7 +2176,7 @@
    "off": 16485,
    "bytes": 18,
    "jp": "どうだ、参ったか？",
-   "en": "How's that? Do you give up?"
+   "en": "How's that? Impressed yet?"
   },
   {
    "id": "slg_test#0273",
@@ -2288,7 +2288,7 @@
    "off": 17287,
    "bytes": 72,
    "jp": "私は生まれも育ちもいいからな。@nそれが結果に@n結びついてしまうのだろう。",
-   "en": "I come from good breeding and a good upbringing. I suppose it just shows in the results."
+   "en": "I'm well-born and well-bred. I suppose it shows in the results."
   },
   {
    "id": "slg_test#0287",
@@ -2336,7 +2336,7 @@
    "off": 17990,
    "bytes": 36,
    "jp": "少し頼りなさすぎでは@nありませんか？",
-   "en": "Isn't that a little too unreliable?"
+   "en": "Couldn't I count on a little more support?"
   },
   {
    "id": "slg_test#0293",
@@ -2448,7 +2448,7 @@
    "off": 18720,
    "bytes": 44,
    "jp": "超えられない壁なんて…@nきっとないですよね？",
-   "en": "There's surely no wall that can't be overcome... right?"
+   "en": "There's no obstacle we can't overcome... right?"
   },
   {
    "id": "slg_test#0307",
@@ -2784,7 +2784,7 @@
    "off": 20970,
    "bytes": 22,
    "jp": "ちょっと泣きそうです。",
-   "en": "I'm about to cry a little."
+   "en": "I'm afraid I might cry."
   },
   {
    "id": "slg_test#0349",
@@ -3040,7 +3040,7 @@
    "off": 22906,
    "bytes": 22,
    "jp": "次は本気でいきますよ？",
-   "en": "Next time I'll be serious, all right?"
+   "en": "Next time, I'll give it my all, all right?"
   },
   {
    "id": "slg_test#0381",
@@ -3152,7 +3152,7 @@
    "off": 23664,
    "bytes": 28,
    "jp": "落ち込むほどではないですよ。",
-   "en": "It's not bad enough to be depressed over."
+   "en": "It's nothing to feel down about."
   },
   {
    "id": "slg_test#0395",
@@ -3168,7 +3168,7 @@
    "off": 23750,
    "bytes": 22,
    "jp": "ちょっとだけ複雑です。",
-   "en": "I have slightly mixed feelings."
+   "en": "I'm a little torn about it."
   },
   {
    "id": "slg_test#0397",
@@ -3280,7 +3280,7 @@
    "off": 24632,
    "bytes": 38,
    "jp": "今回は、これくらいで@n許してあげます。",
-   "en": "I'll let you off with this much for now."
+   "en": "I'll let you off easy this time."
   },
   {
    "id": "slg_test#0411",
@@ -3408,7 +3408,7 @@
    "off": 25498,
    "bytes": 30,
    "jp": "なんだか疲れちゃいましたね～。",
-   "en": "My, I've gotten rather tired~."
+   "en": "My, I am rather tired."
   },
   {
    "id": "slg_test#0427",
@@ -3440,7 +3440,7 @@
    "off": 25668,
    "bytes": 20,
    "jp": "面白味にかけますか？",
-   "en": "Is it lacking a bit of fun?"
+   "en": "Was that a little dull?"
   },
   {
    "id": "slg_test#0431",
@@ -3552,7 +3552,7 @@
    "off": 26557,
    "bytes": 48,
    "jp": "結果ばかり気にしない方が@nいいんじゃないですか？",
-   "en": "Wouldn't it be better not to worry only about results?"
+   "en": "Perhaps we should look beyond the results, don't you think?"
   },
   {
    "id": "slg_test#0445",
@@ -3888,7 +3888,7 @@
    "off": 28901,
    "bytes": 26,
    "jp": "これからもお任せください。",
-   "en": "Please leave it to me from now on, too."
+   "en": "You can keep counting on me."
   },
   {
    "id": "slg_test#0487",
@@ -4352,7 +4352,7 @@
    "off": 32287,
    "bytes": 14,
    "jp": "本領発揮です。",
-   "en": "This is my true ability at work."
+   "en": "Now that's me at my best."
   },
   {
    "id": "slg_test#0545",
@@ -4544,7 +4544,7 @@
    "off": 33615,
    "bytes": 30,
    "jp": "最高のコンビネーションですね。",
-   "en": "What a perfect combination we make."
+   "en": "We make a wonderful team, don't we?"
   },
   {
    "id": "slg_test#0569",
@@ -4576,7 +4576,7 @@
    "off": 33777,
    "bytes": 36,
    "jp": "これからも@nよろしくお願いしますね。",
-   "en": "I'm counting on you from here on, too."
+   "en": "I'll be counting on you as always."
   },
   {
    "id": "slg_test#0573",
@@ -4592,7 +4592,7 @@
    "off": 33871,
    "bytes": 46,
    "jp": "そんなに喜んじゃって、@n恥ずかしい人ですね～。",
-   "en": "My, what a grin! You could at least try to hide it."
+   "en": "My, my, look how excited you are! Aren't you embarrassed~?"
   },
   {
    "id": "slg_test#0575",
@@ -4736,7 +4736,7 @@
    "off": 35379,
    "bytes": 60,
    "jp": "…いつまでも、@n落ちこんでいられないわね。@nさ！　特訓特訓！",
-   "en": "...I can't stay down forever. Come on! Training, training!"
+   "en": "...I can't stay down forever. Come on! Back to special training!"
   },
   {
    "id": "slg_test#0593",
@@ -4848,7 +4848,7 @@
    "off": 36271,
    "bytes": 30,
    "jp": "もっと、必死にやらなくちゃ…。",
-   "en": "I have to put in even more effort..."
+   "en": "I've got to give it everything I've got..."
   },
   {
    "id": "slg_test#0607",
@@ -5040,7 +5040,7 @@
    "off": 37725,
    "bytes": 40,
    "jp": "くっ……くやしいくやしい、@nくやしいっ！",
-   "en": "Ngh... So frustrating, so frustrating, so frustrating!"
+   "en": "Ngh... I hate losing! I hate it, I hate it!"
   },
   {
    "id": "slg_test#0631",
@@ -5216,7 +5216,7 @@
    "off": 39296,
    "bytes": 48,
    "jp": "…何よ。@n別に落ち込んでなんか、@nいないわよっ！",
-   "en": "...What? I'm not depressed or anything!"
+   "en": "...What? It's not like I'm upset or anything!"
   },
   {
    "id": "slg_test#0653",
@@ -5472,7 +5472,7 @@
    "off": 41104,
    "bytes": 72,
    "jp": "今度はもっと頑張らないとね。@nあなたも一緒に、@n頑張ってくれるんでしょ？",
-   "en": "I'll have to try harder next time. You'll try hard with me, won't you?"
+   "en": "I'll work harder next time. You'll give it your all too, won't you?"
   },
   {
    "id": "slg_test#0685",
@@ -5504,7 +5504,7 @@
    "off": 41460,
    "bytes": 38,
    "jp": "普通でよかったなんて…@n思えないのよ。",
-   "en": "I just can't think \"average is good enough\"..."
+   "en": "I just can't tell myself that average is good enough..."
   },
   {
    "id": "slg_test#0689",
@@ -5792,7 +5792,7 @@
    "off": 43887,
    "bytes": 34,
    "jp": "へえ…@nこの程度で喜んじゃうんだ？",
-   "en": "Huh... So you're happy with this little?"
+   "en": "Huh... That's all it takes to make you happy?"
   },
   {
    "id": "slg_test#0725",
@@ -5936,7 +5936,7 @@
    "off": 44879,
    "bytes": 32,
    "jp": "ねえ、@nもっと特訓しましょうよ！",
-   "en": "Hey, let's train some more!"
+   "en": "Hey, let's do some more special training!"
   },
   {
    "id": "slg_test#0743",
@@ -6144,7 +6144,7 @@
    "off": 46459,
    "bytes": 44,
    "jp": "言っとくけど、@nここで満足する気はないわよ。",
-   "en": "Just so you know, I have no intention of settling here."
+   "en": "Just so you know, I'm not about to settle for this."
   },
   {
    "id": "slg_test#0769",
@@ -6176,7 +6176,7 @@
    "off": 46789,
    "bytes": 66,
    "jp": "…このぐらいでほめられても、@nあんまり、@nうれしくないんだからね。",
-   "en": "...Getting praised for this little doesn't make me all that happy, you know."
+   "en": "...It's not like being praised for so little makes me that happy, you know."
   },
   {
    "id": "slg_test#0773",
@@ -6240,7 +6240,7 @@
    "off": 47221,
    "bytes": 58,
    "jp": "まだまだよ。@n次はもっともっと、@nかっこよく決めてあげる！",
-   "en": "Not yet. Next time, I'll pull it off even more coolly!"
+   "en": "Just wait! Next time, I'll do it in style!"
   },
   {
    "id": "slg_test#0781",
@@ -6336,7 +6336,7 @@
    "off": 48047,
    "bytes": 56,
    "jp": "次回に向けて、@nホームラン予告、@nさせてもらおうかしら？",
-   "en": "How about I call my home run for next time?"
+   "en": "I'm calling it now. Next time, I'm hitting a home run!"
   },
   {
    "id": "slg_test#0793",
@@ -6448,7 +6448,7 @@
    "off": 49209,
    "bytes": 20,
    "jp": "やったわ、大成功ね！",
-   "en": "I did it, a huge success!"
+   "en": "I did it! What a success!"
   },
   {
    "id": "slg_test#0807",
@@ -6528,7 +6528,7 @@
    "off": 49633,
    "bytes": 30,
    "jp": "さすが私、@nパーフェクトねっ！",
-   "en": "As expected of me. Perfect!"
+   "en": "Just what I'd expect from myself. Perfect!"
   },
   {
    "id": "slg_test#0817",
@@ -6672,7 +6672,7 @@
    "off": 50749,
    "bytes": 42,
    "jp": "あらあら、@nみくびってもらっては困るわね。",
-   "en": "Oh my, I'd rather you didn't underestimate me."
+   "en": "Oh? You'd better not underestimate me!"
   },
   {
    "id": "slg_test#0835",
@@ -6688,7 +6688,7 @@
    "off": 50851,
    "bytes": 18,
    "jp": "これで目標達成ね。",
-   "en": "That's my goal achieved."
+   "en": "There! I've reached my goal."
   },
   {
    "id": "slg_test#0837",
@@ -6704,7 +6704,7 @@
    "off": 50929,
    "bytes": 26,
    "jp": "満足していただけたかしら？",
-   "en": "Are you satisfied now?"
+   "en": "Well? Was that to your liking?"
   },
   {
    "id": "slg_test#0839",
@@ -6816,7 +6816,7 @@
    "off": 51761,
    "bytes": 22,
    "jp": "なあんてパーフェクト！",
-   "en": "Wha~t perfection!"
+   "en": "Absolutely perfect!"
   },
   {
    "id": "slg_test#0853",
@@ -6896,7 +6896,7 @@
    "off": 52469,
    "bytes": 34,
    "jp": "努力・根性・勝利！@nま、基本よね？",
-   "en": "Effort, guts, victory! Well, that's the basics, right?"
+   "en": "Effort, guts, victory! Just the basics, right?"
   },
   {
    "id": "slg_test#0863",
@@ -6912,7 +6912,7 @@
    "off": 52563,
    "bytes": 64,
    "jp": "嬉しいときに、@n一緒に喜んでくれる人がいるのは@n幸せなことよね。",
-   "en": "Having someone who shares your joy when you're happy is a wonderful thing."
+   "en": "It's wonderful having someone to celebrate with, isn't it?"
   },
   {
    "id": "slg_test#0865",
@@ -7056,7 +7056,7 @@
    "off": 53946,
    "bytes": 44,
    "jp": "今のは練習とちゃんうか？@n先に言わんかい！！",
-   "en": "Wasn't that just practice? Ya shoulda said so first!!"
+   "en": "That wasn't practice?! Ya could've told me BEFORE we started!!"
   },
   {
    "id": "slg_test#0883",
@@ -7200,7 +7200,7 @@
    "off": 54856,
    "bytes": 28,
    "jp": "何があかんかったんやろう…。",
-   "en": "What went wrong, I wonder..."
+   "en": "Where'd I go wrong...?"
   },
   {
    "id": "slg_test#0901",
@@ -7248,7 +7248,7 @@
    "off": 55230,
    "bytes": 32,
    "jp": "ウチの負けや。@n素直に認めるで。",
-   "en": "I lost. I'll admit it fair and square."
+   "en": "I lost fair and square. I'll admit it."
   },
   {
    "id": "slg_test#0907",
@@ -7440,7 +7440,7 @@
    "off": 56520,
    "bytes": 42,
    "jp": "自分のせいやぞ！@n一発ギャグでお詫びせい！",
-   "en": "This is your fault! Make it up to me with a one-liner gag!"
+   "en": "Yer fault! Make it up to me with a one-liner!"
   },
   {
    "id": "slg_test#0931",
@@ -7728,7 +7728,7 @@
    "off": 58690,
    "bytes": 22,
    "jp": "笑いなら負けへんのに。",
-   "en": "I'd never lose if it was comedy, though."
+   "en": "If it came down to gettin' laughs, nobody could beat me!"
   },
   {
    "id": "slg_test#0967",
@@ -7856,7 +7856,7 @@
    "off": 59530,
    "bytes": 22,
    "jp": "なんかどっと疲れたわ。",
-   "en": "Somehow I'm totally wiped out."
+   "en": "Man, I'm wiped out all of a sudden."
   },
   {
    "id": "slg_test#0983",
@@ -7936,7 +7936,7 @@
    "off": 60080,
    "bytes": 52,
    "jp": "悪い結果やなかったんやし。@n許容範囲っちゅーことで。",
-   "en": "It wasn't a bad result. Let's call it within acceptable range."
+   "en": "Wasn't half bad. Let's call it good enough, eh?"
   },
   {
    "id": "slg_test#0993",
@@ -7968,7 +7968,7 @@
    "off": 60266,
    "bytes": 48,
    "jp": "とりあえずの結果やな。@nだから、堪忍してや。な？",
-   "en": "It's a result, for now. So go easy on me, 'kay?"
+   "en": "That's what I managed this time. Cut me some slack, will ya?"
   },
   {
    "id": "slg_test#0997",
@@ -8432,7 +8432,7 @@
    "off": 63671,
    "bytes": 22,
    "jp": "手放しでは喜ばれへん。",
-   "en": "I can't get all excited just yet."
+   "en": "Can't say I'm entirely happy about it."
   },
   {
    "id": "slg_test#1055",
@@ -8624,7 +8624,7 @@
    "off": 64957,
    "bytes": 28,
    "jp": "どうや？@n師匠を見直したか？",
-   "en": "Well? Think better of yer master now?"
+   "en": "Well? Got a little more respect for yer master now?"
   },
   {
    "id": "slg_test#1079",
@@ -8704,7 +8704,7 @@
    "off": 65797,
    "bytes": 64,
    "jp": "随分嬉しそうな顔してるやん。@nそんなに師匠の勝利が@n嬉しいのか？",
-   "en": "Yer grinnin' ear to ear. Are ya that happy yer master won?"
+   "en": "Look at that grin! That happy yer master won, huh?"
   },
   {
    "id": "slg_test#1089",
@@ -8736,7 +8736,7 @@
    "off": 66009,
    "bytes": 66,
    "jp": "なんでやろうな～。@nウチは何をやっても@n完璧にこなしてしまうんや。",
-   "en": "Why is it, I wonder~? No matter what I do, I pull it off perfectly."
+   "en": "How come I nail every single thing I try? Beats me~!"
   },
   {
    "id": "slg_test#1093",
@@ -8848,7 +8848,7 @@
    "off": 66849,
    "bytes": 46,
    "jp": "自分の協力のおかげや。@nほんまに、おおきにな。",
-   "en": "It's thanks to yer help. Seriously, thanks a bunch."
+   "en": "Couldn't have done it without ya. Thanks, really."
   },
   {
    "id": "slg_test#1107",
@@ -8944,7 +8944,7 @@
    "off": 67547,
    "bytes": 34,
    "jp": "完璧と書いて@n愛沢咲夜と読むんや。",
-   "en": "Look up \"perfect\" in the dictionary, and ya'll find Sakuya Aizawa."
+   "en": "Look up \"perfect\" and there I am! Sakuya Aizawa!"
   },
   {
    "id": "slg_test#1119",
@@ -9152,7 +9152,7 @@
    "off": 68993,
    "bytes": 62,
    "jp": "ごほうび、もらって@nええんちゃう？@nとりあえず一発ギャグやな。",
-   "en": "How 'bout a reward? A one-liner gag from you, for starters."
+   "en": "How 'bout a reward? Let's hear that one-liner!"
   },
   {
    "id": "slg_test#1145",
@@ -9184,7 +9184,7 @@
    "off": 69209,
    "bytes": 52,
    "jp": "なんやと？@nいつの間に勝ってたんか？@nはよ、言えや！",
-   "en": "What? When did I win? Say so sooner!"
+   "en": "What?! I won? When?! Ya could've told me sooner!"
   },
   {
    "id": "slg_test#1149",
@@ -9216,7 +9216,7 @@
    "off": 69393,
    "bytes": 54,
    "jp": "負けるが勝ちという@nことわざは大嘘や。@n勝ちが勝ちや！",
-   "en": "That sayin' \"losin' is winnin'\" is a big fat lie. Winnin' is winnin'!"
+   "en": "Whoever said you win by losing lied! Ya win by WINNING!"
   },
   {
    "id": "slg_test#1153",
@@ -9248,7 +9248,7 @@
    "off": 69968,
    "bytes": 30,
    "jp": "…こ、これは…@n…時のせい…。",
-   "en": "...Th-this is... ...the timing's fault..."
+   "en": "...Th-this is... all because of bad timing..."
   },
   {
    "id": "slg_test#1157",
@@ -9520,7 +9520,7 @@
    "off": 71648,
    "bytes": 16,
    "jp": "ダメ、でしたね。",
-   "en": "That was... no good, was it."
+   "en": "That was... no good, was it?"
   },
   {
    "id": "slg_test#1191",
@@ -9616,7 +9616,7 @@
    "off": 72227,
    "bytes": 10,
    "jp": "………え？",
-   "en": "......Huh?"
+   "en": "...Huh?"
   },
   {
    "id": "slg_test#1203",
@@ -9712,7 +9712,7 @@
    "off": 72812,
    "bytes": 14,
    "jp": "……オロオロ。",
-   "en": "......Fluster, fluster..."
+   "en": "...Fluster, fluster."
   },
   {
    "id": "slg_test#1215",
@@ -9744,7 +9744,7 @@
    "off": 72962,
    "bytes": 14,
    "jp": "……しくしく。",
-   "en": "......Sniffle..."
+   "en": "...Sniffle."
   },
   {
    "id": "slg_test#1219",
@@ -9792,7 +9792,7 @@
    "off": 73183,
    "bytes": 34,
    "jp": "気持ちをパチンッ…@n切り替えます。",
-   "en": "I shall flip my mood... snap... like a switch."
+   "en": "I shall switch moods... Snap. Just like that."
   },
   {
    "id": "slg_test#1225",
@@ -9808,7 +9808,7 @@
    "off": 73568,
    "bytes": 44,
    "jp": "…なるほど、としか@n言いようのない結果です。",
-   "en": "...It is a result about which one can only say \"I see.\""
+   "en": "...All I can say about that result is... \"I see.\""
   },
   {
    "id": "slg_test#1227",
@@ -9840,7 +9840,7 @@
    "off": 73756,
    "bytes": 34,
    "jp": "…別に@n…喜ぶ必要もありません…。",
-   "en": "...Nor is there... any need to be happy..."
+   "en": "...There is... no need to rejoice..."
   },
   {
    "id": "slg_test#1231",
@@ -10064,7 +10064,7 @@
    "off": 75090,
    "bytes": 22,
    "jp": "次もお願い、します…。",
-   "en": "Next time as well... I am counting on you..."
+   "en": "Please... help me next time, too..."
   },
   {
    "id": "slg_test#1259",
@@ -10112,7 +10112,7 @@
    "off": 75448,
    "bytes": 40,
    "jp": "満足しては@nいけない結果だと思います…。",
-   "en": "I believe this is not a result... to be satisfied with..."
+   "en": "I do not think... I should be satisfied with this..."
   },
   {
    "id": "slg_test#1265",
@@ -10176,7 +10176,7 @@
    "off": 75776,
    "bytes": 32,
    "jp": "こんなものでは@n終わりません…。",
-   "en": "It will not end... with something like this..."
+   "en": "I will not let it end... like this..."
   },
   {
    "id": "slg_test#1273",
@@ -10240,7 +10240,7 @@
    "off": 76258,
    "bytes": 16,
    "jp": "………まあまあ？",
-   "en": ".........So-so?"
+   "en": "...So-so?"
   },
   {
    "id": "slg_test#1281",
@@ -10256,7 +10256,7 @@
    "off": 76330,
    "bytes": 16,
    "jp": "………ぼちぼち？",
-   "en": ".........Middling?"
+   "en": "...Middling?"
   },
   {
    "id": "slg_test#1283",
@@ -10288,7 +10288,7 @@
    "off": 76614,
    "bytes": 18,
    "jp": "……ふつーが一番。",
-   "en": "......Normal is best."
+   "en": "...Normal is best."
   },
   {
    "id": "slg_test#1287",
@@ -10320,7 +10320,7 @@
    "off": 76786,
    "bytes": 28,
    "jp": "考えすぎは@nよくありません。",
-   "en": "Thinking too much is not good."
+   "en": "It is best not to overthink things."
   },
   {
    "id": "slg_test#1291",
@@ -10368,7 +10368,7 @@
    "off": 77070,
    "bytes": 34,
    "jp": "来るべき次回…@nまた頑張ります…。",
-   "en": "When next time comes... I will try again..."
+   "en": "When the time comes... I will do my best again..."
   },
   {
    "id": "slg_test#1297",
@@ -10496,7 +10496,7 @@
    "off": 78135,
    "bytes": 12,
    "jp": "……ぴーす。",
-   "en": "......Peace."
+   "en": "...Peace."
   },
   {
    "id": "slg_test#1313",
@@ -10512,7 +10512,7 @@
    "off": 78203,
    "bytes": 22,
    "jp": "とてもいい流れですね。",
-   "en": "Things are flowing very well."
+   "en": "Things are going very well, are they not?"
   },
   {
    "id": "slg_test#1315",
@@ -10768,7 +10768,7 @@
    "off": 79857,
    "bytes": 32,
    "jp": "なんだか…@n…上手くいきました。",
-   "en": "Somehow... ...it went well."
+   "en": "Somehow... it went well."
   },
   {
    "id": "slg_test#1347",
@@ -10784,7 +10784,7 @@
    "off": 79945,
    "bytes": 30,
    "jp": "とても…@n…楽しくできました。",
-   "en": "It was... ...very fun."
+   "en": "I had... a wonderful time."
   },
   {
    "id": "slg_test#1349",
@@ -10848,7 +10848,7 @@
    "off": 80289,
    "bytes": 18,
    "jp": "………やりました。",
-   "en": ".........I did it."
+   "en": "...I did it."
   },
   {
    "id": "slg_test#1357",
@@ -10864,7 +10864,7 @@
    "off": 80497,
    "bytes": 18,
    "jp": "………グーでした。",
-   "en": ".........Thumbs up."
+   "en": "...Thumbs up."
   },
   {
    "id": "slg_test#1359",
@@ -10912,7 +10912,7 @@
    "off": 80747,
    "bytes": 22,
    "jp": "………いけてましたね。",
-   "en": ".........That was rather cool."
+   "en": "...That was rather cool."
   },
   {
    "id": "slg_test#1365",
@@ -10944,7 +10944,7 @@
    "off": 80911,
    "bytes": 36,
    "jp": "……あ…@nお祝いは何にしましょう…。",
-   "en": "......Ah... How shall we celebrate..."
+   "en": "...Ah... How shall we celebrate...?"
   },
   {
    "id": "slg_test#1369",
@@ -10960,7 +10960,7 @@
    "off": 81299,
    "bytes": 32,
    "jp": "いかがでしょう？@nこの、結果は。",
-   "en": "How is it? This result."
+   "en": "What do you think... of this result?"
   },
   {
    "id": "slg_test#1371",
@@ -10976,7 +10976,7 @@
    "off": 81387,
    "bytes": 14,
    "jp": "……当然です。",
-   "en": "......Naturally."
+   "en": "...Naturally."
   },
   {
    "id": "slg_test#1373",
@@ -10992,7 +10992,7 @@
    "off": 81457,
    "bytes": 18,
    "jp": "……予想通りです。",
-   "en": "......As expected."
+   "en": "...As expected."
   },
   {
    "id": "slg_test#1375",
@@ -11056,7 +11056,7 @@
    "off": 81895,
    "bytes": 18,
    "jp": "で、できました～。",
-   "en": "I-I did it~."
+   "en": "I-I did it..."
   },
   {
    "id": "slg_test#1383",
@@ -11200,7 +11200,7 @@
    "off": 82695,
    "bytes": 40,
    "jp": "いつも…その…@nありがとうございます…。",
-   "en": "Always... um... thank you very much..."
+   "en": "Thank you... um... for everything you do..."
   },
   {
    "id": "slg_test#1401",
@@ -11232,7 +11232,7 @@
    "off": 82863,
    "bytes": 16,
    "jp": "………にっこり。",
-   "en": ".........Smile."
+   "en": "...Smile."
   },
   {
    "id": "slg_test#1405",
@@ -11344,7 +11344,7 @@
    "off": 83677,
    "bytes": 18,
    "jp": "や、やりました～！",
-   "en": "I-I did it~!"
+   "en": "I-I did it!"
   },
   {
    "id": "slg_test#1419",
@@ -11440,7 +11440,7 @@
    "off": 84261,
    "bytes": 20,
    "jp": "最高峰到達、ですね。",
-   "en": "The highest peak... reached."
+   "en": "We have reached... the very summit."
   },
   {
    "id": "slg_test#1431",
@@ -11488,7 +11488,7 @@
    "off": 84501,
    "bytes": 22,
    "jp": "……めでたしめでたし。",
-   "en": "......And they lived happily ever after."
+   "en": "...And they lived happily ever after."
   },
   {
    "id": "slg_test#1437",
@@ -11584,7 +11584,7 @@
    "off": 85390,
    "bytes": 22,
    "jp": "落ち込んではいません！",
-   "en": "I am not depressed!"
+   "en": "I'm not feeling down at all!"
   },
   {
    "id": "slg_test#1449",
@@ -11600,7 +11600,7 @@
    "off": 85467,
    "bytes": 34,
    "jp": "今回は@n本気じゃなかったんですっ！",
-   "en": "I wasn't trying for real this time!"
+   "en": "I wasn't giving it my all this time!"
   },
   {
    "id": "slg_test#1451",
@@ -11968,7 +11968,7 @@
    "off": 88052,
    "bytes": 30,
    "jp": "こんなこと…@n私には無理です…",
-   "en": "Something like this... is impossible for me..."
+   "en": "I just can't... do something like this..."
   },
   {
    "id": "slg_test#1497",
@@ -12000,7 +12000,7 @@
    "off": 88228,
    "bytes": 42,
    "jp": "頑張ったつもりですのに…@nこんな結果です…",
-   "en": "I thought I tried my best... and yet, this result..."
+   "en": "I thought I did my best... and this is how it turned out..."
   },
   {
    "id": "slg_test#1501",
@@ -12080,7 +12080,7 @@
    "off": 88858,
    "bytes": 48,
    "jp": "私に落ち度がないとなると、@nあなたが問題ですか？",
-   "en": "If I'm not at fault, then is the problem you?"
+   "en": "If I'm not at fault, does that mean you're the problem?"
   },
   {
    "id": "slg_test#1511",
@@ -12096,7 +12096,7 @@
    "off": 88961,
    "bytes": 48,
    "jp": "私に落ち度がないとなると、@nあなたが問題ですか？",
-   "en": "If I'm not at fault, then is the problem you?"
+   "en": "If I'm not at fault, does that mean you're the problem?"
   },
   {
    "id": "slg_test#1513",
@@ -12128,7 +12128,7 @@
    "off": 89438,
    "bytes": 24,
    "jp": "どうも、納得いきません。",
-   "en": "Somehow, I'm just not convinced."
+   "en": "I simply can't accept this."
   },
   {
    "id": "slg_test#1517",
@@ -12288,7 +12288,7 @@
    "off": 90428,
    "bytes": 40,
    "jp": "おばあちゃんが@n中庸の美と言ってました！",
-   "en": "Grandma always spoke of the beauty of the golden mean!"
+   "en": "Grandma always said there's beauty in moderation!"
   },
   {
    "id": "slg_test#1537",
@@ -12368,7 +12368,7 @@
    "off": 91028,
    "bytes": 20,
    "jp": "次に期待して下さい。",
-   "en": "Please look forward to next time."
+   "en": "Please expect great things from me next time!"
   },
   {
    "id": "slg_test#1547",
@@ -12416,7 +12416,7 @@
    "off": 91420,
    "bytes": 18,
    "jp": "継続は力なりです。",
-   "en": "Persistence is power."
+   "en": "Perseverance pays off."
   },
   {
    "id": "slg_test#1553",
@@ -12768,7 +12768,7 @@
    "off": 94061,
    "bytes": 34,
    "jp": "メイドの仕事に比べれば@n楽ですよ。",
-   "en": "It's easy compared to maid work."
+   "en": "It's easy compared to my duties as a maid."
   },
   {
    "id": "slg_test#1597",
@@ -12784,7 +12784,7 @@
    "off": 94285,
    "bytes": 18,
    "jp": "うまくできました！",
-   "en": "I did it well!"
+   "en": "I did well!"
   },
   {
    "id": "slg_test#1599",
@@ -12816,7 +12816,7 @@
    "off": 94437,
    "bytes": 18,
    "jp": "前進あるのみです！",
-   "en": "Onward and forward!"
+   "en": "Onward and upward!"
   },
   {
    "id": "slg_test#1603",
@@ -12880,7 +12880,7 @@
    "off": 94907,
    "bytes": 40,
    "jp": "良い結果が出て、@nあなたも嬉しいですか？",
-   "en": "Are you happy we got a good result too?"
+   "en": "I'm happy with the result. Are you pleased too?"
   },
   {
    "id": "slg_test#1611",
@@ -12976,7 +12976,7 @@
    "off": 95573,
    "bytes": 34,
    "jp": "これぐらいは@nできて当たり前です。",
-   "en": "Being able to do this much is a given."
+   "en": "Of course I can manage this much."
   },
   {
    "id": "slg_test#1623",
@@ -13088,7 +13088,7 @@
    "off": 96323,
    "bytes": 48,
    "jp": "もう、終わりですか？@nもっと楽しみたかったです！",
-   "en": "Is it over already? I wanted to enjoy it more!"
+   "en": "Is it over already? I was having so much fun!"
   },
   {
    "id": "slg_test#1637",
@@ -13264,7 +13264,7 @@
    "off": 97823,
    "bytes": 18,
    "jp": "当然の結果ですわ。",
-   "en": "A natural result, of course."
+   "en": "Just as I expected, of course."
   },
   {
    "id": "slg_test#1659",
@@ -13664,7 +13664,7 @@
    "off": 100715,
    "bytes": 38,
    "jp": "自分のこと、@nちょっと尊敬しています。",
-   "en": "I respect myself a little."
+   "en": "I'm a little impressed with myself."
   },
   {
    "id": "slg_test#1709",
@@ -13712,7 +13712,7 @@
    "off": 100997,
    "bytes": 34,
    "jp": "これなら、@n明日も頑張れそうです！",
-   "en": "With this, I think I can do my best tomorrow too!"
+   "en": "Now I feel ready to give it my all tomorrow too!"
   },
   {
    "id": "slg_test#1715",
@@ -13984,7 +13984,7 @@
    "off": 103251,
    "bytes": 24,
    "jp": "駄目なモンは駄目なんだ。",
-   "en": "No good is no good."
+   "en": "If I stink at it, I stink at it."
   },
   {
    "id": "slg_test#1749",
@@ -14032,7 +14032,7 @@
    "off": 103633,
    "bytes": 18,
    "jp": "次に期待してくれ。",
-   "en": "Look forward to next time."
+   "en": "Just wait till next time."
   },
   {
    "id": "slg_test#1755",
@@ -14224,7 +14224,7 @@
    "off": 104889,
    "bytes": 18,
    "jp": "わ、悪かった……。",
-   "en": "S-sorry......"
+   "en": "S-sorry..."
   },
   {
    "id": "slg_test#1779",
@@ -14384,7 +14384,7 @@
    "off": 105888,
    "bytes": 38,
    "jp": "人は失敗をして@n前に進む生き物なんだ！",
-   "en": "People are creatures who move forward by failin'!"
+   "en": "That's how people get ahead in life! By messin' up!"
   },
   {
    "id": "slg_test#1799",
@@ -14480,7 +14480,7 @@
    "off": 106736,
    "bytes": 28,
    "jp": "こんなんじゃ、満足できねー。",
-   "en": "I can't be satisfied with this."
+   "en": "I'm not settling for this."
   },
   {
    "id": "slg_test#1811",
@@ -14672,7 +14672,7 @@
    "off": 108008,
    "bytes": 34,
    "jp": "期待に答えられなくて@n悪かったな。",
-   "en": "Sorry I couldn't live up to yer expectations."
+   "en": "Sorry I let you down."
   },
   {
    "id": "slg_test#1835",
@@ -14864,7 +14864,7 @@
    "off": 109316,
    "bytes": 18,
    "jp": "へへっ、軽い軽い！",
-   "en": "Heh, easy-peasy!"
+   "en": "Heh. No sweat!"
   },
   {
    "id": "slg_test#1859",
@@ -14992,7 +14992,7 @@
    "off": 110455,
    "bytes": 32,
    "jp": "ま、まぁ…。@n当然の結果だよな！",
-   "en": "W-well... That's the obvious result, yeah!"
+   "en": "W-well... Of course I pulled it off!"
   },
   {
    "id": "slg_test#1875",
@@ -15216,7 +15216,7 @@
    "off": 111941,
    "bytes": 46,
    "jp": "やればやっただけの@n結果が出るのは当然だよな。",
-   "en": "Course you get results as big as the effort you put in."
+   "en": "Of course you get out what you put in, right?"
   },
   {
    "id": "slg_test#1903",
@@ -15312,7 +15312,7 @@
    "off": 112615,
    "bytes": 44,
    "jp": "誉められるようなことは@nしてねーと思うけど？",
-   "en": "Don't think I did anything worth praising, though?"
+   "en": "I didn't do anything worth praising, did I?"
   },
   {
    "id": "slg_test#1915",
@@ -15360,7 +15360,7 @@
    "off": 112887,
    "bytes": 46,
    "jp": "これで満足するほど@n器のちっちぇ男じゃねーよ。",
-   "en": "I ain't some small-time guy who's satisfied with this."
+   "en": "Settle for this? Just how small a man do you think I am?!"
   },
   {
    "id": "slg_test#1921",
@@ -15408,7 +15408,7 @@
    "off": 113313,
    "bytes": 12,
    "jp": "楽勝、楽勝！",
-   "en": "Easy win, easy win!"
+   "en": "Too easy! Way too easy!"
   },
   {
    "id": "slg_test#1927",
@@ -15600,7 +15600,7 @@
    "off": 114809,
    "bytes": 36,
    "jp": "普通にやっただけ@nだったんだけどな。",
-   "en": "And I was just doing it normally, too."
+   "en": "And I was just doing what I always do, too."
   },
   {
    "id": "slg_test#1951",
@@ -15888,7 +15888,7 @@
    "off": 116813,
    "bytes": 34,
    "jp": "オレが出来ねぇ奴だと@n思ってたか？",
-   "en": "Did you think I was some guy who couldn't do anything?"
+   "en": "What, you thought I was useless?"
   },
   {
    "id": "slg_test#1987",
@@ -16112,7 +16112,7 @@
    "off": 118383,
    "bytes": 22,
    "jp": "誰かに自慢してぇなー。",
-   "en": "I wanna brag to somebody~"
+   "en": "Man, I wanna brag to somebody!"
   },
   {
    "id": "slg_test#2015",
@@ -16256,7 +16256,7 @@
    "off": 119667,
    "bytes": 24,
    "jp": "まだまだ次があるわよっ。",
-   "en": "There's always a next time!"
+   "en": "There's always next time!"
   },
   {
    "id": "slg_test#2033",
@@ -16448,7 +16448,7 @@
    "off": 120899,
    "bytes": 24,
    "jp": "…素直に負けを認めるわ。",
-   "en": "...I'll admit defeat gracefully."
+   "en": "...Okay, I admit it. I lost."
   },
   {
    "id": "slg_test#2057",
@@ -16496,7 +16496,7 @@
    "off": 121130,
    "bytes": 24,
    "jp": "帰って反省会しなくちゃ。",
-   "en": "I have to go home and hold a review session."
+   "en": "I'll have to go over what went wrong when I get home."
   },
   {
    "id": "slg_test#2063",
@@ -16720,7 +16720,7 @@
    "off": 122896,
    "bytes": 30,
    "jp": "なんで中途半端なのかなーっ！？",
-   "en": "Why am I always so middling?!"
+   "en": "Why am I always so average?!"
   },
   {
    "id": "slg_test#2091",
@@ -16752,7 +16752,7 @@
    "off": 123060,
    "bytes": 24,
    "jp": "もう少しだったのに～っ！",
-   "en": "I was so close~!"
+   "en": "But I was sooo close!"
   },
   {
    "id": "slg_test#2095",
@@ -17040,7 +17040,7 @@
    "off": 124966,
    "bytes": 42,
    "jp": "最後に気を緩めたのが@n致命的だったかな…。",
-   "en": "Letting my guard down at the end was fatal, I guess..."
+   "en": "I guess letting my guard down at the end cost me the win..."
   },
   {
    "id": "slg_test#2131",
@@ -17200,7 +17200,7 @@
    "off": 126112,
    "bytes": 28,
    "jp": "これがハムスターの限界かな？",
-   "en": "Is this the limit of the Hamster?"
+   "en": "Is that all this Hamster can do?"
   },
   {
    "id": "slg_test#2151",
@@ -17360,7 +17360,7 @@
    "off": 127277,
    "bytes": 30,
    "jp": "お金持ちなんて目じゃないわよ！",
-   "en": "Rich girls are nothing to me!"
+   "en": "Rich girls are no match for me!"
   },
   {
    "id": "slg_test#2171",
@@ -17424,7 +17424,7 @@
    "off": 127727,
    "bytes": 26,
    "jp": "かなりいい線いってたかな？",
-   "en": "I was pretty much on target, maybe?"
+   "en": "I did pretty well, don't you think?"
   },
   {
    "id": "slg_test#2179",
@@ -17552,7 +17552,7 @@
    "off": 128527,
    "bytes": 34,
    "jp": "これで君にも@n誉めてもらえるかな？",
-   "en": "Will you praise me now, maybe?"
+   "en": "Maybe now you'll tell me I did a good job?"
   },
   {
    "id": "slg_test#2195",
@@ -17600,7 +17600,7 @@
    "off": 128903,
    "bytes": 24,
    "jp": "日頃の努力が実ったかな。",
-   "en": "I guess my everyday effort paid off."
+   "en": "I guess all that hard work finally paid off."
   },
   {
    "id": "slg_test#2201",
@@ -17680,7 +17680,7 @@
    "off": 129433,
    "bytes": 26,
    "jp": "君のおかげで頑張れたわよ。",
-   "en": "You're the reason I could try so hard."
+   "en": "Thanks to you, I could give it my all!"
   },
   {
    "id": "slg_test#2211",
@@ -17936,7 +17936,7 @@
    "off": 131269,
    "bytes": 28,
    "jp": "ふふんっ、こんなものかなっ。",
-   "en": "Hmhm, that's about right."
+   "en": "Hehe! That's about right, I'd say!"
   },
   {
    "id": "slg_test#2243",
@@ -18096,7 +18096,7 @@
    "off": 132409,
    "bytes": 46,
    "jp": "な、何だか私…@n顔が緩みきっちゃってるかなっ？",
-   "en": "I-is my face... all goofy and grinning right now?"
+   "en": "A-am I... grinning from ear to ear?"
   },
   {
    "id": "slg_test#2263",
@@ -18272,7 +18272,7 @@
    "off": 133691,
    "bytes": 48,
    "jp": "やっぱり…君がいてくれたから@n頑張れたのかなっ？",
-   "en": "Maybe... I could try so hard because you were there?"
+   "en": "Maybe... having you there helped me give it my all?"
   },
   {
    "id": "slg_test#2285",
@@ -18304,7 +18304,7 @@
    "off": 133901,
    "bytes": 48,
    "jp": "君に応援してもらったから@n結果が出せたのかな…？",
-   "en": "Did I get results because you cheered for me...?"
+   "en": "Maybe I did so well because you cheered me on...?"
   },
   {
    "id": "slg_test#2289",
@@ -18432,7 +18432,7 @@
    "off": 134781,
    "bytes": 42,
    "jp": "私の中のハムスターが@n頑張ってくれたかな。",
-   "en": "I guess the Hamster inside me did her best."
+   "en": "Guess my inner Hamster gave it her all."
   },
   {
    "id": "slg_test#2305",
@@ -18576,7 +18576,7 @@
    "off": 136052,
    "bytes": 24,
    "jp": "今はダメでも明日がある♪",
-   "en": "Bad today, but there's always tomorrow♪"
+   "en": "Today was a bust, but there's always tomorrow♪"
   },
   {
    "id": "slg_test#2323",
@@ -18608,7 +18608,7 @@
    "off": 136206,
    "bytes": 28,
    "jp": "うそ～、@n今のダメなんだ～。",
-   "en": "No way~ That didn't count~?"
+   "en": "No way~ That wasn't good enough~?"
   },
   {
    "id": "slg_test#2327",
@@ -18736,7 +18736,7 @@
    "off": 137142,
    "bytes": 34,
    "jp": "ダメならダメで@nしかたない、っと。",
-   "en": "If it's no good, it's no good. Oh well, there we go."
+   "en": "If it didn't work, it didn't work. Oh well~"
   },
   {
    "id": "slg_test#2343",
@@ -19040,7 +19040,7 @@
    "off": 139196,
    "bytes": 20,
    "jp": "うわぁ、中途半端～。",
-   "en": "Waah, so middling~"
+   "en": "Aww, that was so blah~"
   },
   {
    "id": "slg_test#2381",
@@ -19264,7 +19264,7 @@
    "off": 140650,
    "bytes": 38,
    "jp": "期待に応えて、@n次はもっと頑張るよ～♪",
-   "en": "I'll live up to your hopes and try harder next time~♪"
+   "en": "I'll try even harder next time! I won't let you down~♪"
   },
   {
    "id": "slg_test#2409",
@@ -19280,7 +19280,7 @@
    "off": 140742,
    "bytes": 18,
    "jp": "何だか半端だね～。",
-   "en": "That was kinda halfway~"
+   "en": "That was kinda so-so, huh~"
   },
   {
    "id": "slg_test#2411",
@@ -19344,7 +19344,7 @@
    "off": 141196,
    "bytes": 34,
    "jp": "なんだか@n煮え切らない感じだねー。",
-   "en": "It feels kinda wishy-washy~"
+   "en": "I dunno how to feel about that one~"
   },
   {
    "id": "slg_test#2419",
@@ -19632,7 +19632,7 @@
    "off": 143329,
    "bytes": 32,
    "jp": "褒められると@n恥ずかしいってば！",
-   "en": "Getting praised is embarrassing, I'm telling you!"
+   "en": "I get embarrassed when you praise me, okay?!"
   },
   {
    "id": "slg_test#2455",
@@ -19664,7 +19664,7 @@
    "off": 143493,
    "bytes": 26,
    "jp": "今回はうで試しってことで。",
-   "en": "Let's call this one a warm-up."
+   "en": "Let's call that a little test of my skills."
   },
   {
    "id": "slg_test#2459",
@@ -19936,7 +19936,7 @@
    "off": 145343,
    "bytes": 38,
    "jp": "褒められるのは@nうれしいんだけどねー。",
-   "en": "I'm happy to be praised, but still~"
+   "en": "I love getting compliments, but still~"
   },
   {
    "id": "slg_test#2493",
@@ -20128,7 +20128,7 @@
    "off": 146619,
    "bytes": 24,
    "jp": "なんだか物足りないな～。",
-   "en": "Something feels kinda lacking~"
+   "en": "I kinda wanted more than that~"
   },
   {
    "id": "slg_test#2517",
@@ -20416,7 +20416,7 @@
    "off": 148843,
    "bytes": 66,
    "jp": "期待には応えられたかな～？@n…完璧だって？@nにゃはは、ありがと～♪",
-   "en": "Did I live up to your hopes~? ...Perfect? Nyahaha, thanks~♪"
+   "en": "Did I live up to your expectations~? ...Perfect? Nyahaha, thanks~♪"
   },
   {
    "id": "slg_test#2553",
@@ -20512,7 +20512,7 @@
    "off": 149529,
    "bytes": 64,
    "jp": "前より簡単になってるね～。@n…そんなはずはないって？@n…………？",
-   "en": "It's gotten easier than before~ ...That can't be true, you say? ...?"
+   "en": "It's gotten easier~ ...You mean there's no way it has? ...?"
   },
   {
    "id": "slg_test#2565",
@@ -20720,7 +20720,7 @@
    "off": 150961,
    "bytes": 56,
    "jp": "感動の名場面だったでしょ～？@nあ、撮影しとけばよかった！",
-   "en": "That was a touching big moment, right~? Aw, I should've filmed it!"
+   "en": "That was a real tearjerker, right~? Oh, I should've filmed it!"
   },
   {
    "id": "slg_test#2591",
@@ -20960,7 +20960,7 @@
    "off": 153172,
    "bytes": 28,
    "jp": "次はぶっ倒れる覚悟でやる…。",
-   "en": "Next time I'll go at it ready to collapse..."
+   "en": "Next time I'll go till I drop..."
   },
   {
    "id": "slg_test#2621",
@@ -20976,7 +20976,7 @@
    "off": 153255,
    "bytes": 48,
    "jp": "実は…かなり寝不足だったのよ。@n情けないわね…。",
-   "en": "Truth is... I was badly short on sleep. How pathetic..."
+   "en": "Truth is... I barely got any sleep. How pathetic..."
   },
   {
    "id": "slg_test#2623",
@@ -21264,7 +21264,7 @@
    "off": 155510,
    "bytes": 46,
    "jp": "ため息は禁止！@n口から金運がドロドロ～。@nね？",
-   "en": "No sighing! Your money luck oozes right out your mouth. See?"
+   "en": "No sighing! See? That's your luck with money oozing out of your mouth!"
   },
   {
    "id": "slg_test#2659",
@@ -21504,7 +21504,7 @@
    "off": 157444,
    "bytes": 26,
    "jp": "結果はトントンってとこか！",
-   "en": "Guess the result's about break-even!"
+   "en": "Guess we just about broke even!"
   },
   {
    "id": "slg_test#2689",
@@ -21520,7 +21520,7 @@
    "off": 157660,
    "bytes": 42,
    "jp": "悪くはなかった…けど。@n…なんでもないわ。",
-   "en": "It wasn't bad... but. ...Never mind."
+   "en": "It wasn't bad, but... Never mind."
   },
   {
    "id": "slg_test#2691",
@@ -21696,7 +21696,7 @@
    "off": 158828,
    "bytes": 22,
    "jp": "予想の範囲内の結果ね。",
-   "en": "A result within expectations."
+   "en": "Pretty much what I expected."
   },
   {
    "id": "slg_test#2713",
@@ -21760,7 +21760,7 @@
    "off": 159324,
    "bytes": 44,
    "jp": "その顔は満足？　…不満？@nわかんないなぁ…。",
-   "en": "Is that face satisfied? ...Unhappy? I can't tell..."
+   "en": "Is that a happy face? ...An unhappy one? I can't tell..."
   },
   {
    "id": "slg_test#2721",
@@ -21808,7 +21808,7 @@
    "off": 159744,
    "bytes": 40,
    "jp": "上中下の中くらい？@n赤黄青なら黄色だわ！",
-   "en": "Middle of high, mid and low? On a traffic light, that's yellow!"
+   "en": "High, middle or low? Right in the middle! On a traffic light, I'd be yellow!"
   },
   {
    "id": "slg_test#2727",
@@ -21856,7 +21856,7 @@
    "off": 160024,
    "bytes": 30,
    "jp": "ソースせんべぇ３０枚ってとこ？",
-   "en": "About thirty sauce crackers' worth?"
+   "en": "About thirty sauce-flavored rice crackers' worth?"
   },
   {
    "id": "slg_test#2733",
@@ -22016,7 +22016,7 @@
    "off": 161469,
    "bytes": 24,
    "jp": "ふーっ！　久々の達成感！",
-   "en": "Whew! First sense of accomplishment in ages!"
+   "en": "Whew! Haven't felt this accomplished in ages!"
   },
   {
    "id": "slg_test#2753",
@@ -22160,7 +22160,7 @@
    "off": 162439,
    "bytes": 50,
    "jp": "はぁはぁ…調子いいから。@nもう少し続けなきゃね…。",
-   "en": "Pant, pant... I'm on a roll. I have to keep going a bit more..."
+   "en": "Pant, pant... I'm on a roll. Gotta keep going a little longer..."
   },
   {
    "id": "slg_test#2771",
@@ -22176,7 +22176,7 @@
    "off": 162545,
    "bytes": 42,
    "jp": "今日の努力は必ず、@n明日につながるはず…。",
-   "en": "Today's effort is bound to lead to tomorrow..."
+   "en": "Today's hard work is bound to pay off tomorrow..."
   },
   {
    "id": "slg_test#2773",
@@ -22368,7 +22368,7 @@
    "off": 164047,
    "bytes": 48,
    "jp": "よくやったぞ、私！@nほらー、アンタもほめてよぉ！",
-   "en": "Nice job, me! C'mon, you praise me too!"
+   "en": "Nice job, me! C'mon, how about a little praise from you, too?!"
   },
   {
    "id": "slg_test#2797",
@@ -22400,7 +22400,7 @@
    "off": 164383,
    "bytes": 36,
    "jp": "枝豆一気飲みくらい@n頑張ったかんね！",
-   "en": "I tried as hard as chugging a whole bowl of edamame!"
+   "en": "I worked my butt off! Ever tried chugging a whole bowl of edamame?!"
   },
   {
    "id": "slg_test#2801",
@@ -22464,7 +22464,7 @@
    "off": 164785,
    "bytes": 34,
    "jp": "結果と汗臭さは比例する！@nうげ～。",
-   "en": "Results are proportional to how sweaty you smell! Blegh~."
+   "en": "The more I stink, the better I do! Blegh!"
   },
   {
    "id": "slg_test#2809",
@@ -22528,7 +22528,7 @@
    "off": 165513,
    "bytes": 48,
    "jp": "はぁっ…はぁっ…！@nだ、誰が頑張ってるってのよ！",
-   "en": "Huff... huff...! Wh-who says I'm trying hard?!"
+   "en": "Huff... Huff...! Wh-who says I'm trying hard?!"
   },
   {
    "id": "slg_test#2817",
@@ -22544,7 +22544,7 @@
    "off": 165617,
    "bytes": 56,
    "jp": "マジで優勝しちゃうかも…？@nあっ…最初から余裕だけどね！",
-   "en": "I might seriously win the contest...? Oh-- Not that it wasn't easy from the start!"
+   "en": "I might actually win this...? Oh! I mean, I had it in the bag all along!"
   },
   {
    "id": "slg_test#2819",
@@ -22576,7 +22576,7 @@
    "off": 165977,
    "bytes": 38,
    "jp": "き、キタアアアアアア！@n神　降　臨！！",
-   "en": "I-IT'S HEEERE! The GOD has DESCENDED!!"
+   "en": "I-IT'S HEEEERE! A GOD HAS DESCENDED!!"
   },
   {
    "id": "slg_test#2823",
@@ -22752,7 +22752,7 @@
    "off": 167209,
    "bytes": 50,
    "jp": "アンタのやり方は間違ってない。@nこの私が証になる！",
-   "en": "Your methods aren't wrong. I'll be the proof!"
+   "en": "Your training works. I'm living proof!"
   },
   {
    "id": "slg_test#2845",
@@ -22784,7 +22784,7 @@
    "off": 167549,
    "bytes": 58,
    "jp": "私にここまでやらせるとは…。@n…アンタって理解不可能だわ。",
-   "en": "To make me go this far... You're beyond my understanding."
+   "en": "You got ME to work that hard... I just don't get you."
   },
   {
    "id": "slg_test#2849",
@@ -22816,7 +22816,7 @@
    "off": 167741,
    "bytes": 42,
    "jp": "よくできていたでしょ？@nすべて、計算通り。",
-   "en": "That went well, didn't it? All according to calculation."
+   "en": "Pretty good, huh? All according to plan."
   },
   {
    "id": "slg_test#2853",
@@ -22880,7 +22880,7 @@
    "off": 168321,
    "bytes": 42,
    "jp": "できたー！@nすっごく上手にできちゃったー！",
-   "en": "I did it! I did it super duper well!"
+   "en": "I did it! I absolutely nailed it!"
   },
   {
    "id": "slg_test#2861",
@@ -23152,7 +23152,7 @@
    "off": 170748,
    "bytes": 24,
    "jp": "今度こそ、がんばります！",
-   "en": "This time, I'll do my best!"
+   "en": "Next time I'll do my best!"
   },
   {
    "id": "slg_test#2895",
@@ -23360,7 +23360,7 @@
    "off": 172329,
    "bytes": 28,
    "jp": "もっと、コツをつかまないと。",
-   "en": "I need to get the hang of it more."
+   "en": "I still need to get the hang of this."
   },
   {
    "id": "slg_test#2921",
@@ -23552,7 +23552,7 @@
    "off": 173857,
    "bytes": 62,
    "jp": "何が悪いんでしょうか…？@n……そうか！@n僕が悪いんですね……。",
-   "en": "What's going wrong...? ...I see! It's me who's wrong, isn't it..."
+   "en": "What's the problem...? ...Oh! I'm the problem, aren't I..."
   },
   {
    "id": "slg_test#2945",
@@ -23696,7 +23696,7 @@
    "off": 175104,
    "bytes": 42,
    "jp": "ここで満足するような@n僕ではありませんよ！",
-   "en": "I'm not the type to be satisfied here!"
+   "en": "I'm not one to settle for a result like this!"
   },
   {
    "id": "slg_test#2963",
@@ -23728,7 +23728,7 @@
    "off": 175446,
    "bytes": 48,
    "jp": "悪くはないけど、@n何とも煮え切らない結果ですね。",
-   "en": "It's not bad, but it's a really wishy-washy result."
+   "en": "It's not bad, but I don't quite know what to make of it."
   },
   {
    "id": "slg_test#2967",
@@ -23856,7 +23856,7 @@
    "off": 176422,
    "bytes": 60,
    "jp": "普通の事が、@n普通にできるようになる。@nこれも大切ですよね！",
-   "en": "Getting to where you can do ordinary things ordinarily. That matters too!"
+   "en": "Getting the basics down until they come naturally matters, too!"
   },
   {
    "id": "slg_test#2983",
@@ -23936,7 +23936,7 @@
    "off": 177092,
    "bytes": 40,
    "jp": "上達の糸口は、@n見つけられた気がします！",
-   "en": "I feel like I've found a clue to improving!"
+   "en": "I think I've figured out how I can improve!"
   },
   {
    "id": "slg_test#2993",
@@ -23968,7 +23968,7 @@
    "off": 177324,
    "bytes": 62,
    "jp": "高い望みを持てば、@n絶対にそこへ近づいて行ける@nはずです……！",
-   "en": "If I aim high, I'm sure to get closer to it...!"
+   "en": "If I aim high, I'm sure to get closer to my goal...!"
   },
   {
    "id": "slg_test#2997",
@@ -24064,7 +24064,7 @@
    "off": 178126,
    "bytes": 38,
    "jp": "これ以上の力、@n僕に出せるのかな……。",
-   "en": "I wonder if I can put out any more than this..."
+   "en": "I wonder if I have any more in me..."
   },
   {
    "id": "slg_test#3009",
@@ -24112,7 +24112,7 @@
    "off": 178562,
    "bytes": 74,
    "jp": "ノット・サティスファイト！@nまだ、パンク魂が足りてない@nみたいですね……！",
-   "en": "Not satisfied! Looks like my punk spirit still isn't enough...!"
+   "en": "NOT SATISFIED! ...I suppose I'm still not punk enough!"
   },
   {
    "id": "slg_test#3015",
@@ -24128,7 +24128,7 @@
    "off": 178702,
    "bytes": 38,
    "jp": "普通に、普通の結果が@n出ましたね……。",
-   "en": "An ordinary result, ordinarily..."
+   "en": "Well... that was about as average as average gets."
   },
   {
    "id": "slg_test#3017",
@@ -24288,7 +24288,7 @@
    "off": 180071,
    "bytes": 28,
    "jp": "僕、成長して来たみたいです！",
-   "en": "It looks like I've been growing!"
+   "en": "I think I'm getting better at this!"
   },
   {
    "id": "slg_test#3037",
@@ -24400,7 +24400,7 @@
    "off": 181043,
    "bytes": 50,
    "jp": "どうですか！　これで、@nあなたの顔も立ちましたか？",
-   "en": "How's that! Have I saved face for you now?"
+   "en": "How's that? Did I do you proud?"
   },
   {
    "id": "slg_test#3051",
@@ -24672,7 +24672,7 @@
    "off": 183031,
    "bytes": 36,
    "jp": "この調子で、@nどんどん行きましょう！",
-   "en": "Let's keep this pace and keep on going!"
+   "en": "Let's keep up the good work!"
   },
   {
    "id": "slg_test#3085",
@@ -24784,7 +24784,7 @@
    "off": 184205,
    "bytes": 42,
    "jp": "これは、あなたとつかみ取った@n勝利ですね！",
-   "en": "This is a victory we grabbed together!"
+   "en": "We earned this victory together!"
   },
   {
    "id": "slg_test#3099",
@@ -24832,7 +24832,7 @@
    "off": 184521,
    "bytes": 66,
    "jp": "もう一つ上の評価が@nあったとしても、@n今なら取れる気がしますよ…！",
-   "en": "Even if there were an even higher rating, I feel like I could get it right now...!"
+   "en": "If there were a higher rating, I think I could get it right now...!"
   },
   {
    "id": "slg_test#3105",
@@ -24864,7 +24864,7 @@
    "off": 184753,
    "bytes": 50,
    "jp": "あなたに教えてもらった事を@nすべて出し切りました！",
-   "en": "I gave it everything you taught me!"
+   "en": "I put everything you taught me into practice!"
   },
   {
    "id": "slg_test#3109",
@@ -24880,7 +24880,7 @@
    "off": 185003,
    "bytes": 18,
    "jp": "完璧♪　でしたね！",
-   "en": "That was perfect♪ wasn't it!"
+   "en": "That was perfect, wasn't it?♪"
   },
   {
    "id": "slg_test#3111",
@@ -25056,7 +25056,7 @@
    "off": 186347,
    "bytes": 44,
    "jp": "つらかった記憶も、@n吹き飛んでしまいました！",
-   "en": "All my painful memories have been blown away!"
+   "en": "I've forgotten all about the hard times!"
   },
   {
    "id": "slg_test#3133",
@@ -25072,7 +25072,7 @@
    "off": 186591,
    "bytes": 48,
    "jp": "すべての良い要素が、@nうまく合致したようですね。",
-   "en": "It seems all the good elements came together nicely."
+   "en": "It seems everything fell into place perfectly."
   },
   {
    "id": "slg_test#3135",
@@ -25136,7 +25136,7 @@
    "off": 187047,
    "bytes": 44,
    "jp": "これは才能ではありません。@n努力の勝利です！",
-   "en": "This isn't talent. It's a victory of hard work!"
+   "en": "Talent had nothing to do with it. Hard work won the day!"
   },
   {
    "id": "slg_test#3143",
@@ -25296,7 +25296,7 @@
    "off": 188455,
    "bytes": 46,
    "jp": "すべてが@n僕の掌の中で@n踊っていましたよ……！",
-   "en": "Everything was dancing in the palm of my hand...!"
+   "en": "I had everything dancing to my tune...!"
   },
   {
    "id": "slg_test#3163",
@@ -25328,7 +25328,7 @@
    "off": 188669,
    "bytes": 42,
    "jp": "最強とは、@n僕のためにある言葉なんですね！",
-   "en": "So \"the strongest\" is a word that exists just for me!"
+   "en": "It's as if they coined the phrase \"the strongest\" just for me!"
   },
   {
    "id": "slg_test#3167",
@@ -25344,7 +25344,7 @@
    "off": 188777,
    "bytes": 50,
    "jp": "すごーい！@n本当の僕、デビュー！@nって感じですよ！",
-   "en": "Amazing! It's like the real me is making my debut!"
+   "en": "Amazing! It's like... the grand debut of the real me!"
   }
  ]
 }

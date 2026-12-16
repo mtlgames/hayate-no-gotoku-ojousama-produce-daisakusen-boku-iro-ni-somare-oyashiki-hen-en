@@ -16,7 +16,7 @@
    "off": 5122,
    "bytes": 88,
    "jp": "レンタルビデオショップでは@n色んな属性のビデオを借りると@nコンテストで戦いやすいですよ。",
-   "en": "At the rental video shop, renting videos of many types makes contests easier."
+   "en": "Try renting videos of different types. It'll make contests easier!"
   },
   {
    "id": "sys_uranai#0003",
@@ -168,7 +168,7 @@
    "off": 7491,
    "bytes": 66,
    "jp": "対戦相手の@n獲得ファン数を見れば、@nどの属性が強いか分かりますよ。",
-   "en": "Look at how many fans your opponent has won, and you'll see which type is strong."
+   "en": "Your opponent's fan totals will tell you which type they're strongest in."
   },
   {
    "id": "sys_uranai#0022",
@@ -208,7 +208,7 @@
    "off": 8116,
    "bytes": 58,
    "jp": "最初から使うことができる@nキャラ固有アピールは@n１つだけ！",
-   "en": "At the start, you can only use one Signature Appeal!"
+   "en": "At first, there's only one Signature Appeal available!"
   },
   {
    "id": "sys_uranai#0027",
@@ -272,7 +272,7 @@
    "off": 9114,
    "bytes": 74,
    "jp": "コンテストに出発する前に@n必ずアピールをチェックです。@n執事の基本ですよ。",
-   "en": "Always check your appeals before setting off to the contest. That's butler basics!"
+   "en": "Always check your appeals before leaving for the contest. That's Butler 101!"
   },
   {
    "id": "sys_uranai#0035",
@@ -304,7 +304,7 @@
    "off": 9478,
    "bytes": 58,
    "jp": "人は、いつか@n旅立たなくちゃいけない日が@n来るんです……。",
-   "en": "Someday, the day comes when we all must set out on our own journey..."
+   "en": "Sooner or later, we all have to set out on our own..."
   },
   {
    "id": "sys_uranai#0039",
@@ -344,7 +344,7 @@
    "off": 9883,
    "bytes": 62,
    "jp": "朝、ちゃんと太陽を浴びて、@n体内時計を@nリセットしましょうね。",
-   "en": "Soak up the sun properly in the morning to reset your body clock."
+   "en": "Let's get some morning sun to reset our body clocks!"
   },
   {
    "id": "sys_uranai#0044",
@@ -360,7 +360,7 @@
    "off": 10045,
    "bytes": 64,
    "jp": "緑茶も紅茶も、@n元はみんな同じお茶葉なんです。不思議ですよね～。",
-   "en": "Green tea and black tea both come from the same tea leaves. Isn't that amazing~?"
+   "en": "Green and black tea come from the same leaves. Isn't that amazing?"
   },
   {
    "id": "sys_uranai#0046",
@@ -368,7 +368,7 @@
    "off": 10136,
    "bytes": 76,
    "jp": "たまには起床時間を気にせず@n眠るのもいいですよね。@n…と思ったら夕方でした。",
-   "en": "Now and then it's nice to sleep without minding when you wake up. ...Then it's evening."
+   "en": "It's nice to sleep in once in a while, isn't it? ...Oh. It's evening."
   },
   {
    "id": "sys_uranai#0047",
@@ -376,7 +376,7 @@
    "off": 10239,
    "bytes": 68,
    "jp": "マジメに地道にコツコツと。@n正直者が最後は勝つんです。@n……たぶん。",
-   "en": "Be honest and diligent, step by step. The honest one wins in the end. ...Probably."
+   "en": "Slow and steady, now. Honesty always wins in the end. ...Probably."
   },
   {
    "id": "sys_uranai#0048",
@@ -448,7 +448,7 @@
    "off": 11042,
    "bytes": 72,
    "jp": "たまには世の中の@nしがらみから抜け出して、@nドットで打たれてみませんか？",
-   "en": "Why not break free of the world's ties for once and get drawn in pixels?"
+   "en": "Why not leave your cares behind for once and let someone draw you in pixels?"
   },
   {
    "id": "sys_uranai#0057",
@@ -504,7 +504,7 @@
    "off": 11631,
    "bytes": 80,
    "jp": "マヨかけない派の人の@nお好み焼きにマヨかけちゃうと色々と取り返しがつきませんよ。",
-   "en": "Put mayo on the okonomiyaki of someone who doesn't take mayo, and there's no taking it back."
+   "en": "No mayo on the okonomiyaki means NO mayo. Some things can't be undone."
   },
   {
    "id": "sys_uranai#0064",
@@ -536,7 +536,7 @@
    "off": 12005,
    "bytes": 74,
    "jp": "僕に何でも聞いてくださいね！@nこう見えて、あなたよりも@n先輩執事ですから！",
-   "en": "Ask me anything! I may not look it, but I'm your senior as a butler!"
+   "en": "Ask me anything! Believe it or not, I've been a butler longer than you have!"
   },
   {
    "id": "sys_uranai#0068",
@@ -560,7 +560,7 @@
    "off": 12284,
    "bytes": 74,
    "jp": "知っていますか？@n美味しい紅茶を入れる時は、@n１００度のお湯が最適ですよ。",
-   "en": "Did you know? Water at 100 degrees is best for brewing delicious black tea."
+   "en": "Did you know? For the best black tea, use water at 100 degrees Celsius."
   },
   {
    "id": "sys_uranai#0071",
@@ -712,7 +712,7 @@
    "off": 14011,
    "bytes": 72,
    "jp": "執事人生をまっとうしたければ@nヒナギクさんに@n高いところの話はダメです！",
-   "en": "To live out your butler career, never mention high places to Hinagiku-san!"
+   "en": "If you want to survive as a butler, never mention heights to Hinagiku-san!"
   },
   {
    "id": "sys_uranai#0090",
@@ -720,7 +720,7 @@
    "off": 14130,
    "bytes": 76,
    "jp": "咲夜さんが来た時は@n窓ガラスが割れる可能性が@n高いです。　注意してください。",
-   "en": "When Sakuya-san visits, odds are high a window gets broken. Please be careful."
+   "en": "When Sakuya-san visits, there's a good chance a window will break. Do be careful!"
   },
   {
    "id": "sys_uranai#0091",
@@ -752,7 +752,7 @@
    "off": 14612,
    "bytes": 66,
    "jp": "西沢さんって@n普通に面白い人ですよね。@nもちろんいい意味で、です。",
-   "en": "Nishizawa-san is a funny person in a normal way, isn't she? In a good way, of course."
+   "en": "Nishizawa-san's just plain funny, isn't she? I mean \"plain\" in a good way!"
   },
   {
    "id": "sys_uranai#0095",
@@ -792,7 +792,7 @@
    "off": 15153,
    "bytes": 84,
    "jp": "ロマンスグレーだからって@nなめてちゃいけません。伊達に@n三千院家の執事じゃないです。",
-   "en": "Don't take him lightly for his gray hair. He's not the Sanzenin butler for nothing."
+   "en": "Don't underestimate that silver fox. He's a Sanzenin butler for a reason."
   },
   {
    "id": "sys_uranai#0100",
@@ -800,7 +800,7 @@
    "off": 15264,
    "bytes": 90,
    "jp": "…瀬川さんの所の執事の１人が@nちょろちょろしてるようですね…見つけたら叩き出してください。",
-   "en": "...A Segawa butler seems to be sneaking around... If you find him, throw him out."
+   "en": "...One of Segawa-san's butlers is lurking... Throw him out if you see him."
   },
   {
    "id": "sys_uranai#0101",
@@ -856,7 +856,7 @@
    "off": 15959,
    "bytes": 68,
    "jp": "下田温泉の泉質は、@n単純泉が３つと、@n強アルカリ性単純泉が１つです。",
-   "en": "The Shimoda hot springs have three simple springs and one strong alkaline one."
+   "en": "Shimoda has four simple hot springs. One is highly alkaline."
   },
   {
    "id": "sys_uranai#0108",
@@ -872,7 +872,7 @@
    "off": 16133,
    "bytes": 54,
    "jp": "神様はいるのかって？@n自称の人なら@n知ってますけど…。",
-   "en": "Whether God exists? Well, I know someone who claims to be one..."
+   "en": "Is there a god, you ask? Well, I know someone who claims to be one..."
   },
   {
    "id": "sys_uranai#0110",
@@ -1024,7 +1024,7 @@
    "off": 17816,
    "bytes": 60,
    "jp": "マリアさんって白百合って@n感じですよね！@n高嶺の花というか…",
-   "en": "Maria-san is like a white lily, isn't she! A flower on a high peak, out of reach..."
+   "en": "Maria-san reminds me of a white lily! So lovely, but so far out of reach..."
   },
   {
    "id": "sys_uranai#0129",
@@ -1144,7 +1144,7 @@
    "off": 19405,
    "bytes": 82,
    "jp": "お嬢様をツンデレにしたいのに、他の性格になる時は、@nかしこさも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Tsundere ojousama, raise Smarts too!"
+   "en": "Want a Tsundere ojousama but keep getting another type? Try raising Smarts too!"
   },
   {
    "id": "sys_uranai#0144",
@@ -1152,7 +1152,7 @@
    "off": 19514,
    "bytes": 80,
    "jp": "お嬢様をツンデレにしたいのに、他の性格になる時は、@nあまえも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Tsundere ojousama, raise Sweetness too!"
+   "en": "Want a Tsundere ojousama but keep getting another type? Try raising Sweetness too!"
   },
   {
    "id": "sys_uranai#0145",
@@ -1160,7 +1160,7 @@
    "off": 19621,
    "bytes": 78,
    "jp": "お嬢様を元気にしたいのに、@n他の性格になる時は、@nちからも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Peppy ojousama, raise Strength too!"
+   "en": "Want a Peppy ojousama but keep getting another type? Try raising Strength too!"
   },
   {
    "id": "sys_uranai#0146",
@@ -1168,7 +1168,7 @@
    "off": 19726,
    "bytes": 80,
    "jp": "お嬢様を元気にしたいのに、@n他の性格になる時は、@nやさしさも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Peppy ojousama, raise Kindness too!"
+   "en": "Want a Peppy ojousama but keep getting another type? Try raising Kindness too!"
   },
   {
    "id": "sys_uranai#0147",
@@ -1176,7 +1176,7 @@
    "off": 19833,
    "bytes": 80,
    "jp": "お嬢様を可憐にしたいのに、@n他の性格になる時は、@nプライドも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Graceful ojousama, raise Pride too!"
+   "en": "Want a Graceful ojousama but keep getting another type? Try raising Pride too!"
   },
   {
    "id": "sys_uranai#0148",
@@ -1184,7 +1184,7 @@
    "off": 19940,
    "bytes": 78,
    "jp": "お嬢様を可憐にしたいのに、@n他の性格になる時は、@n表現力も上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Graceful ojousama, raise Expression too!"
+   "en": "Want a Graceful ojousama but keep getting another type? Try raising Expression too!"
   },
   {
    "id": "sys_uranai#0149",
@@ -1192,7 +1192,7 @@
    "off": 20045,
    "bytes": 78,
    "jp": "お嬢様をクールにしたいのに、@n他の性格になる時は、@n体力も上げるといいですよ。",
-   "en": "If you want a Cool ojousama but she turns another type, raise Stamina too."
+   "en": "Keep getting the wrong type? For a Cool ojousama, raise Stamina too!"
   },
   {
    "id": "sys_uranai#0150",
@@ -1200,7 +1200,7 @@
    "off": 20150,
    "bytes": 80,
    "jp": "お嬢様をクールにしたいのに、@n他の性格になる時は、@n表現力も上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Cool ojousama, raise Expression too!"
+   "en": "Want a Cool ojousama but keep getting another type? Try raising Expression too!"
   },
   {
    "id": "sys_uranai#0151",
@@ -1208,7 +1208,7 @@
    "off": 20257,
    "bytes": 78,
    "jp": "お嬢様を萌えにしたいのに、@n他の性格になる時は、@n想像力も上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Moe ojousama, raise Imagination too!"
+   "en": "Want a Moe ojousama but keep getting another type? Try raising Imagination too!"
   },
   {
    "id": "sys_uranai#0152",
@@ -1216,7 +1216,7 @@
    "off": 20362,
    "bytes": 80,
    "jp": "お嬢様を萌えにしたいのに、@n他の性格になる時は、@nかわいさも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Moe ojousama, raise Cuteness too!"
+   "en": "Want a Moe ojousama but keep getting another type? Try raising Cuteness too!"
   },
   {
    "id": "sys_uranai#0153",
@@ -1224,7 +1224,7 @@
    "off": 20469,
    "bytes": 82,
    "jp": "お嬢様を不思議にしたいのに、@n他の性格になる時は、@n礼儀作法も上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Mystic ojousama, raise Etiquette too!"
+   "en": "Want a Mystic ojousama but keep getting another type? Try raising Etiquette too!"
   },
   {
    "id": "sys_uranai#0154",
@@ -1232,7 +1232,7 @@
    "off": 20578,
    "bytes": 82,
    "jp": "お嬢様を不思議にしたいのに、@n他の性格になる時は、@nまじめさも上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Mystic ojousama, raise Diligence too!"
+   "en": "Want a Mystic ojousama but keep getting another type? Try raising Diligence too!"
   },
   {
    "id": "sys_uranai#0155",
@@ -1440,7 +1440,7 @@
    "off": 23282,
    "bytes": 76,
    "jp": "お呼びですか？@n天気がいいと気持ちいいですね。一緒にお昼寝なんてどうですか。",
-   "en": "You called? Nice weather feels great, doesn't it? How about a nap together?"
+   "en": "You called? Isn't it lovely out today? How about a nap together?"
   },
   {
    "id": "sys_uranai#0181",
@@ -1456,7 +1456,7 @@
    "off": 23490,
    "bytes": 78,
    "jp": "空きビンが溜まったら@n酒屋さんに持っていきましょう。千里の道も一歩から…です！",
-   "en": "Bottles piling up? Off to the liquor store with them. Every journey starts with one step!"
+   "en": "Return empty bottles to the liquor store for cash. A fortune starts with one yen!"
   },
   {
    "id": "sys_uranai#0183",
@@ -1472,7 +1472,7 @@
    "off": 23682,
    "bytes": 56,
    "jp": "働かざる者、食うべからず…@nですよ。頑張ってくださいね！",
-   "en": "He who does not work, neither shall he eat... as they say. Do your best!"
+   "en": "He who does not work shall not eat... as they say. Do your best!"
   },
   {
    "id": "sys_uranai#0185",
@@ -1536,7 +1536,7 @@
    "off": 24376,
    "bytes": 80,
    "jp": "お茶を切らしてしまうのは@n執事としてなってません。@n超高速で買ってきてください。",
-   "en": "Running out of tea is unworthy of a butler. Go buy some at super high speed."
+   "en": "A butler should never run out of tea! Please go buy some at top speed!"
   },
   {
    "id": "sys_uranai#0193",
@@ -1640,7 +1640,7 @@
    "off": 25613,
    "bytes": 60,
    "jp": "お困りですね？@nアップルティーを飲むと@n心が落ち着きますよ。",
-   "en": "You're in a bind, huh? Drinking apple tea will calm your heart."
+   "en": "Having trouble? A cup of apple tea will soothe your nerves."
   },
   {
    "id": "sys_uranai#0206",
@@ -1656,7 +1656,7 @@
    "off": 25803,
    "bytes": 48,
    "jp": "大丈夫！@n意外とテキトーでも@n何とかなりますよ！",
-   "en": "Don't worry! Even winging it works out, surprisingly!"
+   "en": "Don't worry! You'd be surprised how far you can get just winging it!"
   },
   {
    "id": "sys_uranai#0208",
@@ -1664,7 +1664,7 @@
    "off": 25878,
    "bytes": 74,
    "jp": "ご機嫌をとるには、やっぱり@n甘いものが基本です。@nバナナも悪くありません。",
-   "en": "Want to win your ojousama over? Try sweets. Bananas aren't bad either."
+   "en": "Sweets are the surest way to win someone over. Bananas aren't bad either."
   },
   {
    "id": "sys_uranai#0209",
@@ -1712,7 +1712,7 @@
    "off": 26386,
    "bytes": 50,
    "jp": "ハヤテヘルプコールですね？@nお役に立てて光栄です！",
-   "en": "This is the Hayate Help Call, right? I'm honored to be of help!"
+   "en": "Hayate Help Call, at your service! I'm honored to help!"
   },
   {
    "id": "sys_uranai#0215",
@@ -1728,7 +1728,7 @@
    "off": 26536,
    "bytes": 58,
    "jp": "執事たるもの体が資本です。@nきちんと栄養をとりましょうね。",
-   "en": "A butler's body is his capital. Be sure to eat right."
+   "en": "A butler needs his strength. Be sure to eat right."
   },
   {
    "id": "sys_uranai#0217",
@@ -1752,7 +1752,7 @@
    "off": 26739,
    "bytes": 40,
    "jp": "執事って@n早死にしそうな@n職業ですよね？",
-   "en": "Being a butler seems like a job that'd get you killed young, doesn't it?"
+   "en": "Doesn't it seem like being a butler takes years off your life?"
   },
   {
    "id": "sys_uranai#0220",
@@ -1808,7 +1808,7 @@
    "off": 27216,
    "bytes": 18,
    "jp": "真実はひとつです！",
-   "en": "There is only one truth!"
+   "en": "One truth prevails!"
   },
   {
    "id": "sys_uranai#0227",
@@ -1880,7 +1880,7 @@
    "off": 27747,
    "bytes": 40,
    "jp": "すき焼きの基本は@nやっぱり豚肉ですよね。",
-   "en": "For sukiyaki, pork is the basic choice, isn't it?"
+   "en": "You use pork for sukiyaki, of course... right?"
   }
  ]
 }

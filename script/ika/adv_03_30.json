@@ -320,7 +320,7 @@
    "off": 2255,
    "bytes": 44,
    "jp": "この必殺技は発展途上やな。@n正直に認めるわ。",
-   "en": "This special move's still a work in progress. I'll admit that honestly."
+   "en": "This special move's still a work in progress. I'll admit it."
   },
   {
    "id": "adv_03_30#0041",
@@ -336,7 +336,7 @@
    "off": 2355,
    "bytes": 54,
    "jp": "ウチとしては@nアネゴ肌っちゅーか、@n包容力っちゅーか、",
-   "en": "What I'm goin' for is, like, a big-sis vibe, or a kinda warmth that takes everyone in,"
+   "en": "I'm goin' for that big-sis thing, y'know? That warm, safe feeling..."
   },
   {
    "id": "adv_03_30#0043",
@@ -352,7 +352,7 @@
    "off": 2461,
    "bytes": 28,
    "jp": "そんな感じを表現したいねん。",
-   "en": "that sorta feelin's what I wanna express."
+   "en": "That's the feeling I'm after."
   },
   {
    "id": "adv_03_30#0045",
@@ -480,7 +480,7 @@
    "off": 3407,
    "bytes": 14,
    "jp": "………普通や。",
-   "en": ".........Normal."
+   "en": "...Normal."
   },
   {
    "id": "adv_03_30#0061",
@@ -544,7 +544,7 @@
    "off": 3775,
    "bytes": 40,
    "jp": "相方として、@n自分には期待しとんねんで。",
-   "en": "As my partner, I got high hopes for ya."
+   "en": "I got high hopes for ya, partner!"
   },
   {
    "id": "adv_03_30#0069",
@@ -576,7 +576,7 @@
    "off": 3966,
    "bytes": 44,
    "jp": "悩みでもあるんやったら@nウチに相談してみい。",
-   "en": "If somethin's botherin' ya, try talkin' to me about it."
+   "en": "If something's bothering ya, try talking to me about it."
   },
   {
    "id": "adv_03_30#0073",
@@ -656,7 +656,7 @@
    "off": 4477,
    "bytes": 28,
    "jp": "ウチの兄貴のギルバートやと？",
-   "en": "It's my brother Gilbert?"
+   "en": "My big bro Gilbert?"
   },
   {
    "id": "adv_03_30#0083",
@@ -704,7 +704,7 @@
    "off": 4764,
    "bytes": 78,
    "jp": "べ、別にただ聞いただけやでっ。自分の好きなもの、@n作ってやる気なんてないでっ。",
-   "en": "I-I'm just askin', that's all. It ain't like I'm plannin' to make yer favorite or nothin'."
+   "en": "I-I'm just curious! It ain't like I'm gonna cook your favorite or anything!"
   },
   {
    "id": "adv_03_30#0089",
@@ -816,7 +816,7 @@
    "off": 5443,
    "bytes": 48,
    "jp": "びっくりしたか？@nツッコミの実践練習しただけや。",
-   "en": "Surprised ya? I was just doin' some hands-on retort practice."
+   "en": "Surprised ya? Just practicin' my straight man routine."
   }
  ]
 }

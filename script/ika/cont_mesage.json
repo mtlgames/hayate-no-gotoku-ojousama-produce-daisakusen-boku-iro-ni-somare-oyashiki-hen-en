@@ -56,7 +56,7 @@
    "off": 1155,
    "bytes": 44,
    "jp": "ダ、ダメ、@n説明は最後まで@n聞いてください！",
-   "en": "N-no, no! Please hear the explanation to the end!"
+   "en": "N-no, wait! Please let me finish explaining!"
   },
   {
    "id": "cont_mesage#0008",
@@ -224,7 +224,7 @@
    "off": 2462,
    "bytes": 50,
    "jp": "おっと、ここで放置@nしても隠し要素は@nないようだ！",
-   "en": "Whoops, leaving it idle unlocks no hidden extras, it seems!"
+   "en": "Whoa! No hidden extras for leaving it idle!"
   },
   {
    "id": "cont_mesage#0029",
@@ -352,7 +352,7 @@
    "off": 3401,
    "bytes": 60,
    "jp": "すさまじい勢いで@n入場してくる観客たち！@n転ぶと危険だぞ！？",
-   "en": "The crowd storms in! Careful, falling down is dangerous?!"
+   "en": "The crowd storms in! Watch your step out there!"
   },
   {
    "id": "cont_mesage#0045",
@@ -360,7 +360,7 @@
    "off": 3465,
    "bytes": 62,
    "jp": "これはすごいぞ！@nコンテストが始まるなり@nこの盛り上がりか！？",
-   "en": "Amazing! Is it this wild right as the contest starts?!"
+   "en": "The contest just started and it's already this wild?!"
   },
   {
    "id": "cont_mesage#0046",
@@ -376,7 +376,7 @@
    "off": 3593,
    "bytes": 58,
    "jp": "感じます！@n観客の熱気を感じます！@nしょっぱなから大暴走！",
-   "en": "I feel it! I feel their heat! Stampeding from the start!"
+   "en": "I feel it! This crowd's on fire from the word go!"
   },
   {
    "id": "cont_mesage#0048",
@@ -408,7 +408,7 @@
    "off": 3821,
    "bytes": 60,
    "jp": "待ちくたびれた様子も@nなく新しい観客が@n走ってまいりました！",
-   "en": "No sign of impatience as new spectators run in!"
+   "en": "The wait hasn't worn them out! Here they come at a run!"
   },
   {
    "id": "cont_mesage#0052",
@@ -416,7 +416,7 @@
    "off": 3885,
    "bytes": 50,
    "jp": "続けて来ました！@n熱い観客たちが魂の@nの入場です。",
-   "en": "Here come more! Hot-blooded fans make a soulful entrance."
+   "en": "Here come more fans! What fire! What spirit!"
   },
   {
    "id": "cont_mesage#0053",
@@ -496,7 +496,7 @@
    "off": 4479,
    "bytes": 54,
    "jp": "いよいよ最終ラウンド。@n@5が@n逃げ切ってしまうのか！？",
-   "en": "Final round at last! Can @5 hold out to the end?!"
+   "en": "Final round! Can @5 hold that lead?!"
   },
   {
    "id": "cont_mesage#0063",
@@ -520,7 +520,7 @@
    "off": 4648,
    "bytes": 44,
    "jp": "場内の観客では@n&aファンが@n優勢でしょうか。",
-   "en": "Are &a fans the dominant group in the hall?"
+   "en": "Do &a fans have the edge here?"
   },
   {
    "id": "cont_mesage#0066",
@@ -576,7 +576,7 @@
    "off": 4970,
    "bytes": 46,
    "jp": "狙いどころは…@n&aファン@nじゃないでしょうか？",
-   "en": "The ones to aim for... might be the &a fans?"
+   "en": "Could the &a fans be the ones to go for?"
   },
   {
    "id": "cont_mesage#0073",
@@ -592,7 +592,7 @@
    "off": 5085,
    "bytes": 48,
    "jp": "場内は&aファン@n&bファンが@n多数を占めています！",
-   "en": "&a fans and &b fans make up most of the hall!"
+   "en": "&a fans and &b fans make up most of the crowd!"
   },
   {
    "id": "cont_mesage#0075",
@@ -600,7 +600,7 @@
    "off": 5137,
    "bytes": 38,
    "jp": "&aファン、@n&bファンと、@n互いに熱い！",
-   "en": "&a fans and &b fans, both burning hot!"
+   "en": "&a fans! &b fans! Both sides are fired up!"
   },
   {
    "id": "cont_mesage#0076",
@@ -608,7 +608,7 @@
    "off": 5179,
    "bytes": 42,
    "jp": "&aファンか、@nそれともここは@n&bファンか？",
-   "en": "Go for the &a fans? Or is it the &b fans here?"
+   "en": "Go for the &a fans? Or the &b fans?"
   },
   {
    "id": "cont_mesage#0077",
@@ -640,7 +640,7 @@
    "off": 5375,
    "bytes": 46,
    "jp": "&aファンと、@n&bファン。@nメインはこの２勢力！",
-   "en": "&a and &b fans. These two lead the crowd!"
+   "en": "&a fans and &b fans lead the pack!"
   },
   {
    "id": "cont_mesage#0081",
@@ -688,7 +688,7 @@
    "off": 5674,
    "bytes": 38,
    "jp": "&a、&a@nどこかしこも&a@nファンばかり！",
-   "en": "&a, &a! Nothing but &a fans everywhere!"
+   "en": "&a! &a! &a fans everywhere!"
   },
   {
    "id": "cont_mesage#0087",
@@ -696,7 +696,7 @@
    "off": 5716,
    "bytes": 56,
    "jp": "おおっと！世の中には@nこんなにも&a@nファンがいたのか！？",
-   "en": "Whoa! Are there really so many &a fans?!"
+   "en": "Whoa! Where did all these &a fans come from?!"
   },
   {
    "id": "cont_mesage#0088",
@@ -704,7 +704,7 @@
    "off": 5776,
    "bytes": 48,
    "jp": "これはびっくり！@n&aファンの@n多さに驚きました！",
-   "en": "What a surprise! So many &a fans here!"
+   "en": "Unbelievable! Just look at all those &a fans!"
   },
   {
    "id": "cont_mesage#0089",
@@ -744,7 +744,7 @@
    "off": 6054,
    "bytes": 50,
    "jp": "圧倒的、ひたすら@n圧倒的な&a@nファンが会場を蹂躙！",
-   "en": "Overwhelming &a fans totally dominate the venue!"
+   "en": "&a fans rule! They RULE this hall!"
   },
   {
    "id": "cont_mesage#0094",
@@ -776,7 +776,7 @@
    "off": 6273,
    "bytes": 44,
    "jp": "残った観客では@n&aファンが@n優勢でしょうか。",
-   "en": "Are &a fans the dominant group among those left?"
+   "en": "Do &a fans have the edge among those left?"
   },
   {
    "id": "cont_mesage#0098",
@@ -808,7 +808,7 @@
    "off": 6499,
    "bytes": 50,
    "jp": "さて次は両者とも@nどう動いてくるのか@n楽しみです。",
-   "en": "Now, how will both of them move next? I can't wait!"
+   "en": "What will these two do next? I can't wait!"
   },
   {
    "id": "cont_mesage#0102",
@@ -856,7 +856,7 @@
    "off": 6812,
    "bytes": 44,
    "jp": "素晴らしい互角の@n勝負模様となって@nいます。",
-   "en": "It's a wonderfully even match."
+   "en": "What a match! Neck and neck!"
   },
   {
    "id": "cont_mesage#0108",
@@ -904,7 +904,7 @@
    "off": 7143,
    "bytes": 38,
    "jp": "この場内、@n@1は@nどうもっていくのか。",
-   "en": "In this hall, how will @1 handle it?"
+   "en": "How will @1 win over this crowd?"
   },
   {
    "id": "cont_mesage#0114",
@@ -936,7 +936,7 @@
    "off": 7309,
    "bytes": 56,
    "jp": "見てください、@n観客たちのこの興奮！@nこの盛り上がり！！",
-   "en": "Look at this crowd's excitement! This energy!!"
+   "en": "Look at this crowd! They're going wild!!"
   },
   {
    "id": "cont_mesage#0118",
@@ -992,7 +992,7 @@
    "off": 7723,
    "bytes": 54,
    "jp": "吹き上げる烈風！@n２人のアピールが、@n会場を熱くする！",
-   "en": "A gale blasts upward! Their appeals heat up the hall!"
+   "en": "A fierce wind rises! Their appeals heat up the hall!"
   },
   {
    "id": "cont_mesage#0125",
@@ -1008,7 +1008,7 @@
    "off": 7845,
    "bytes": 50,
    "jp": "@1は@n心臓に向かう折れた針！@n自爆、誘爆、ご用心。",
-   "en": "@1! A broken needle to the heart! Duck! Bam! BAM!"
+   "en": "@1! A broken needle to the heart! Bam! Bam! Duck!"
   },
   {
    "id": "cont_mesage#0127",
@@ -1064,7 +1064,7 @@
    "off": 8218,
    "bytes": 38,
    "jp": "この場内、@n@1は@nどうもっていくのか。",
-   "en": "In this hall, how will @1 handle it?"
+   "en": "How will @1 win over this crowd?"
   },
   {
    "id": "cont_mesage#0134",
@@ -1104,7 +1104,7 @@
    "off": 8442,
    "bytes": 56,
    "jp": "見てください、@n観客たちのこの興奮！@nこの盛り上がり！！",
-   "en": "Look at this crowd's excitement! This energy!!"
+   "en": "Look at this crowd! They're going wild!!"
   },
   {
    "id": "cont_mesage#0139",
@@ -1120,7 +1120,7 @@
    "off": 8540,
    "bytes": 50,
    "jp": "中盤戦、どちらが@n先に仕掛けていく@nのでしょうか？",
-   "en": "It's midgame. Which one will make the first move?"
+   "en": "It's midgame! Who'll make the next move?"
   },
   {
    "id": "cont_mesage#0141",
@@ -1136,7 +1136,7 @@
    "off": 8652,
    "bytes": 54,
    "jp": "吹き上げる烈風！@n２人のアピールが、@n会場を熱くする！",
-   "en": "A gale blasts upward! Their appeals heat up the hall!"
+   "en": "A fierce wind rises! Their appeals heat up the hall!"
   },
   {
    "id": "cont_mesage#0143",
@@ -1160,7 +1160,7 @@
    "off": 8814,
    "bytes": 44,
    "jp": "まだ２人とも、本気には@nなっていないのか！？",
-   "en": "Are they both still not getting serious?!"
+   "en": "Are both of them still holding back?!"
   },
   {
    "id": "cont_mesage#0146",
@@ -1176,7 +1176,7 @@
    "off": 8911,
    "bytes": 52,
    "jp": "この終盤戦、@nどんな展開が待っている@nのでしょうか。",
-   "en": "What sort of turn awaits us in this late stage?"
+   "en": "It's the home stretch! What's in store?"
   },
   {
    "id": "cont_mesage#0148",
@@ -1248,7 +1248,7 @@
    "off": 9378,
    "bytes": 32,
    "jp": "@1、@n直接&hへ@n向けてアピール！",
-   "en": "@1 appeals straight at the &h fans!"
+   "en": "@1 appeals directly to the &h fans!"
   },
   {
    "id": "cont_mesage#0157",
@@ -1480,7 +1480,7 @@
    "off": 10683,
    "bytes": 48,
    "jp": "&hファンへ@n向けてお互いの@nアピールが交差する！",
-   "en": "Their appeals cross paths at the &h fans!"
+   "en": "Two appeals collide in a bid for the &h fans!"
   },
   {
    "id": "cont_mesage#0186",
@@ -1608,7 +1608,7 @@
    "off": 11556,
    "bytes": 34,
    "jp": "これは熱い！@n両者一歩も譲らない！",
-   "en": "How heated! Neither gives an inch!"
+   "en": "It's on! Neither gives an inch!"
   },
   {
    "id": "cont_mesage#0202",
@@ -1624,7 +1624,7 @@
    "off": 11672,
    "bytes": 48,
    "jp": "２人のアピール力は@nほぼ互角！！@n良い勝負です！",
-   "en": "Their appeal power is almost even!! A good match!"
+   "en": "Their appeal power is almost even!! What a match!"
   },
   {
    "id": "cont_mesage#0204",
@@ -1632,7 +1632,7 @@
    "off": 11724,
    "bytes": 58,
    "jp": "両者とも、まだ手の内は@n明かさないのか！@nほぼ互角の勝負！",
-   "en": "Are they both still hiding their hands?! A nearly even match!"
+   "en": "Neither will show their hand?! It's neck and neck!"
   },
   {
    "id": "cont_mesage#0205",
@@ -1648,7 +1648,7 @@
    "off": 11864,
    "bytes": 38,
    "jp": "@3の@nアピールが効いている@nかぁ～！？",
-   "en": "Is @3's appeal working~?!"
+   "en": "Is @3's appeal paying off?!"
   },
   {
    "id": "cont_mesage#0207",
@@ -1696,7 +1696,7 @@
    "off": 12094,
    "bytes": 44,
    "jp": "@4、@n今回は少し狙いを@n読み間違えたのか！？",
-   "en": "Did @4 misread the target a bit this time?!"
+   "en": "Did @4 misjudge things a little this time?!"
   },
   {
    "id": "cont_mesage#0213",
@@ -1760,7 +1760,7 @@
    "off": 12507,
    "bytes": 52,
    "jp": "新しいお客さんを@n入れて場内を@nリフレッシュします。",
-   "en": "We'll let in new guests and refresh the hall."
+   "en": "Let's freshen things up with a new crowd!"
   },
   {
    "id": "cont_mesage#0221",
@@ -1768,7 +1768,7 @@
    "off": 12563,
    "bytes": 60,
    "jp": "さぁ、今までの@nお客さんとはサヨナラ@nする時間になりました。",
-   "en": "Now it's time to say goodbye to the guests so far."
+   "en": "Time to wave this crowd goodbye!"
   },
   {
    "id": "cont_mesage#0222",
@@ -1776,7 +1776,7 @@
    "off": 12627,
    "bytes": 56,
    "jp": "ここで、空気の@n読めないお客さんには@n帰ってもらいます。",
-   "en": "And guests who can't read the mood will now be heading home."
+   "en": "Can't read the room? There's the door, folks!"
   },
   {
    "id": "cont_mesage#0223",
@@ -1800,7 +1800,7 @@
    "off": 12765,
    "bytes": 52,
    "jp": "とても白熱した@n好勝負だったのでは@nないでしょうか。",
-   "en": "Wasn't that a heated, great match?"
+   "en": "What a battle! What a match!"
   },
   {
    "id": "cont_mesage#0226",
@@ -1944,7 +1944,7 @@
    "off": 13480,
    "bytes": 48,
    "jp": "なんと、謎の空間に@n@2の@nファンが吸い込まれた！",
-   "en": "@2's fans are sucked into a mystery space?!"
+   "en": "@2's fans are sucked into a strange void?!"
   },
   {
    "id": "cont_mesage#0244",
@@ -1960,7 +1960,7 @@
    "off": 13600,
    "bytes": 48,
    "jp": "なんと、謎の空間に@n@1の@nファンが吸い込まれた！",
-   "en": "@1's fans are sucked into a mystery space?!"
+   "en": "@1's fans are sucked into a strange void?!"
   },
   {
    "id": "cont_mesage#0246",
@@ -1984,7 +1984,7 @@
    "off": 13774,
    "bytes": 42,
    "jp": "@1、@nこれは、いつもより@n鋭いアピールだ！",
-   "en": "@1, that's a keener appeal than usual!"
+   "en": "@1's appeal is razor-sharp today!"
   },
   {
    "id": "cont_mesage#0249",
@@ -2016,7 +2016,7 @@
    "off": 13974,
    "bytes": 42,
    "jp": "@2、@nこれは、いつもより@n鋭いアピールだ！",
-   "en": "@2, that's a keener appeal than usual!"
+   "en": "@2's appeal is razor-sharp today!"
   },
   {
    "id": "cont_mesage#0253",
@@ -2336,7 +2336,7 @@
    "off": 15944,
    "bytes": 52,
    "jp": "これはスゴイ。@n今回は観客全員が@n移動したようです。",
-   "en": "Amazing. It seems the whole crowd moved this time."
+   "en": "Incredible! The whole crowd's on the move!"
   },
   {
    "id": "cont_mesage#0293",

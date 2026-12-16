@@ -104,7 +104,7 @@
    "off": 1356,
    "bytes": 54,
    "jp": "……まあでも、@n気持ちだけ空回りじゃ、@n仕方ないし…。",
-   "en": "...Still, if it's all just enthusiasm spinning its wheels, that won't do..."
+   "en": "...Still, all that drive won't help if we're just spinning our wheels..."
   },
   {
    "id": "sys_08_02#0014",
@@ -264,7 +264,7 @@
    "off": 2359,
    "bytes": 56,
    "jp": "他生徒の模範として、@n勝たないわけには、@nいかないわね！",
-   "en": "As a role model for the other students, I can't not win!"
+   "en": "I've got to set an example for the other students. That means winning!"
   },
   {
    "id": "sys_08_02#0034",
@@ -312,7 +312,7 @@
    "off": 2710,
    "bytes": 52,
    "jp": "せっかくだもの。@nもっと@nカッコ良く行きましょうよ！",
-   "en": "We're doing this anyway. Let's go at it in a cooler way!"
+   "en": "Come on, if we're in this, let's win in style!"
   },
   {
    "id": "sys_08_02#0040",
@@ -504,7 +504,7 @@
    "off": 4074,
    "bytes": 50,
    "jp": "根拠はないけど、@nうん……きっと……、@n大丈夫よ。",
-   "en": "I have no basis for it, but yeah... I'm sure... I'll be fine."
+   "en": "I can't say why, but... yeah. I'm sure... I'll be fine."
   },
   {
    "id": "sys_08_02#0064",
@@ -552,7 +552,7 @@
    "off": 4501,
    "bytes": 58,
    "jp": "気持ちだけで@n勝てるような勝負なら@n誰も苦労はしないわよ。",
-   "en": "If you could win on feelings alone, nobody would ever struggle."
+   "en": "If wanting to win were enough, everyone would have it easy."
   },
   {
    "id": "sys_08_02#0070",
@@ -600,7 +600,7 @@
    "off": 4788,
    "bytes": 72,
    "jp": "とりあえず参加していれば、@n傾向と対策だって、@n見えてくるってものよね。",
-   "en": "If we just take part for now, we'll start to see the trends and how to counter them."
+   "en": "Once we enter, we'll get a feel for what to expect and how to prepare, right?"
   },
   {
    "id": "sys_08_02#0076",
@@ -632,7 +632,7 @@
    "off": 5019,
    "bytes": 66,
    "jp": "それに大丈夫って言葉自体、@nただの気休めのような@n気もするけど…。",
-   "en": "Besides, the word \"fine\" itself feels like empty comfort..."
+   "en": "Besides, \"You'll be fine\" sounds like something you say just to cheer me up..."
   },
   {
    "id": "sys_08_02#0080",
@@ -872,7 +872,7 @@
    "off": 6584,
    "bytes": 82,
    "jp": "運命の風向きが悪いときに@n不用意にチャレンジしても、@n不運はさらに悪化するだけよ。",
-   "en": "Rushing a challenge when the winds of fate blow against you only makes your luck worse."
+   "en": "When the winds of fate are against you, rushing in only makes your luck worse."
   },
   {
    "id": "sys_08_02#0110",
@@ -888,7 +888,7 @@
    "off": 6702,
    "bytes": 48,
    "jp": "そのぐらい、@nちゃんと調べておいて@n欲しいわね。",
-   "en": "I'd like you to look into at least that much properly."
+   "en": "I'd expect you to do at least that much homework beforehand."
   },
   {
    "id": "sys_08_02#0112",
@@ -984,7 +984,7 @@
    "off": 7337,
    "bytes": 38,
    "jp": "考えなくても　　　　　　あふれる気品！",
-   "en": "Your elegance overflows without even trying!"
+   "en": "You radiate elegance without even trying!"
   },
   {
    "id": "sys_08_02#0124",
@@ -1056,7 +1056,7 @@
    "off": 8036,
    "bytes": 36,
    "jp": "気品とかって、@nそ、そんなもの……。",
-   "en": "E-elegance? Something like that..."
+   "en": "Elegance? I-I wouldn't say..."
   },
   {
    "id": "sys_08_02#0133",
@@ -1472,7 +1472,7 @@
    "off": 10934,
    "bytes": 42,
    "jp": "本物のお嬢様を@n参考にした方がいいのかな。",
-   "en": "Maybe I should use a real ojousama as a reference."
+   "en": "Maybe I should take a few pointers from a real ojousama."
   },
   {
    "id": "sys_08_02#0185",
@@ -1488,7 +1488,7 @@
    "off": 11032,
    "bytes": 42,
    "jp": "でも、ナギとかが@n参考に……なるのかしら？",
-   "en": "But would someone like Nagi... really work as a reference?"
+   "en": "But someone like Nagi... would she really be a good example?"
   },
   {
    "id": "sys_08_02#0187",
@@ -1664,7 +1664,7 @@
    "off": 12202,
    "bytes": 64,
    "jp": "そこまで持ち上げると、@nかえって慇懃無礼かも！@n怒っちゃうわよ。",
-   "en": "Praising me that much almost sounds sarcastic! I'm going to get mad."
+   "en": "Lay it on that thick and it starts to sound insulting! Keep it up and I'll get mad!"
   },
   {
    "id": "sys_08_02#0209",
@@ -1904,7 +1904,7 @@
    "off": 13678,
    "bytes": 62,
    "jp": "そんなこと突然言われても。@nそうね、@n強いて言えばだけど……。",
-   "en": "That's so sudden. Well, if I had to say..."
+   "en": "You're putting me on the spot here. Well, if I had to pick..."
   },
   {
    "id": "sys_08_02#0239",
@@ -2040,7 +2040,7 @@
    "off": 14892,
    "bytes": 24,
    "jp": "！！@nよくわかったわね。",
-   "en": "!! You figured it out."
+   "en": "How'd you guess?!"
   },
   {
    "id": "sys_08_02#0256",
@@ -2056,7 +2056,7 @@
    "off": 14964,
    "bytes": 82,
    "jp": "執事についても何についても、@nあらゆる面で、あなたには、@n勉強が足りないと思うの。",
-   "en": "When it comes to butlering or anything else, I think you need more study in every way."
+   "en": "I think you've got a lot to learn about being a butler. And everything else."
   },
   {
    "id": "sys_08_02#0258",
@@ -2136,7 +2136,7 @@
    "off": 15563,
    "bytes": 44,
    "jp": "一緒に手伝ってくれると、@n本当に助かるわね！",
-   "en": "If you'd help me with it, that would really be a big help!"
+   "en": "It'd mean a lot to me if you'd lend a hand!"
   },
   {
    "id": "sys_08_02#0268",
@@ -2168,7 +2168,7 @@
    "off": 15770,
    "bytes": 58,
    "jp": "でも、いつも、@n充分聞いてもらってるわよ。@n……ありがと。",
-   "en": "You already listen to me plenty all the time. ...Thanks."
+   "en": "You always hear me out as it is. ...Thanks."
   },
   {
    "id": "sys_08_02#0272",
@@ -2280,7 +2280,7 @@
    "off": 16610,
    "bytes": 72,
    "jp": "あなたがいてくれると@nいろいろ助かりそうだし、@nお願いしてもいいかしら？",
-   "en": "Having you around would help in all sorts of ways. Could I ask you?"
+   "en": "Having you around would make things so much easier. Can I count on you?"
   },
   {
    "id": "sys_08_02#0286",
@@ -2376,7 +2376,7 @@
    "off": 17344,
    "bytes": 42,
    "jp": "あなたがそばに@nいてくれる方がずっと……。",
-   "en": "Having you by my side is much more..."
+   "en": "I'd much rather have you here with me..."
   },
   {
    "id": "sys_08_02#0298",
@@ -2536,7 +2536,7 @@
    "off": 18491,
    "bytes": 72,
    "jp": "だいたいあなたね、@nお嬢様コンテストに関しても、@n執事の仕事に関しても。",
-   "en": "Honestly, you, whether it's the Ojousama Contest or your butler work..."
+   "en": "Honestly, whether it's the Ojousama Contest or your butler duties..."
   },
   {
    "id": "sys_08_02#0318",
@@ -2728,7 +2728,7 @@
    "off": 19741,
    "bytes": 54,
    "jp": "…………。@nなっ……何がいいかしらね？@n考えておくわ。",
-   "en": "...... Wh-what would be good, I wonder? I'll think about it."
+   "en": "... Wh-what should I ask for? I'll think it over."
   },
   {
    "id": "sys_08_02#0342",
@@ -2968,7 +2968,7 @@
    "off": 21216,
    "bytes": 60,
    "jp": "白皇には執事も@nそれなりにいるけど、@n普通は縁がないわよね。",
-   "en": "Hakuo has a fair number of butlers, but normally they're nothing to do with me."
+   "en": "There are quite a few butlers at Hakuo, but you rarely meet one elsewhere."
   },
   {
    "id": "sys_08_02#0372",
@@ -3056,7 +3056,7 @@
    "off": 21948,
    "bytes": 40,
    "jp": "いいんじゃない、執事。@nカッコ良くって。",
-   "en": "Why not? Butlers. They're cool."
+   "en": "Sure, what's wrong with being a butler? They're cool, right?"
   },
   {
    "id": "sys_08_02#0383",
@@ -3072,7 +3072,7 @@
    "off": 22083,
    "bytes": 28,
    "jp": "なんだ。@n自覚があったのね。",
-   "en": "Oh. You know you're one."
+   "en": "Oh. So you know you're one of them."
   },
   {
    "id": "sys_08_02#0385",
@@ -3136,7 +3136,7 @@
    "off": 22476,
    "bytes": 60,
    "jp": "ただ、少なくともうちには@n執事はいないから、@nちょっと……。",
-   "en": "Only, at least there's no butler at my house, so it's a little..."
+   "en": "It's just that we don't have a butler at home, so..."
   },
   {
    "id": "sys_08_02#0393",
@@ -3216,7 +3216,7 @@
    "off": 23031,
    "bytes": 46,
    "jp": "そのために努力をする姿は、@n嫌いじゃないわね。",
-   "en": "And I don't dislike seeing someone work hard for that."
+   "en": "I do like seeing someone work that hard, though."
   },
   {
    "id": "sys_08_02#0403",
@@ -3408,7 +3408,7 @@
    "off": 24393,
    "bytes": 62,
    "jp": "憧れの仕事に対して、@nそういう態度を取るのは、@n感心しないわ。",
-   "en": "I don't approve of that attitude toward the job you admire."
+   "en": "That's no way to talk about your dream job!"
   },
   {
    "id": "sys_08_02#0427",
@@ -3424,7 +3424,7 @@
    "off": 24558,
    "bytes": 42,
    "jp": "難しいけど、@nきっと素敵なんだと思うわよ。",
-   "en": "It's hard, but I'm sure it's wonderful."
+   "en": "Hard to say, but it must be wonderful."
   },
   {
    "id": "sys_08_02#0429",
@@ -3440,7 +3440,7 @@
    "off": 24636,
    "bytes": 56,
    "jp": "だってほら、@n執事を目指しているあなたは、@n素敵だから。",
-   "en": "I mean, look at you. You're working to be a butler, and you're wonderful."
+   "en": "Look how hard you work at being a butler. I think you're wonderful."
   },
   {
    "id": "sys_08_02#0431",
@@ -3472,7 +3472,7 @@
    "off": 24977,
    "bytes": 62,
    "jp": "冷静に考えて、@nあれがカッコいいかって言うと、……難しいわね。",
-   "en": "Thinking calmly, if you ask whether that's cool... it's hard to say."
+   "en": "Come to think of it, would I call that cool? ...Hard to say."
   },
   {
    "id": "sys_08_02#0435",
@@ -3488,7 +3488,7 @@
    "off": 25087,
    "bytes": 78,
    "jp": "まあ私の知ってる執事が、@nちょっと……ってだけで、@nもしかしたら、本当は……。",
-   "en": "Well, it's just that the butlers I know are a little... Maybe actually, they're..."
+   "en": "Well, maybe it's just the butlers I know who are a little... Maybe the others..."
   },
   {
    "id": "sys_08_02#0437",
@@ -3776,7 +3776,7 @@
    "off": 26954,
    "bytes": 40,
    "jp": "……悪かったわね！@nつまらない事言って。",
-   "en": "...Well, excuse me! For saying something boring."
+   "en": "...Well, excuse me for telling a lousy joke!"
   },
   {
    "id": "sys_08_02#0473",
@@ -4000,7 +4000,7 @@
    "off": 28293,
    "bytes": 18,
    "jp": "手料理食べたいです",
-   "en": "I want to eat your cooking!"
+   "en": "I'd love to try your cooking!"
   },
   {
    "id": "sys_08_02#0501",
@@ -4072,7 +4072,7 @@
    "off": 28960,
    "bytes": 66,
    "jp": "わっ……@n私の手料理食べたいなんて、@nちょっと図々しいんじゃない？",
-   "en": "Wh... wanting to eat my home cooking? Isn't that a bit cheeky?"
+   "en": "Y-you want to try my cooking? Isn't that a bit cheeky?"
   },
   {
    "id": "sys_08_02#0510",
@@ -4136,7 +4136,7 @@
    "off": 29397,
    "bytes": 32,
    "jp": "そ、そのくらいは…！@nその……。",
-   "en": "Th-that much is...! Um..."
+   "en": "I-I can at least do that much...! I mean..."
   },
   {
    "id": "sys_08_02#0518",
@@ -4280,7 +4280,7 @@
    "off": 30292,
    "bytes": 48,
    "jp": "ちょ、ちょっと！@nそこで笑わなくてもいいでしょ！",
-   "en": "H-hey! You don't have to laugh there!"
+   "en": "H-hey! You don't have to laugh at that!"
   },
   {
    "id": "sys_08_02#0536",
@@ -4312,7 +4312,7 @@
    "off": 30599,
    "bytes": 44,
    "jp": "得意って言うと、@nあれなんだけど、その……。",
-   "en": "Calling it \"good at\" is a bit much, but, um..."
+   "en": "I wouldn't say I'm good at it, but, um..."
   },
   {
    "id": "sys_08_02#0540",
@@ -4440,7 +4440,7 @@
    "off": 31399,
    "bytes": 70,
    "jp": "……ねえ、今の発言。@n何か含むものを感じたのは、@n私の気のせいかしら？",
-   "en": "...Hey, what you just said. Is it just me, or did that have a hidden meaning?"
+   "en": "...Hey. Is it just me, or were you implying something just now?"
   },
   {
    "id": "sys_08_02#0556",
@@ -4632,7 +4632,7 @@
    "off": 32898,
    "bytes": 40,
    "jp": "肉じゃがより、@n今はカレーよね！@nうん！",
-   "en": "Rather than meat and potatoes, right now it's got to be curry! Yeah!"
+   "en": "Forget meat and potato stew! I'm in the mood for curry! Yeah!"
   },
   {
    "id": "sys_08_02#0580",
@@ -4712,7 +4712,7 @@
    "off": 33436,
    "bytes": 82,
    "jp": "パーフェクトなヒロインが@n料理だけ壊滅的な腕だなんて。@n今時流行らないと思わない？",
-   "en": "A perfect heroine whose one flaw is awful cooking? Isn't that out of date these days?"
+   "en": "A perfect heroine who can't cook to save her life? Isn't that a bit old hat?"
   },
   {
    "id": "sys_08_02#0590",
@@ -4840,7 +4840,7 @@
    "off": 34390,
    "bytes": 22,
    "jp": "弱点を克服したいとか？",
-   "en": "Like beating your weakness?"
+   "en": "Like overcoming a weakness?"
   },
   {
    "id": "sys_08_02#0606",
@@ -4880,7 +4880,7 @@
    "off": 34822,
    "bytes": 68,
    "jp": "まっ……まあ、@n年頃の女の子としては、@n気にならない話じゃないけど。",
-   "en": "W-well, as a girl my age, it's not something I don't care about, but..."
+   "en": "W-well... of course a girl my age thinks about it, but..."
   },
   {
    "id": "sys_08_02#0611",
@@ -4896,7 +4896,7 @@
    "off": 34938,
    "bytes": 36,
    "jp": "やっぱり、@nそういうのは自分で……。",
-   "en": "Still, that sort of thing you do yourself..."
+   "en": "Still, I'd rather find someone on my own..."
   },
   {
    "id": "sys_08_02#0613",
@@ -4928,7 +4928,7 @@
    "off": 35171,
    "bytes": 44,
    "jp": "まっ……まあ、そうね、@n弱点克服はその……。",
-   "en": "W-well, yes, beating a weakness is, um..."
+   "en": "W-well, yes, overcoming a weakness is, um..."
   },
   {
    "id": "sys_08_02#0617",
@@ -4944,7 +4944,7 @@
    "off": 35263,
    "bytes": 34,
    "jp": "って、何よ、@nその興味津々の目は！",
-   "en": "Hey, what's with those intensely curious eyes?!"
+   "en": "Hey! What's with that look?! Dying to know, are you?"
   },
   {
    "id": "sys_08_02#0619",
@@ -5072,7 +5072,7 @@
    "off": 36264,
    "bytes": 60,
    "jp": "そうなのよね。@nやっぱり願い事なら、@n弱点克服なのかなって。",
-   "en": "That's right. If I'm making a wish, I think beating a weakness is the way to go."
+   "en": "That's right. If I made a wish, I think I'd wish to overcome a weakness."
   },
   {
    "id": "sys_08_02#0635",
@@ -5200,7 +5200,7 @@
    "off": 37259,
    "bytes": 64,
    "jp": "弱点克服ね。@nま……まあ、弱点克服といえば、弱点克服だけど……。",
-   "en": "Beating a weakness, huh. W-well, if you call it that, I guess it is..."
+   "en": "Overcoming a weakness, huh? W-well, I guess you could call it that..."
   },
   {
    "id": "sys_08_02#0651",
@@ -5328,7 +5328,7 @@
    "off": 38151,
    "bytes": 18,
    "jp": "え？　寂しい青春？",
-   "en": "Huh? A lonely youth?"
+   "en": "Huh? I'm spending my teenage years all alone?"
   },
   {
    "id": "sys_08_02#0667",
@@ -5360,7 +5360,7 @@
    "off": 38346,
    "bytes": 60,
    "jp": "それ、いいわよね。@n弱点の克服は、@n一番実用的な願い事かも。",
-   "en": "That's a good one. Beating a weakness might be the most practical wish."
+   "en": "That's a good one. Overcoming a weakness might be the most practical wish."
   },
   {
    "id": "sys_08_02#0671",
@@ -5536,7 +5536,7 @@
    "off": 39594,
    "bytes": 50,
    "jp": "魔法使いかあ。@n魔法使いって言うと、@n黒のマント？",
-   "en": "A witch, huh. When you say witch, it's a black cloak?"
+   "en": "A witch, huh? Does that mean I'd wear a black cloak?"
   },
   {
    "id": "sys_08_02#0693",
@@ -5880,7 +5880,7 @@
    "off": 42098,
    "bytes": 30,
    "jp": "勝手に終わりに@nしないでよっ！",
-   "en": "Don't go ending it on your own!"
+   "en": "Who said you could call it over?!"
   },
   {
    "id": "sys_08_02#0736",
@@ -5896,7 +5896,7 @@
    "off": 42211,
    "bytes": 46,
    "jp": "そう！@n今じゃ特訓まで、@n楽しくなってきたわ。",
-   "en": "Right! Now even the training has started to be fun."
+   "en": "Right! Even special training is starting to be fun now."
   },
   {
    "id": "sys_08_02#0738",
@@ -5944,7 +5944,7 @@
    "off": 42480,
    "bytes": 40,
    "jp": "ねえ、今から、@nもう少しだけ特訓しない？",
-   "en": "Hey, want to do a little more training now?"
+   "en": "Hey, want to do a little more special training now?"
   },
   {
    "id": "sys_08_02#0744",
@@ -6024,7 +6024,7 @@
    "off": 43133,
    "bytes": 66,
    "jp": "あの……これって、@nコンテストに誘ってくれた@nあなたのおかげよね。",
-   "en": "Um... it's thanks to you for inviting me to the contest, isn't it?"
+   "en": "Um... I owe it all to you, don't I? You're the one who invited me to the contest."
   },
   {
    "id": "sys_08_02#0754",
@@ -6072,7 +6072,7 @@
    "off": 43542,
    "bytes": 60,
    "jp": "やっぱり@n結果がすべてだし、@n一番楽しみなのは最終結果よね。",
-   "en": "The result is everything, after all. The final result is what I look forward to most."
+   "en": "Results are everything! I can't wait to see how we do!"
   },
   {
    "id": "sys_08_02#0760",
@@ -6088,7 +6088,7 @@
    "off": 43705,
    "bytes": 34,
    "jp": "それはそうとも@n言い切れないわね。",
-   "en": "I can't say that for sure."
+   "en": "I wouldn't go that far."
   },
   {
    "id": "sys_08_02#0762",
@@ -6104,7 +6104,7 @@
    "off": 43775,
    "bytes": 60,
    "jp": "楽しさに惑わされて、@n勝負をおろそかには@nできないじゃない。",
-   "en": "We can't let the fun distract us and neglect the competition."
+   "en": "We can't get so caught up in having fun that we forget we're here to win!"
   },
   {
    "id": "sys_08_02#0764",
@@ -6440,7 +6440,7 @@
    "off": 46076,
    "bytes": 40,
    "jp": "あなたからのご褒美が@n欲しいかですって？",
-   "en": "Do I want a reward from you, you ask?"
+   "en": "Do I want a reward from you?"
   },
   {
    "id": "sys_08_02#0806",
@@ -6656,7 +6656,7 @@
    "off": 47615,
    "bytes": 20,
    "jp": "嬉しいけど……残念。",
-   "en": "I'd be happy, but... too bad."
+   "en": "I'd love that, but... what a shame."
   },
   {
    "id": "sys_08_02#0833",
@@ -6896,7 +6896,7 @@
    "off": 49120,
    "bytes": 54,
    "jp": "え？　あ、うん……。@nちょっとだけ、@n思い出があるの。",
-   "en": "Huh? Oh, yeah... It's just that there's a little memory attached to it."
+   "en": "Huh? Oh, yeah... It just brings back a few memories."
   },
   {
    "id": "sys_08_02#0863",
@@ -6992,7 +6992,7 @@
    "off": 49790,
    "bytes": 66,
    "jp": "無駄な装飾のない@n最高に使いやすい竹刀なら、@nちょっと欲しいかも。",
-   "en": "A no-frills shinai that's the easiest ever to handle? I might kind of want that."
+   "en": "A no-frills shinai that's really easy to handle? I might like that."
   },
   {
    "id": "sys_08_02#0875",
@@ -7136,7 +7136,7 @@
    "off": 50761,
    "bytes": 50,
    "jp": "振り回すものって言うのは、@nちょっと……イヤかも。",
-   "en": "...so getting something you swing around might be a bit... not what I'd like."
+   "en": "...I don't think I'd want to swing it around like that."
   },
   {
    "id": "sys_08_02#0893",
@@ -7848,7 +7848,7 @@
    "off": 55427,
    "bytes": 76,
    "jp": "まあ、冷静に考えて、@nあまりに非現実的な技があるより@nいいんじゃないかしら？",
-   "en": "Well, calmly speaking, that beats some wildly unrealistic move, doesn't it?"
+   "en": "Well, now that I think about it, that beats some wildly unrealistic move, right?"
   },
   {
    "id": "sys_08_02#0982",
@@ -8024,7 +8024,7 @@
    "off": 56537,
    "bytes": 14,
    "jp": "ホントに冗談？",
-   "en": "Really joking?"
+   "en": "You are, right?"
   },
   {
    "id": "sys_08_02#1004",
@@ -8672,7 +8672,7 @@
    "off": 61102,
    "bytes": 48,
    "jp": "非現実を体感する、@n遊園地にふさわしい乗り物ね。",
-   "en": "A ride where you experience the unreal. Perfect for an amusement park."
+   "en": "A ride that makes you feel like you're in a fantasy. Perfect for an amusement park."
   },
   {
    "id": "sys_08_02#1085",
@@ -8800,7 +8800,7 @@
    "off": 61939,
    "bytes": 36,
    "jp": "はい！@n今日は思いっきり遊びますっ！",
-   "en": "Yes! I'm going to play my heart out today!"
+   "en": "Yes! I'm going to have the time of my life today!"
   },
   {
    "id": "sys_08_02#1101",
@@ -8928,7 +8928,7 @@
    "off": 62693,
    "bytes": 56,
    "jp": "…問題は、どこからが大きくて@nどこまでが小さいかですが…",
-   "en": "...The question is where big starts and small ends..."
+   "en": "...The question is where to draw the line between minor and serious injuries..."
   },
   {
    "id": "sys_08_02#1117",
@@ -8960,7 +8960,7 @@
    "off": 62908,
    "bytes": 50,
    "jp": "思いっきり遊んだら、@n遊具が壊れてしまいますよ！？",
-   "en": "If we play all out, we'll break the rides!"
+   "en": "If we go all out, we'll break the rides, won't we?!"
   },
   {
    "id": "sys_08_02#1121",
@@ -9272,7 +9272,7 @@
    "off": 65163,
    "bytes": 40,
    "jp": "ここから建物に行くのが@n大変なんですよ！",
-   "en": "It's a long way to the building from here!"
+   "en": "Getting to the building from here is hard enough!"
   },
   {
    "id": "sys_08_02#1160",
@@ -9304,7 +9304,7 @@
    "off": 65329,
    "bytes": 44,
    "jp": "それにしても@n迷いすぎですよね！@nトホホホ…",
-   "en": "Still, we've gotten way too lost! Boo-hoo..."
+   "en": "Still, how many times can we get lost?! Good grief..."
   },
   {
    "id": "sys_08_02#1164",
@@ -9336,7 +9336,7 @@
    "off": 65506,
    "bytes": 34,
    "jp": "軽い森林浴を@nしにきたってことで！",
-   "en": "Let's say we came for a little forest bathing!"
+   "en": "Let's say we came to enjoy some fresh forest air!"
   },
   {
    "id": "sys_08_02#1168",
@@ -9912,7 +9912,7 @@
    "off": 69478,
    "bytes": 56,
    "jp": "…何もネタがないなら、@n無責任なこと@n言わないで下さい！",
-   "en": "...If you've got nothing in mind, please don't say irresponsible things!"
+   "en": "...If you haven't got a plan, don't just throw out suggestions!"
   },
   {
    "id": "sys_08_02#1240",
@@ -10192,7 +10192,7 @@
    "off": 71622,
    "bytes": 42,
    "jp": "できれば一生見ないことを@nオススメします！",
-   "en": "If possible, I recommend never looking at one for the rest of your life!"
+   "en": "In fact, I'd recommend you never look at one. Ever!"
   },
   {
    "id": "sys_08_02#1275",
@@ -10288,7 +10288,7 @@
    "off": 72262,
    "bytes": 72,
    "jp": "そうね、立ち居振る舞いとか。@nお嬢様コンテストの、@n勉強になりそうだわ。",
-   "en": "Right, poise and manners and such. Good study for the Ojousama Contest."
+   "en": "I could study her poise and manners for the Ojousama Contest."
   },
   {
    "id": "sys_08_02#1287",
@@ -10336,7 +10336,7 @@
    "off": 72611,
    "bytes": 66,
    "jp": "ちょっとドキドキするわね。@n一緒に見るのが、@n恥ずかしいかも……。",
-   "en": "That's a little thrilling. Watching it together might be embarrassing..."
+   "en": "My heart's racing already. I'd be a little embarrassed to watch it with you..."
   },
   {
    "id": "sys_08_02#1293",
@@ -10352,7 +10352,7 @@
    "off": 72733,
    "bytes": 30,
    "jp": "あなたは……、@n気にならない？",
-   "en": "Doesn't it... bother you?"
+   "en": "Aren't you... nervous too?"
   },
   {
    "id": "sys_08_02#1295",
@@ -10480,7 +10480,7 @@
    "off": 73710,
    "bytes": 50,
    "jp": "私とあなたで見るには、@n少し問題があるような……。",
-   "en": "...a bit problematic for you and me to watch together..."
+   "en": "...a little awkward for us to watch together..."
   },
   {
    "id": "sys_08_02#1311",
@@ -10496,7 +10496,7 @@
    "off": 73808,
    "bytes": 22,
    "jp": "どこが問題ですかって？",
-   "en": "What's the problem, you ask?"
+   "en": "What's awkward about it?"
   },
   {
    "id": "sys_08_02#1313",
@@ -10752,7 +10752,7 @@
    "off": 75449,
    "bytes": 86,
    "jp": "罰として、私の嫌いな食べ物を@nたくさん買ってください…@nもう無断で冷蔵庫開けません…。",
-   "en": "As punishment, please buy lots of food I hate... I won't open the fridge unasked again..."
+   "en": "Buy lots of food I hate as punishment... I'll ask before I open the fridge again..."
   },
   {
    "id": "sys_08_02#1345",
@@ -10848,7 +10848,7 @@
    "off": 76093,
    "bytes": 54,
    "jp": "……冗談ですか！？@nそうならそうと@n早く言って下さい！",
-   "en": "...You're joking?! If so, please say so sooner!"
+   "en": "...You're joking?! You could've told me that in the first place!"
   }
  ]
 }

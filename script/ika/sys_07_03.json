@@ -32,7 +32,7 @@
    "off": 1632,
    "bytes": 38,
    "jp": "バレたらしゃーないな。@nそや、ウチや。",
-   "en": "Guess there's no helpin' it if I got caught. Yep, it's me."
+   "en": "Now that ya caught me, I might as well own up. Yep, it's me."
   },
   {
    "id": "sys_07_03#0005",
@@ -384,7 +384,7 @@
    "off": 4124,
    "bytes": 54,
    "jp": "早とちりすなっ！@n見せてくれるモンは@n見せてもらうわ。",
-   "en": "Don't jump to conclusions! If yer showin', I'm watchin'."
+   "en": "Don't jump to conclusions! If you're showin', I'm watchin'."
   },
   {
    "id": "sys_07_03#0049",
@@ -400,7 +400,7 @@
    "off": 4250,
    "bytes": 10,
    "jp": "あらあら。",
-   "en": "Oh my, oh my."
+   "en": "My, my."
   },
   {
    "id": "sys_07_03#0051",
@@ -448,7 +448,7 @@
    "off": 4604,
    "bytes": 70,
    "jp": "敵情視察ですか、咲夜さん？@nスパイに来るなんて、@n咲夜さんも…ふふっ。",
-   "en": "Scouting the competition, Sakuya-san? Coming to spy on me... you really are... fufu."
+   "en": "Scouting the competition, Sakuya-san? To think you'd spy on me... Hehe."
   },
   {
    "id": "sys_07_03#0057",
@@ -656,7 +656,7 @@
    "off": 6048,
    "bytes": 76,
    "jp": "まあ、私と愛沢さんは@nほぼ互角。勝負の決めては……@nふふっ、教えてあげない。",
-   "en": "You and I are about even, Aizawa-san. What decides it is... fufu, I won't tell you."
+   "en": "You and I are about even, Aizawa-san. The deciding factor? Hehe, I'm not telling!"
   },
   {
    "id": "sys_07_03#0083",
@@ -768,7 +768,7 @@
    "off": 6804,
    "bytes": 30,
    "jp": "せやけど、@n勝負はこれからや！",
-   "en": "But we ain't even squared off yet!"
+   "en": "But we ain't faced off yet!"
   },
   {
    "id": "sys_07_03#0097",
@@ -944,7 +944,7 @@
    "off": 8066,
    "bytes": 34,
    "jp": "隠れてないで@n出てきたら？　咲夜。",
-   "en": "Why not stop hiding and come out? Sakuya."
+   "en": "Why don't you come out of hiding, Sakuya?"
   },
   {
    "id": "sys_07_03#0119",
@@ -1008,7 +1008,7 @@
    "off": 8418,
    "bytes": 28,
    "jp": "せやけど@n勝負はこれからや！",
-   "en": "But we ain't even squared off yet!"
+   "en": "But we ain't faced off yet!"
   },
   {
    "id": "sys_07_03#0127",
@@ -1376,7 +1376,7 @@
    "off": 11242,
    "bytes": 34,
    "jp": "秘策ってなんや？@n教えろやーー！！",
-   "en": "What secret plan?! Spill it~!!"
+   "en": "What's this secret plan?! Spill it already!!"
   },
   {
    "id": "sys_07_03#0173",
@@ -1392,7 +1392,7 @@
    "off": 11316,
    "bytes": 62,
    "jp": "まあ、勝利をつかむ秘策は、@n気合いや！@n気合いなら負けへんで！",
-   "en": "Well, my secret plan for grabbin' the win is guts! Nobody beats me on guts!"
+   "en": "Well, my secret to winnin'? Guts! And nobody's got more guts than me!"
   },
   {
    "id": "sys_07_03#0175",
@@ -1440,7 +1440,7 @@
    "off": 11724,
    "bytes": 50,
    "jp": "ワタルのくせに、@n上から目線…。@n自信満々やな…。",
-   "en": "Lookin' down on me, and he's just Wataru... He's real confident..."
+   "en": "Talkin' down to me... Wataru, of all people! Sure is full of himself..."
   },
   {
    "id": "sys_07_03#0181",
@@ -1472,7 +1472,7 @@
    "off": 12014,
    "bytes": 78,
    "jp": "愛沢さんにスパイされてる@nなんて、ウソみたい…。@nちょっと感動的じゃないかな。",
-   "en": "Aizawa-san is spying on me? I can't believe it... Isn't that kind of moving?"
+   "en": "Aizawa-san is spying on me? I can't believe it... I'm kinda touched!"
   },
   {
    "id": "sys_07_03#0185",
@@ -1712,7 +1712,7 @@
    "off": 13672,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": "Wh-what? Ya sound like ya don't mind bein' spied on."
+   "en": "Wh-what? Sounds like ya don't mind bein' spied on!"
   },
   {
    "id": "sys_07_03#0215",
@@ -1920,7 +1920,7 @@
    "off": 15226,
    "bytes": 54,
    "jp": "な、なんや？@nスパイされてもかまへん@n口振りやないか？",
-   "en": "Wh-what? Ya sound like ya don't mind bein' spied on."
+   "en": "Wh-what? Sounds like ya don't mind bein' spied on!"
   },
   {
    "id": "sys_07_03#0241",
@@ -2016,7 +2016,7 @@
    "off": 15874,
    "bytes": 70,
    "jp": "ま、私とあんたはほぼ互角。@nどっちが勝利を掴むかは@n……ギャンブルね！",
-   "en": "Well, you and I are about even. Who grabs the win... is a gamble!"
+   "en": "Well, we're neck and neck. As for who wins... that's a gamble!"
   },
   {
    "id": "sys_07_03#0253",
@@ -2080,7 +2080,7 @@
    "off": 16362,
    "bytes": 62,
    "jp": "それが実力の差よ！　実力の！@nまあせいぜい@nがんばんなさいよ！",
-   "en": "That's the gap in skill! The gap in SKILL! Well, do your best, for what it's worth!"
+   "en": "That's what I call skill! SKILL! Well, good luck. You'll need it!"
   },
   {
    "id": "sys_07_03#0261",
@@ -2144,7 +2144,7 @@
    "off": 16922,
    "bytes": 62,
    "jp": "いや、お茶はええけど…@nどうしたん？　スパイしてても@nええの？",
-   "en": "Nah, I'm fine for tea, but... what's up? You're okay with me spyin'?"
+   "en": "Nah, no tea for me... What's up? You're okay with me spyin'?"
   },
   {
    "id": "sys_07_03#0269",
@@ -2256,7 +2256,7 @@
    "off": 17786,
    "bytes": 58,
    "jp": "相手がボケでよかったわ…。@nしかし勝負は油断@nできひんな。",
-   "en": "Lucky for me he's a natural funny man... Still, I can't let my guard down."
+   "en": "Good thing the funny man fell for it... Still, I can't let my guard down."
   },
   {
    "id": "sys_07_03#0283",

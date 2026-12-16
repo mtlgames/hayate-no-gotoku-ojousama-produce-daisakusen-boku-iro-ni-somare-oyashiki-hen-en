@@ -48,7 +48,7 @@
    "off": 1792,
    "bytes": 74,
    "jp": "ふ、ふん！　私の真の力を@n見破れない程度では、@nお前もたいしたことないな！",
-   "en": "H-hmph! If you can't see through to my true power, you're nothing special either!"
+   "en": "H-hmph! If you can't see my true power, you're nothing special!"
   },
   {
    "id": "sys_07_06#0007",
@@ -336,7 +336,7 @@
    "off": 3688,
    "bytes": 44,
    "jp": "（オレの方が強いのに@n　あの余裕の笑み……）",
-   "en": "(I'm stronger, but she's smilin' so calm...)"
+   "en": "(I'm stronger, so what's with that confident smile...?)"
   },
   {
    "id": "sys_07_06#0043",
@@ -608,7 +608,7 @@
    "off": 5320,
    "bytes": 72,
    "jp": "しかも、変に気を使って@n手加減しようかな…とか@n考えたりしてないわよね。",
-   "en": "And you're not thinking of going easy on me out of some weird consideration, are you?"
+   "en": "You're not thinking of going easy on me just to be nice, are you?"
   },
   {
    "id": "sys_07_06#0077",
@@ -864,7 +864,7 @@
    "off": 6904,
    "bytes": 56,
    "jp": "ウチが自分より@n弱い思て、甘く見てたら@n痛い目見るでー！",
-   "en": "If ya take me lightly 'cause ya think I'm weaker, yer gonna get burned!"
+   "en": "Think I'm weaker than you, do ya? Underestimate me and yer in for it!"
   },
   {
    "id": "sys_07_06#0109",
@@ -1008,7 +1008,7 @@
    "off": 7872,
    "bytes": 44,
    "jp": "はっはーん…。@nあれやろ！@n敵情視察やろ！？",
-   "en": "Ah-hah... I know! Yer scoutin' the enemy, ain'tcha?!"
+   "en": "Aha... I get it! Yer scoutin' the enemy, right?!"
   },
   {
    "id": "sys_07_06#0127",
@@ -1040,7 +1040,7 @@
    "off": 8080,
    "bytes": 58,
    "jp": "ち、ちげーよ！@n敵情視察じゃねぇ！@n宣戦布告にきたんでえ！",
-   "en": "N-no! I'm not scouting! I came to declare war!"
+   "en": "N-no! I didn't come to scout! I came to declare war!"
   },
   {
    "id": "sys_07_06#0131",
@@ -1200,7 +1200,7 @@
    "off": 9104,
    "bytes": 36,
    "jp": "い、いや！@nオレもそんなもんだし…！",
-   "en": "N-no! Mine aren't much better...!"
+   "en": "N-no! I'm in the same boat...!"
   },
   {
    "id": "sys_07_06#0151",
@@ -1248,7 +1248,7 @@
    "off": 9382,
    "bytes": 42,
    "jp": "まぁ…。@nワタル君…。@nもしかして…偵察？",
-   "en": "Oh my... Wataru-kun... could it be... scouting?"
+   "en": "Oh my... Wataru-kun... are you here to scout me?"
   },
   {
    "id": "sys_07_06#0157",
@@ -1584,7 +1584,7 @@
    "off": 11566,
    "bytes": 58,
    "jp": "もう大会まで時間がないよ～！@nこんなんで勝てるのかなぁ…。",
-   "en": "There's hardly any time left before the contest~! Can I really win like this...?"
+   "en": "There's hardly any time left before the contest! Can I really win like this...?"
   },
   {
    "id": "sys_07_06#0199",
@@ -1664,7 +1664,7 @@
    "off": 12026,
    "bytes": 74,
    "jp": "ま、お前がへっぽこだろうと、@nなんだろうと、@n手加減するつもりねーからな。",
-   "en": "Well, whether you stink or not, I'm not going easy on you!"
+   "en": "Well, whether you stink or not, I'm not gonna go easy on you."
   },
   {
    "id": "sys_07_06#0209",
@@ -1680,7 +1680,7 @@
    "off": 12222,
    "bytes": 62,
    "jp": "あ、ワタル君だ～。@nもしかしてワタル君も@n大会に向けての特訓？",
-   "en": "Oh, it's Wataru-kun~. Are you training for the contest too?"
+   "en": "Oh, it's Wataru-kun! Are you training for the contest too?"
   },
   {
    "id": "sys_07_06#0211",
@@ -1760,7 +1760,7 @@
    "off": 12594,
    "bytes": 46,
    "jp": "どんな対戦になんのか…。@n確かに、楽しみだな。",
-   "en": "What kinda match it'll be... Yeah, can't wait."
+   "en": "Wonder how our match'll go... Yeah, I can't wait."
   },
   {
    "id": "sys_07_06#0221",
@@ -1968,7 +1968,7 @@
    "off": 14030,
    "bytes": 72,
    "jp": "いや、盗んでねぇし！@nそんなすぐ、無理だし！@n秘伝って程じゃなかったし！",
-   "en": "I didn't steal it! I couldn't, that fast! And it wasn't even that secret!"
+   "en": "I didn't steal it! How could I pick it up that fast?! Some secret technique!"
   },
   {
    "id": "sys_07_06#0247",
@@ -2128,7 +2128,7 @@
    "off": 15110,
    "bytes": 62,
    "jp": "ま、まままままさかッ！@nこの子ったら、@n何いってるのかしら～！",
-   "en": "O-o-o-o-of course not! What is this kid saying~!"
+   "en": "O-o-o-of course not! Where does this kid get these ideas?!"
   },
   {
    "id": "sys_07_06#0267",
@@ -2416,7 +2416,7 @@
    "off": 16992,
    "bytes": 66,
    "jp": "でも、僕も負けるわけには@nいかないので、当日は@n本気でやりますよ！",
-   "en": "But I can't afford to lose either, so on the day, I'll give it everything!"
+   "en": "But I can't afford to lose either. I'll give it my all on contest day!"
   },
   {
    "id": "sys_07_06#0303",
@@ -2560,7 +2560,7 @@
    "off": 17962,
    "bytes": 60,
    "jp": "いやぁ～@nボクも偵察されるような@nレベルになったんだなぁ～。",
-   "en": "Wow~, I've reached the level where people scout me~."
+   "en": "Oh my, I'm worth scouting now, am I?"
   },
   {
    "id": "sys_07_06#0321",
@@ -2576,7 +2576,7 @@
    "off": 18048,
    "bytes": 34,
    "jp": "……くっ。@n借金執事のくせに……。",
-   "en": "...Grr. He's just a debt-ridden butler..."
+   "en": "...Grr. He's just the Debt Butler..."
   },
   {
    "id": "sys_07_06#0323",

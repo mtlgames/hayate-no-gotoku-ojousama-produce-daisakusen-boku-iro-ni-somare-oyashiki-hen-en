@@ -192,7 +192,7 @@
    "off": 2608,
    "bytes": 12,
    "jp": "はっは～ん。",
-   "en": "Ah-hah~."
+   "en": "Aha!"
   },
   {
    "id": "sys_07_05#0025",
@@ -208,7 +208,7 @@
    "off": 2672,
    "bytes": 76,
    "jp": "残念だが、ちょっと偵察@nされたぐらいでサキさんに@n負けそうな気はしないな～。",
-   "en": "Too bad, but I doubt a little scouting will make me lose to you, Saki-san~."
+   "en": "Too bad. A little scouting won't be enough to beat me, Saki-san."
   },
   {
    "id": "sys_07_05#0027",
@@ -464,7 +464,7 @@
    "off": 4358,
    "bytes": 40,
    "jp": "さすがマリアさん…@n恐るべき眼力ですね…",
-   "en": "As expected of Maria-san... What a frightening eye..."
+   "en": "I should have known, Maria-san... You have a frighteningly sharp eye..."
   },
   {
    "id": "sys_07_05#0059",
@@ -880,7 +880,7 @@
    "off": 7268,
    "bytes": 58,
    "jp": "せやから、@n勝負は時の運やな。@n言っとくけど、負けへんで！",
-   "en": "So it all comes down to luck. Just so ya know, I ain't losin'!"
+   "en": "So it all comes down to luck. Just so you know, I ain't losin'!"
   },
   {
    "id": "sys_07_05#0111",
@@ -976,7 +976,7 @@
    "off": 7926,
    "bytes": 58,
    "jp": "……相手が強い方が、@nプレッシャーがなくて@n逆にチャンス！",
-   "en": "...When the opponent's stronger, there's no pressure, so it's actually a chance!"
+   "en": "...There's no pressure when they're stronger. This could be my big chance!"
   },
   {
    "id": "sys_07_05#0123",
@@ -1104,7 +1104,7 @@
    "off": 8786,
    "bytes": 14,
    "jp": "………ぽーっ。",
-   "en": ".........(daze)"
+   "en": "...Daze."
   },
   {
    "id": "sys_07_05#0139",
@@ -1136,7 +1136,7 @@
    "off": 8880,
    "bytes": 58,
    "jp": "…お告げによると、@n「同じぐらいの強さだ」@nだそうです…。",
-   "en": "...According to the oracle... \"you are about equally strong\"... it says..."
+   "en": "...The oracle says... \"You two are evenly matched.\""
   },
   {
    "id": "sys_07_05#0143",
@@ -1520,7 +1520,7 @@
    "off": 11306,
    "bytes": 28,
    "jp": "へ？@nサキさんが私を偵察！？",
-   "en": "Huh? Saki-san is scouting ME?!"
+   "en": "Huh? You're scouting ME, Saki-san?!"
   },
   {
    "id": "sys_07_05#0191",
@@ -1664,7 +1664,7 @@
    "off": 12126,
    "bytes": 48,
    "jp": "うーん…私もまあまあといった@nところでしょうか。",
-   "en": "Hmm... I suppose I'm about so-so as well."
+   "en": "Hmm... I suppose I'm doing so-so too."
   },
   {
    "id": "sys_07_05#0209",
@@ -1728,7 +1728,7 @@
    "off": 12472,
    "bytes": 50,
    "jp": "西沢さんは元小市民なのに、@nすっかりお嬢様ですね。",
-   "en": "You used to be an ordinary commoner, Nishizawa-san, but now you're a total ojousama."
+   "en": "You were once a commoner, Nishizawa-san, but now you're quite the ojousama."
   },
   {
    "id": "sys_07_05#0217",
@@ -1840,7 +1840,7 @@
    "off": 13226,
    "bytes": 40,
    "jp": "へ？@nサキさんに@nそんなこと言われても…",
-   "en": "Huh? You asking me that, Saki-san..."
+   "en": "Huh? Gee, Saki-san, what am I supposed to say...?"
   },
   {
    "id": "sys_07_05#0231",
@@ -1888,7 +1888,7 @@
    "off": 13490,
    "bytes": 44,
    "jp": "そうですね、私も油断せずに@nがんばらないと。",
-   "en": "Yes, I mustn't get careless either."
+   "en": "Yes, I must do my best too. I can't afford to let my guard down."
   },
   {
    "id": "sys_07_05#0237",
@@ -2112,7 +2112,7 @@
    "off": 14822,
    "bytes": 60,
    "jp": "それは嫌がらせなの……？@nどーせ私は@nメイドさんより格下よ。",
-   "en": "Is this harassment...? Yeah, yeah, I'm a notch below a maid."
+   "en": "Are you trying to rub it in...? Yeah, yeah, I rank below a maid."
   },
   {
    "id": "sys_07_05#0265",
@@ -2224,7 +2224,7 @@
    "off": 15502,
    "bytes": 14,
    "jp": "調子は普通よ！",
-   "en": "I'm doing average!"
+   "en": "Same as usual!"
   },
   {
    "id": "sys_07_05#0279",
@@ -2240,7 +2240,7 @@
    "off": 15568,
    "bytes": 64,
    "jp": "はっきり言って、@n同じぐらいの実力のあなたに@n勝てるかどうかで、",
-   "en": "Frankly, whether I can beat you, with skills about the same as mine,"
+   "en": "Look, we're evenly matched. Whether I can beat you"
   },
   {
    "id": "sys_07_05#0281",
@@ -2256,7 +2256,7 @@
    "off": 15684,
    "bytes": 68,
    "jp": "私の未来、そして老後は@n決まってくるわね！@nというわけで覚悟なさい！",
-   "en": "will decide my future, and my retirement! So brace yourself!"
+   "en": "will decide my whole future... even my retirement! So brace yourself!"
   },
   {
    "id": "sys_07_05#0283",
@@ -2384,7 +2384,7 @@
    "off": 16618,
    "bytes": 60,
    "jp": "どうせ僕は弱いですよ。@nサキさんより@nめちゃくちゃ弱いです。",
-   "en": "I'm weak anyway. Way, way weaker than you, Saki-san."
+   "en": "I know, I'm weak. Much, much weaker than you, Saki-san."
   },
   {
    "id": "sys_07_05#0299",
@@ -2576,7 +2576,7 @@
    "off": 17862,
    "bytes": 66,
    "jp": "今の僕は強いですよ～。@nなにせ、男に戻るために@n後がないですから！",
-   "en": "I'm strong right now~. I've got to win to become a boy again, so I can't lose!"
+   "en": "I'm strong now, you know. If I want to be a boy again, I can't afford to lose!"
   },
   {
    "id": "sys_07_05#0323",
@@ -2592,7 +2592,7 @@
    "off": 17990,
    "bytes": 66,
    "jp": "後がない崖っぷちの強さを@n試合でご覧にいれて@n見せますよ！　じゃ！",
-   "en": "I'll show you the strength of a man with his back to the wall in the match! Bye!"
+   "en": "Just wait till our match! I'll show you what I can do when I'm cornered! Bye!"
   },
   {
    "id": "sys_07_05#0325",

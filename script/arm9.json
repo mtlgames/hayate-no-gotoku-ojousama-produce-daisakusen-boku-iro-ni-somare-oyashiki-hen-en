@@ -104,7 +104,7 @@
    "off": 1045920,
    "bytes": 28,
    "jp": "授業を受けるための普通教室。",
-   "en": "An ordinary classroom for taking lessons."
+   "en": "An ordinary classroom where students attend class."
   },
   {
    "id": "arm9#0ff5c0",
@@ -112,7 +112,7 @@
    "off": 1045952,
    "bytes": 30,
    "jp": "妖しい雰囲気が漂う校舎の裏庭。",
-   "en": "The grounds behind the school, with an eerie air about them."
+   "en": "An eerie garden behind the school."
   },
   {
    "id": "arm9#0ff5e0",
@@ -296,7 +296,7 @@
    "off": 1051136,
    "bytes": 14,
    "jp": "日付を進めます",
-   "en": "Advance the day"
+   "en": "Go to the next day"
   },
   {
    "id": "arm9#100a10",
@@ -336,7 +336,7 @@
    "off": 1051224,
    "bytes": 20,
    "jp": "お嬢様をプロデュース",
-   "en": "Produce Ojousama"
+   "en": "Coach Ojousama"
   },
   {
    "id": "arm9#100a88",
@@ -448,7 +448,7 @@
    "off": 1052944,
    "bytes": 28,
    "jp": "名前は{br}%s{br}でよろしいですか？",
-   "en": "Your name is{br}%s{br}Is that right?"
+   "en": "Your name is{br}%s.{br}Is that right?"
   },
   {
    "id": "arm9#101130",
@@ -584,7 +584,7 @@
    "off": 1054900,
    "bytes": 20,
    "jp": "パラメーターを上げる",
-   "en": "Raise parameters"
+   "en": "Raise stats"
   },
   {
    "id": "arm9#1018cc",
@@ -672,7 +672,7 @@
    "off": 1055816,
    "bytes": 52,
    "jp": "サウンドやCG鑑賞、{br}ミニゲームがいつでも{br}楽しめます。",
-   "en": "Enjoy sounds, CG viewing and minigames at any time."
+   "en": "Listen to audio, view CGs and play minigames anytime."
   },
   {
    "id": "arm9#101c80",
@@ -912,7 +912,7 @@
    "off": 1056532,
    "bytes": 12,
    "jp": "週刊超人伝説",
-   "en": "Weekly Superhumans"
+   "en": "Weekly Super Legends"
   },
   {
    "id": "arm9#101f24",
@@ -1368,7 +1368,7 @@
    "off": 1057476,
    "bytes": 16,
    "jp": "お笑い芸人ＤＶＤ",
-   "en": "Comedian DVD"
+   "en": "Comedy DVD"
   },
   {
    "id": "arm9#1022d8",
@@ -1424,7 +1424,7 @@
    "off": 1057616,
    "bytes": 16,
    "jp": "火事場のバトラー",
-   "en": "Butler in a Pinch"
+   "en": "Panic-Powered Butler"
   },
   {
    "id": "arm9#102364",
@@ -1576,7 +1576,7 @@
    "off": 1057996,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#1024e0",
@@ -1752,7 +1752,7 @@
    "off": 1058456,
    "bytes": 20,
    "jp": "じゅもんがちがいます",
-   "en": "That's the Wrong Spell"
+   "en": "Your Spell Is Wrong"
   },
   {
    "id": "arm9#1026b0",
@@ -1840,7 +1840,7 @@
    "off": 1058720,
    "bytes": 20,
    "jp": "ドロップ・レアカード",
-   "en": "Drop: Rare Card"
+   "en": "Rare Card Drop"
   },
   {
    "id": "arm9#1027b8",
@@ -1968,7 +1968,7 @@
    "off": 1059104,
    "bytes": 22,
    "jp": "微妙なファイアキャンプ",
-   "en": "So-So Campfire"
+   "en": "A Lukewarm Campfire"
   },
   {
    "id": "arm9#102938",
@@ -2024,7 +2024,7 @@
    "off": 1059272,
    "bytes": 24,
    "jp": "相手の獲得ファンを無効化",
-   "en": "Nullifies the fans your foe gains"
+   "en": "Cancels your foe's fan gains"
   },
   {
    "id": "arm9#1029e4",
@@ -2096,7 +2096,7 @@
    "off": 1059524,
    "bytes": 24,
    "jp": "相手の獲得ファンを無効化",
-   "en": "Nullifies the fans your foe gains"
+   "en": "Cancels your foe's fan gains"
   },
   {
    "id": "arm9#102ae0",
@@ -2168,7 +2168,7 @@
    "off": 1059776,
    "bytes": 26,
    "jp": "ミステリーメタモルフォーゼ",
-   "en": "Mystery Metamorphose"
+   "en": "Mystery Metamorphosis"
   },
   {
    "id": "arm9#102bdc",
@@ -2200,7 +2200,7 @@
    "off": 1059888,
    "bytes": 26,
    "jp": "クールな歴史が１ページ！？",
-   "en": "A Page of Cool History?!"
+   "en": "A Cool Page in History?!"
   },
   {
    "id": "arm9#102c4c",
@@ -2504,7 +2504,7 @@
    "off": 1061228,
    "bytes": 41,
    "jp": "霊力を通すと強力な武器に！{br}想像力がアップ",
-   "en": "Channel spirit power: a weapon!{br}Raises Imagination"
+   "en": "Spirit power makes it a weapon!{br}Raises Imagination"
   },
   {
    "id": "arm9#103198",
@@ -2528,7 +2528,7 @@
    "off": 1061360,
    "bytes": 42,
    "jp": "呪文を唱えてチャームアップ！{br}攻撃：{br}防御：",
-   "en": "Chant a spell and charm up!{br}Attack:{br}Defense:"
+   "en": "A spell to turn on the charm!{br}Attack:{br}Defense:"
   },
   {
    "id": "arm9#10321c",
@@ -2552,7 +2552,7 @@
    "off": 1061492,
    "bytes": 43,
    "jp": "食べるといきなり頭脳明晰に{br}かしこさがアップ",
-   "en": "Eat it and suddenly be a genius{br}Raises Smarts"
+   "en": "Eat it for instant genius!{br}Raises Smarts"
   },
   {
    "id": "arm9#1032a0",
@@ -2736,7 +2736,7 @@
    "off": 1062592,
    "bytes": 48,
    "jp": "妖力をまとってHP復活！{br}攻撃：不思議{br}防御：クール",
-   "en": "Spirit power cloak, HP restored!{br}Attack: Mystic{br}Defense: Cool"
+   "en": "A demonic aura restores HP!{br}Attack: Mystic{br}Defense: Cool"
   },
   {
    "id": "arm9#1036f4",
@@ -2768,7 +2768,7 @@
    "off": 1062800,
    "bytes": 49,
    "jp": "燃えろ、執事の１億パワー！{br}全パラメーターがアップ",
-   "en": "Burn, butler's 100 million power!{br}Raises all parameters"
+   "en": "Butler power, hit 100 million!{br}Raises all parameters"
   },
   {
    "id": "arm9#1037c4",
@@ -2840,7 +2840,7 @@
    "off": 1063268,
    "bytes": 51,
    "jp": "大自然が与えてくれる神秘の力{br}お嬢様の機嫌が良くなる",
-   "en": "Mystic power from great nature{br}Improves Ojousama's mood"
+   "en": "Mystic power from Mother Nature{br}Improves Ojousama's mood"
   },
   {
    "id": "arm9#103998",
@@ -2968,7 +2968,7 @@
    "off": 1064128,
    "bytes": 53,
    "jp": "真珠の涙を浮かべたらイチコロ{br}コンテストで初期ＯＰ＋１",
-   "en": "Shed pearly tears; a sure win{br}Starting OP +1 in contests"
+   "en": "One teary look and they're yours!{br}Starting OP +1 in contests"
   },
   {
    "id": "arm9#103cf8",
@@ -3192,7 +3192,7 @@
    "off": 1065712,
    "bytes": 56,
    "jp": "いつでも幸せなＫＩ☆ＢＵ☆Ｎ{br}攻撃：萌え・ツンデレ{br}防御：",
-   "en": "Always a hap-py MO☆OD{br}Attack: Moe, Tsundere{br}Defense:"
+   "en": "Always in a HAP☆PY☆MOOD!{br}Attack: Moe, Tsundere{br}Defense:"
   },
   {
    "id": "arm9#10432c",
@@ -3296,7 +3296,7 @@
    "off": 1066492,
    "bytes": 59,
    "jp": "見るだけでスッキリするアルバム{br}体力と爽やかさが同時にアップ",
-   "en": "An album refreshing to look at{br}Raises Stamina and Freshness"
+   "en": "An album that clears your head{br}Raises Stamina and Freshness"
   },
   {
    "id": "arm9#104638",
@@ -3432,7 +3432,7 @@
    "off": 1067564,
    "bytes": 63,
    "jp": "嫌なことを全てなかったことに！{br}プライドコマンドの成功率がアップ",
-   "en": "Make everything bad never happen!{br}Raises Pride success rate"
+   "en": "Undo every bad thing that happened{br}Raises Pride success rate"
   },
   {
    "id": "arm9#104a6c",
@@ -3472,7 +3472,7 @@
    "off": 1067884,
    "bytes": 65,
    "jp": "情熱が湧き上がって止まらない！{br}お嬢様が一時的にツンデレ属性になる",
-   "en": "Unstoppable welling passion!{br}Ojousama briefly turns Tsundere"
+   "en": "My passion just keeps building!{br}Ojousama briefly turns Tsundere"
   },
   {
    "id": "arm9#104bb0",
@@ -4752,7 +4752,7 @@
    "off": 1131396,
    "bytes": 20,
    "jp": "メイドブラックドレス",
-   "en": "Maid Black Dress"
+   "en": "Black Maid Dress"
   },
   {
    "id": "arm9#11439c",
@@ -4760,7 +4760,7 @@
    "off": 1131420,
    "bytes": 20,
    "jp": "メイドホワイトドレス",
-   "en": "Maid White Dress"
+   "en": "White Maid Dress"
   },
   {
    "id": "arm9#1143b4",
@@ -4776,7 +4776,7 @@
    "off": 1131468,
    "bytes": 20,
    "jp": "ノンスパッツ！体操着",
-   "en": "Gym Kit, No Shorts!"
+   "en": "Gym: No Bike Shorts!"
   },
   {
    "id": "arm9#1143e4",
@@ -4864,7 +4864,7 @@
    "off": 1153240,
    "bytes": 37,
    "jp": "伊澄の着物{br}不思議アピール力がアップ！",
-   "en": "Isumi's kimono{br}Raises Mystic appeal power!"
+   "en": "Isumi's kimono{br}Boosts Mystic appeal power!"
   },
   {
    "id": "arm9#1199a0",
@@ -4872,7 +4872,7 @@
    "off": 1153440,
    "bytes": 41,
    "jp": "咲夜のブレザー服{br}元気アピール力がアップ！",
-   "en": "Sakuya's blazer{br}Raises Peppy appeal power!"
+   "en": "Sakuya's blazer{br}Boosts Peppy appeal power!"
   },
   {
    "id": "arm9#1199cc",
@@ -4912,7 +4912,7 @@
    "off": 1153664,
    "bytes": 45,
    "jp": "全身リボンの最終兵器{br}萌えアピール力がアップ！",
-   "en": "The ribbon-covered final weapon{br}Boosts Moe appeal power!"
+   "en": "The ultimate weapon in ribbons{br}Boosts Moe appeal power!"
   },
   {
    "id": "arm9#119ab0",
@@ -4936,7 +4936,7 @@
    "off": 1153808,
    "bytes": 47,
    "jp": "酒盛り大好き雪路の私服{br}元気アピール力がアップ！",
-   "en": "Booze-lover Yukiji's casual wear{br}Boosts Peppy appeal power!"
+   "en": "Booze-loving Yukiji's Casuals{br}Boosts Peppy appeal power!"
   },
   {
    "id": "arm9#119b40",
@@ -4960,7 +4960,7 @@
    "off": 1153956,
    "bytes": 49,
    "jp": "神様に仕える少女の和服{br}不思議アピール力がアップ！",
-   "en": "A god-serving girl's kimono{br}Boosts Mystic appeal power!"
+   "en": "A shrine maiden's kimono{br}Boosts Mystic appeal power!"
   },
   {
    "id": "arm9#119bd8",
@@ -4992,7 +4992,7 @@
    "off": 1154164,
    "bytes": 49,
    "jp": "蝶になった夢か蝶の夢か{br}クールアピール力がアップ！",
-   "en": "Am I dreaming, or the butterfly?{br}Boosts Cool appeal power!"
+   "en": "Who dreams? Me or the butterfly?{br}Boosts Cool appeal power!"
   },
   {
    "id": "arm9#119ca8",
@@ -5064,7 +5064,7 @@
    "off": 1154632,
    "bytes": 51,
    "jp": "ちょっとくらい汗臭くとも{br}クールアピール力がアップ！",
-   "en": "Even if it's a little sweaty{br}Boosts Cool appeal power!"
+   "en": "Even if it smells a bit sweaty{br}Boosts Cool appeal power!"
   },
   {
    "id": "arm9#119e7c",
@@ -5096,7 +5096,7 @@
    "off": 1154840,
    "bytes": 51,
    "jp": "全世界を味方にする少女の服{br}可憐アピール力がアップ！",
-   "en": "Girl's garb: world on her side{br}Boosts Graceful appeal power!"
+   "en": "One girl, the world on her side{br}Boosts Graceful appeal power!"
   },
   {
    "id": "arm9#119f4c",
@@ -5168,7 +5168,7 @@
    "off": 1155336,
    "bytes": 53,
    "jp": "全世界を敵に回す少女の服{br}ツンデレアピール力がアップ！",
-   "en": "Girl's garb: world against her{br}Boosts Tsundere appeal power!"
+   "en": "One girl, the world against her{br}Boosts Tsundere appeal power!"
   },
   {
    "id": "arm9#11a140",
@@ -5200,7 +5200,7 @@
    "off": 1155560,
    "bytes": 53,
    "jp": "絶対働きたくない流浪人の和服{br}萌えアピール力がアップ！",
-   "en": "A work-shy rurouni's kimono{br}Boosts Moe appeal power!"
+   "en": "A rurouni's kimono. Work? Never!{br}Boosts Moe appeal power!"
   },
   {
    "id": "arm9#11a220",
@@ -5208,7 +5208,7 @@
    "off": 1155616,
    "bytes": 53,
    "jp": "ひたすら兄を想う少女のドレス{br}萌えアピール力がアップ！",
-   "en": "A brother-devoted girl's dress{br}Boosts Moe appeal power!"
+   "en": "A devoted little sister's dress{br}Boosts Moe appeal power!"
   },
   {
    "id": "arm9#11a258",
@@ -5240,7 +5240,7 @@
    "off": 1155840,
    "bytes": 55,
    "jp": "ツッコミいつでもＯＫ咲夜の私服{br}元気アピール力がアップ！",
-   "en": "Sakuya's comeback-ready clothes{br}Boosts Peppy appeal power!"
+   "en": "Sakuya's Casuals. Retorts ready!{br}Boosts Peppy appeal power!"
   },
   {
    "id": "arm9#11a338",
@@ -5248,7 +5248,7 @@
    "off": 1155896,
    "bytes": 55,
    "jp": "西沢さんのあったかハーフコート{br}元気アピール力がアップ！",
-   "en": "Nishizawa-san's warm half coat{br}Boosts Peppy appeal power!"
+   "en": "Nishizawa-san's warm short coat{br}Boosts Peppy appeal power!"
   },
   {
    "id": "arm9#11a370",
@@ -5304,7 +5304,7 @@
    "off": 1156288,
    "bytes": 55,
    "jp": "はじけるように応援しちゃいます{br}元気アピール力がアップ！",
-   "en": "I'll cheer with bursting energy!{br}Boosts Peppy appeal power!"
+   "en": "I'll cheer my heart out for you!{br}Boosts Peppy appeal power!"
   },
   {
    "id": "arm9#11a4f8",
@@ -5328,7 +5328,7 @@
    "off": 1156464,
    "bytes": 57,
    "jp": "すごく親切なお金持ちのスーツ{br}ツンデレアピール力がアップ！",
-   "en": "A kind millionaire's suit{br}Boosts Tsundere appeal power!"
+   "en": "A very kind tycoon's suit{br}Boosts Tsundere appeal power!"
   },
   {
    "id": "arm9#11a5ac",
@@ -5336,7 +5336,7 @@
    "off": 1156524,
    "bytes": 57,
    "jp": "聖夜に現れる謎の人がまとう衣装{br}クールアピール力がアップ！",
-   "en": "Garb of Holy Night's mystery man{br}Boosts Cool appeal power!"
+   "en": "Who wears this on Christmas Eve?{br}Boosts Cool appeal power!"
   },
   {
    "id": "arm9#11a5e8",
@@ -5408,7 +5408,7 @@
    "off": 1157064,
    "bytes": 59,
    "jp": "高級そう、じゃなくて高級なコート{br}クールアピール力がアップ！",
-   "en": "Pricey-looking? No, pricey coat{br}Boosts Cool appeal power!"
+   "en": "This coat LOOKS pricey? It IS!{br}Boosts Cool appeal power!"
   },
   {
    "id": "arm9#11a804",
@@ -6176,7 +6176,7 @@
    "off": 1168360,
    "bytes": 10,
    "jp": "タマ　歓声",
-   "en": "Tama: Hurrah"
+   "en": "Tama: Cheer"
   },
   {
    "id": "arm9#11d3f4",
@@ -6280,7 +6280,7 @@
    "off": 1168516,
    "bytes": 10,
    "jp": "美希　歓声",
-   "en": "Miki: Hurrah"
+   "en": "Miki: Cheer"
   },
   {
    "id": "arm9#11d490",
@@ -6528,7 +6528,7 @@
    "off": 1168888,
    "bytes": 10,
    "jp": "虎鉄　歓声",
-   "en": "Kotetsu: Hurrah"
+   "en": "Kotetsu: Cheer"
   },
   {
    "id": "arm9#11d604",
@@ -6616,7 +6616,7 @@
    "off": 1169020,
    "bytes": 10,
    "jp": "理沙　歓声",
-   "en": "Risa: Hurrah"
+   "en": "Risa: Cheer"
   },
   {
    "id": "arm9#11d688",
@@ -7096,7 +7096,7 @@
    "off": 1169884,
    "bytes": 12,
    "jp": "天の声　歓声",
-   "en": "Voice of Heaven: Hurrah"
+   "en": "Voice of Heaven: Cheer"
   },
   {
    "id": "arm9#11d9ec",
@@ -7560,7 +7560,7 @@
    "off": 1170812,
    "bytes": 14,
    "jp": "人生のお掃除！",
-   "en": "Cleaning Up Your Life!"
+   "en": "Cleaning Up Life!"
   },
   {
    "id": "arm9#11dd8c",
@@ -9728,7 +9728,7 @@
    "off": 1175472,
    "bytes": 16,
    "jp": "がっかり呆れ　１",
-   "en": "Disappointed, Fed Up 1"
+   "en": "Exasperated 1"
   },
   {
    "id": "arm9#11efc4",
@@ -9744,7 +9744,7 @@
    "off": 1175512,
    "bytes": 16,
    "jp": "がっかり呆れ　２",
-   "en": "Disappointed, Fed Up 2"
+   "en": "Exasperated 2"
   },
   {
    "id": "arm9#11efec",
@@ -9752,7 +9752,7 @@
    "off": 1175532,
    "bytes": 16,
    "jp": "がっかり呆れ　３",
-   "en": "Disappointed, Fed Up 3"
+   "en": "Exasperated 3"
   },
   {
    "id": "arm9#11f000",
@@ -9912,7 +9912,7 @@
    "off": 1175932,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f190",
@@ -9984,7 +9984,7 @@
    "off": 1176112,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f244",
@@ -10112,7 +10112,7 @@
    "off": 1176432,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f384",
@@ -10224,7 +10224,7 @@
    "off": 1176712,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f49c",
@@ -10288,7 +10288,7 @@
    "off": 1176872,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f53c",
@@ -10304,7 +10304,7 @@
    "off": 1176912,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f564",
@@ -10448,7 +10448,7 @@
    "off": 1177272,
    "bytes": 18,
    "jp": "天の声　決定コール",
-   "en": "Voice of Heaven: Select Call"
+   "en": "Voice of Heaven: Confirmation"
   },
   {
    "id": "arm9#11f6cc",
@@ -10560,7 +10560,7 @@
    "off": 1177552,
    "bytes": 18,
    "jp": "ミラクル運命共同体",
-   "en": "Miracle Shared Destiny"
+   "en": "Miracle Bond of Fate"
   },
   {
    "id": "arm9#11f7e4",
@@ -11352,7 +11352,7 @@
    "off": 1179844,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#1200dc",
@@ -11368,7 +11368,7 @@
    "off": 1179892,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#12010c",
@@ -11384,7 +11384,7 @@
    "off": 1179940,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#12013c",
@@ -11456,7 +11456,7 @@
    "off": 1180156,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#120214",
@@ -11480,7 +11480,7 @@
    "off": 1180228,
    "bytes": 22,
    "jp": "タマ　やられボイス　１",
-   "en": "Tama: Beaten Voice 1"
+   "en": "Tama: Hit Reaction 1"
   },
   {
    "id": "arm9#12025c",
@@ -11496,7 +11496,7 @@
    "off": 1180276,
    "bytes": 22,
    "jp": "タマ　やられボイス　２",
-   "en": "Tama: Beaten Voice 2"
+   "en": "Tama: Hit Reaction 2"
   },
   {
    "id": "arm9#12028c",
@@ -11504,7 +11504,7 @@
    "off": 1180300,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#1202a4",
@@ -11512,7 +11512,7 @@
    "off": 1180324,
    "bytes": 22,
    "jp": "タマ　やられボイス　３",
-   "en": "Tama: Beaten Voice 3"
+   "en": "Tama: Hit Reaction 3"
   },
   {
    "id": "arm9#1202bc",
@@ -11528,7 +11528,7 @@
    "off": 1180372,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#1202ec",
@@ -11600,7 +11600,7 @@
    "off": 1180588,
    "bytes": 22,
    "jp": "天の声　決定確認コール",
-   "en": "Voice of Heaven: Confirm Call"
+   "en": "Voice of Heaven: Confirmation"
   },
   {
    "id": "arm9#1203c4",
@@ -11616,7 +11616,7 @@
    "off": 1180636,
    "bytes": 22,
    "jp": "約束された運命の破魔札",
-   "en": "Promised Fate Exorcism Charm"
+   "en": "Exorcism Charm of Destiny"
   },
   {
    "id": "arm9#1203f4",
@@ -11984,7 +11984,7 @@
    "off": 1181896,
    "bytes": 24,
    "jp": "タマ　飛び出しボイス　１",
-   "en": "Tama: Jump-Out Voice 1"
+   "en": "Tama: Leaping Out 1"
   },
   {
    "id": "arm9#1208e4",
@@ -12024,7 +12024,7 @@
    "off": 1182036,
    "bytes": 24,
    "jp": "タマ　飛び出しボイス　２",
-   "en": "Tama: Jump-Out Voice 2"
+   "en": "Tama: Leaping Out 2"
   },
   {
    "id": "arm9#120970",
@@ -12488,7 +12488,7 @@
    "off": 1183660,
    "bytes": 26,
    "jp": "日本のアニメは最高だー！！",
-   "en": "Japanese Anime Is the Best!!"
+   "en": "Japanese Anime Rules!!"
   },
   {
    "id": "arm9#120fc8",
@@ -12832,7 +12832,7 @@
    "off": 1184872,
    "bytes": 28,
    "jp": "クラウス　飛び出しボイス　２",
-   "en": "Klaus: Jump-Out Voice 2"
+   "en": "Klaus: Jumping Out 2"
   },
   {
    "id": "arm9#121488",
@@ -12840,7 +12840,7 @@
    "off": 1184904,
    "bytes": 28,
    "jp": "クラウス　飛び出しボイス　３",
-   "en": "Klaus: Jump-Out Voice 3"
+   "en": "Klaus: Jumping Out 3"
   },
   {
    "id": "arm9#1214a8",
@@ -13040,7 +13040,7 @@
    "off": 1185704,
    "bytes": 28,
    "jp": "クラウス　飛び出しボイス　１",
-   "en": "Klaus: Jump-Out Voice 1"
+   "en": "Klaus: Jumping Out 1"
   },
   {
    "id": "arm9#1217c8",
@@ -13128,7 +13128,7 @@
    "off": 1186056,
    "bytes": 30,
    "jp": "天の声　勝負決着時　勝負あり！",
-   "en": "Narrator: End - Decided!"
+   "en": "Voice of Heaven: Match Over!"
   },
   {
    "id": "arm9#121928",
@@ -13456,7 +13456,7 @@
    "off": 1187120,
    "bytes": 26,
    "jp": "プロデュースはじめました。",
-   "en": "Now Serving: Producing."
+   "en": "Now Producing Ojousama!"
   },
   {
    "id": "arm9#121d4c",
@@ -13520,7 +13520,7 @@
    "off": 1187352,
    "bytes": 28,
    "jp": "ツッコミーノ★ツッコマレーノ",
-   "en": "Retortino★Retortedino"
+   "en": "I Roast You★You Roast Me"
   },
   {
    "id": "arm9#121e38",
@@ -13536,7 +13536,7 @@
    "off": 1187416,
    "bytes": 30,
    "jp": "イーアルバトラー・タイムアップ",
-   "en": "Yie Ar Butler: Time Up"
+   "en": "Yie Ar Butler: Time's Up"
   },
   {
    "id": "arm9#121e78",
@@ -13584,7 +13584,7 @@
    "off": 1188024,
    "bytes": 18,
    "jp": "「……あ～ん……」",
-   "en": "\"A... aah...\""
+   "en": "\"...Aaah...\""
   },
   {
    "id": "arm9#1220e4",
@@ -13600,7 +13600,7 @@
    "off": 1188096,
    "bytes": 26,
    "jp": "咲夜「サービスカットや♪」",
-   "en": "Sakuya: \"A fanservice shot♪\""
+   "en": "Sakuya: \"Fanservice for ya♪\""
   },
   {
    "id": "arm9#12211c",
@@ -13624,7 +13624,7 @@
    "off": 1188180,
    "bytes": 28,
    "jp": "「あげたのは、初めて、です」",
-   "en": "\"First time I ever gave one.\""
+   "en": "\"I... never gave one before.\""
   },
   {
    "id": "arm9#122174",
@@ -13672,7 +13672,7 @@
    "off": 1188372,
    "bytes": 30,
    "jp": "「一緒に……頑張りましょうね」",
-   "en": "\"Let's work hard together.\""
+   "en": "\"Let's... give it our all.\""
   },
   {
    "id": "arm9#122234",
@@ -13752,7 +13752,7 @@
    "off": 1188692,
    "bytes": 30,
    "jp": "「オレの後ろに道は出来る！！」",
-   "en": "\"I carve my own path!!\""
+   "en": "\"The road follows ME!!\""
   },
   {
    "id": "arm9#122374",
@@ -13760,7 +13760,7 @@
    "off": 1188724,
    "bytes": 30,
    "jp": "「楽しい時間だったんです……」",
-   "en": "\"It was such a fun time...\""
+   "en": "\"I had such a lovely time...\""
   },
   {
    "id": "arm9#122394",
@@ -13800,7 +13800,7 @@
    "off": 1188888,
    "bytes": 32,
    "jp": "「おまえ、ネガ返せよ！本気で！」",
-   "en": "\"Gimme those negatives! Now!\""
+   "en": "\"Gimme those negatives! NOW!\""
   },
   {
    "id": "arm9#12243c",
@@ -13824,7 +13824,7 @@
    "off": 1188996,
    "bytes": 32,
    "jp": "「やっときたな、……秘書ヤロー」",
-   "en": "\"About time, Secretary Boy!\""
+   "en": "\"Finally... Secretary Boy!\""
   },
   {
    "id": "arm9#1224a8",
@@ -13832,7 +13832,7 @@
    "off": 1189032,
    "bytes": 32,
    "jp": "「次は私からプレゼントさせて？」",
-   "en": "\"Can I give you a gift next?\""
+   "en": "\"My turn to give you a gift?\""
   },
   {
    "id": "arm9#1224cc",
@@ -13856,7 +13856,7 @@
    "off": 1189140,
    "bytes": 32,
    "jp": "「相方かぁ……ニヤニヤすんな！」",
-   "en": "\"Partner? ...Quit grinnin'!\""
+   "en": "\"Partner... Quit grinnin'!\""
   },
   {
    "id": "arm9#122538",
@@ -13864,7 +13864,7 @@
    "off": 1189176,
    "bytes": 32,
    "jp": "「占いの結果や。な？バラ色やろ」",
-   "en": "\"Our fortune's rosy, see?\""
+   "en": "\"See? We're comin' up roses!\""
   },
   {
    "id": "arm9#12255c",
@@ -13896,7 +13896,7 @@
    "off": 1189320,
    "bytes": 32,
    "jp": "「目で読むな！魂で感じるんだ！」",
-   "en": "\"Feel it with your soul!\""
+   "en": "\"Read it with your SOUL!!\""
   },
   {
    "id": "arm9#1225ec",
@@ -14408,7 +14408,7 @@
    "off": 1224556,
    "bytes": 28,
    "jp": "受信可能な相手を探しています",
-   "en": "Searching for a sending partner..."
+   "en": "Searching for a sender..."
   },
   {
    "id": "arm9#12af8c",
@@ -14528,7 +14528,7 @@
    "off": 1225424,
    "bytes": 35,
    "jp": "送信可能な相手の{br}接続を待っています",
-   "en": "Waiting for a receiving{br}partner to connect..."
+   "en": "Waiting for a receiver{br}to connect..."
   },
   {
    "id": "arm9#12b2f4",
@@ -14824,7 +14824,7 @@
    "off": 1227896,
    "bytes": 44,
    "jp": "選択出来るお嬢様に{br}『サキ』が{br}追加されました",
-   "en": "'Saki' has been added to the selectable ojousama."
+   "en": "You can now choose 'Saki' as your ojousama."
   },
   {
    "id": "arm9#12bca8",
@@ -14832,7 +14832,7 @@
    "off": 1227944,
    "bytes": 45,
    "jp": "おまけモードに閲覧できるＣＧが{br}追加されました",
-   "en": "New CGs are now viewable in Extras mode."
+   "en": "New CGs are now viewable in Extras Mode."
   }
  ]
 }

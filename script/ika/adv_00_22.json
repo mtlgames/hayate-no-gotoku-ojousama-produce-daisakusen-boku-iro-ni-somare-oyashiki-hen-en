@@ -16,7 +16,7 @@
    "off": 323,
    "bytes": 38,
    "jp": "どうした？@nわざわざ私の書斎まで来て。",
-   "en": "What is it? Coming all the way to my study."
+   "en": "What brings you all the way to my study?"
   },
   {
    "id": "adv_00_22#0003",
@@ -192,7 +192,7 @@
    "off": 1422,
    "bytes": 14,
    "jp": "…………えっと",
-   "en": "......Um."
+   "en": "...Um."
   },
   {
    "id": "adv_00_22#0025",
@@ -264,7 +264,7 @@
    "off": 1796,
    "bytes": 64,
    "jp": "ここはあえて@nこっちのエピソードを前に@n持ってきた方がいいって？",
-   "en": "It'd be better to deliberately move this episode up front?"
+   "en": "You're saying I should try putting this episode first?"
   },
   {
    "id": "adv_00_22#0034",
@@ -408,7 +408,7 @@
    "off": 2649,
    "bytes": 40,
    "jp": "私の実力も知らないで@n疑うおまえが悪い！",
-   "en": "It's your own fault for doubting me without knowing my talent!"
+   "en": "You dared doubt me before you'd even seen my work!"
   },
   {
    "id": "adv_00_22#0052",
@@ -488,7 +488,7 @@
    "off": 3144,
    "bytes": 16,
    "jp": "……あ、本当だ。",
-   "en": "......Oh, you're right."
+   "en": "...Oh, you're right."
   },
   {
    "id": "adv_00_22#0062",
@@ -520,7 +520,7 @@
    "off": 3330,
    "bytes": 8,
    "jp": "……え？",
-   "en": "......Huh?"
+   "en": "...Huh?"
   },
   {
    "id": "adv_00_22#0066",
@@ -536,7 +536,7 @@
    "off": 3388,
    "bytes": 46,
    "jp": "細かい所は置いといて@n作品としては面白いって？",
-   "en": "Details aside, as a work it's interesting?"
+   "en": "Details aside, you liked it?"
   },
   {
    "id": "adv_00_22#0068",
@@ -616,7 +616,7 @@
    "off": 3857,
    "bytes": 50,
    "jp": "これから、おまえを@n読者一号にしてやってもいいぞ？",
-   "en": "From now on, I might just make you my Reader No. 1."
+   "en": "I might just let you be my first reader from now on."
   },
   {
    "id": "adv_00_22#0078",
@@ -704,7 +704,7 @@
    "off": 4473,
    "bytes": 53,
    "jp": "@jお嬢様は@n{3マネーフラッシュ！！}@nをマスターした！",
-   "en": "@j-ojousama mastered {3Money Flash!!}!"
+   "en": "@j-ojousama learned {3Money Flash!!}!"
   }
  ]
 }

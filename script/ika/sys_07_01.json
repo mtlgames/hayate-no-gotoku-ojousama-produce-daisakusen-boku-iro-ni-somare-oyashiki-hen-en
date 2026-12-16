@@ -80,7 +80,7 @@
    "off": 2020,
    "bytes": 84,
    "jp": "あの子ったら…ずいぶんと@n力が入っているようですね。@nまあ、負ける気はしませんけど。",
-   "en": "Honestly, that girl... She's really fired up. Well, I don't feel I'll lose, though."
+   "en": "Honestly, that girl... She's all fired up. Still, I do like my chances."
   },
   {
    "id": "sys_07_01#0011",
@@ -176,7 +176,7 @@
    "off": 2724,
    "bytes": 80,
    "jp": "ふふっ、まだまだ勝てない@nという事を…ちゃ～んと@n教えてあげないといけませんね。",
-   "en": "Hehe. I'll just have to show her she still can't beat me."
+   "en": "Hehe. I'll have to make it quite clear she still can't beat me."
   },
   {
    "id": "sys_07_01#0023",
@@ -192,7 +192,7 @@
    "off": 2920,
    "bytes": 52,
    "jp": "フッフッフッフッフッ…@nあのマリアが敵情視察とはな。",
-   "en": "Fufufufufu... So even Maria is scouting the competition."
+   "en": "Heh heh heh... So even Maria's scouting her rivals."
   },
   {
    "id": "sys_07_01#0025",
@@ -288,7 +288,7 @@
    "off": 3726,
    "bytes": 58,
    "jp": "ふふっ、どうでしょうね～。@n本気だったらどうするんですか？",
-   "en": "Hehe, who knows? What would you do if I had?"
+   "en": "Hehe, who knows? What if I did?"
   },
   {
    "id": "sys_07_01#0037",
@@ -656,7 +656,7 @@
    "off": 6412,
    "bytes": 86,
    "jp": "勝負に勝ちたいんやったら@n敵を知り、己を知らんと…なぁ？@nま、お互い頑張ろうやないか。",
-   "en": "To win, ya gotta know yer enemy and yerself... right? Well, let's both do our best."
+   "en": "Wanna win? Know your enemy and know yourself... right? Let's give it our all, eh?"
   },
   {
    "id": "sys_07_01#0083",
@@ -752,7 +752,7 @@
    "off": 7124,
    "bytes": 56,
    "jp": "んー、やはりここは咲夜さんを@n油断させるようなボケを…。",
-   "en": "Hmm... Perhaps I should play the fool so Sakuya-san lets her guard down..."
+   "en": "Hmm... Could I catch Sakuya-san off guard by playing the funny man?"
   },
   {
    "id": "sys_07_01#0095",
@@ -816,7 +816,7 @@
    "off": 7546,
    "bytes": 22,
    "jp": "とりあえず、ナギに…。",
-   "en": "For now... to Nagi..."
+   "en": "First... I should go see Nagi..."
   },
   {
    "id": "sys_07_01#0103",
@@ -1072,7 +1072,7 @@
    "off": 9206,
    "bytes": 40,
    "jp": "あらあら…@n相変わらず正直な方ですねぇ。",
-   "en": "Oh my, oh my... As honest as ever."
+   "en": "My, my... As honest as ever."
   },
   {
    "id": "sys_07_01#0135",
@@ -1104,7 +1104,7 @@
    "off": 9424,
    "bytes": 22,
    "jp": "ふふっ、奇遇ですね～。",
-   "en": "Hehe, what a coincidence."
+   "en": "Hehe, what a coincidence!"
   },
   {
    "id": "sys_07_01#0139",
@@ -1200,7 +1200,7 @@
    "off": 10054,
    "bytes": 62,
    "jp": "敵の懐をコソコソ探るだなんて@n私なら決して@nしたくありませんが",
-   "en": "Sneaking around probing the enemy is something I would never want to do, but"
+   "en": "I'd never dream of sneaking around to dig up secrets about a rival, but"
   },
   {
    "id": "sys_07_01#0151",
@@ -1216,7 +1216,7 @@
    "off": 10148,
    "bytes": 28,
    "jp": "勝つためには仕方のない事…。",
-   "en": "it can't be helped if you want to win..."
+   "en": "I suppose you do what you must to win..."
   },
   {
    "id": "sys_07_01#0153",
@@ -1312,7 +1312,7 @@
    "off": 10896,
    "bytes": 58,
    "jp": "あー…なんか自分で言ってて@n虚しくなってきた。もう行くわ。",
-   "en": "Ugh... Just saying that is making me feel empty. I'm outta here."
+   "en": "Ugh... Now I've gone and depressed myself. I'm outta here."
   },
   {
    "id": "sys_07_01#0165",
@@ -1408,7 +1408,7 @@
    "off": 11662,
    "bytes": 80,
    "jp": "やる気ないですねぇ…@n男の子ですし、勝負が始まれば@n熱くなりそうなものですけど。",
-   "en": "So unmotivated... He's a boy, so I'd think he'd get fired up once the match starts."
+   "en": "Oh my, he's hardly eager... I'd expect a boy to get fired up once the match starts."
   },
   {
    "id": "sys_07_01#0177",
@@ -1568,7 +1568,7 @@
    "off": 12888,
    "bytes": 70,
    "jp": "ふふふっ。@n逃げられてしまいましたね～。@n負ける事はなさそうですけど。",
-   "en": "Hehe. Off she goes. I doubt I'll lose, though."
+   "en": "Hehehe. She got away. I doubt I'll lose, though."
   },
   {
    "id": "sys_07_01#0197",
@@ -1648,7 +1648,7 @@
    "off": 13358,
    "bytes": 68,
    "jp": "あらあら…@n偵察をしに来ただけなんですが@nどうしたものでしょうね～。",
-   "en": "Oh my, oh my... I only came to scout. What should I do about this~?"
+   "en": "My, my... I only came to scout. What am I to do?"
   },
   {
    "id": "sys_07_01#0207",
@@ -1728,7 +1728,7 @@
    "off": 13970,
    "bytes": 58,
    "jp": "ふふふっ。@nこれではどちらが強いのか@n分かりませんわね～。",
-   "en": "Hehe. Now who can tell which of us is stronger?"
+   "en": "Hehehe. Who knows which of us is stronger now?"
   },
   {
    "id": "sys_07_01#0217",
@@ -1792,7 +1792,7 @@
    "off": 14416,
    "bytes": 60,
    "jp": "悪に染まったメイドさんなんて@nメイドさんじゃないですよーだ！",
-   "en": "A maid who's been stained by evil isn't a real maid, so there! Bleh!"
+   "en": "A maid who's gone over to the dark side isn't a real maid, so there! Bleh!"
   },
   {
    "id": "sys_07_01#0225",
@@ -1872,7 +1872,7 @@
    "off": 15012,
    "bytes": 48,
    "jp": "いいんちょさんには…@n秘密がいっぱいあるのです♪",
-   "en": "The Class Rep... has lots of secrets♪"
+   "en": "The Class Rep... has lots of secrets~♪"
   },
   {
    "id": "sys_07_01#0235",
@@ -2096,7 +2096,7 @@
    "off": 16676,
    "bytes": 12,
    "jp": "呪われろー！",
-   "en": "Be cursed!"
+   "en": "A curse on you!"
   },
   {
    "id": "sys_07_01#0263",
@@ -2144,7 +2144,7 @@
    "off": 16884,
    "bytes": 48,
    "jp": "呪われたくなかったら@nおとなしく私に負ける事ね。",
-   "en": "If you don't want to be cursed, just quietly lose to me."
+   "en": "If you don't want to be cursed, be a dear and let me win."
   },
   {
    "id": "sys_07_01#0269",
@@ -2160,7 +2160,7 @@
    "off": 17020,
    "bytes": 30,
    "jp": "教師でしたよね…@nあの人……。",
-   "en": "She's a teacher... isn't she... that woman..."
+   "en": "That woman... is a teacher, isn't she...?"
   },
   {
    "id": "sys_07_01#0271",
@@ -2192,7 +2192,7 @@
    "off": 17268,
    "bytes": 78,
    "jp": "ま、まさかとは思うけど…@n私の圧倒的な強さに恐れをなして泣いて謝りに来たとか？",
-   "en": "D-don't tell me... My crushing strength scared you into coming to apologize in tears?"
+   "en": "D-don't tell me... Am I so strong you came crying to beg my forgiveness?"
   },
   {
    "id": "sys_07_01#0275",
@@ -2320,7 +2320,7 @@
    "off": 18246,
    "bytes": 72,
    "jp": "ふふっ、泣かせてしまいました@nね。でも当然、負けるつもりは@nないですよ。",
-   "en": "Hehe, I made Hermione cry. I still have no intention of losing."
+   "en": "Hehe. Oh dear, I made Hermione cry. I still have no intention of losing."
   },
   {
    "id": "sys_07_01#0291",
@@ -2432,7 +2432,7 @@
    "off": 19064,
    "bytes": 28,
    "jp": "あらあら、敏感なんですね～。",
-   "en": "Oh my, how perceptive~"
+   "en": "My, my, how perceptive."
   },
   {
    "id": "sys_07_01#0305",
@@ -2448,7 +2448,7 @@
    "off": 19118,
    "bytes": 56,
    "jp": "ふふっ、お邪魔でしたか？@nまあそれも目的の一つですけど。",
-   "en": "Hehe, am I in your way? Well, that was part of the plan."
+   "en": "Hehe. Am I distracting you? Well, that was part of the plan."
   },
   {
    "id": "sys_07_01#0307",
@@ -2480,7 +2480,7 @@
    "off": 19404,
    "bytes": 84,
    "jp": "んー、手強い相手だという事は@n分かっているんですけど…@nなんだか力が入りませんねぇ。",
-   "en": "Hmm... A tough opponent, I know. So why can't I get fired up."
+   "en": "Hmm... A tough opponent, I know. So why can't I get fired up?"
   }
  ]
 }

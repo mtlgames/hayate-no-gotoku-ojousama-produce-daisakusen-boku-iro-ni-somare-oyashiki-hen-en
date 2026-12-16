@@ -32,7 +32,7 @@
    "off": 1250,
    "bytes": 42,
    "jp": "え、あ…あら？@nナギに負けちゃいましたね。",
-   "en": "Eh, ah... Oh my? I lost to Nagi."
+   "en": "Oh, um... My, my! You beat me, Nagi."
   },
   {
    "id": "adv_00_17#0005",
@@ -48,7 +48,7 @@
    "off": 1322,
    "bytes": 52,
    "jp": "やはり、お嬢様度では@n私の方が上だったと言う事だな！",
-   "en": "This proves that in ojousama-ness, I'm the superior one!"
+   "en": "Just as I thought! I'm the superior ojousama!"
   },
   {
    "id": "adv_00_17#0007",
@@ -144,7 +144,7 @@
    "off": 2045,
    "bytes": 26,
    "jp": "はぁ～。@n…私の負け、ね。",
-   "en": "Haah~. ...I lost, huh."
+   "en": "Sigh... I guess I lost."
   },
   {
    "id": "adv_00_17#0019",
@@ -352,7 +352,7 @@
    "off": 3188,
    "bytes": 34,
    "jp": "…胸と背は@nちっさいままやけども。",
-   "en": "...Even if yer chest and height are still teeny."
+   "en": "...Though yer still just as flat and just as short."
   },
   {
    "id": "adv_00_17#0045",
@@ -384,7 +384,7 @@
    "off": 3368,
    "bytes": 28,
    "jp": "ま、次はこうはいかんからな。",
-   "en": "Well, it won't go like this next time."
+   "en": "Don't count on a repeat, ya hear?"
   },
   {
    "id": "adv_00_17#0049",
@@ -400,7 +400,7 @@
    "off": 3499,
    "bytes": 58,
    "jp": "まだまだお姉ちゃんとしては@n負けるわけにはいかんよってな！",
-   "en": "As yer big sis, I can't go losin' to ya just yet!"
+   "en": "As yer big sis, I can't go losing to ya just yet!"
   },
   {
    "id": "adv_00_17#0051",
@@ -416,7 +416,7 @@
    "off": 3581,
    "bytes": 38,
    "jp": "ぐっ……。@nサ、サクに遅れを取るとは。",
-   "en": "Ngh... T-to fall behind Saku..."
+   "en": "Ngh... I lost to S-Saku, of all people..."
   },
   {
    "id": "adv_00_17#0053",
@@ -816,7 +816,7 @@
    "off": 5579,
    "bytes": 66,
    "jp": "く、くっそ～…。@n次は、次こそは！@n恥を捨てて勝ってやるからなっ！",
-   "en": "D-dammit~... Next time, next time for sure! I'll throw away my shame and win!"
+   "en": "D-dammit... Next time, I swear I'll throw away my shame and win!"
   },
   {
    "id": "adv_00_17#0103",
@@ -832,7 +832,7 @@
    "off": 5687,
    "bytes": 38,
    "jp": "捨てるなら恥でなく@n男の間違いだろう？",
-   "en": "Don't you mean throw away your manhood, not your shame?"
+   "en": "Don't you mean cast aside your manhood instead of your shame?"
   },
   {
    "id": "adv_00_17#0105",
@@ -1360,7 +1360,7 @@
    "off": 8577,
    "bytes": 52,
    "jp": "いかにハヤテでも@n私に勝とうなどとは@n片腹痛いわっ。",
-   "en": "Even you, Hayate, thinking you could beat me? Don't make me laugh."
+   "en": "Even you can't beat me, Hayate! Don't make me laugh!"
   },
   {
    "id": "adv_00_17#0171",
@@ -1440,7 +1440,7 @@
    "off": 8959,
    "bytes": 28,
    "jp": "うぅ…、ひ、ヒドイですよ～。",
-   "en": "Uuu... Th-that's so cruel~."
+   "en": "Sniff... Th-that's so cruel!"
   },
   {
    "id": "adv_00_17#0181",
@@ -2224,7 +2224,7 @@
    "off": 14068,
    "bytes": 44,
    "jp": "ま、まぁちょっと@n無理して浮かれ過ぎたかな。",
-   "en": "W-well, maybe I forced myself to get a little too giddy."
+   "en": "W-well, maybe I tried a little too hard to sound excited."
   },
   {
    "id": "adv_00_17#0279",
@@ -2256,7 +2256,7 @@
    "off": 14286,
    "bytes": 26,
    "jp": "次のコンテストも頑張るお！",
-   "en": "I'll do mah best next contest too!"
+   "en": "Next contest, I'll do mah best!"
   },
   {
    "id": "adv_00_17#0283",
@@ -2288,7 +2288,7 @@
    "off": 14438,
    "bytes": 12,
    "jp": "…………ぞ！",
-   "en": "...My best!"
+   "en": "...MY best!"
   }
  ]
 }

@@ -80,7 +80,7 @@
    "off": 1531,
    "bytes": 46,
    "jp": "……ま、負けた……。@nナギごときに…負けた…。",
-   "en": "......I l-lost...... To someone like Nagi... I lost..."
+   "en": "...I l-lost... To someone like Nagi... I lost..."
   },
   {
    "id": "adv_06_17#0011",
@@ -96,7 +96,7 @@
    "off": 1629,
    "bytes": 48,
    "jp": "ふふん。@nビデオ屋の店長が、@nお嬢様コンテストで",
-   "en": "Hmph. A video store manager, in an Ojousama Contest..."
+   "en": "Heh. A mere video store manager could never win an Ojousama Contest..."
   },
   {
    "id": "adv_06_17#0013",
@@ -112,7 +112,7 @@
    "off": 1709,
    "bytes": 26,
    "jp": "この私に勝てるわけがない。",
-   "en": "...could never beat the likes of me."
+   "en": "with ME as his opponent!"
   },
   {
    "id": "adv_06_17#0015",
@@ -160,7 +160,7 @@
    "off": 1967,
    "bytes": 34,
    "jp": "……勝った？@nオレが勝ったのか…？",
-   "en": "......I won? I actually won...?"
+   "en": "...I won? I actually won...?"
   },
   {
    "id": "adv_06_17#0021",
@@ -224,7 +224,7 @@
    "off": 2414,
    "bytes": 30,
    "jp": "くっ……。@nオレの負けだ……。",
-   "en": "Ngh...... I lost......"
+   "en": "Ngh... I lost..."
   },
   {
    "id": "adv_06_17#0029",
@@ -256,7 +256,7 @@
    "off": 2584,
    "bytes": 48,
    "jp": "大人の余裕見せやがって…！@n次は絶対オレが勝つ！",
-   "en": "Showing off your grown-up cool...! Next time I'm winning for sure!"
+   "en": "Acting all calm and grown-up...! Next time I'm winning for sure!"
   },
   {
    "id": "adv_06_17#0033",
@@ -304,7 +304,7 @@
    "off": 2870,
    "bytes": 22,
    "jp": "……私の負けみたいね。",
-   "en": "......Looks like I lost."
+   "en": "...Looks like I lost."
   },
   {
    "id": "adv_06_17#0039",
@@ -432,7 +432,7 @@
    "off": 3519,
    "bytes": 48,
    "jp": "くっ…！@nこ、これで勝った気に@nなるんやないで！",
-   "en": "Ngh...! D-don't go thinkin' ya won just 'cause of this!"
+   "en": "Ngh...! D-don't go thinkin' you've won just 'cause of this!"
   },
   {
    "id": "adv_06_17#0055",
@@ -448,7 +448,7 @@
    "off": 3593,
    "bytes": 56,
    "jp": "……いやいや、@nもう終わったし、@n勝ったのオレだから…。",
-   "en": "......No, no, it's over, and I'm the one who won..."
+   "en": "...Uh, it's over. I did win."
   },
   {
    "id": "adv_06_17#0057",
@@ -480,7 +480,7 @@
    "off": 3806,
    "bytes": 50,
    "jp": "ウチに勝とうなんて@n身長が後@n１０㎝はたらんなぁ。",
-   "en": "You're about 10 centimeters short of beatin' me!"
+   "en": "You're a good 10 centimeters too short to beat me, ya know."
   },
   {
    "id": "adv_06_17#0061",
@@ -528,7 +528,7 @@
    "off": 4058,
    "bytes": 44,
    "jp": "……勝っちまったぞ。@n…いいのか、これで…？",
-   "en": "......I went and won. ...Is this really okay...?"
+   "en": "...I went and won. ...Is this really okay...?"
   },
   {
    "id": "adv_06_17#0067",
@@ -544,7 +544,7 @@
    "off": 4154,
    "bytes": 24,
    "jp": "……。@n私の負けですね。",
-   "en": "......I have lost, it seems."
+   "en": "...I have lost, it seems."
   },
   {
    "id": "adv_06_17#0069",
@@ -608,7 +608,7 @@
    "off": 4435,
    "bytes": 18,
    "jp": "オレの負けだ……。",
-   "en": "I lost......"
+   "en": "I lost..."
   },
   {
    "id": "adv_06_17#0077",
@@ -704,7 +704,7 @@
    "off": 4933,
    "bytes": 34,
    "jp": "……ま、オマエも@n頑張ったけどな。",
-   "en": "......Well, you did your best too."
+   "en": "...Well, you did your best too."
   },
   {
    "id": "adv_06_17#0089",
@@ -736,7 +736,7 @@
    "off": 5102,
    "bytes": 42,
    "jp": "うっ…。@n嘘だろ……。@nサキに負けた……。",
-   "en": "Ugh... No way...... I lost to Saki......"
+   "en": "Ugh... No way... I lost to Saki..."
   },
   {
    "id": "adv_06_17#0093",
@@ -832,7 +832,7 @@
    "off": 5631,
    "bytes": 44,
    "jp": "……な、なんで？@nなんで、オレが負けたんだ？",
-   "en": "......Wh-why? Why did I lose?"
+   "en": "...Wh-why? Why did I lose?"
   },
   {
    "id": "adv_06_17#0105",
@@ -848,7 +848,7 @@
    "off": 5725,
    "bytes": 46,
    "jp": "ふっふっふ、@n私の勝ちみたいね！！@nワタル君！",
-   "en": "Heh heh heh, looks like I win!! Wataru-kun!"
+   "en": "Heh heh heh! Looks like I win, Wataru-kun!!"
   },
   {
    "id": "adv_06_17#0107",
@@ -864,7 +864,7 @@
    "off": 5797,
    "bytes": 50,
    "jp": "なんの取り柄もない@nフツーのキャラに@n負けた……。",
-   "en": "I lost to a plain, ordinary character with no redeeming features......"
+   "en": "I lost to a plain, ordinary character with no redeeming features..."
   },
   {
    "id": "adv_06_17#0109",
@@ -896,7 +896,7 @@
    "off": 6037,
    "bytes": 32,
    "jp": "……勝てない方が@n不思議だよな。",
-   "en": "......It'd be weirder if I couldn't win."
+   "en": "...It'd be weirder if I couldn't win."
   },
   {
    "id": "adv_06_17#0113",
@@ -960,7 +960,7 @@
    "off": 6350,
    "bytes": 58,
    "jp": "……ま、負けた。@nあんなノー天気な奴に@n負けるなんて……。",
-   "en": "......I l-lost. Losing to such an airhead......"
+   "en": "...I l-lost. I can't believe I lost to that airhead..."
   },
   {
    "id": "adv_06_17#0121",
@@ -1040,7 +1040,7 @@
    "off": 6772,
    "bytes": 22,
    "jp": "……むなしい勝利だぜ。",
-   "en": "......What a hollow victory."
+   "en": "...Talk about a hollow victory."
   },
   {
    "id": "adv_06_17#0131",
@@ -1056,7 +1056,7 @@
    "off": 6843,
    "bytes": 32,
    "jp": "くっ…。@nオレとしたことが……。",
-   "en": "Ngh... How could I, of all people......"
+   "en": "Ngh... How could I let that happen...?"
   },
   {
    "id": "adv_06_17#0133",
@@ -1088,7 +1088,7 @@
    "off": 7005,
    "bytes": 38,
    "jp": "くそ～～…！@n次は絶対に勝ってやる！！",
-   "en": "Dammit~...! Next time I'm winning for sure!!"
+   "en": "Dammit...! Next time I'm winning for sure!!"
   },
   {
    "id": "adv_06_17#0137",
@@ -1136,7 +1136,7 @@
    "off": 7266,
    "bytes": 44,
    "jp": "……そんな……。@n借金執事に負けるなんて…。",
-   "en": "......No way...... Losing to the Debt Butler..."
+   "en": "...No way... I lost to the Debt Butler...?"
   },
   {
    "id": "adv_06_17#0143",
@@ -1232,7 +1232,7 @@
    "off": 8211,
    "bytes": 44,
    "jp": "ま、まぁ……。@n貰って悪い気はしねーけど…。",
-   "en": "W-well...... It's not like I mind getting it, though..."
+   "en": "W-well... It's not like I mind getting it, though..."
   },
   {
    "id": "adv_06_17#0155",
@@ -1344,7 +1344,7 @@
    "off": 8871,
    "bytes": 36,
    "jp": "…まぁ、悪くない@n応援だったけどよ。",
-   "en": "...Well, it wasn't bad cheering, I guess."
+   "en": "...Well, you did a pretty good job cheering me on, I guess."
   },
   {
    "id": "adv_06_17#0169",
@@ -1408,7 +1408,7 @@
    "off": 9245,
    "bytes": 34,
    "jp": "まさか、@n本当に勝てるとはな……。",
-   "en": "Can't believe I actually won......"
+   "en": "Can't believe I actually won..."
   },
   {
    "id": "adv_06_17#0177",
@@ -1536,7 +1536,7 @@
    "off": 9929,
    "bytes": 42,
    "jp": "今日の記念ってことで@nもらっといてやるか。",
-   "en": "I guess I'll take it as a souvenir of today."
+   "en": "Guess I'll keep it to remember today by."
   },
   {
    "id": "adv_06_17#0193",
@@ -1664,7 +1664,7 @@
    "off": 10645,
    "bytes": 26,
    "jp": "一応、今日の記念だからな。",
-   "en": "It's a souvenir of today, at least."
+   "en": "At least it's something to remember today by."
   },
   {
    "id": "adv_06_17#0209",
@@ -1680,7 +1680,7 @@
    "off": 10735,
    "bytes": 36,
    "jp": "うーん……。@n勝つには勝ったけど…。",
-   "en": "Hmm...... I won and all, but..."
+   "en": "Hmm... I won and all, but..."
   },
   {
    "id": "adv_06_17#0211",
@@ -1696,7 +1696,7 @@
    "off": 10813,
    "bytes": 32,
    "jp": "なんか、@n自分で納得できねぇ…。",
-   "en": "Somehow, I ain't satisfied with myself..."
+   "en": "I dunno... I'm still not happy with how I did..."
   },
   {
    "id": "adv_06_17#0213",
@@ -1744,7 +1744,7 @@
    "off": 11089,
    "bytes": 38,
    "jp": "え？　……今までで一番@n輝いてた……？",
-   "en": "Huh? ......I shone brighter than ever before......?"
+   "en": "Huh? ...I shone brighter than ever before...?"
   },
   {
    "id": "adv_06_17#0219",
@@ -1776,7 +1776,7 @@
    "off": 11259,
    "bytes": 22,
    "jp": "……。@nま、いっか…。",
-   "en": "......Well, whatever..."
+   "en": "...Well, whatever..."
   },
   {
    "id": "adv_06_17#0223",
@@ -1888,7 +1888,7 @@
    "off": 11917,
    "bytes": 54,
    "jp": "オレではない誰かが@n頭の中で、オレに指示を@n出すんだ！",
-   "en": "Someone who wasn't me was in my head, giving me orders!"
+   "en": "Someone else was in my head, giving me orders!"
   },
   {
    "id": "adv_06_17#0237",
@@ -1904,7 +1904,7 @@
    "off": 12041,
    "bytes": 20,
    "jp": "不思議だよなぁ～～…",
-   "en": "Weird, huh~..."
+   "en": "Pretty weird, huh...?"
   },
   {
    "id": "adv_06_17#0239",
