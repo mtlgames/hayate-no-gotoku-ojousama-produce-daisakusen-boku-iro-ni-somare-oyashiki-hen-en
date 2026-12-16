@@ -198,7 +198,8 @@ def verify_full_rom(orig_bytes, new_bytes, *, expected=None, writes_file=None):
     scra_keys, gfx_keys, tex_keys = set(expected_scra), set(expected_gfx), set(expected_tex)
     if (scra_keys & gfx_keys) or (scra_keys & tex_keys) or (gfx_keys & tex_keys):
         errs.append("overlap between expected scra, gfx and tex NitroFS leaf sets")
-    expected_modified = {**expected_scra, **expected_gfx, **expected_tex}
+    expected_fonts = {orig_r.filenames.filenameOf(i): data for i, data in plan["expected_fonts"].items()}
+    expected_modified = {**expected_scra, **expected_gfx, **expected_tex, **expected_fonts}
 
     seen_modified = set()
     unchanged_checked = 0
@@ -224,6 +225,7 @@ def verify_full_rom(orig_bytes, new_bytes, *, expected=None, writes_file=None):
 
     stats = {
         "scra": len(expected_scra),
+        "font": len(expected_fonts),
         "gfx": len(expected_gfx),
         "tex": len(expected_tex),
         "unchanged": unchanged_checked,
@@ -343,7 +345,7 @@ def check_full_romdiff(orig_bytes, new_bytes, expected):
     if not ok:
         print("FAIL full ROM diff:\n  " + "\n  ".join(errs[:20]))
         return False
-    print(f"romdiff ok: {stats['scra']} scra + {stats['gfx']} gfx + {stats['tex']} tex + "
+    print(f"romdiff ok: {stats['scra']} scra + {stats['font']} font + {stats['gfx']} gfx + {stats['tex']} tex + "
           f"{stats['unchanged']} unchanged NitroFS files verified byte-for-byte, "
           f"{stats['arm9_verified']} ARM9 bytes verified, used=0x{stats['used_sz']:X}")
     return True

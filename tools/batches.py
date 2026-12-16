@@ -197,12 +197,12 @@ def lines(en, entry=None):
     if entry.get("box") == "appeal":
         return textfit.appeal_list_lines(en, entry.get("max", 20))
     wraps = BOXES.get(entry.get("box"), (0, 0, False))[2]
-    return textfit.layout(en, entry.get("max", 0), wraps)
+    return textfit.layout(en, entry.get("max", 0), wraps, entry.get("box"))
 
 
 def width(line, entry):
-    """One line's width in cells (textfit.cells)."""
-    return textfit.cells(line)
+    """One line's width in cells (textfit.cells, by the window's measure: pixels / 5 for proportional windows)."""
+    return textfit.cells(line, entry.get("box"))
 
 
 _WIDE_TOKENS = {k for k, v in textfit.EXPAND.items() if v > 22}
@@ -239,7 +239,7 @@ def width_problems(entry, en):
             and not any(tok in line for tok in _WIDE_TOKENS)]
     if wide:
         out.append(f"over the {entry['max']}-cell limit: {wide[0]!r}")
-    rows = textfit.rendered_lines(shown, entry["max"]) if BOXES.get(entry.get("box"), (0, 0, False))[2] else len(shown)
+    rows = textfit.rendered_lines(shown, entry["max"], entry.get("box")) if BOXES.get(entry.get("box"), (0, 0, False))[2] else len(shown)
     if rows > entry["lines"]:
         out.append(f"{rows} lines after wrapping, the {entry['box']} window shows {entry['lines']}")
     return out

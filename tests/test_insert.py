@@ -218,13 +218,13 @@ def test_training_one_row_and_appeal_word_wrap_and_wrapped_stub():
 
     # Training enforces a single 22-cell row in insertion and lint
     with pytest.raises(ValueError):
-        insert_text.format_arm9('Ojousama\'s "Expression"', "training", boxes)
+        insert_text.format_arm9('Ojousama\'s "Expression" and more', "training", boxes)
     with pytest.raises(ValueError):
-        insert_text.format_arm9('Ojousama\'s "Imagination"', "training", boxes)
+        insert_text.format_arm9('Ojousama\'s "Imagination" and more', "training", boxes)
     entries = batches.index()
     terms = batches.glossary()
-    assert batches.width_problems(entries["arm9#101888"], 'Ojousama\'s "Expression"')
-    assert batches.width_problems(entries["arm9#101860"], 'Ojousama\'s "Imagination"')
+    assert batches.width_problems(entries["arm9#101888"], 'Ojousama\'s "Expression" and more')
+    assert batches.width_problems(entries["arm9#101860"], 'Ojousama\'s "Imagination" and more')
 
     # Appeal rejects word splits and stored line breaks in insertion and lint, and keeps single-line title intact
     stored, shown = insert_text.format_arm9("Dragon Wind: Sky Fist", "appeal", boxes)

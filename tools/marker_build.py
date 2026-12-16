@@ -54,8 +54,9 @@ def repack(name, original, payloads):
     return stream
 
 
-def relocate(arm, pointers, patches):
-    """Append a third startup copy after ITCM and DTCM. Keep .bss and both old copies intact."""
+def relocate(arm, pointers, patches, tail=None):
+    """Append a third startup copy after ITCM and DTCM. Keep .bss and both old copies intact.
+    tail: optional function(ram address) -> bytes appended after the strings (the VWF hook code)."""
     start, end = struct.unpack_from("<II", arm, 0xb9c)
     assert (start, end) == (0x212faa0, 0x212fab8) and word(arm, 0x9d20) == ARENA
     block = bytearray()
@@ -67,6 +68,8 @@ def relocate(arm, pointers, patches):
             struct.pack_into("<I", code, p, dest)
         block.extend(text + b"\0")
         block.extend(bytes(-len(block) % 4))
+    if tail:
+        block.extend(tail(ARENA + len(block)))
     block.extend(bytes(-len(block) % 32))
     struct.pack_into("<II", code, 0xb9c, start+len(block), end+len(block)+12)
     struct.pack_into("<I", code, 0x9d20, ARENA+len(block))

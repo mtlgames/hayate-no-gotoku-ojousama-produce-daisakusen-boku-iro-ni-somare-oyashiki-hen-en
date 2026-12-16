@@ -9,6 +9,7 @@ writes before applying them, and exports work/insert/text.tsv for boxes.py.
 from collections import defaultdict
 import itertools
 import json
+import math
 import re
 import struct
 import sys
@@ -22,6 +23,7 @@ if str(ROOT / "tools") not in sys.path:
 
 import marker_build  # noqa: E402
 import textfit  # noqa: E402
+import vwf  # noqa: E402
 
 OUT = ROOT / "work/insert"
 _WIDE_TOKENS = {k for k, v in textfit.EXPAND.items() if v > 22}
@@ -160,7 +162,7 @@ def _align_codes(lines, width):
             seg += s
         if i < len(lines) - 1 and (nbytes + len(seg.encode("cp932"))) % 2:
             seg += " "
-        if textfit.cells(seg) > width and not any(tok in seg for tok in _WIDE_TOKENS):
+        if textfit.cells(seg, "contest") > width and not any(tok in seg for tok in _WIDE_TOKENS):
             return None
         parts.append(seg)
         nbytes += len(seg.encode("cp932")) + 2
@@ -169,9 +171,9 @@ def _align_codes(lines, width):
 
 def _contest_layout(en, width, max_lines):
     """The greedy layout if it aligns; else the most even break choice (hard breaks kept) that does."""
-    greedy = textfit.layout(en, width, True)
+    greedy = textfit.layout(en, width, True, "contest")
     stored = _align_codes(greedy, width)
-    if stored is not None and textfit.rendered_lines(greedy, width) <= max_lines:
+    if stored is not None and textfit.rendered_lines(greedy, width, "contest") <= max_lines:
         return stored
     paragraphs = [p.split(" ") for p in textfit.hard_lines(en)]
     gaps = [(i, j) for i, words in enumerate(paragraphs) for j in range(1, len(words))]
@@ -184,9 +186,9 @@ def _contest_layout(en, width, max_lines):
                 edges = [0] + [j for p, j in cut if p == i] + [len(words)]
                 lines += [" ".join(words[a:b]) for a, b in zip(edges, edges[1:])]
             stored = _align_codes(lines, width)
-            if stored is None or textfit.rendered_lines(lines, width) > max_lines:
+            if stored is None or textfit.rendered_lines(lines, width, "contest") > max_lines:
                 continue
-            score = (len(lines), sum((width - textfit.cells(ln)) ** 2 for ln in lines))
+            score = (len(lines), sum((width - textfit.cells(ln, "contest")) ** 2 for ln in lines))
             if best is None or score < best[0]:
                 best = (score, stored)
     return best and best[1]
@@ -200,11 +202,11 @@ def format_ika(en, box, boxes):
         if stored is None:
             raise ValueError(f"contest: no line breaks put every two-byte code at an even offset: {en!r}")
         return stored, stored.split("@n")
-    lines = textfit.layout(en, width, wrap_mode != "none")
+    lines = textfit.layout(en, width, wrap_mode != "none", box)
     for ln in lines:
-        if textfit.cells(ln) > width and not (wrap_mode == "self" and any(tok in ln for tok in _WIDE_TOKENS)):
+        if textfit.cells(ln, box) > width + textfit.EPS and not (wrap_mode == "self" and any(tok in ln for tok in _WIDE_TOKENS)):
             raise ValueError(f"{box}: line exceeds {width} cells: {ln!r}")
-    rows = textfit.rendered_lines(lines, width) if wrap_mode != "none" else len(lines)
+    rows = textfit.rendered_lines(lines, width, box) if wrap_mode != "none" else len(lines)
     if rows > max_lines:
         raise ValueError(f"{box}: {rows} lines > {max_lines}: {en!r}")
     if box == "choice":
@@ -235,22 +237,22 @@ def format_arm9(en, box, boxes):
         if "{br}" in en or "\n" in en:
             raise ValueError(f"appeal cannot contain line breaks: {en!r}")
         title_width = boxes["appeal-title"][1]
-        if textfit.cells(en) > title_width:
+        if textfit.cells(en, "appeal-title") > title_width:
             raise ValueError(f"appeal exceeds {title_width}-cell appeal-title limit: {en!r}")
         lines = textfit.appeal_list_lines(en, width)
         if len(lines) > max_lines:
             raise ValueError(f"appeal: {len(lines)} lines > {max_lines}: {en!r}")
         for ln in lines:
-            if textfit.cells(ln) > width:
+            if textfit.cells(ln, "appeal") > width:
                 raise ValueError(f"appeal list line exceeds {width} cells (word split): {ln!r}")
         if textfit.cells(en) > width and not (len(lines) == 2 and lines[0] + " " + lines[1] == en):
             raise ValueError(f"appeal list splits inside a word: {en!r}")
         return en, lines
-    lines = textfit.layout(en, width, wrap_mode != "none")
+    lines = textfit.layout(en, width, wrap_mode != "none", box)
     if len(lines) > max_lines:
         raise ValueError(f"{box}: {len(lines)} lines > {max_lines}: {en!r}")
     for ln in lines:
-        if textfit.cells(ln) > width:
+        if textfit.cells(ln, box) > width:
             raise ValueError(f"{box}: line exceeds {width} cells: {ln!r}")
     stored = "\n".join(lines)
     if box == "appeal-detail":
@@ -278,6 +280,8 @@ def _export_rows(rows, boxes, out_path):
                     exp_lines = []
                     for ln in shown_lines:
                         s = _expand_for_boxes(ln)
+                        if textfit.mode(label) == "px":  # proportional: boxes.py counts cells, so give it px / 5 of them
+                            s = "W" * math.ceil(textfit.cells(ln, label) - textfit.EPS)
                         if boxes[label][0] == "self" and len(s) > lim:
                             # Runtime multi-line placeholder (e.g. &v / %a) wraps across lines in game
                             for i in range(0, len(s), lim):
@@ -364,7 +368,12 @@ def plan_text(orig_rom):
             planned_writes.append((s, orig_w, new_w, label))
         block.extend(raw + b"\0")
         block.extend(bytes(-len(block) % 4))
+    vwf_base = marker_build.ARENA + len(block)
+    block.extend(vwf.region(vwf_base))  # VWF hook code and pen word, 0x100 bytes
     block.extend(bytes(-len(block) % 32))
+    for site, want, new, label in vwf.head_patches(vwf_base):
+        assert orig_arm9[site:site + len(want)] == want, f"{label}: unexpected bytes at 0x{site:X}"
+        planned_writes.append((site, want, new, label))
 
     planned_writes.append((
         APPEAL_WRAP_OFF,
@@ -391,6 +400,13 @@ def plan_text(orig_rom):
         assert expected_code[off:off + len(orig_b)] == orig_b
         expected_code[off:off + len(new_b)] = new_b
     expected_arm9 = bytes(expected_code) + arm9_tail
+
+    expected_fonts = {}
+    for i in vwf.FONTS:
+        font = bytearray(orig_rom.files[i])
+        for off, data, _label in vwf.font_writes(bytes(font)):
+            font[off:off + len(data)] = data
+        expected_fonts[i] = bytes(font)
 
     expected_scra = {}
     ika_payloads = {}
@@ -438,6 +454,8 @@ def plan_text(orig_rom):
         "arm9_pointer_slots": arm9_pointer_slots,
         "arm9_payloads": arm9_payloads,
         "planned_writes": planned_writes,
+        "vwf_base": vwf_base,
+        "expected_fonts": expected_fonts,
         "arm9_tail": arm9_tail,
         "expected_arm9": expected_arm9,
         "orig_arm9_len": len(orig_arm9),
@@ -455,13 +473,17 @@ def apply(rom, *, export_dir=OUT):
     plan = plan_text(rom)
 
     # Apply ARM9 relocation + appeal-list word-wrap code patch and confirm byte equality with the pre-recorded plan.
-    arm9 = bytearray(marker_build.relocate(rom.arm9, plan["ptrs"], plan["patches"]))
+    arm9 = bytearray(marker_build.relocate(rom.arm9, plan["ptrs"], plan["patches"], tail=vwf.region))
     arm9[APPEAL_WRAP_OFF:APPEAL_WRAP_OFF + APPEAL_WRAP_LEN] = APPEAL_WRAP_PATCH
+    for site, _want, new, _label in vwf.head_patches(plan["vwf_base"]):
+        arm9[site:site + len(new)] = new
     rom.arm9 = bytes(arm9)
     assert rom.arm9 == plan["expected_arm9"], "mutated ARM9 diverged from pre-recorded write plan"
 
     for name, data in plan["expected_scra"].items():
         rom.setFileByName(name, data)
+    for i, data in plan["expected_fonts"].items():
+        rom.files[i] = data
     rom.iconBanner = plan["expected_banner"]
 
     if export_dir is not None:
