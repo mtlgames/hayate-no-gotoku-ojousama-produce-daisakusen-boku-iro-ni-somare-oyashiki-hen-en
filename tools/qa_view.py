@@ -14,9 +14,8 @@ each distinct payload (14,805 speaker fields repeat a handful of names), and wri
 of --per crops for visual QA. Each sheet's ids are listed beside it in <sheet>.ids.tsv.
 """
 import argparse
-from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
-import os
 import shutil
 import subprocess
 import sys
@@ -26,6 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(1, str(Path(__file__).resolve().parent / "debug"))
 from check_rom import ROOT  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
+
+sys.path.append(str(SCRIPTS))  # append, not insert: a skill script must not shadow a repo module
+import pool  # noqa: E402
 from view import stable_fields  # noqa: E402
 
 ROM = ROOT / "build/hayate_en.nds"
@@ -84,101 +86,31 @@ def frames_needed(items):
     return 1100 + sum(max(60, 40 + 6 * len(raw)) + 120 for _, raw in items)
 
 
-def kill_tree(proc):
-    if os.name == "nt":
-        subprocess.run(["taskkill", "/PID", str(proc.pid), "/T", "/F"], capture_output=True)
-    else:
-        proc.kill()
-
-
-def run_block(name, items, sha, attempts=2):
-    """One cold boot for a block. A hung emulator is killed after a time limit that grows with the block's
-    frames (assuming at least 60 fps, a third of the usual speed) and the block retried once."""
-    out = OUT / name
-    done = out / "done"
-    sha = block_key(sha, items)
-    if done.exists() and done.read_text().strip() == sha:
-        return name, "skip"
-    cmd = [sys.executable, "-X", "utf8", str(ROOT / "tools/debug/view.py"), *(k for k, _ in items),
-           "--rom", str(ROM), "--out", str(out), "--hold", "60", "--rate", "6"]
-    log = OUT / f"{name}.log"
-    limit = 120 + frames_needed(items) / 60
-    for attempt in range(attempts):
-        try:
-            if out.exists():
-                shutil.rmtree(out)
-            with log.open("w", encoding="utf8") as f:
-                proc = subprocess.Popen(cmd, cwd=ROOT, stdout=f, stderr=subprocess.STDOUT)
-                try:
-                    code = proc.wait(timeout=limit)
-                except subprocess.TimeoutExpired:
-                    kill_tree(proc)
-                    proc.wait()
-                    code = "timeout"
-        except OSError as e:  # a file still held by an orphaned emulator: report it, keep the run going
-            code = f"os error {e}"
-        if code == 0:
-            done.write_text(sha)
-            return name, "ok" if attempt == 0 else "ok (retried)"
-    return name, f"FAIL {code} (see {log.relative_to(ROOT)})"
-
-
-def cpu_busy():
-    """Returns a function giving the share (0-1) of CPU time all processes used since its last call."""
-    cpus = os.cpu_count() or 1
-    if os.name != "nt":
-        return lambda: min(1.0, os.getloadavg()[0] / cpus)
-    import ctypes
-    from ctypes import wintypes
-
-    def times():
-        t = [wintypes.FILETIME() for _ in range(3)]
-        ctypes.windll.kernel32.GetSystemTimes(*(ctypes.byref(x) for x in t))
-        idle, kernel, user = ((x.dwHighDateTime << 32) | x.dwLowDateTime for x in t)
-        return idle, kernel + user  # kernel time includes idle
-    last = [times()]
-
-    def sample():
-        idle, total = times()
-        d_idle, d_total = idle - last[0][0], total - last[0][1]
-        last[0] = (idle, total)
-        return 1 - d_idle / d_total if d_total else 0.0
-    return sample
-
-
 def cmd_run(args):
-    """Longest blocks first, as many emulators as the CPU has room for: start at 4, add one while the machine
-    is under 65% busy, drop one when it is over 92% busy or a block times out. --jobs caps the count
-    (default: logical CPUs minus 4, so other work on the machine keeps running)."""
+    """One cold boot per block through the skill's pool.py: longest blocks first, a worker cap, a time limit
+    that grows with the block's frames (assuming at least 60 fps) that kills a hung emulator's process tree,
+    one retry of a failed block alone, and a skip for blocks whose `done` key is current."""
     sha = engine_key()
     OUT.mkdir(parents=True, exist_ok=True)
-    work = sorted(blocks(args.size, set(args.only or ())), key=lambda b: -frames_needed(b[1]))
-    print(f"{len(work)} blocks, {sum(len(i) for _, i in work)} ids, engine {sha[:12]}", flush=True)
-    cap = args.jobs or max(2, (os.cpu_count() or 4) - 4)
-    target, busy, failed, running = min(cap, 4), cpu_busy(), [], {}
-    busy()
-    with ThreadPoolExecutor(cap) as pool:
-        while work or running:
-            while work and len(running) < target:
-                block = work.pop(0)
-                running[pool.submit(run_block, *block, sha)] = block[0]
-            finished, _ = wait(running, timeout=15, return_when=FIRST_COMPLETED)
-            for future in finished:
-                name, status = future.result()
-                del running[future]
-                print(name, status, flush=True)
-                if status.startswith("FAIL"):
-                    failed.append(name)
-                if "retried" in status or "timeout" in status:
-                    target = max(2, target - 1)
-            load = busy()
-            if load < 0.65 and len(running) >= target and target < cap:
-                target += 1
-            elif load > 0.92 and target > 2:
-                target -= 1
-            print(f"-- {len(running)} running, target {target}, cpu {load:.0%}, {len(work)} queued", file=sys.stderr, flush=True)
+    by_name = dict(blocks(args.size, set(args.only or ())))
+    print(f"{len(by_name)} blocks, {sum(len(i) for i in by_name.values())} ids, engine {sha[:12]}", flush=True)
+
+    def run(name):
+        out = OUT / name
+        if out.exists():
+            shutil.rmtree(out)
+        cmd = [sys.executable, "-X", "utf8", str(ROOT / "tools/debug/view.py"), *(k for k, _ in by_name[name]),
+               "--rom", str(ROM), "--out", str(out), "--hold", "60", "--rate", "6"]
+        return pool.run_cmd(cmd, OUT / f"{name}.log", 120 + frames_needed(by_name[name]) / 60)
+
+    results = pool.run_pool(list(by_name), run, workers=args.jobs or None,
+                            key=lambda n: block_key(sha, by_name[n]), marker=lambda n: OUT / n / "done",
+                            cost=lambda n: frames_needed(by_name[n]))
+    failed = [n for n, s in results.items() if s.startswith("FAIL")]
+    for n, s in sorted(results.items()):
+        print(n, s, flush=True)
     if failed:
-        sys.exit(f"{len(failed)} blocks failed: {' '.join(failed)}")
+        sys.exit(f"{len(failed)} blocks failed (logs in {OUT.relative_to(ROOT)}): {' '.join(failed)}")
 
 
 def shots():
@@ -235,8 +167,8 @@ def cmd_sheets(args):
     def make(cmd):
         return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True).returncode
 
-    with ThreadPoolExecutor(8) as pool:
-        bad = sum(1 for code in pool.map(make, jobs) if code)
+    with ThreadPoolExecutor(8) as ex:
+        bad = sum(1 for code in ex.map(make, jobs) if code)
     print(f"{len(picked)} distinct pages of {len(seen)} payloads -> {len(jobs)} sheets in {SHEETS}")
     if bad:
         sys.exit(f"{bad} sheets failed")
@@ -266,7 +198,7 @@ def main():
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("cover")
     r = sub.add_parser("run")
-    r.add_argument("--jobs", type=int, default=0, help="most emulators at once (default: logical CPUs minus 4)")
+    r.add_argument("--jobs", type=int, default=0, help="emulators at once (default: pool.py's min(10, cores/2))")
     r.add_argument("--size", type=int, default=150)
     r.add_argument("--only", nargs="*", help="file stems (adv_00_02, arm9)")
     s = sub.add_parser("sheets")
