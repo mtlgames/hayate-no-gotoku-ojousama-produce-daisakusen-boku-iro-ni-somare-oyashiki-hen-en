@@ -18,13 +18,16 @@ tag_dress	Fit	Bg/shop_obj_s:c57	1,2,13,10	3:7	1,2,13,10	pixel	1	3:f								服	0
 tag_head	Hat	Bg/shop_obj_s:c58	1,2,13,10	3:2	1,2,13,10	pixel	0.85	3:f								頭	0
 tag_other	Other	Bg/shop_obj_s:c59	3,2,31,10	4:5	3,2,31,10	pixel	1	4:f								その他	0
 tag_items	Items	Bg/shop_obj_s:c60	2,2,41,10	3:7	2,2,41,10	pixel	1	3:f								アイテム	0
-medal_dress_off	Fit	Bg/shop_obj_s:c49	9,10,14,11	3:7	9,10,14,11	pixel	0.9	3:1								服	0
-medal_dress	Fit	Bg/shop_obj_s:c50	9,10,14,11	3:7	9,10,14,11	pixel	0.9	3:f								服	0
+medal_dress_off	Fit	Bg/shop_obj_s:c49	9,10,14,11	3:7	9,10,14,11	pixel	1	3:1								服	0
+medal_dress	Fit	Bg/shop_obj_s:c50	9,10,14,11	3:7	9,10,14,11	pixel	1	3:f								服	0
 medal_head_off	Hat	Bg/shop_obj_s:c51	9,10,14,11	3:2	9,10,14,11	pixel	0.9	3:9								頭	0
 medal_head	Hat	Bg/shop_obj_s:c52	9,10,14,11	3:2	9,10,14,11	pixel	0.9	3:f								頭	0
 medal_other_off	Etc	Bg/shop_obj_s:c53	11,9,10,2;9,11,14,10;11,21,10,3	4:5	9,10,14,11	pixel	1	4:6								その他	0
 medal_other	Etc	Bg/shop_obj_s:c54	11,9,10,2;9,11,14,10;11,21,10,3	4:5	9,10,14,11	pixel	1	4:f								その他	0
-medal_items_off	Item	Bg/shop_obj_s:c55	12,7,9,3;10,9,12,2;9,11,14,11;11,22,10,2	3:7	9,10,14,11	pixel	0.8	3:1								アイテム	0
+medal_items_off	I	Bg/shop_obj_s:c55	12,7,9,3;10,9,12,2;9,11,14,11;11,22,10,2	3:7	9,10,1,11	pixel	1	3:1								アイテム	0
+medal_items_off_t	T	Bg/shop_obj_s:c55		3:7	11,10,3,11	pixel	1	3:1								アイテム	0
+medal_items_off_e	E	Bg/shop_obj_s:c55		3:7	15,10,3,11	pixel	1	3:1								アイテム	0
+medal_items_off_m	M	Bg/shop_obj_s:c55		3:7	19,10,5,11	pixel	1	3:1								アイテム	0
 dress_sub	BOUTIQUE	Bg/shop_bg_s0:m	113,22,77,9	4:f	113,22,77,9	LilitaOne-Regular.ttf@12	1	4:4	4:8							ドレスショップ	0
 detail	Info	Bg/shop_bg_s0:m	12,179,23,10	2:5	12,179,23,10	LilitaOne-Regular.ttf@10	1	2:e								詳細	0
 item_sub	SUNDRIES	Bg/shop_bg_s1:m=Bg/shop_bg_s2	103,22,84,9	4:f	103,22,84,9	LilitaOne-Regular.ttf@12	1	4:4	4:8							アイテムショップ	0
@@ -38,4 +41,7 @@ qty_ok_strip	Is that OK?	Bg/shop_bg_s1:t	112,48,144,16	8	112,48,144,16	LilitaOne
 buy_sub	BOUTIQUE	Bg/shop_bg_s0:m=Bg/shop_bg_s1	113,22,77,9	4:f	113,22,77,9	LilitaOne-Regular.ttf@12	1	4:4	4:8							ドレスショップ	0
 buy_info	Info	Bg/shop_bg_s0:m=Bg/shop_bg_s1	12,131,23,10	3:5	12,131,23,10	LilitaOne-Regular.ttf@10	1	3:f								詳細	0
 buy_ask	Buy this item?	Bg/shop_bg_s0:m=Bg/shop_bg_s1	24,80,144,24	5:8	24,80,144,24	LilitaOne-Regular.ttf@16	1	5:5		5:f						この商品を買いますか？	0
-medal_items	Item	Bg/shop_obj_s:c56	12,7,9,3;10,9,12,2;9,11,14,11;11,22,10,2	3:7	9,10,14,11	pixel	0.8	3:f								アイテム	0
+medal_items	I	Bg/shop_obj_s:c56	12,7,9,3;10,9,12,2;9,11,14,11;11,22,10,2	3:7	9,10,1,11	pixel	1	3:f								アイテム	0
+medal_items_t	T	Bg/shop_obj_s:c56		3:7	11,10,3,11	pixel	1	3:f								アイテム	0
+medal_items_e	E	Bg/shop_obj_s:c56		3:7	15,10,3,11	pixel	1	3:f								アイテム	0
+medal_items_m	M	Bg/shop_obj_s:c56		3:7	19,10,5,11	pixel	1	3:f								アイテム	0

@@ -2842,3 +2842,89 @@ Minor review notes; tick each `[x]` when fixed or `waived: reason`.
 - [x] waived: round-5 story-pass Minor, accepted for 1.0 (applying it would reopen every chapter's reviewed text) `arm9#1221d4` - Hinagiku marvels at getting a whole CG - “My own CG?!” weakens the fourth-wall joke about using an entire illustration - `Hinagiku: "A whole CG?!"`
 - [x] waived: round-5 story-pass Minor, accepted for 1.0 (applying it would reopen every chapter's reviewed text) `arm9#122214` - Let's do our best together - The hesitation survives, but the explicit togetherness that gives the line its warmth disappears - `"Let's... do this together."`
 - [x] waived: round-5 story-pass Minor, accepted for 1.0 (applying it would reopen every chapter's reviewed text) `arm9#122314` - Maria remarks on how small her part is - “I barely appear” loses the visual joke and its connection to the other characters' complaints about their CG treatment - `Maria: "My part's tiny, hm?"`
+- [x] adv_op_01#0020 - Raising your ojousama is up to you - Hayate's encouragement sounds slightly mechanical. Echo the tutorial's closing advice - `It's up to YOU to raise your ojousama...`
+- [x] adv_op_01#0026 - Repeated encouragement with emphasis - Keep the callback identical apart from the exclamation - `It's up to YOU to raise your ojousama...!`
+- [x] sys_sp_00#0004 - Hinagiku is happy about the outfit too, despite her embarrassment - The unfinished English leaves her appreciation implicit and weakens the warm beat - `I love this White Day outfit, too... It's a bit embarrassing, though...`
+- [x] sys_08_00#0737 - Can I really get my hopes up? - Repeating “count on” three times across #0737–0739 dulls Nagi's excitement - Can I get my hopes up? Because I will, you know!
+- [x] sys_08_00#0797 - His smile makes her happy too - “Make a face” suggests a grimace and weakens the warmth of the silent-smile choice - When you smile like that, I can't help smiling too.
+- [x] sys_08_00#1092 - Reluctantly admits there's a height restriction - “Minimum height requirement” sounds bureaucratic after the embarrassed silence - ...There's a height limit, is all.
+- [x] sys_08_00#1309 - One step short - The choice loses the “one step” wording that Nagi picks up in #1412 - One step shy of perfect
+- [x] sys_08_00#1408 - Challenges him to discuss anime until dawn - “Talk it over” weakens the callback to her otaku challenge in #1318 - If you really get it, you can talk shop with me till dawn, right?
+- [x] adv_00_17#0104 - Nagi twists Wataru's promise to throw away his shame - Switching verbs weakens the immediate verbal comeback - Don't you mean you'll throw away your manhood?
+- [x] adv_00_24#0016 - The rival tempts Senpai with her mature charms - "Seduces" implies success before Nagi's dramatic cliffhanger - She tempts Sanzunokawa-senpai with her grown-up charms! What now, Senpai?!
+- [x] adv_00_26#0018 - Nagi starts calling him an idiot before denying her confession - The aborted insult disappears from her flustered outburst - No! You id-- Don't get the wrong idea! I-I'm not about to confess!
+- [x] adv_00_31#0062 - Nagi offers to show him her manga - The indefinite offer sounds like she's forgotten her first-reader promise in #22 and its fulfillment in #24 - I might just let you read what I draw next.
+- [x] adv_00_32#0116 - Nagi hesitates before asking him to stay beside her - "So... that's why." sounds conclusive before the vulnerable request - So, um... listen.
+- [x] adv_01_11#0014 - Sakuya notices Maria seems down - Adding “What's up?” duplicates her follow-up at #0018 - Hm? Ya seem a little down.
+- [x] adv_01_15#0004 - Maria teasingly calls Nagi bold - “You've got some nerve” sounds slightly harsher than her mock-polite final-boss banter - Oh my, such bold words, Nagi-ojousama.
+- [x] adv_01_17#0100 - Ayumu insists she suffered a complete defeat - “Fair and square” loses her insistence that Maria utterly outclassed her - No, you totally crushed me!
+- [x] adv_01_30#0142 - Maria repeats her insistence that she's in her youthful prime - Match “bloom of youth” at adv_01_29#0114 and adv_01_32#0218 to strengthen the running gag - I know I say this every time we meet, but I'm still in the bloom of youth.
+- [x] adv_01_32#0014 - Maria serves the player her freshly baked cookies first - “The very first taste” sits awkwardly after she describes their delicious taste at #0010 - You're the first I've served them to, of course.
+- [x] adv_01_32#0210 - Maria appreciates his kindness - The sing-song tilde weakens the sincere pause before her age-gag punchline - You're so kind.
+- [x] sys_08_01#0354 - Things as they stand now - “Green” introduces inexperience and weakens the old-days joke at #0360 - I may be like this now...
+- [x] sys_08_01#0694 - Maria will happily sing for hours - “Keep you company” softens the threat behind her karaoke enthusiasm - I could sing for hours, so don't be shy about asking!
+- [x] sys_08_01#0890 - Maria echoes the player's enthusiastic offer - “How about it!” slightly misses the wording of choice #0814 - "How about..." My, you're certainly fired up~
+- [x] sys_08_01#1267 - Maria gently chides his suspicious imagination - “Persecution complex” sounds unusually clinical for her teasing voice - Hmm... You do tend to assume the worst, don't you?
+- [x] `adv_02_13#0080` - Yukiji promises smooth sailing before targeting Hinagiku's wallet - “Safe hands” loses the spaceship-specific wordplay - I'm on board now, so it's smooth sailing! Just leave your wallet to me...
+- [x] `adv_02_22#0075` - Hinagiku frantically denies that the lap pillow is his reward - Reversing the reveal weakens her embarrassed outburst - N-not my lap!! The juice! I meant the juice!
+- [x] `adv_02_32#0146` - Hinagiku repeats her command to cover her embarrassment - Switching from “straighten up” to “shape up” weakens the emphatic repetition - You're my butler, so shape up! Shape up, I said!!
+- [x] sys_08_02#0027 - Hinagiku objects to being underestimated - “Kind of making fun of me” softens her competitive indignation - Then aren't you selling me a little short?
+- [x] sys_08_02#0297 - Hinagiku trails off before admitting how much she wants him nearby - The English completes the thought before her startled retraction at #0299–0301 - Having you by my side would be so much...
+- [x] sys_08_02#0299 - Startled realization after nearly confessing - Reversed punctuation and trailing space - ?!
+- [x] sys_08_02#0531 - Hinagiku indignantly echoes the player's teasing about her food preferences - “Like a boy, you say?” sounds unusually formal - What, I eat like a boy? Well, excuse me!
+- [x] sys_08_02#1298 - Hinagiku admits the animal movie might be fun despite its irrelevance to training - “As entertainment” sounds detached and clinical - Well, it does sound like fun.
+- [x] sys_08_03#0027 - A master's joy is a butler's joy - Match the player's wording at #0641 exactly to sharpen the familiar-line callback at #0697 - A master's joy is a butler's joy, right?
+- [x] sys_08_03#0081 - Ride this momentum to victory - The sports-commentator phrasing briefly flattens Sakuya's breezy voice - We're on a roll! Let's win this thing!
+- [x] sys_08_03#0326 - She wants them to be honest with each other - "Have an honest relationship" sounds unusually formal for this vulnerable admission - I wanna be honest with ya... both of us...
+- [x] sys_08_03#0422 - Save that nonsense for your dreams - The literal sleep-talking translation weakens the punchline after her sudden drowsiness at #0420 - If yer gonna dream, do it in bed!
+- [x] adv_03_14#0044 - Wataru still isn't cute - Sarcasm obscures the recurring かわいげない gag in the later matches - What's with the "tch"?! Still not one bit cute!
+- [x] adv_03_18#0066 - Wataru still isn't cute - Echo the earlier jab more closely to reinforce the running gag - ...Still not one bit cute, huh?
+- [x] adv_03_19#0102 - Wataru isn't cute at all - Switching to "bratty" loses the emphatic repetition at the gag's payoff - Tch... Not one bit cute! Not one biiit!!
+- [x] adv_03_26#0022 - Keep being my partner - "Got it?!" sounds overly commanding at the vulnerable climax of her confession - Hey, you... Keep bein' my... partner! Okay?
+- [x] adv_03_30#0076 - Sakuya promises to solve her butler's problems - The passive construction sounds stiff for her protective big-sister voice - I'm yer master. I'll sort it out for ya.
+- [x] adv_03_32#0020 - Thanks for always being there - "Thanks, like always" undersells her gratitude after reluctantly letting him stay - ...Thanks for always bein' here.
+- [x] sys_08_04#0318 - Physical strength is unnecessary? - “Needs no muscle” sounds unusually casual for Isumi and weakens the contrast with inner strength in #0320. - He needs no strength...?
+- [x] sys_08_04#0378 - Eyes welling up after her disappointed protest - “I am tearing up” explains the reaction instead of showing it, weakening the comic beat. - ...(teary-eyed)
+- [x] sys_08_04#1030 - Embarrassed denial that she wants him along - Six dots and a trailing space disrupt the established ellipsis convention. - It's not like I desperately want you to come or anything...
+- [x] adv_04_29#0086 - Isumi repeats her dreamy description of the kitten from adv_04_28#0080 - Mentioning rejection immediately spoils the affectionate buildup - `But when such a tiny... fluffy... soft...`
+- [x] adv_04_29#0088 - The adorable kitten rejected her - Restore the delayed reversal - `...sweet kitten rejects me... it hurts.`
+- [x] adv_04_31#0024 - Isumi wonders whether the traffic light called blue is actually green - English readers may miss the naming convention behind her solemn deliberation - `...whether the light we call "blue" is actually green...`
+- [x] sys_07_04#0126 - Sakuya immediately qualifies her encouragement - Her cheeky reversal slips into neutral English - `Oh, but when it's me you're up against, take it easy, will ya?`
+- [x] applied in other words (no facts the Japanese lacks): adv_05_15#0034 - Saki realizes Sakuya has given her a comedy lesson - “I've been schooled” sounds unusually slangy for Saki - `...Oh. A comedy lesson.`
+- [x] adv_05_18#0026 - Maria proposes a Maid Contest - Capitalize the recurring contest name consistently - `I'd love to face you in a Maid Contest next.`
+- [x] adv_05_19#0200 - Saki proposes a Maid Contest herself - Match Maria's earlier suggestion - `Oh! It has to be a Maid Contest!`
+- [x] adv_05_28#0040 - Saki demands to be left alone after the hot-coffee and cold-stare exchange - The closing ほっといて wordplay disappears - `That's enough! Let me cool off in peace!!`
+- [x] adv_05_28#0080 - Saki confuses クール with a television cour - Make the word association audible before the TV punchline - `Cool... cour... Isn't that one season of a TV show?`
+- [x] adv_05_31#0094 - Saki admits her preference after discussing mysterious men - “Honest people” softens the personal, potentially flirtatious admission - `...Well, I prefer honest men, myself.`
+- [x] sys_08_05#0180 - A butler lacking his own conception of an ojousama - Awkward syntax interrupts Saki's prim expression of disbelief - A butler with no views of his own on what makes an ojousama...
+- [x] sys_08_05#1017 - The player always earns full marks - "You're always 100 points" sounds mechanical during an affectionate reassurance - 100 points! You get 100 every time!
+- [x] sys_08_05#1112 - Saki worries about the player getting hurt - "It'd be a problem" sounds impersonal and slightly weakens her concern - ...What would I do if you got hurt?
+- [x] sys_08_06#0402 - Nothing to gain by risking your life for me - The tangled sentence weakens Wataru's rare self-deprecating moment - You'd get nothing outta risking your neck for a guy like me...
+- [x] sys_08_06#1111 - Your hard work got me this far - Make the gratitude more personal before his awkward thank-you - I think I got this far 'cause of you...
+- [x] sys_08_06#1200 - An invitation to a date - The slightly stiff wording dulls the teasing setup for Wataru's panicked denials - A date, you mean?
+- [x] sys_08_06#1310 - Playing too hard might break the rides - The English question makes the warning sound like surprised repetition, weakening the explanation that follows - If we go all out, we might break the rides!
+- [x] adv_06_19#0212 - Wataru apologizes for a shaky finish - “A more convincing win in the last tournament” sounds overly formal for his rueful admission - Sorry I couldn't wrap up the Final in style.
+- [x] applied in other words (no facts the Japanese lacks): adv_06_23#0017 - The player rattles off the rare recording's contents - The omission leaves Wataru's excitement about the commercials at #0043 dependent on what the player assumes was cut - Super-rare *** on TV... (snip) ...tie-in ads!
+- [x] adv_06_25#0052 - Wataru echoes his butler's polite observation about forging one's own path - “You've gotta” gives the butler Wataru's rough register and loses the questioning cadence - "You have to carve out your own path in life, right?" Man, you...
+- [x] sys_07_06#0320 - Hermione marvels at becoming worth scouting - “Oh my” sounds more like Maria's teasing than Hayate's pleased surprise - Wow... I guess I'm worth scouting now!
+- [x] cont_mesage#0177 - Surprise at the target of the appeal - “Can” questions the contestant's ability instead of the unexpected choice - An appeal to &6 fans from @1?!
+- [x] cont_mesage#0181 - Surprise at the target of the appeal - Same shift in the opposing contestant's commentary - An appeal to &6 fans from @2?!
+- [x] cont_mesage#0239 - Impenetrable block - “With iron” makes the figurative defense sound like a literal material, weakening the mysterious-wall gag - @1 stops the &j fans cold!
+- [x] cont_mesage#0242 - Impenetrable block - Same literal wording in the opposing contestant's commentary - @2 stops the &k fans cold!
+- [x] sys_uranai#0039 - The 300-yen snack limit is irrelevant to Hayate - “It doesn't matter to me” weakens the implied poverty joke - Who set the 300-yen snack limit? Well, I've never had to worry about it...
+- [x] sys_uranai#0077 - Watching your ojousama compete makes you anxious - “Gets your heart racing” obscures Hayate's protective concern - Watching your ojousama compete is nerve-racking, isn't it?
+- [x] sys_uranai#0149 - Advice for developing a Cool ojousama - Breaks the otherwise consistent question pattern across #0143–0154 - Want a Cool ojousama but keep getting another type? Try Stamina too!
+- [x] slg_test#0230 - Nagi triumphantly demands attention - “Yaaay” sounds unusually cutesy for her - I did it!! Were you watching?!
+- [x] slg_test#0424 - Maria expresses polite displeasure - The trailing tilde makes her sound sing-song instead of gently disapproving - My, how unpleasant.
+- [x] slg_test#1056 - Sakuya wants uproarious laughter - “Big laughs” undersells her ambitions as a comedian - I want 'em in stitches!
+- [x] slg_test#1062 - Sakuya's personal motto - The formal declaration loses her breezy Kansai delivery - My motto? Go all out in everythin'!
+- [x] slg_test#1110 - Sakuya feels capable of anything with her partner - Her dialect disappears during this particularly warm admission - With ya there, I felt like I could do anything.
+- [x] slg_test#1220 - Isumi invokes the proverb about executing Ma Su despite one's tears - The first-person rendering makes her sound as though she personally intends to execute him - "Weep, but execute Ma Su."
+- [x] slg_test#1454 - Saki takes offense at her result - Surprise replaces the prim indignation that distinguishes this reaction - I take offense at that score!
+- [x] slg_test#2582 - Izumi playfully commands the player to praise her - The literal “is what I'm saying” construction interrupts the triumphant rhythm - Sing my praises, I say~♪
+- [x] slg_test#2760 - Yukiji imagines gaining money in an RPG level-up - “Supposedly” sounds detached and loses her hopeful backpedaling - Ojousama level up! Yukiji gained 10,000 yen! ...Right?!
+- [x] slg_test#3150 - Hermione is embarrassed by unexpected success - “Guilty” introduces undeserved wrongdoing into his modest reaction - This went so well, I'm a little embarrassed...
+- [x] `arm9#11f6b8` - Announcer's selection call - Identical to the confirmation call at `#1203ac`, obscuring the distinction between the two clips - `Voice of Heaven: Selection`
+- [x] `arm9#1217e8`, `#121828`, `#121868`, `#1218a8`, `#1218e8`, `#121948`, `#121ac8` - Heartbeat intense enough to burn out - The gallery uses a different name from the appeal at `#102ca4`, weakening recognition - `Heartbeat Till I Burn Out!`
+- [x] `arm9#1221d4` - Hinagiku wonders whether she gets an entire CG - “My own CG?!” softens the fourth-wall joke about using a whole illustration on her - `Hinagiku: "I get a whole CG?"`
+- [x] waived: current line matches Wataru's appeal title, Feel It With Your Soul!! `arm9#1225c8` - Don't read with your eyes, feel with your soul - “Read it with your SOUL!!” loses the comic reversal and weakens the echo of Wataru's signature appeal - `"Read? Feel it in your SOUL!"`

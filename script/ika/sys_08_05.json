@@ -1440,7 +1440,7 @@
    "off": 9757,
    "bytes": 44,
    "jp": "執事が自分のお嬢様観を@n持っていないなんて…",
-   "en": "A butler with no idea of his own what an ojousama should be..."
+   "en": "A butler with no views of his own on what makes an ojousama..."
   },
   {
    "id": "sys_08_05#0181",
@@ -8136,7 +8136,7 @@
    "off": 55140,
    "bytes": 46,
    "jp": "１００点ですよ！@nいつもあなたは１００点です。",
-   "en": "100 points! You're always 100 points."
+   "en": "100 points! You get 100 every time!"
   },
   {
    "id": "sys_08_05#1018",
@@ -8896,7 +8896,7 @@
    "off": 60148,
    "bytes": 36,
    "jp": "…ケガでもされたら、@n困りますから。",
-   "en": "...It'd be a problem if you got hurt."
+   "en": "...What would I do if you got hurt?"
   },
   {
    "id": "sys_08_05#1113",

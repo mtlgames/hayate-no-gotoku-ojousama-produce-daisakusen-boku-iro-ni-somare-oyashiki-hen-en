@@ -528,7 +528,7 @@
    "off": 1054756,
    "bytes": 16,
    "jp": "育成を行います。",
-   "en": "Begin training."
+   "en": "this training."
   },
   {
    "id": "arm9#101838",
@@ -584,7 +584,7 @@
    "off": 1054900,
    "bytes": 20,
    "jp": "パラメーターを上げる",
-   "en": "Raise stats"
+   "en": "goes up with"
   },
   {
    "id": "arm9#1018cc",
@@ -10448,7 +10448,7 @@
    "off": 1177272,
    "bytes": 18,
    "jp": "天の声　決定コール",
-   "en": "Voice of Heaven: Confirmation"
+   "en": "Voice of Heaven: Selection"
   },
   {
    "id": "arm9#11f6cc",
@@ -13056,7 +13056,7 @@
    "off": 1185768,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#121808",
@@ -13072,7 +13072,7 @@
    "off": 1185832,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#121848",
@@ -13088,7 +13088,7 @@
    "off": 1185896,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#121888",
@@ -13104,7 +13104,7 @@
    "off": 1185960,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#1218c8",
@@ -13120,7 +13120,7 @@
    "off": 1186024,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#121908",
@@ -13144,7 +13144,7 @@
    "off": 1186120,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#121968",
@@ -13240,7 +13240,7 @@
    "off": 1186504,
    "bytes": 30,
    "jp": "燃え尽きるほどのハートビート！",
-   "en": "Heartbeat Hot Enough to Burn!"
+   "en": "Heartbeat Till I Burn Out!"
   },
   {
    "id": "arm9#121ae8",
@@ -13656,7 +13656,7 @@
    "off": 1188308,
    "bytes": 29,
    "jp": "ヒナギク「1枚使っていいの？」",
-   "en": "Hinagiku: \"My own CG?!\""
+   "en": "Hinagiku: \"I get a whole CG?\""
   },
   {
    "id": "arm9#1221f4",

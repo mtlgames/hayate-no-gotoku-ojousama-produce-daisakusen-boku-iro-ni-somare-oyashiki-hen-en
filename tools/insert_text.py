@@ -169,11 +169,17 @@ def _align_codes(lines, width):
     return "@n".join(parts)
 
 
+def _visible_pads(stored):
+    """Lines of an aligned contest string where an alignment space shows: an indent or a double space."""
+    return sum(ln.startswith(" ") + ln.rstrip().count("  ") for ln in stored.split("@n"))
+
+
 def _contest_layout(en, width, max_lines):
-    """The greedy layout if it aligns; else the most even break choice (hard breaks kept) that does."""
+    """The greedy layout if it aligns without a visible pad; else the break choice (hard breaks kept) with the
+    fewest visible pads, then the fewest and most even lines."""
     greedy = textfit.layout(en, width, True, "contest")
     stored = _align_codes(greedy, width)
-    if stored is not None and textfit.rendered_lines(greedy, width, "contest") <= max_lines:
+    if stored is not None and textfit.rendered_lines(greedy, width, "contest") <= max_lines and not _visible_pads(stored):
         return stored
     paragraphs = [p.split(" ") for p in textfit.hard_lines(en)]
     gaps = [(i, j) for i, words in enumerate(paragraphs) for j in range(1, len(words))]
@@ -188,7 +194,8 @@ def _contest_layout(en, width, max_lines):
             stored = _align_codes(lines, width)
             if stored is None or textfit.rendered_lines(lines, width, "contest") > max_lines:
                 continue
-            score = (len(lines), sum((width - textfit.cells(ln, "contest")) ** 2 for ln in lines))
+            score = (_visible_pads(stored), len(lines),
+                     sum((width - textfit.cells(ln, "contest")) ** 2 for ln in lines))
             if best is None or score < best[0]:
                 best = (score, stored)
     return best and best[1]

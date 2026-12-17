@@ -216,7 +216,7 @@
    "off": 2071,
    "bytes": 40,
    "jp": "ご主人様の喜びは、@n執事の喜びやもんな。",
-   "en": "A master's joy is her butler's joy, right?"
+   "en": "A master's joy is a butler's joy, right?"
   },
   {
    "id": "sys_08_03#0028",
@@ -648,7 +648,7 @@
    "off": 4741,
    "bytes": 22,
    "jp": "この勢いで優勝するで！",
-   "en": "Let's ride this momentum all the way to the win!"
+   "en": "We're on a roll! Let's win this thing!"
   },
   {
    "id": "sys_08_03#0082",
@@ -2608,7 +2608,7 @@
    "off": 17333,
    "bytes": 40,
    "jp": "自分とは正直な関係で、@nいたいねん……。",
-   "en": "I wanna have an honest relationship with you..."
+   "en": "I want us to be honest with each other, y'know..."
   },
   {
    "id": "sys_08_03#0327",
@@ -3376,7 +3376,7 @@
    "off": 22036,
    "bytes": 18,
    "jp": "寝言は寝て言えや。",
-   "en": "Go to bed if you're gonna talk in your sleep!"
+   "en": "If yer gonna dream, do it in bed!"
   },
   {
    "id": "sys_08_03#0423",

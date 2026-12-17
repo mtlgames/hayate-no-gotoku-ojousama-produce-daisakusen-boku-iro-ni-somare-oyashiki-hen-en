@@ -1,10 +1,10 @@
 id	en	src	clear	paper	box	font	xscale	track	align	dy	ink	top	rings	shadow	shoff	seal	sealshadow	keep	jp
-pill_tsundere	Tsundere	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,66,82,12	1:5	11,67,76,9	TitanOne-Regular.ttf@11	1		l		1:1								ツンデレ
-pill_peppy	Peppy	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,86,82,12	1:c	11,87,76,9	TitanOne-Regular.ttf@11	1		l		1:8								元気
-pill_graceful	Graceful	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,106,82,12	2:4	11,107,76,9	TitanOne-Regular.ttf@11	1		l		2:1								可憐
-pill_cool	Cool	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,126,82,12	2:b	11,127,76,9	TitanOne-Regular.ttf@11	1		l		2:8								クール
-pill_moe	Moe	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,146,82,12	3:4	11,147,76,9	TitanOne-Regular.ttf@11	1		l		3:1								萌え
-pill_mystic	Mystic	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,166,82,12	3:c	11,167,76,9	TitanOne-Regular.ttf@11	1		l		3:8								不思議
+pill_tsundere	Tsundere	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,66,82,12	1:5	11,67,76,9	latin9	1		l		1:1								ツンデレ
+pill_peppy	Peppy	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,86,82,12	1:c	11,87,76,9	latin9	1		l		1:8								元気
+pill_graceful	Graceful	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,106,82,12	2:4	11,107,76,9	latin9	1		l		2:1								可憐
+pill_cool	Cool	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,126,82,12	2:b	11,127,76,9	latin9	1		l		2:8								クール
+pill_moe	Moe	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,146,82,12	3:4	11,147,76,9	latin9	1		l		3:1								萌え
+pill_mystic	Mystic	Bg/contest_res_bg_s1:m=Bg/contest_res_bg_s2	7,166,82,12	3:c	11,167,76,9	latin9	1		l		3:8								不思議
 name_bg_8_8		Bg/contest_res_bg_s1:m	8,8,16,1	0:a															名前 (backdrop row)
 name_bg_8_24		Bg/contest_res_bg_s1:m	24,8,17,1	0:c															名前 (backdrop row)
 name_bg_9_8		Bg/contest_res_bg_s1:m	8,9,16,1	0:9															名前 (backdrop row)

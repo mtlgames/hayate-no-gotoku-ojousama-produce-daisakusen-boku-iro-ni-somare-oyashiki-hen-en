@@ -65,6 +65,9 @@ qty_6_1	-1 ea	Bg/adv_tut6_s:m	142,214,38,13	15	138,214,38,13	LiberationSans-Regu
 plate_class	Class	Bg/adv_tut3_s:m	35,139,22,12	94	35,139,22,12	LiberationSans-Bold.ttf@8	1.0	82								教室			
 plate_yard	Yard	Bg/adv_tut3_s:m	99,139,22,12	110	99,139,22,12	LiberationSans-Bold.ttf@8	1.0	98								中庭			
 plate_hall	Hall	Bg/adv_tut3_s:m	162,139,22,12	126	162,139,22,12	LiberationSans-Bold.ttf@8	1.0	114								講堂			
-town_bump		Bg/adv_tut6_s:m	48,129,6,2	71												街へ			
-town_edge		Bg/adv_tut6_s:m	40,131,32,19	65												街へ			
-town_note	Town	Bg/adv_tut6_s:m	41,132,30,17	79	41,132,30,17	LiberationSans-Bold.ttf@9	1	69								街へ			
+town_bg		Bg/adv_tut6_s:m	38,129,37,4	71												街へ			0
+town_rim		Bg/adv_tut6_s:m	38,133,37,2	65												街へ			
+town_hi		Bg/adv_tut6_s:m	38,135,37,2	76												街へ			0
+town_mid		Bg/adv_tut6_s:m	38,137,37,4;56,141,19,8	73												街へ			
+town_low		Bg/adv_tut6_s:m	38,141,18,12;56,149,19,4	74												街へ			0
+town_note	Town	Bg/adv_tut6_s:m			40,131,34,19	LilitaOne-Regular.ttf@13	1	69		79,65						街へ			

@@ -288,7 +288,7 @@
    "off": 2966,
    "bytes": 28,
    "jp": "@1と@n%1@n執事は、会場右側！",
-   "en": "@1 and butler %1 take the right side!"
+   "en": "@1 and butler, %1, take the right side!"
   },
   {
    "id": "cont_mesage#0037",
@@ -296,7 +296,7 @@
    "off": 3013,
    "bytes": 32,
    "jp": "@2と@n%2@n執事は、左側に構えた！",
-   "en": "@2 and butler %2 hold the left!"
+   "en": "@2 and butler, %2, hold the left!"
   },
   {
    "id": "cont_mesage#0038",
@@ -520,7 +520,7 @@
    "off": 4648,
    "bytes": 44,
    "jp": "場内の観客では@n&aファンが@n優勢でしょうか。",
-   "en": "Do &a fans have the edge here?"
+   "en": "Are the &a fans@nahead here?"
   },
   {
    "id": "cont_mesage#0066",
@@ -648,7 +648,7 @@
    "off": 5425,
    "bytes": 46,
    "jp": "どちらも譲らない！@n&aファンと、@n&bファンだ！",
-   "en": "Neither will yield! It's &a fans and &b fans!"
+   "en": "Neither will yield!@n&a fans versus@n&b fans!"
   },
   {
    "id": "cont_mesage#0082",
@@ -712,7 +712,7 @@
    "off": 5828,
    "bytes": 54,
    "jp": "なんということか！？@nそこにいるのは多数の@n&aファン！",
-   "en": "What's going on?! There's a huge crowd of &a fans!"
+   "en": "What's going on?!@nSo many@n&a fans!"
   },
   {
    "id": "cont_mesage#0090",
@@ -760,7 +760,7 @@
    "off": 6173,
    "bytes": 52,
    "jp": "この&aファンは@nキッチリとおさえて@nおきたいですね。",
-   "en": "They'll want to lock down these &a fans for sure."
+   "en": "They'll surely want to lock down the &a fans."
   },
   {
    "id": "cont_mesage#0096",
@@ -1240,7 +1240,7 @@
    "off": 9340,
    "bytes": 34,
    "jp": "&hファンへ@n@1の@n華麗なアピール！",
-   "en": "@1@naims a dazzling appeal@nat &h fans!"
+   "en": "@1 appeals dazzlingly to the &h fans!"
   },
   {
    "id": "cont_mesage#0156",
@@ -1264,7 +1264,7 @@
    "off": 9446,
    "bytes": 34,
    "jp": "@1の@n狙いは、なんと@n&hファンだ！",
-   "en": "@1's target is none other than &h fans!"
+   "en": "@1's aim? None other than &h fans!"
   },
   {
    "id": "cont_mesage#0159",
@@ -1272,7 +1272,7 @@
    "off": 9484,
    "bytes": 28,
    "jp": "@1、@n手堅く&hへ@nアピール！",
-   "en": "@1@naims a safe appeal@nat &h fans!"
+   "en": "@1 aims a safe appeal at &h fans!"
   },
   {
    "id": "cont_mesage#0160",
@@ -1408,7 +1408,7 @@
    "off": 10234,
    "bytes": 42,
    "jp": "@1、@n強烈なアピールを@n&6ファンへ向ける！",
-   "en": "@1 aims a fierce appeal at the &6 fans!"
+   "en": "@1 fiercely appeals to the &6 fans!"
   },
   {
    "id": "cont_mesage#0177",
@@ -1416,7 +1416,7 @@
    "off": 10280,
    "bytes": 40,
    "jp": "@1、@nこれは&6ファンへ@nアピールなのか！",
-   "en": "Is @1 appealing to the &6 fans?!"
+   "en": "An appeal to &6 fans from @1?!"
   },
   {
    "id": "cont_mesage#0178",
@@ -1440,7 +1440,7 @@
    "off": 10420,
    "bytes": 42,
    "jp": "@2は@n強烈なアピールを@n&6ファンへ向ける！",
-   "en": "@2 aims a fierce appeal at the &6 fans!"
+   "en": "@2 fiercely appeals to the &6 fans!"
   },
   {
    "id": "cont_mesage#0181",
@@ -1448,7 +1448,7 @@
    "off": 10466,
    "bytes": 40,
    "jp": "@2は@nこれは&6ファンへ@nアピールなのか！",
-   "en": "Is @2 appealing to the &6 fans?!"
+   "en": "An appeal to &6 fans from @2?!"
   },
   {
    "id": "cont_mesage#0182",
@@ -1688,7 +1688,7 @@
    "off": 12058,
    "bytes": 32,
    "jp": "@4、@n今回はわずかに@n劣勢か！？",
-   "en": "Is @4 slightly behind this time?!"
+   "en": "Has @4 slipped a bit behind this time?!"
   },
   {
    "id": "cont_mesage#0212",
@@ -1912,7 +1912,7 @@
    "off": 13269,
    "bytes": 38,
    "jp": "@1、@n&jファンに@n対して鉄壁ブロック！",
-   "en": "@1 blocks &j fans with an iron wall!"
+   "en": "@1 stops the &j fans cold!"
   },
   {
    "id": "cont_mesage#0240",
@@ -1936,7 +1936,7 @@
    "off": 13422,
    "bytes": 38,
    "jp": "@2、@n&kファンに@n対して鉄壁ブロック！",
-   "en": "@2 blocks &k fans with an iron wall!"
+   "en": "@2 stops the &k fans cold!"
   },
   {
    "id": "cont_mesage#0243",
@@ -2048,7 +2048,7 @@
    "off": 14174,
    "bytes": 44,
    "jp": "@1、@nなんだかいつもより@n精度に欠けるか！？",
-   "en": "Is @1 less precise than usual?!"
+   "en": "Has @1 lost some precision today?!"
   },
   {
    "id": "cont_mesage#0257",
@@ -2080,7 +2080,7 @@
    "off": 14384,
    "bytes": 44,
    "jp": "@2、@nなんだかいつもより@n精度に欠けるか！？",
-   "en": "Is @2 less precise than usual?!"
+   "en": "Has @2 lost some precision today?!"
   },
   {
    "id": "cont_mesage#0261",

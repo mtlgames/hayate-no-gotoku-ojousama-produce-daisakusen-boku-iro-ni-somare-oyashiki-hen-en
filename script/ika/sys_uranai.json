@@ -312,7 +312,7 @@
    "off": 9563,
    "bytes": 82,
    "jp": "おやつが３００円までって@n誰が決めたんでしょうね？@nま、僕には関係ないですけど…。",
-   "en": "Who decided snacks had a 300-yen limit, anyway? Well, it doesn't matter to me..."
+   "en": "Who set the 300-yen snack limit? Well, I've never had to worry about it..."
   },
   {
    "id": "sys_uranai#0040",
@@ -616,7 +616,7 @@
    "off": 12889,
    "bytes": 64,
    "jp": "コンテストで@nお嬢様を見守っていると、@nハラハラしてきますよね！",
-   "en": "Watching over your ojousama in a contest gets your heart racing, doesn't it?"
+   "en": "Watching your ojousama in a contest is nerve-racking, isn't it?"
   },
   {
    "id": "sys_uranai#0078",
@@ -1192,7 +1192,7 @@
    "off": 20045,
    "bytes": 78,
    "jp": "お嬢様をクールにしたいのに、@n他の性格になる時は、@n体力も上げるといいですよ。",
-   "en": "Keep getting the wrong type? For a Cool ojousama, raise Stamina too!"
+   "en": "Want a Cool ojousama but keep getting another type? Try Stamina too!"
   },
   {
    "id": "sys_uranai#0150",

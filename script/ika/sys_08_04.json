@@ -2544,7 +2544,7 @@
    "off": 16968,
    "bytes": 16,
    "jp": "力は必要ないと？",
-   "en": "You mean he needs no muscle?"
+   "en": "He needs no strength...?"
   },
   {
    "id": "sys_08_04#0319",
@@ -3024,7 +3024,7 @@
    "off": 20109,
    "bytes": 16,
    "jp": "………うるうる。",
-   "en": "...I am tearing up."
+   "en": "...(teary-eyed)"
   },
   {
    "id": "sys_08_04#0379",
@@ -8240,7 +8240,7 @@
    "off": 54021,
    "bytes": 62,
    "jp": "別にどうしても、@n来てもらいたいわけじゃ@nないんだから……。　",
-   "en": "It's not like I desperately want you to come or anything...... "
+   "en": "It's not like I desperately want you to come or anything... "
   },
   {
    "id": "sys_08_04#1031",

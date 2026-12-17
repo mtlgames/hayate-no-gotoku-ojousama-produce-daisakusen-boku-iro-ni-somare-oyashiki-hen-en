@@ -48,7 +48,7 @@ next_dn	Next	Bg/SLG_dir_obj_m:c02	@-24,-18,48,30	under:4	@-20,-15,40,16	button	0
 next_off	Next	Bg/SLG_dir_obj_m:c03	@-24,-18,48,30	under:4	@-20,-15,40,16	button	0.85	1:8	1:4	1:1,1:c	1:d	0,2				進む				
 dir_big00	Strength	Bg/SLG_dir_obj_m:c17	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.8	0:1		0:8,0:a	0:e	0,2				ちから				
 dir_big01	Pride	Bg/SLG_dir_obj_m:c18	0,0,72,24	0	0,0,72,24	LilitaOne-Regular.ttf@22	1.0	0:1		0:8,0:a	0:e	0,2				プライド				
-dir_big02	Stamina	Bg/SLG_dir_obj_m:c19	0,0,40,24	0	0,0,40,24	LilitaOne-Regular.ttf@13	0.8	0:1		0:8,0:a	0:e	0,2				体力				
+dir_big02	Stamina	Bg/SLG_dir_obj_m:c19	0,0,40,24	0	0,0,40,24	LiberationSans-Bold.ttf@15	0.6	0:1		0:8,0:a	0:e	0,2				体力				
 dir_big03	Freshness	Bg/SLG_dir_obj_m:c20	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@19	0.75	0:1		0:8,0:a	0:e	0,2				爽やかさ				
 dir_big04	Etiquette	Bg/SLG_dir_obj_m:c21	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				礼儀作法				
 dir_big05	Kindness	Bg/SLG_dir_obj_m:c22	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				やさしさ				
@@ -60,7 +60,7 @@ dir_big10	Imagination	Bg/SLG_dir_obj_m:c27	0,0,56,24	0	0,0,56,24	LilitaOne-Regul
 dir_big11	Cuteness	Bg/SLG_dir_obj_m:c28	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				かわいさ				
 dir_sml00	Strength	Bg/SLG_dir_obj_m:c33	0,0,48,24	0	0,0,48,24	LilitaOne-Regular.ttf@16	0.75	9:f		9:9,9:5	9:1	0,2				ちから				
 dir_sml01	Pride	Bg/SLG_dir_obj_m:c34	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@22	1.0	9:f		9:9,9:5	9:1	0,2				プライド				
-dir_sml02	Stamina	Bg/SLG_dir_obj_m:c35	0,0,32,24	0	0,0,32,24	LilitaOne-Regular.ttf@10	0.8	9:f		9:9,9:5	9:1	0,2				体力				
+dir_sml02	Stamina	Bg/SLG_dir_obj_m:c35	0,0,32,24	0	0,0,32,24	LiberationSans-Bold.ttf@12	0.6	9:f		9:9,9:5	9:1	0,2				体力				
 dir_sml03	Freshness	Bg/SLG_dir_obj_m:c36	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@14	0.75	9:f		9:9,9:5	9:1	0,2				爽やかさ				
 dir_sml04	Etiquette	Bg/SLG_dir_obj_m:c37	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.75	9:f		9:9,9:5	9:1	0,2				礼儀作法				
 dir_sml05	Kindness	Bg/SLG_dir_obj_m:c38	0,0,56,24	0	0,0,48,24	LilitaOne-Regular.ttf@15	0.75	9:f		9:9,9:5	9:1	0,2				やさしさ				
@@ -78,7 +78,7 @@ no_dn	No	Bg/SLG_conf_obj_m:c05	@-24,-15,48,27	under:4	@-20,-12,40,16	button	0.9	
 no_off	No	Bg/SLG_conf_obj_m:c06	@-24,-17,48,29	under:4	@-20,-14,40,16	button	0.9	1:8	1:4	1:1,1:c	1:d	0,2				いいえ				
 res_big00	Strength	Bg/SLG_res_obj_m:c14	0,0,56,24	0	0,0,56,24	LilitaOne-Regular.ttf@18	0.8	0:1		0:8,0:a	0:e	0,2				ちから				
 res_big01	Pride	Bg/SLG_res_obj_m:c15	0,0,72,24	0	0,0,72,24	LilitaOne-Regular.ttf@22	1.0	0:1		0:8,0:a	0:e	0,2				プライド				
-res_big02	Stamina	Bg/SLG_res_obj_m:c16	0,0,40,24	0	0,0,40,24	LilitaOne-Regular.ttf@13	0.8	0:1		0:8,0:a	0:e	0,2				体力				
+res_big02	Stamina	Bg/SLG_res_obj_m:c16	0,0,40,24	0	0,0,40,24	LiberationSans-Bold.ttf@15	0.6	0:1		0:8,0:a	0:e	0,2				体力				
 res_big03	Freshness	Bg/SLG_res_obj_m:c17	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@19	0.75	0:1		0:8,0:a	0:e	0,2				爽やかさ				
 res_big04	Etiquette	Bg/SLG_res_obj_m:c18	0,0,80,24	0	0,0,80,24	LilitaOne-Regular.ttf@22	0.85	0:1		0:8,0:a	0:e	0,2				礼儀作法				
 res_big05	Kindness	Bg/SLG_res_obj_m:c19	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				やさしさ				
@@ -90,16 +90,16 @@ res_big10	Imagination	Bg/SLG_res_obj_m:c24	0,0,56,24	0	0,0,56,24	LilitaOne-Regul
 res_big11	Cuteness	Bg/SLG_res_obj_m:c25	0,0,80,24	0	0,0,64,24	LilitaOne-Regular.ttf@20	0.75	0:1		0:8,0:a	0:e	0,2				かわいさ				
 res_banner	Command LV Up!	Bg/SLG_res_obj_m:c26	0,0,176,16	0	0,0,176,16	LilitaOne-Regular.ttf@14	1.0	10:f		10:5	10:1	0,1				コマンドLVが上がりました！				
 type_c53	Tsundere	Bg/SLG_sel_obj_s:c53	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@14	0.75	8:5	8:4	8:f						ツンデレ				near
-type_c54	Peppy	Bg/SLG_sel_obj_s:c54	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	0.9	9:5	9:2	9:f						元気				near
-type_c54_cap	PEPPY	Bg/SLG_sel_obj_s:c54	44,26,44,6	9:a	44,26,43,6	pixel-b	0.8	9:f								GENKI	r			
-type_c55	Graceful	Bg/SLG_sel_obj_s:c55	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@16	0.75	10:5	10:4	10:f						可憐				near
-type_c55_cap	GRACEFUL	Bg/SLG_sel_obj_s:c55	44,26,44,6	10:a	44,26,43,6	pixel-b	0.8	10:f								KAREN	r			
+type_c54	Peppy	Bg/SLG_sel_obj_s:c54	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	0.9	9:5	9:2	9:f						元気		-2		near
+type_c54_cap	PEPPY	Bg/SLG_sel_obj_s:c54	44,26,44,6	9:a	44,26,43,6	pixel	1	9:f								GENKI	r			
+type_c55	Graceful	Bg/SLG_sel_obj_s:c55	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@16	0.75	10:5	10:4	10:f						可憐		-1		near
+type_c55_cap	GRACEFUL	Bg/SLG_sel_obj_s:c55	44,26,44,6	10:a	44,26,43,6	pixel	1	10:f								KAREN	r			
 type_c56	Cool	Bg/SLG_sel_obj_s:c56	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	1.0	11:5	11:2	11:f						クール				near
 type_c57	Moe	Bg/SLG_sel_obj_s:c57	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	1.0	12:7	12:2	12:f						萌え				near
-type_c58	Mystic	Bg/SLG_sel_obj_s:c58	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	0.85	13:5	13:2	13:f						不思議				near
-type_c58_cap	MYSTIC	Bg/SLG_sel_obj_s:c58	44,26,44,6	13:b	44,26,43,6	pixel-b	0.8	13:f								FUSHIGI	r			
+type_c58	Mystic	Bg/SLG_sel_obj_s:c58	32,9,54,17	mode	33,10,46,15	LilitaOne-Regular.ttf@18	0.85	13:5	13:2	13:f						不思議		-2		near
+type_c58_cap	MYSTIC	Bg/SLG_sel_obj_s:c58	44,26,44,6	13:b	44,26,43,6	pixel	1	13:f								FUSHIGI	r			
 bg_name	Name	Bg/SLG_sel_bg_s:m	6,25,38,24	mode	8,26,31,20	TitanOne-Regular.ttf@12	0.75	47		38,39	33	0,2				名前				near
-bg_status	Status	Bg/SLG_sel_bg_s:m	0,74,92,24	mode	2,75,88,22	TitanOne-Regular.ttf@22	1.0	47		38,39	33	0,2				ステータス				near
+bg_status	Status	Bg/SLG_sel_bg_s:m	0,74,92,24	mode	2,75,88,22	TitanOne-Regular.ttf@22	1.0	47		38,39	33	0,2				ステータス		-2		near
 bg_ruby		Bg/SLG_sel_bg_s:m	117,26,71,13	31												プロデュース				
 bgstat00	Strength	Bg/SLG_sel_bg_s:m	21,112,68,12	mode	20,110,47,14	latin9	1.0	49								ちから				strokes
 bgstat01	Pride	Bg/SLG_sel_bg_s:m	116,112,68,12	mode	115,110,47,14	latin9	1.0	49								プライド				strokes

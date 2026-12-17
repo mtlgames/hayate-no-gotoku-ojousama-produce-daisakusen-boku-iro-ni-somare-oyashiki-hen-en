@@ -69,6 +69,17 @@ def patch():
         return images
 
     gfx.render = render
+
+    # The roll's `pixel` rows are drawn with the game's own glyphs: Silkscreen had to be condensed to fit the longer
+    # names, which drops one-pixel strokes. latin9 fits every row unscaled.
+    orig_mask = gfx.text_mask
+
+    def text_mask(text, spec, xscale=1.0, track=None):
+        if spec == "pixel":
+            return orig_mask(text, "latin9")
+        return orig_mask(text, spec, xscale, track)
+
+    gfx.text_mask = text_mask
     orig = gfx.borrowed_bank
 
     def borrowed_bank(map_key):

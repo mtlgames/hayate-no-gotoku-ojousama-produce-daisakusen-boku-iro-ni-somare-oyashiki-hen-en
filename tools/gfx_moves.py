@@ -276,6 +276,9 @@ TOL = 4   # ring pixels that may fall outside the cover per letter (the outermos
 
 
 DMAX = 6   # largest vertical step between neighbouring letters
+STEP = {"009": 3, "064": 4, "081": 3, "082": 3}   # smaller where 6 px reads as a word break ("Com eback")
+THIN = {"084"}   # 2 px outline only: with 3 px the letters are so small that "e" breaks up ("Sistur")
+RINGS = (3, 2)
 
 
 def solve_line(text, size, xs, base, U, gink, R, centre, E=16, minbase=None):
@@ -402,7 +405,7 @@ def fit(en, U, jp_n):
     for lines in layout_candidates(en, jp_n):
         n = len(lines)
         pre = (-2.0 if n != jp_n else 0) - (0.5 if n == 1 and jp_n == 2 else 0)
-        for R in (3, 2):
+        for R in RINGS:
             bonus = 1.5 if R == 3 else 0
             for xs in (1.0, 0.9, 0.8, 0.75):
                 lo, hi, got = 11, 40, None
@@ -572,6 +575,9 @@ def save(plane, rects, view, retail_png, name):
 
 
 def one(tid):
+    global DMAX, RINGS
+    DMAX = STEP.get(tid, 6)     # pool workers are reused, so set both for every title
+    RINGS = (2,) if tid in THIN else (3, 2)
     en, cap = TITLES[tid]
     title = f"vtr_{tid}"
     v = parse(title)

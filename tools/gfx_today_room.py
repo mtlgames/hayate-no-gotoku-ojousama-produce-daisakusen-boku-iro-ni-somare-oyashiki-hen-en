@@ -87,8 +87,9 @@ def main():
         if strip:
             xs0 = next(o[0] for o in objs if o[4] == STRIP)
             text(img, en="'s Room", box="%d,%d,%d,%d" % (xs0, y0, 47 - SHIFT, h), font=FONT, align="r", **ink)
-            f, s = fit(en, xs0 - 2 - x0)
-            text(img, en=en, box="%d,%d,%d,%d" % (x0, y0, xs0 - 2 - x0, h), font=f, xscale=str(s), align="r", **ink)
+            # the name runs right up to the strip, whose own 1 px margin is the gap before the apostrophe
+            f, s = fit(en, xs0 - x0)
+            text(img, en=en, box="%d,%d,%d,%d" % (x0, y0, xs0 - x0, h), font=f, xscale=str(s), align="r", **ink)
         elif cell == "c12":     # only the tail tile is shared: "Room" must end where the other plates' strip ends
             text(img, en=en, box="%d,%d,%d,%d" % (x0, y0, x1 - SHIFT - x0, h), font=FONT, align="r", **ink)
         else:
@@ -108,13 +109,16 @@ def main():
         # these maps are 8bpp (palette 0 only): any palette colour can go anywhere
         for rect, en, box in (((3, 21, 34, 24), "Name", (5, 25, 30, 15)), ((3, 58, 34, 24), "Mood", (5, 62, 30, 15))):
             smear(img, rect)
-            rgb_text(img, en, box, "LilitaOne-Regular.ttf@12", (255, 255, 255), rings=((247, 165, 0), (247, 165, 0)),
-                     shadow=(132, 99, 24), xscale=0.8, eight=True)
+            rgb_text(img, en, box, "latin9", (255, 255, 255), rings=((247, 165, 0), (247, 165, 0)),
+                     shadow=(132, 99, 24), eight=True)
         fill_rgb(img, (131, 27, 60, 13), (255, 255, 255), eight=True)   # the katakana reading under the MY ROOM logo
         for i, d in enumerate(DAYS):
-            cx = round(20.5 + 24.7 * i)
-            fill_rgb(img, (cx - 11, 147, 22, 16), (255, 189, 57), eight=True)
-            rgb_text(img, d, (cx - 11, 152, 22, 10), "pixel-b", (222, 82, 66), rings=((255, 255, 255),), eight=True)
+            # erase the retail kanji at the grid column, then letter inside the 16 px of map cells the header row
+            # really draws there: the cells between them are the shared blank tile and would clip the word
+            fill_rgb(img, (round(20.5 + 24.7 * i) - 11, 147, 22, 16), (255, 189, 57), eight=True)
+            cx = 24 + 24 * i
+            # regular, not Bold: the white ring fills in the bold M and W (taller glyphs would need new tiles)
+            rgb_text(img, d, (cx - 11, 152, 22, 10), "pixel", (222, 82, 66), rings=((255, 255, 255),), eight=True)
         keep_blank_cells(img, n)
         img.save(path)
         # the TYPE badges: six 96x32 strips in the bank's tile sheet that the engine maps in at run time
